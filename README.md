@@ -6,11 +6,17 @@ It is for building AI clinical decision support systems (AI-CDSS): software that
 
 **Status: version 0.2, runs on made-up patients only.** To pick up the work, start with [`HANDOFF.md`](HANDOFF.md). It proves that the parts fit together. It proves nothing about accuracy in real people. Not a medical device, and not for patient care.
 
+## The bigger plan
+
+![How the projects fit together](assets/vision.svg)
+
+Four kinds of action cover about nine in ten decisions in a random sample of 200 from the Atlas. So the plan is a small set of tested recipes, not thousands of separate tools. The full plan, and three jobs ready to start, are in [`handoffs/`](handoffs/README.md).
+
 ## What already exists
 
-[`landscape/`](landscape/) lists who is working on AI for clinical decisions: hospitals with running studies, open code from published papers, open datasets, and the gaps between them. It also tests the three-layer idea below against published work.
+**What to build on, layer by layer, and six rules the evidence gives us:** [`landscape/library/`](landscape/library/README.md).
 
-The bigger plan, about ten tested recipes that together cover most decisions, is in [`handoffs/`](handoffs/README.md).
+[`landscape/`](landscape/) lists who is working on AI for clinical decisions: hospitals with running studies, open code from published papers, open datasets, and the gaps between them. It also tests the three-layer idea below against published work.
 
 The decisions themselves are in the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas).
 

@@ -2,7 +2,7 @@
 
 ## Paste this into a new chat
 
-> Read `handoffs/README.md` and `handoffs/A-methods.md` in the private repo `abrahamnash/ai-cdss-toolkit`, then `landscape/README.md`. Do stage 1 only, show me the result, and wait for my go-ahead before stage 2. Be critical, keep it plain, and don't build anything new until stage 4.
+> Read `handoffs/README.md`, `handoffs/A-methods.md` and `landscape/library/README.md` in the private repo `abrahamnash/ai-cdss-toolkit`. Finish stage 2: challenge the picks as a skeptic, fill the thin areas, and tell me what changes. Then plan stage 3 and wait for my go-ahead. Be critical and keep it plain.
 
 ## What we already have
 
@@ -16,25 +16,13 @@
 
 ## Stages
 
-1. **Test the ten shapes.** Take 100 random Atlas decisions, sort each into a shape twice, and count the disagreements. *Done when* the list is settled.
-2. **Find the candidates, layer by layer.** Fill the grid below. For each layer, find about 25 works: the best-known, the newest, and at least half from outside the usual groups. Tag each with the shapes it serves. Record what it needs, what it was tested on, its licence, and how it could be wrong.
+1. **Test the shapes.** Done on 31 December 2026. See [`README.md`](README.md): four actions cover about nine in ten decisions, and the rest of the old list are ingredients.
+2. **Find the candidates, layer by layer.** First pass done on 31 December 2026: 141 entries, with picks, in [`landscape/library/`](../landscape/library/README.md). **Still to do:** a fresh, skeptical review of the picks, and the thin areas: which test to do next, Latin America, India, Australia and company products.
 3. **Read the best few per layer in full, and run their code** on public or made-up data. *Drop any* whose main result can't be repeated.
-4. **Write one recipe per shape.** Each gives the simple baseline, the better method, the explanation, the doubt, the wording check and the stop rule, with code that runs on made-up patients.
+4. **Write one recipe per action:** choose a treatment, how much, which test, and where or how fast. Each gives the simple baseline, the better method, the explanation, the doubt, the wording check and the stop rule, with code that runs on made-up patients.
 5. **Prove one recipe on real data.** Suggested: early warning in intensive care, because two public databases allow a true outside test.
 
-*Stop and rethink if,* after stage 3, fewer than five shapes have a method that works outside the hospital it came from. That would be an important finding in itself.
-
-## The grid to fill
-
-| | Best-known | Newest | From elsewhere | Open code we ran | Verdict |
-| --- | --- | --- | --- | --- | --- |
-| **1. Base** | | | | | |
-| **2. Explanation** | | | | | |
-| **3. Language** | | | | | |
-| **Screens** | | | | | |
-| **All layers together** | SurvXAI, TRIAGE, ALEX (in `landscape/`) | | | | |
-
-Keep one grid per layer, then one page that shows how the winners fit together. Works that join all the layers matter most, because almost nobody does it.
+*Stop and rethink if,* after stage 3, fewer than two of the four actions have a method that works outside the hospital it came from. That would be an important finding in itself.
 
 ## Where to start looking
 
@@ -51,7 +39,7 @@ Keep one grid per layer, then one page that shows how the winners fit together. 
 
 The names above come from general knowledge and were not looked up for this note. Check them first.
 
-**Search by problem too:** each shape's plain question, plus "external validation", "decision curve", "conformal", "treatment effect", "prospective" and "randomized". Include work from Africa, Asia and Latin America, where the setting often differs most.
+**Search by problem too:** each action's plain question, plus "external validation", "decision curve", "conformal", "treatment effect", "prospective" and "randomized". Include work from Africa, Asia and Latin America, where the setting often differs most.
 
 ## Questions to answer, not assume
 
@@ -61,5 +49,5 @@ The names above come from general knowledge and were not looked up for this note
 
 ## Waiting on Abraham
 
-- Apply for PhysioNet access. Stage 5 needs it, and it takes time.
+- **Apply for PhysioNet access now.** Stage 5 can't start without it. See the steps in [`B-data.md`](B-data.md).
 - Name two or three clinicians who could read examples.

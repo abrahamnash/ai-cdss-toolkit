@@ -1,0 +1,201 @@
+id,question,reviewer_a,reviewer_a_second,reviewer_b,reviewer_b_second
+infect-274,Restart the three-injection penicillin course when a weekly syphilis dose is late?,5,,5,
+infect-046,Hold antibiotics until a spine biopsy is taken in suspected vertebral infection?,5,6,5,3
+allerg-203,"Give long-term preventive antibiotics to a person with complement deficiency, or vaccines alone?",4,2,4,2
+pediat-271,Give preventive fluconazole to an extremely preterm baby with a central line?,4,2,4,2
+infect-181,Which treatment for Candida auris or echinocandin-resistant Candida in the blood?,4,,4,
+critic-148,"Get a ventilated patient sitting or standing today, or wait?",5,3,5,3
+toxico-119,Give calcium for high potassium when digoxin poisoning is suspected?,4,1,4,1
+neurol-135,Add givinostat to steroids in a boy with Duchenne?,4,,4,
+geneti-212,Plan comfort care or full newborn assessment when a fetal condition is expected to be fatal?,10,4,10,2
+emerge-322,Send home a fit adult with muscle breakdown after exercise?,11,2,11,2
+emerge-067,Offer an HIV test during an emergency visit for an unrelated problem?,6,,6,
+anesth-070,Split a long face-down spine operation into stages to lower the risk of blindness?,4,2,4,2
+infect-167,"Start antibiotics now in suspected endocarditis, or hold until enough blood cultures are taken?",5,6,5,3
+obstet-041,Fit a pessary or operate for bothersome vaginal prolapse?,4,,4,
+pulmon-091,Treat a child's wet cough of more than four weeks with antibiotics?,4,1,4,1
+public-124,Clear a worker to go back to hot work after heat stroke?,2,5,2,5
+toxico-035,Start buprenorphine before discharge after an opioid overdose?,4,5,4,
+hemato-153,Give tranexamic acid for major bleeding that is not from injury or childbirth?,4,,4,
+neurol-291,Which first benzodiazepine and route for a convulsion over five minutes with no vein access?,4,,4,
+pulmon-138,"Taper, switch or continue a zolpidem-type drug taken nightly for years?",5,4,5,4
+emerge-193,"Thaw frostbitten feet in the field now, or protect them until hospital?",5,11,5,11
+pulmon-202,Stop draining a large effusion when the patient coughs or the chest feels tight?,5,3,5,3
+endocr-055,Add daytime insulin for high glucose caused by steroids in a hospital patient?,5,4,5,4
+critic-123,Give steroids before a lymphoma biopsy in a crashing patient with hemophagocytic syndrome?,5,6,5,4
+psychi-163,Add olanzapine when anorexia is not improving with food and therapy?,4,,4,
+emerge-329,Move a patient sedated by injection for agitation to close airway monitoring?,11,3,3,11
+gastro-075,Which treatment when trouble swallowing returns after achalasia treatment?,4,1,4,
+radiol-012,Try the air enema again when a child's telescoped bowel does not reduce at first?,4,11,4,11
+allerg-037,Give preventive treatment before dental work or surgery in hereditary angioedema?,4,2,4,2
+orthop-191,"Repair a biceps tendon torn at the elbow, or treat it without surgery?",4,,4,
+geneti-158,Go on to amniocentesis when placental sampling shows a mix of normal and abnormal cells?,6,,6,1
+geriat-033,"Look for serious illness when an older adult is only weak, falling or eating less, without fever?",6,11,6,3
+oncolo-132,"Call a surgeon now when tissue-damaging chemotherapy leaks, or treat and watch the site?",4,11,11,4
+obstet-230,"Drain a pelvic abscess now, or give intravenous antibiotics first?",4,5,4,5
+neurol-249,Which first treatment for depression in Parkinson disease?,4,,4,
+anesth-122,Which step first when lung artery pressure surges and the right heart fails under anesthesia?,4,,4,
+rheuma-099,Bridge with heparin when warfarin must stop for surgery in antiphospholipid syndrome?,4,5,4,5
+nephro-046,Start a potassium binder or cut the ACE inhibitor for recurrent high potassium in kidney disease?,4,,4,5
+geriat-034,"Admit a frail older adult with a minor acute illness, or treat at home?",11,,11,2
+geneti-246,Choose burosumab or phosphate with active vitamin D for a child with X-linked low phosphate?,4,,4,
+cardio-115,"Is a rising gradient across a tissue valve from clot, wear, infection or a valve that is too small?",1,6,1,6
+critic-026,Does new fever with a changed chest X-ray mean ventilator-associated pneumonia?,1,4,1,
+obstet-273,Which tests after a second pregnancy loss?,6,,6,
+medica-034,Add a cystatin C test before dosing a drug with a narrow safety margin?,6,5,6,5
+medica-209,"Book the follow-up scan now for a chance finding, or hand it to the family doctor?",11,6,11,
+geneti-208,Test the baby for a fat disorder at once when the mother had acute fatty liver or HELLP?,6,1,6,1
+toxico-027,Move to a dexmedetomidine infusion when clonidine is not controlling withdrawal?,4,11,4,11
+rheuma-222,Stop the JAK inhibitor for good after an episode of shingles?,5,4,5,4
+cardio-370,Ablate or start a drug after the first defibrillator shock for scar-related ventricular tachycardia?,4,,4,
+neurol-145,Is worsening weeks after herpes encephalitis returning virus or a new antibody disease?,1,4,1,6
+primar-112,Start an ACE inhibitor and an SGLT2 inhibitor together or one at a time for urine albumin?,5,4,4,5
+anesth-092,Give a sedative to a child who wakes screaming and thrashing after anesthesia?,4,1,4,1
+dermat-024,Get an expert second read on an ambiguous mole biopsy before treating it?,6,,6,7
+geneti-136,Investigate the mother for cancer when a fetal DNA screen shows several chromosome changes or no clear result?,6,1,6,1
+heart-086,Which rescue for type B dissection when pain persists or an organ or leg loses blood flow?,4,,4,
+plasti-126,"Rebuild a child's small or missing thumb, or turn the index finger into a thumb?",4,,4,
+heart-200,Remove a long-term heart pump when the patient's own heart recovers?,5,2,5,2
+cardio-318,Stop long-term penicillin prevention after rheumatic fever?,5,2,5,2
+anesth-234,Remove a spinal cord stimulator or pump when its wound looks infected?,4,1,4,1
+plasti-092,Which rescue when the nipple turns blue during or soon after breast reduction?,4,3,4,
+ear-040,"Pack, cauterize or observe a nosebleed that continues after firm pressure?",4,,4,
+pulmon-117,Refer for lung transplant evaluation in very severe COPD?,11,2,11,2
+endocr-220,"Operate on a large goiter that narrows the windpipe, or manage without surgery?",4,,4,
+plasti-246,Add inhaled heparin for a ventilated patient with confirmed smoke injury?,4,,4,
+obstet-032,Reduce or stop oxytocin when contractions come too often?,5,,5,3
+anesth-153,Stop dantrolene or keep it going the day after a malignant hyperthermia crisis?,5,,5,
+nutrit-040,"Treat weight regain after surgery with medicine, or consider a revision?",4,,4,
+genera-025,Operate now or try tube drainage and a contrast challenge for small bowel obstruction?,4,5,4,1
+rheuma-169,Measure a hydroxychloroquine blood level before adding another drug for active lupus?,6,,6,
+medica-125,"Pause the statin during a short course of clarithromycin, or change one of them?",4,5,4,5
+nephro-145,Change the thiazide or add potassium when potassium falls on blood pressure treatment?,4,5,4,5
+rheuma-047,Is long-lasting arthritis of wrists and knuckles pseudogout disease or rheumatoid arthritis?,1,6,1,6
+medica-009,Measure a drug level before urgent surgery in a patient on a direct oral anticoagulant?,6,5,6,5
+gastro-241,"Stop checking a small, stable pancreatic cyst in an older adult?",6,2,6,2
+pulmon-100,Keep using a recalled home ventilator or CPAP until a replacement comes?,5,10,5,10
+infect-283,Test for and treat urine bacteria before this operation in a patient without symptoms?,6,4,6,4
+dermat-128,Lower or stop the JAK inhibitor once patchy hair loss has regrown?,5,2,5,2
+psychi-061,Involve family in making the home safer when a suicidal patient does not want them told?,0,10,0,10
+toxico-049,"Perform fasciotomy for a tense swollen limb after snakebite, or give more antivenom first?",4,5,4,
+genera-067,"Image and biopsy a soft tissue lump before removing it, or excise it directly?",6,1,6,1
+plasti-181,"Rebuild a lost thumb with a toe, or by another method?",4,,4,
+allerg-091,Which first spray for a runny or blocked nose when allergy tests are negative?,4,,4,
+geneti-033,Start treatment in a woman with a Fabry gene variant who has no clear organ damage?,4,2,4,2
+anesth-108,How to pass on a newly found difficult airway before discharge?,0,,0,
+dental-010,Arrest decay in a baby tooth with silver fluoride or restore it now?,4,,4,
+neuros-219,"Place a tracheostomy within days of front neck fixation for a high cord injury, or wait?",5,,5,4
+pediat-277,Order a contrast enema or rectal biopsy when a newborn passes no meconium by 48 hours?,6,1,6,1
+rehabi-059,Test now or wait three weeks after a new nerve injury before nerve and needle studies?,6,5,6,5
+urolog-219,Which tablet for a resistant bacterial infection when older tablets will not work?,4,,4,
+plasti-030,Delay chest surgery for gender dysphoria in a person under 19?,10,5,10,5
+primar-047,Diagnose diabetes when A1c and glucose results disagree?,1,6,1,6
+geriat-111,Try methylphenidate for apathy in Alzheimer disease?,4,,4,
+orthop-024,X-ray both whole femurs for thigh pain in someone on long-term bone medicine?,6,,6,1
+critic-072,How fast to remove fluid during continuous dialysis in a patient on a vasopressor?,5,,5,
+infect-039,Get an emergency whole-spine MRI for back pain with fever or infection risk?,6,1,6,1
+urolog-059,Try removing the catheter within days after sudden urinary retention in an older man?,5,2,5,2
+emerge-089,Which step next when bleeding continues after the first uterus-contracting drug in an emergency birth?,4,,4,
+anesth-203,"Do a pregnancy test on the day of surgery, or rely on the history?",6,,6,1
+heart-148,Offer rescue esophagectomy when cancer remains or returns after full-dose chemoradiation?,4,,4,
+pediat-072,Try a period off ADHD medicine in a child who has done well for a year?,5,,5,
+plasti-060,Operate on a cosmetic surgery patient who screens positive for body dysmorphic disorder?,4,10,4,1
+allerg-234,Which add-on for severe asthma when eosinophils and nitric oxide are both low?,4,,4,
+geneti-311,Try to retrieve sperm now or later in a young man with Klinefelter syndrome?,5,2,5,2
+pulmon-002,Admit an adult whose asthma attack has only partly improved after initial emergency treatment?,11,3,11,3
+hemato-220,"Start regular transfusions in a child with beta thalassemia, or keep watching?",4,2,4,5
+anesth-021,Intubate for breathlessness and weak hands soon after a labor epidural dose?,4,3,3,4
+primar-084,"Which vaccines before or after losing the spleen, and when?",5,,5,4
+gastro-242,Start pancreatic cancer screening in a relative or gene carrier?,6,2,6,2
+neurol-198,Offer a balloon or stent when strokes recur from a narrowed brain artery despite full treatment?,4,,4,2
+neurol-299,Continue nimodipine when it drops the blood pressure after an aneurysm bleed?,5,,5,
+hemato-024,Cut back or step up advanced Hodgkin lymphoma treatment after the interim PET scan?,5,4,5,4
+allerg-014,Order vaccine response tests before deciding on immunoglobulin replacement?,6,,6,
+infect-296,Repeat the spine biopsy after a negative first sample?,6,,6,
+ophtha-008,"Operate early on a baby whose eyes turn inward, or treat with glasses first?",4,5,4,
+obstet-175,"Admit a teenager who is bleeding heavily, or treat at home?",11,,11,
+emerge-300,"Is a fixed regular rate near 150 in a sick adult sinus rhythm, flutter or another arrhythmia?",1,7,1,7
+emerge-160,"Take a hospice patient in crisis to hospital, or treat symptoms at home?",11,10,11,10
+toxico-139,Send home after a small hydrofluoric acid splash once the pain settles?,11,,11,2
+infect-265,"Finish Staph aureus bloodstream treatment with dalbavancin, tablets or daily intravenous drug?",4,,4,5
+primar-249,"Look for a heart, lung or belly cause when moving the arm does not bring on the shoulder pain?",6,1,1,6
+endocr-040,Offer teplizumab to a child newly diagnosed with type 1 diabetes to preserve insulin production?,4,,4,
+cardio-322,"Give immunoglobulin, steroids or neither to a child with acute myocarditis?",4,,4,
+public-237,Give tick-borne encephalitis vaccine before a trip or move to Europe or Asia?,4,2,4,2
+hemato-063,Add a cell-lowering drug to phlebotomy and aspirin in polycythemia vera?,4,2,4,2
+ear-052,"Drain a suspected peritonsillar abscess, or treat with antibiotics and recheck?",4,1,4,1
+nephro-227,Give preventive antibiotics tonight after peritoneal dialysis tubing was contaminated?,4,2,4,2
+rheuma-202,Add a weight-loss drug to arthritis treatment in psoriatic arthritis with obesity?,4,,4,
+gastro-036,Discharge an adult whose rectal bleeding has stopped for outpatient colonoscopy?,11,2,11,2
+oncolo-065,Treat with today's adapted plan or the scheduled plan when the daily scan shows changed anatomy?,4,7,4,7
+pediat-221,Which tests for a teenager tired for more than a month?,6,,6,1
+anesth-054,Is the stomach empty enough to go ahead with planned anesthesia?,1,5,1,2
+plasti-074,Order a CT angiogram before belly tissue breast reconstruction?,6,,6,
+urolog-084,"Replace a fallen-out suprapubic tube at the bedside, or call urology first?",11,4,11,4
+endocr-025,"Start a bone-building drug first, or a bisphosphonate, after a recent fragility fracture?",4,,4,
+pathol-213,"Run a large respiratory virus panel, or only tests for the common treatable viruses?",6,,6,
+ear-045,Arrange a same-day hearing test for sudden one-sided hearing loss blamed on wax or a cold?,6,11,11,6
+infect-021,"Which HIV prevention option suits this person: daily pill, on-demand pill or injection?",4,,4,
+critic-097,Which oxygen saturation target for this adult on oxygen or a ventilator?,5,,5,
+neurol-158,Use a seizure alarm at home for a patient with convulsions during sleep?,4,3,4,2
+rehabi-138,Order an MRI for a young athlete whose back hurts on arching backward?,6,,6,1
+critic-180,Give hydrocortisone to a child whose septic shock resists fluid and vasopressors?,4,,4,
+urolog-122,"Realign a urethra torn by a pelvic fracture early, or drain above and repair later?",4,5,4,5
+nephro-122,What to try first when a tunneled dialysis catheter will not flow?,4,,4,
+pediat-115,Arrange more home nursing or care outside the home when parents can no longer cope?,11,10,11,10
+endocr-045,"Start insulin at diagnosis when A1c is very high, or try non-insulin drugs first?",4,,4,5
+cardio-357,Stop or keep hormonal contraception or menopause hormones after a spontaneous coronary artery tear?,5,4,5,4
+gastro-223,Test for bile acid diarrhea or try a binder without testing?,6,4,6,4
+nutrit-153,Use fewer calories with extra protein for a critically ill patient with obesity?,5,,5,
+infect-175,"Which first antibiotics for abdominal infection: narrow, enterococcus-active or carbapenem?",4,,4,1
+dental-063,Extract premolars to straighten a teenager's crowded teeth or make space another way?,4,,4,
+genera-204,"Which route to drain infected dead pancreatic tissue: endoscope, skin drain or surgery?",4,,4,
+endocr-032,"Admit after a severe low glucose caused by a sulfonylurea, or discharge once glucose recovers?",11,,11,2
+critic-138,Scan for hidden bleeding when hemoglobin falls in an ICU patient on heparin?,6,1,6,1
+infect-077,Add ampicillin for Listeria in suspected bacterial meningitis?,4,1,4,1
+dental-203,"Place an implant now or delay it for smoking, poor sugar control or active gum disease?",5,2,5,2
+nephro-151,"Give desmopressin from the start with concentrated saline, or only if urine output surges?",5,4,5,4
+pediat-074,Draw a very preterm baby's admission blood tests from the cord or from the baby?,0,6,0,6
+nutrit-190,Revise the join when an ulcer after gastric bypass does not heal?,4,,4,
+plasti-021,Test limb blood flow before debriding or compressing this leg wound?,6,,6,1
+radiol-137,Treat a narrowed chest vein on the dialysis fistula side when swelling is mild?,4,,4,
+gastro-005,Drain infected pancreatic necrosis now or hold on with antibiotics?,5,4,5,4
+geneti-095,"Go ahead with minor surgery locally, or move it to a center with a difficult-airway team?",11,,11,2
+geriat-067,"Treat noisy breathing from throat secretions in a dying patient, and with what?",4,,4,
+emerge-131,Start buprenorphine in the emergency department?,4,5,4,11
+geriat-165,Which heart failure drugs to keep for comfort in the last weeks?,5,4,5,
+ear-067,"Remove a salivary stone by scope, by open duct surgery or by taking out the gland?",4,,4,
+obstet-112,Which treatment for itching from cholestasis of pregnancy?,4,,4,
+ophtha-048,Is plus disease present on this preterm baby's retinal exam?,7,,7,8
+public-031,Give preventive antibiotics to this contact of a meningococcal case?,4,2,4,2
+rheuma-121,Which program for a teenager with fibromyalgia who is missing school?,4,,4,11
+critic-034,Give full-dose clot-dissolving drug in pulmonary embolism with low blood pressure?,4,,4,
+pediat-007,Keep a medically well child in hospital until home is judged safe?,11,10,11,10
+heart-139,"Fix a moderate leak of the mitral valve during bypass surgery, or leave it?",4,,4,
+psychi-114,Diagnose cannabis use disorder in a patient who uses cannabis daily for a medical reason?,1,,1,
+urolog-051,Watch or treat stage 1 testicular cancer after the testis is removed?,4,2,4,2
+dental-154,"Close an opening into the sinus right after an upper molar extraction, or let the clot heal it?",4,,4,
+public-014,Order a chest CT when a stone cutter's X-ray looks normal?,6,,6,1
+public-219,Treat on the spot after a reactive rapid syphilis test in outreach?,5,1,1,2
+obstet-020,Is this fetal heart view on the anatomy scan suspicious enough for a fetal echocardiogram?,7,6,7,6
+neurol-222,Start a disease-modifying drug when disability creeps up without relapses?,4,,4,
+anesth-212,"Deepen, lighten or stop when a sedated patient becomes restless mid-procedure?",5,1,5,1
+urolog-249,"Repair a narrowed urethra in a woman with tissue, or stretch it?",4,,4,
+pathol-169,Rule out beta thalassemia trait on a normal A2 level when iron is low?,1,6,1,6
+rehabi-175,Add bed cycling or muscle stimulation for an ICU patient too weak or drowsy to stand?,4,,4,5
+infect-144,Change HIV drugs before chemotherapy or a transplant?,4,,4,5
+dental-143,"Let the dentist sedate a child in the office, or bring in a separate anesthesia provider?",11,,11,
+genera-116,Wait or reoperate for small bowel blockage in the first weeks after abdominal surgery?,4,5,4,1
+neuros-104,"Remove a ruptured arteriovenous malformation now, or wait weeks after the bleed?",5,4,5,4
+neurol-117,Is uneven hand weakness without numbness multifocal motor neuropathy or motor neuron disease?,1,,1,6
+neurol-229,Which test next when myasthenia is suspected but the acetylcholine receptor antibody is negative?,6,,6,1
+critic-056,"Control rate, restore rhythm or only treat the trigger for new atrial fibrillation in sepsis?",4,,4,
+infect-272,Use doxycycline instead of penicillin injections for syphilis with allergy or short supply?,4,,4,
+dermat-225,"Start antibiotics for a red, sore wound a few days after skin surgery?",4,1,1,4
+obstet-218,"Continue, taper or stop hormone therapy after age 65?",5,,5,4
+ear-204,Offer tonsil and adenoid removal or watchful waiting to a child with mild sleep apnea?,4,,4,2
+cardio-125,Advise against future pregnancy after a spontaneous coronary artery tear?,2,10,2,10
+critic-081,"Drain, or watch, air found around the lung of a ventilated patient?",4,3,4,3
+neurol-270,Order rare-cause tests in a young adult with an unexplained stroke?,6,,6,1
+obstet-187,Plan cesarean and intravenous zidovudine for birth when the mother has HIV?,4,2,4,
+pediat-240,Book a full hearing test for a baby who passed the newborn screen but has risk factors?,6,2,6,2

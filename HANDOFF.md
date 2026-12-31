@@ -2,7 +2,7 @@
 
 Last updated 31 December 2026. The building work is **parked** while the Clinical Decision Atlas comes first. The search for existing work, in [`landscape/`](landscape/), is **active**: its next steps are in [`landscape/PLAN.md`](landscape/PLAN.md).
 
-**Two large searches are ready to start in new chats:** methods and open code, and open data. See [`handoffs/`](handoffs/README.md).
+**Three jobs are ready, each for its own chat:** methods, open data, and hospitals. See [`handoffs/`](handoffs/README.md). The first findings are in [`landscape/library/`](landscape/library/README.md).
 
 ## State
 
@@ -23,6 +23,8 @@ Last updated 31 December 2026. The building work is **parked** while the Clinica
 2. **Ask three to five clinicians** to read about 20 notes each. Do they understand them, and can they spot a wrong one?
 3. **Run it on MIMIC-IV,** a large set of anonymized US hospital records. Access needs a short training course and a signed agreement, in Abraham's name.
 4. **Choose one real decision** from the Clinical Decision Atlas.
+
+5. **From the library:** make fixed-rule text the default, teach the checker to notice when reasons are listed in the wrong order, and include wrong advice in every test with clinicians.
 
 *Stop if* clinicians trust wrong notes more because they read well. That is the main danger of this idea.
 
