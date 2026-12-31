@@ -1,0 +1,36 @@
+# Handoff: AI-CDSS toolkit
+
+Last updated 31 December 2026. **Parked** while the Clinical Decision Atlas comes first. Start here to pick it up in a new chat.
+
+## State
+
+- Version 0.2 works from start to finish on made-up patients. All 24 tests pass.
+- It has never seen a real patient or a real language model. The sentences come from a simple stand-in.
+
+## What we decided
+
+- **The problem:** AI explanations are written for engineers, as numbers and vectors. The toolkit turns them into words a doctor can use.
+- **Two routes, both kept.** Translate any model's explanation, or start with a model simple enough to explain itself.
+- **It stays general.** It isn't tied to one product or disease yet.
+- **The language model only words the result.** It never produces the risk, and a checker compares its words with the numbers.
+
+## Next steps, in order
+
+1. **Connect a real language model** in `cdss/language.py`. Count how often the checker rejects its notes, and how often a wrong note gets through.
+2. **Ask three to five clinicians** to read about 20 notes each. Do they understand them, and can they spot a wrong one?
+3. **Run it on MIMIC-IV,** a large set of anonymized US hospital records. Access needs a short training course and a signed agreement, in Abraham's name.
+4. **Choose one real decision** from the Clinical Decision Atlas.
+
+*Stop if* clinicians trust wrong notes more because they read well. That is the main danger of this idea.
+
+## Waiting on Abraham
+
+- Which language model may we use, and with whose account?
+- Who are the clinicians?
+- Will you apply for MIMIC-IV access?
+
+## Rules to keep
+
+- No patient data in this repo. MIMIC-IV data must not be sent to an outside language model unless its terms allow it.
+- Run `python -m pytest` after every change.
+- The thinking and references are in [`docs/design.md`](docs/design.md).
