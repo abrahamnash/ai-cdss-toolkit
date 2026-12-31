@@ -37,3 +37,10 @@ def test_changed_number_and_advice_are_caught():
     for _, _, s in G:
         t = " ".join(k["plain"] for k in s); assert check_statements(t + " Start treatment.", s) and check_statements(t + " This happens in 41% of people.", s)
         for n in s[0]["numbers"][:1]: assert check_statements(t.replace(f"{n:g}", f"{n + 3:g}", 1), s)
+
+def test_an_options_own_name_is_not_advice_but_an_order_is():
+    from cdss.translate import _s, check_statements
+    s = [_s("chance", "With stop the drug and watch, the chance of a bad outcome is 36%.", ["stop the drug and watch", "a bad outcome"])]
+    assert check_statements(s[0]["plain"], s) == []
+    assert check_statements(s[0]["plain"] + " Stop the drug and watch.", s)          # the same words, now an order
+    assert check_statements(s[0]["plain"] + " You should do it.", s) and check_statements(s[0]["plain"] + " Stop now.", s)

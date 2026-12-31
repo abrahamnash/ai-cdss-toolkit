@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-cdss-toolkit"
+version = "0.4.0"
+description = "Parts for building AI clinical decision support in three layers. Research only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["numpy", "scikit-learn", "scipy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+cdss = "cdss.__main__:main"
+
+[tool.setuptools]
+packages = ["cdss", "cdss.starter", "cdss.starter.kit", "cdss.starter.kit.data"]
+
+[tool.setuptools.package-data]
+"cdss.starter" = ["atlas.csv.gz"]
+"cdss.starter.kit" = ["*"]
+"cdss.starter.kit.data" = ["*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,15 @@
+name: A kit gave a wrong or odd answer
+description: No code needed. Clinicians especially welcome
+labels: [kit]
+body:
+  - type: input
+    attributes: {label: "Decision id", description: "Such as infect-027"}
+  - type: textarea
+    attributes: {label: "What did it say, and what should it have said?"}
+    validations: {required: true}
+  - type: dropdown
+    attributes: {label: "Which layer went wrong?", options: ["1. The answer", "2. The reasons", "3. The words", "Not sure"]}
+  - type: checkboxes
+    attributes:
+      label: "Before you send"
+      options: [{label: "There is no patient information here", required: true}]

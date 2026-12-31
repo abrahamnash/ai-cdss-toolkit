@@ -1,10 +1,11 @@
 # The engine
 
-The parts of a decision tool, as working code. **Version 0.3, on invented patients only.** It shows that the parts fit together, and nothing about accuracy in real people.
+The parts of a decision tool, as working code. **Version 0.4, on invented patients only.** It shows that the parts fit together, and nothing about accuracy in real people.
 
 ```
-pip install -r requirements.txt
-python examples/five_decisions.py
+pip install -e .
+python -m cdss new infect-027     # a working tool for one decision, in its own folder
+python examples/five_decisions.py # all five kinds, side by side
 python -m pytest
 ```
 

@@ -6,11 +6,12 @@
     trust.py        layer 2: test the explanation before anyone sees it
     translate.py    from what an engineer sees to what a doctor reads
     language.py     layer 3: plain words, checked against the numbers
+    starter/        turns any decision into a running kit: python -m cdss new <id>
     model.py        the smallest complete example: one readable model, start to finish
 """
 from . import decisions, ingredients, translate, trust, xai
 from .check import check_note
-from .decisions import AnotherTest, Answer, HowMuchWhen, Rule, WhatIsWrong, WhereHowFast, WhichTreatment
+from .decisions import AnotherTest, Answer, HowMuchWhen, Rule, WhatIsWrong, WhereHowFast, WhichTreatment, guarded
 from .explain import explain
 from .ingredients import GettingWorse, HasItChanged, ReadTheRecord, RiskLater, RiskNow, SeeAndMeasure, WeighItTogether, choose_model
 from .language import TERMS, answer_question, build_prompt, explain_term, write_checked, write_note

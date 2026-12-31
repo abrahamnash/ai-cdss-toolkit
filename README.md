@@ -11,9 +11,32 @@ It is private for now. The same page is in [`explore/`](explore/).
 | You are | Start here |
 | --- | --- |
 | **Curious** | The interactive page above |
-| **A developer** | `pip install -r requirements.txt`, then `python examples/five_decisions.py`. Then read [`cdss/`](cdss/README.md) |
+| **A developer** | [Turn a decision into code](#turn-any-decision-into-code), then read [`cdss/`](cdss/README.md) |
+| **A clinician** | [Tell us which decision matters](CONTRIBUTING.md) |
 | **A researcher** | [`library/`](library/README.md) for papers and code, [`open-data/`](open-data/README.md) for datasets |
 | **Picking up the work** | [`HANDOFF.md`](HANDOFF.md) |
+
+## Turn any decision into code
+
+There are 9,945 decisions in the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas). Any of them can be your starting point:
+
+```
+pip install -e .
+python -m cdss find "sepsis fluids"     # search them
+python -m cdss new infect-027           # make a small working tool for one
+cd infect-027 && python run.py --page   # see it, in three layers
+```
+
+| You get | It holds |
+| --- | --- |
+| `layer1_base.py` | **Works it out:** the safety rules and the model |
+| `layer2_xai.py` | **Shows why:** each reason, what would change the answer, and whether the explanation can be trusted |
+| `layer3_words.py` | **Puts it in words:** a note for a doctor and one for a patient, with every number checked |
+| `README.md` | Eight steps from invented numbers to a real test |
+
+**The numbers in a new kit are invented, and it says so on every answer.** It shows how the parts fit. It knows no medicine until you and a clinician give it some.
+
+Is your decision missing? `python -m cdss new --question "..." --kind which-treatment --facts "a; b; c" --options "x / y"`.
 
 ## 1. It is built in layers
 
@@ -75,12 +98,14 @@ The studies behind them are in [`library/`](library/README.md).
 | [`explore/`](explore/) | The interactive pages, and the rules that sort all 9,945 decisions |
 | [`library/`](library/README.md) | Papers, open code and people for each layer, from medicine and far beyond. Includes the whole van der Schaar lab |
 | [`open-data/`](open-data/README.md) | 244 open datasets, and which are worth your time |
-| [`cdss/`](cdss/README.md) | Working code: five decisions, seven ingredients, seven XAI methods, and the checks on them |
+| [`cdss/`](cdss/README.md) | Working code: five decisions, seven ingredients, seven XAI methods, the checks on them, and the starter command |
 | [`hospitals/`](hospitals/README.md) | Who already works this way |
 | [`landscape/`](landscape/README.md) | The wide search behind it all |
 | [`handoffs/`](handoffs/README.md) | The plan, and how to pick up the work |
 
 ## Tools built this way
+
+The [full list](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/community/tools.csv) says who is building what. [Add yours](CONTRIBUTING.md).
 
 Each lives in its own repo, with its own evidence.
 

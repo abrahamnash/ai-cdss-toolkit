@@ -9,6 +9,7 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt
       - run: python -m pytest -q
+      - run: pip install -e . && python -m cdss find sepsis && python -m cdss new infect-027 --folder kit && cd kit && python run.py && python -m pytest -q
       - run: python examples/made_up_patients.py
       - run: python examples/engineer_to_doctor.py
       - run: python landscape/scripts/build.py && git diff --exit-code

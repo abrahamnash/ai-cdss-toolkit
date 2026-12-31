@@ -53,6 +53,15 @@ def check_rules(rules, facts):
     return [r.ask for r in rules if facts.get(r.fact) is not None and facts[r.fact] == r.stops_when], [r.ask for r in rules if facts.get(r.fact) is None]
 
 
+def guarded(rules, facts, question, answer):
+    """Safety rules first, then the model. `answer` is a function, so the model isn't even asked until every rule is settled."""
+    stop, ask = check_rules(rules, facts or {})
+    if stop: return Answer(question, "stopped_by_rule", "A safety rule stops this.", [_s("rule", f"The rule is met: {s}", ["rule"]) for s in stop], "a different answer to that question.", next_steps=["Follow the rule.", "Ask a specialist if you disagree with it."])
+    if ask: return Answer(question, "need_facts", "Settle these first.", [], "", ask, ["Answer the open questions, then ask again."])
+    return answer()
+
+
+_n = lambda n, w: f"{n:g} {w}{'' if n == 1 else 's'}"
 pc = lambda p: f"{100 * p:.0f}%" if .01 <= p <= .99 else ("under 1%" if p < .01 else "over 99%")
 
 
@@ -108,6 +117,7 @@ class WhichTreatment:
     weigh: object
     rules: dict = field(default_factory=dict)        # option -> list of Rule
     effect_for: callable = None
+    unit: str = ""                                   # such as "days", to say the horizon in words
 
     def __call__(self, x, facts=None):
         q = "Which treatment?"; base = float(self.risk.by(x, self.horizon)[0]); T = {}; barred = {}; ask = []
@@ -117,7 +127,7 @@ class WhichTreatment:
             ask += [u for u in unk if u not in ask]; e = self.effect_for(x, o) if self.effect_for else d["effect"]; e = e if isinstance(e, (tuple, list)) else (e, e, e)
             T[o] = {self.outcome: tuple(min(1., base * v) for v in e), **d.get("harms", {})}
         if not T: return Answer(q, "none_safe", "None of these options is safe here.", next_steps=["Ask a specialist."], numbers={"barred": barred})
-        w = self.weigh.weigh(T); why = [_s("chance", f"With {o}, the chance of {self.outcome} by {self.horizon:g} is {pc(T[o][self.outcome][0])}.", [o.lower(), self.outcome.lower()]) for o in w["order"]]
+        w = self.weigh.weigh(T); why = [_s("chance", f"With {o}, the chance of {self.outcome} {f'within {self.horizon:g} {self.unit}' if self.unit else f'by {self.horizon:g}'} is {pc(T[o][self.outcome][0])}.", [o.lower(), self.outcome.lower()]) for o in w["order"]]
         why += [_s("rule", f"The option {o} is ruled out: {s[0]}", [o.lower(), "ruled out"]) for o, s in barred.items()]; tip = None
         for h in self.weigh.minds:
             t = self.weigh.tipping_point(T, h)
@@ -144,13 +154,13 @@ class HowMuchWhen:
 
     def __call__(self, times, values):
         q = "How much, when, how long?"; t, v = list(times), list(values)
-        if len(t) < 3: return Answer(q, "need_facts", "Too few readings to see a trend.", unknown=[f"{3 - len(t)} more reading{'s' if len(t) < 2 else ''} needed."], next_steps=[f"Check again in {self.every:g} {self.per}s."])
+        if len(t) < 3: return Answer(q, "need_facts", "Too few readings to see a trend.", unknown=[f"{3 - len(t)} more reading{'s' if len(t) < 2 else ''} needed."], next_steps=[f"Check again in {_n(self.every, self.per)}."])
         g = self.trend.fit(t, v); now = g.t_[-1]; c = self.change.check(g.v_[0], g.v_[-1]); p = g.chance_past_limit(now + self.every); x = g.crosses(4 * self.every); past = v[-1] > g.limit if g.bad == "above" else v[-1] < g.limit
         past_before = g.v_[-2] > g.limit if g.bad == "above" else g.v_[-2] < g.limit; why = [c["statement"], g.statement(self.per)]; num = {"past_limit": bool(past), "chance_past_limit_next_check": p, "crosses_at": x, "change_percent": c["percent"], "change_needed_percent": c["needed"]}; flip = f"the limit is {g.limit:g}. A reading on the other side of it would change this."
-        if past and past_before: return Answer(q, "change_now", f"Past the limit twice in a row. Time to change something.", why, flip, next_steps=["Change the plan.", f"Check again in {self.every / 2:g} {self.per}s to see if it worked."], numbers=num)
+        if past and past_before: return Answer(q, "change_now", f"Past the limit twice in a row. Time to change something.", why, flip, next_steps=["Change the plan.", f"Check again in {_n(self.every / 2, self.per)} to see if it worked."], numbers=num)
         if past: return Answer(q, "repeat", "Past the limit once. Repeat it before acting.", why, flip, next_steps=["Repeat the reading soon.", "If it is still past the limit, change the plan."], numbers=num)
-        if p > .5 or x and x - now <= self.every: return Answer(q, "check_sooner", "In range now, but heading for the limit.", why, flip, next_steps=[f"Check again in {self.every / 2:g} {self.per}s, not {self.every:g}.", "Decide now what you will change if it crosses."], numbers=num)
-        return Answer(q, "keep_going", "In range and likely to stay there. Keep going.", why, flip, next_steps=[f"Check again in {self.every:g} {self.per}s."], numbers=num)
+        if p > .5 or x and x - now <= self.every: return Answer(q, "check_sooner", "In range now, but heading for the limit.", why, flip, next_steps=[f"Check again in {_n(self.every / 2, self.per)}, not {self.every:g}.", "Decide now what you will change if it crosses."], numbers=num)
+        return Answer(q, "keep_going", "In range and likely to stay there. Keep going.", why, flip, next_steps=[f"Check again in {_n(self.every, self.per)}."], numbers=num)
 
 
 @dataclass

@@ -78,6 +78,11 @@ def check_statements(note, statements):
             down = bool(re.search(DOWN, text)) if s["kind"] == "attribution" else bool(re.search(r"\bless\b", text))
             if up == down: bad.append(f"direction unclear: {s['must'][0]}")
             elif up != (s["direction"] in ("raises", "more")): bad.append(f"wrong direction: {s['must'][0]}")
-    advice = re.search(ADVICE, low.replace("not a treatment", ""))
+    # An option's own name may hold a word such as "stop". The name is fine inside a sentence, but not alone, where it reads as an order
+    names = sorted({m for s in statements for m in s["must"] if re.search(ADVICE, m)}, key=len, reverse=True); left = low.replace("not a treatment", "")
+    for n in names:
+        if any(n in c and len(re.sub(r"[^a-z]", "", c.replace(n, ""))) < 8 for c in re.split(r"[.!?;:]\s*", low)): bad.append(f"reads as an instruction: {n}")
+        left = left.replace(n, " ")
+    advice = re.search(ADVICE, left)
     if advice: bad.append("contains advice or a cause: " + advice.group(0))
     return bad
