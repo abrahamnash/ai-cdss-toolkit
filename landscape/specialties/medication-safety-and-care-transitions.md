@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| University Health Network | Toronto, Canada | 1 |
-| OLVG | Amsterdam, Netherlands | 1 |
-| St. Antonius Ziekenhuis | Utrecht, Netherlands | 1 |
-| Ziekenhuis Amstelland | Amstelveen, Netherlands | 1 |
-| Spaarne Gasthuis | Haarlem, Netherlands | 1 |
-| Elisabeth-TweeSteden Ziekenhuis | Tilburg, Netherlands | 1 |
-| Medisch Centrum Leeuwarden | Leeuwarden, Netherlands | 1 |
-| Amsterdam UMC, locatie VUmc | Amsterdam, Netherlands | 1 |
 | Amsterdam UMC, locatie AMC | Amsterdam, Netherlands | 1 |
-| Radboud universitair medisch centrum | Nijmegen, Netherlands | 1 |
-| UMC Groningen | Groningen, Netherlands | 1 |
-| UPMC | Pittsburgh, United States | 1 |
+| Amsterdam UMC, locatie VUmc | Amsterdam, Netherlands | 1 |
+| Bay Area Community Health Liberty Clinic | Fremont, United States | 1 |
+| Bee Busy Wellness Center Bray Oaks | Houston, United States | 1 |
+| Beijing Anzhen Hospital | Beijing, China | 1 |
+| Children's Community Pediatrics Brentwood | Pittsburgh, United States | 1 |
+| Children's Community Pediatrics Castle Shannon | Pittsburgh, United States | 1 |
+| DAP Legacy | Palm Springs, United States | 1 |
+| Dalhousie University | Halifax, Canada | 1 |
+| Department of Oncology, Tianjin Medical University Second Hospital | Tianjin, China | 1 |
+| Elisabeth-TweeSteden Ziekenhuis | Tilburg, Netherlands | 1 |
+| Getúlio Vargas University Hospital | Manaus, Brazil | 1 |
 
 ## Studies running now
 

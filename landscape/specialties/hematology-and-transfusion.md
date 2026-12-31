@@ -12,16 +12,16 @@
 | :--- | :--- | ---: |
 | Grand Hôpital de Charleroi | Charleroi, Belgium | 2 |
 | Brigham and Women's Hospital | Boston, United States | 1 |
-| MLL Munich Leukemia Laboratory | Munich, Germany | 1 |
-| Shengjing Hospital | Shenyang, China | 1 |
-| Lineberger Comphrehensive Cancer Center at University of North Carolina | Chapel Hill, United States | 1 |
-| Medical University of South Carolina | Charleston, United States | 1 |
-| Centre Hospitalier de Niort | Niort, France | 1 |
 | CHU Dijon Bourgogne | Dijon, France | 1 |
+| Centre Hospitalier de Niort | Niort, France | 1 |
 | Centre Hospitalier le Mans | Le Mans, France | 1 |
-| University Hospital Grenoble | Grenoble, France | 1 |
-| Østfold Hospital Trust | Sarpsborg, Norway | 1 |
-| Vanderbilt University Medical Center | Nashville, United States | 1 |
+| China Medical University Hospital | Taichung, Taiwan | 1 |
+| Instituto do Coração do Hospital das Clinicas da Faculdade de Medicina da Universidade de  | São Paulo, Brazil | 1 |
+| Kasr Al-Aini Hospitals, Cairo University | Cairo, Egypt | 1 |
+| Kocaeli City Hospital | Kocaeli, Turkey | 1 |
+| Lineberger Comphrehensive Cancer Center at University of North Carolina | Chapel Hill, United States | 1 |
+| MLL Munich Leukemia Laboratory | Munich, Germany | 1 |
+| Mayo Clinic in Rochester | Rochester, United States | 1 |
 
 ## Studies running now
 

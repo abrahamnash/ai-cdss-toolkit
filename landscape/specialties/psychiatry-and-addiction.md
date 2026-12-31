@@ -12,16 +12,16 @@
 | :--- | :--- | ---: |
 | Beijing Normal University | Zhuhai, China | 2 |
 | National Taiwan University Hospital | Taipei, Taiwan | 2 |
-| SWPS University (University of Social Sciences and Humanities); Poznań Laboratory of Affec | Poznan, Poland | 2 |
 | Peking University | Beijing, China | 2 |
-| University of Texas Southwestern Medical Center | Dallas, United States | 1 |
-| Magee Womens Hospital of UPMC | Pittsburgh, United States | 1 |
-| The Hong Kong Polytechnic University | Hung Hom, Hong Kong | 1 |
-| Insight Healthcare | Gosforth, United Kingdom | 1 |
-| Center for Anxiety and Related Disorders | Boston, United States | 1 |
-| Massachusetts General Hospital | Boston, United States | 1 |
-| Stanford University School of Medicine | Stanford, United States | 1 |
-| Hôpital Fontan 1 - CHU de Lille | Lille, France | 1 |
+| SWPS University (University of Social Sciences and Humanities); Poznań Laboratory of Affec | Poznan, Poland | 2 |
+| Acacia Clinics | Sunnyvale, United States | 1 |
+| Ahulana, Rural primary health care centre | Sonīpat, India | 1 |
+| Allwell Behavioral Health Services | Zanesville, United States | 1 |
+| Artiya kalla, Primary Health Care Center | Phalodi, India | 1 |
+| Atchuthapuram Primary Health Care Center, Narsīpatnam, Anakapalli 531115 | Visakhapatnam, India | 1 |
+| Badegau PHC | Lalitpur, Nepal | 1 |
+| Badkhalsa, Rural primary health care centre | Sonīpat, India | 1 |
+| Bakaiya Municipal Hospital | Bharatpur, Nepal | 1 |
 
 ## Studies running now
 

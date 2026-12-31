@@ -11,17 +11,17 @@
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
 | Department of Neurosurgery, First Affiliated Hospital of Zhengzhou University | Zhengzhou, China | 4 |
-| Tri-Service General Hospital | Taipei, Taiwan | 2 |
 | Research and Practical Clinical Center for Diagnostics and Telemedicine Technologies of th | Moscow, Russia | 2 |
-| Duchess of Kent Children's Hospital | Hong Kong, Hong Kong | 1 |
-| The fifth affiliated hospital of SYSU | Zhuhai, China | 1 |
-| Oslo Metropolitan University | Oslo, Norway | 1 |
-| Washington University School of Medicine | St Louis, United States | 1 |
-| Fondazione Policlinico Universitario A. Gemelli IRCCS | Rome, Italy | 1 |
-| ISICO | Milan, Italy | 1 |
+| Tri-Service General Hospital | Taipei, Taiwan | 2 |
+| 2nd Affiliated Hospital, School of Medicine, Zhejiang University | Hangzhou, China | 1 |
+| ASL 1 Abruzzo Avezzano-Sulmona-L'Aquila | L’Aquila, Italy | 1 |
 | Affiliated 2 Hospital of Nantong University | Nantong, China | 1 |
-| the Second Affiliated Hospital of Zhejiang University School of Medicine | Hangzhou, China | 1 |
-| Tata Memorial Hospital | Mumbai, India | 1 |
+| Azienda Sanitaria Universitaria Friuli Centrale (ASUFC | Udine, Italy | 1 |
+| Bezmialem Vakif University | Istanbul, Turkey | 1 |
+| Biogenea Pharmaceuticals Ltd | Thessaloniki, Greece | 1 |
+| CISMed, Centre for Medical Sciences | Trento, Italy | 1 |
+| Centro di Riferimento Oncologico (CRO) di Aviano - IRCCS | Aviano, Italy | 1 |
+| Children's Hospital Los Angeles | Los Angeles, United States | 1 |
 
 ## Studies running now
 

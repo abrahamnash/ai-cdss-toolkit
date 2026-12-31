@@ -13,15 +13,15 @@
 | Children's Hospital of Philadelphia | Philadelphia, United States | 2 |
 | Odense University Hospital | Odense, Denmark | 2 |
 | Shanghai East Hospital (East Hospital Affiliated to Tongji University) | Shanghai, China | 2 |
-| Shengjing Hospital | Shenyang, China | 1 |
-| Department of Pulmonology, Levanger Hospital, North Trøndelag Hospital Trust | Levanger, Norway | 1 |
-| Department of Thoracic Medicine, St Olavs Hospital | Trondheim, Norway | 1 |
-| University Hospital Ulm | Ulm, Germany | 1 |
-| The Chinese University of Hong Kong | Hong Kong, Hong Kong | 1 |
-| the First Affiliated Hospital of Guangzhou Medical University | Guangzhou, China | 1 |
-| Zhongshan Ophthalmic Center, Sun Yat-sen University | Guangzhou, China | 1 |
-| Guangzhou Kindness Health Care Center (Guangzhou Jiubang Shanxin Clinic Ltd) | Guangzhou, China | 1 |
-| Shenzhen Third People's Hospital | Shenzhen, China | 1 |
+| Aalborg University Hospital | Aalborg, Denmark | 1 |
+| Aarhus University Hospital | Aarhus, Denmark | 1 |
+| AdventHealth Orlando | Orlando, United States | 1 |
+| Ahulana, Rural primary health care centre | Sonīpat, India | 1 |
+| Amager Hospital | Amager, Denmark | 1 |
+| Anhui Provincial Hospital | Hefei, China | 1 |
+| Artiya kalla, Primary Health Care Center | Phalodi, India | 1 |
+| Atchuthapuram Primary Health Care Center, Narsīpatnam, Anakapalli 531115 | Visakhapatnam, India | 1 |
+| Badegau PHC | Lalitpur, Nepal | 1 |
 
 ## Studies running now
 

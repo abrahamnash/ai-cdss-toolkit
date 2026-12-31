@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| Poona Superspeciality Clinic | Pune, India | 1 |
-| Rheumatology Clinic | Pune, India | 1 |
-| SingHealth Polyclinics | Singapore, Singapore | 1 |
-| Singapore General Hospital | Singapore, Singapore | 1 |
-| Schulthess Klinik | Zurich, Switzerland | 1 |
+| 4th Military Clinical Hospital with Polyclinic (4WSzKzP SPZOZ) | Wroclaw, Poland | 1 |
+| Guang'anmen Hospital of China Academy of Chinese Medical Sciences | Beijing, China | 1 |
+| Hacettepe University, Faculty of Physical Therapy and Rehabilitation, Hand Surgery Rehabil | Ankara, Turkey | 1 |
 | Hospital Universitario 12 de Octubre | Madrid, Spain | 1 |
 | Hospital Universitario Clínico San Cecilio | Granada, Spain | 1 |
-| Hospital Universitario Vall d'Hebron | Barcelona, Spain | 1 |
-| Hospital Universitario Ramón y Cajal | Madrid, Spain | 1 |
 | Hospital Universitario Marqués de Valdecilla | Santander, Spain | 1 |
-| Hacettepe University, Faculty of Physical Therapy and Rehabilitation, Hand Surgery Rehabil | Ankara, Turkey | 1 |
-| 4th Military Clinical Hospital with Polyclinic (4WSzKzP SPZOZ) | Wroclaw, Poland | 1 |
+| Hospital Universitario Ramón y Cajal | Madrid, Spain | 1 |
+| Hospital Universitario Vall d'Hebron | Barcelona, Spain | 1 |
+| Poona Superspeciality Clinic | Pune, India | 1 |
+| Rheumatology Clinic | Pune, India | 1 |
+| Schulthess Klinik | Zurich, Switzerland | 1 |
+| SingHealth Polyclinics | Singapore, Singapore | 1 |
 
 ## Studies running now
 

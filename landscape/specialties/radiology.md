@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| Union Hospital，Tongji Medical College，Huazhong University of Science and Technology | Wuhan, China | 2 |
-| The First Affiliated Hospital of Zhejiang Chinese Medical University | Hangzhou, China | 2 |
 | Beijing Hospital | Beijing, China | 2 |
-| NYU Langone Health | New York, United States | 1 |
-| National Institutes of Health Clinical Center | Bethesda, United States | 1 |
-| Cedars Sinai Medical Center | Los Angeles, United States | 1 |
-| Wan-Ching Lien | Taipei, Taiwan | 1 |
-| Jakob Nikolas Kather | Dresden, Germany | 1 |
-| Daniel Truhn | Aachen, Germany | 1 |
-| University of California, San Diego | San Diego, United States | 1 |
-| Thomas Jefferson Hospital | Philadelphia, United States | 1 |
-| Stanford University, School of Medicine | Palo Alto, United States | 1 |
+| The First Affiliated Hospital of Zhejiang Chinese Medical University | Hangzhou, China | 2 |
+| Union Hospital，Tongji Medical College，Huazhong University of Science and Technology | Wuhan, China | 2 |
+| Alina Pienkowska Cancer Prevention and Epidemilogy Center | Poznan, Poland | 1 |
+| Amsterdam UMC | Amsterdam, Netherlands | 1 |
+| Azienda USL IRCCS di Reggio Emilia | Reggio Emilia, Italy | 1 |
+| Barts Health NHS Trust | London, United Kingdom | 1 |
+| Beijing Tiantan Hospital | Beijing, China | 1 |
+| CARE Fertility | Birmingham, United Kingdom | 1 |
+| CHRU Amiens | Amiens, France | 1 |
+| CHRU NANCY Brabois, nuclear medicine department | Vandœuvre-lès-Nancy, France | 1 |
+| Cancer Registry of Norway, Norwegian Institute of Public Health | Oslo, Norway | 1 |
 
 ## Studies running now
 

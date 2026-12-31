@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| The Ohio State University | Columbus, United States | 2 |
 | Mayo Clinic in Rochester | Rochester, United States | 2 |
-| Weill Cornell Medicine | New York, United States | 1 |
-| Dschang District Hospital | Dschang, Cameroon | 1 |
-| Magee Womens Hospital of UPMC | Pittsburgh, United States | 1 |
-| Womens Health Services of Central Virginia | Lynchburg, United States | 1 |
-| Cindy Basinski, MD | Forest Hill, United States | 1 |
-| New Horizons Clinical Trials | Chandler, United States | 1 |
-| Nezhat Surgery for Gynecology/Oncology | Valley Stream, United States | 1 |
-| Johns Hopkins School of Medicine | Baltimore, United States | 1 |
-| Velvet Clinical Research | Burbank, United States | 1 |
+| The Ohio State University | Columbus, United States | 2 |
 | Advanced Women's Care Center | Stockbridge, United States | 1 |
+| Affiliated 2 Hospital of Nantong University | Nantong, China | 1 |
+| Baskent University, Faculty of Health Sciences, Department of Physiotherapy and Rehabilita | Ankara, Turkey | 1 |
+| Beijing Obstetrics and Gynecology Hospital affiliated to Capital Medical University | Beijing, China | 1 |
+| BetaPlus Center for Reproductive Medicine | Zagreb, Croatia | 1 |
+| Bilecik Training and Research Hospital | Bilecik, Turkey | 1 |
+| Brigham and Women's Hospital | Boston, United States | 1 |
+| Brown University | Providence, United States | 1 |
+| Brussels IVF, UZ Brussel | Brussels, Belgium | 1 |
+| CHU de Clermont-Ferrand | Clermont-Ferrand, France | 1 |
 
 ## Studies running now
 

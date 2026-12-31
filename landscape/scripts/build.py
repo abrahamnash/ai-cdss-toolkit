@@ -44,7 +44,7 @@ for f in out.glob("*.md"): f.unlink()
 for n in names:
     c = cnt[n]; tr = [t for t in running if n in sp(t)]; kk = [k for k in P if n in sp(k)]; dd = [d for d in D if n in sp(d)]
     L = [f"# {n}: who is working on it", "", f"[← All specialties](../README.md#by-specialty) · [The decisions]({ATLAS}{slug(n)}.md)", "", f"**{c[0]} decisions in the Atlas · {c[1]} studies running · {c[2]} open code projects ({c[3]} with a licence) · {c[4]} open datasets**", "", "> Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.", ""]
-    h = collections.Counter(x for t in tr for x in set(site[t["nct_id"]]) if x[0] != "Unnamed site").most_common(12)
+    h = sorted(collections.Counter(x for t in tr for x in set(site[t["nct_id"]]) if x[0] != "Unnamed site").items(), key=lambda z: (-z[1], z[0]))[:12]
     if h: L += ["## Hospitals with running studies", "", "| Hospital | Where | Studies |", "| :--- | :--- | ---: |"] + [f"| {esc(a)} | {esc(b)}, {esc(d)} | {m} |" for (a, b, d), m in h] + [""]
     if tr:
         tr.sort(key=lambda t: (t["randomized"] != "1", "".join(chr(255-ord(x)) for x in t["start"])))

@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| Prince Philip Dental Hospital | Hong Kong, Hong Kong | 2 |
 | Faculty of Dentistry, Cairo University | Cairo, Egypt | 2 |
-| Kaohsiung Medical University Chung-Ho Memorial Hospital | Kaohsiung City, Taiwan | 1 |
-| Department of Orthodontics, College of Dentistry University of Illinois Chicago | Chicago, United States | 1 |
-| Orthodontic Specialists of Lake County (Grayslake) | Grayslake, United States | 1 |
-| Orthodontic Specialists of Lake County (Antioch) | Antioch, United States | 1 |
-| Orthodontic Specialists of Lake County (Gurnee) | Gurnee, United States | 1 |
+| Prince Philip Dental Hospital | Hong Kong, Hong Kong | 2 |
+| Affiliated Stomatological Hospital of Fujian Medical University | Fuzhou, China | 1 |
+| Ain Shams University | Cairo, Egypt | 1 |
+| Alanya Alaaddin Keykunat University | Alanya, Turkey | 1 |
 | CHR Metz-Thionville/Hopital de Mercy | Metz, France | 1 |
-| University of Florida | Gainesville, United States | 1 |
-| Zeynep Turgut Çankaya | Ankara, Turkey | 1 |
-| Gazi University | Ankara, Turkey | 1 |
-| Mansoura university | Al Mansurah, Egypt | 1 |
+| Canakkale Onsekiz Mart University | Çanakkale, Turkey | 1 |
+| Clínica Universitaria UCAM Dental | Murcia, Spain | 1 |
+| Department of Maxillofacial Surgery | Kielce, Poland | 1 |
+| Department of Orthodontics, College of Dentistry University of Illinois Chicago | Chicago, United States | 1 |
+| Dr. Giuseppe D'Albis | Bari, Italy | 1 |
+| En Chu Kong Hospital | New Taipei City, Taiwan | 1 |
 
 ## Studies running now
 

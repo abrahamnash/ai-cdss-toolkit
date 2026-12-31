@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| HealthPartners Medical Group | Minneapolis, United States | 1 |
-| Yonsei University Health System, Severance Hospital | Seoul, South Korea | 1 |
+| Adhera Health (Virtual Participation) | Seville, Spain | 1 |
+| Başakşehir Çam and Sakura City Hospital | Istanbul, Turkey | 1 |
 | Eurecat, Technological Center of Catalonia, Nutrition and Health Unit | Reus, Spain | 1 |
-| University Hospital Mannheim | Mannheim, Germany | 1 |
-| University Hospital Bonn | Bonn, Germany | 1 |
-| University Hospital Leuven | Leuven, Belgium | 1 |
-| University Hospital Pilsen | Pilsen, Czechia | 1 |
-| University Hospital Zürich | Zurich, Switzerland | 1 |
-| Medical University Vienna | Vienna, Austria | 1 |
-| Universitätsklinikum Regensburg | Regensburg, Germany | 1 |
-| Universitätsklinikum Würzburg | Würzburg, Germany | 1 |
+| First Hospital of Shanxi Medical University | Taiyuan, China | 1 |
+| General Hospital of the Yangtze River Shipping | Wuhan, China | 1 |
+| Gumushane University | Gümüşhane, Turkey | 1 |
+| HealthPartners Medical Group | Minneapolis, United States | 1 |
 | LMU Klinikum | Munich, Germany | 1 |
+| Medical University Vienna | Vienna, Austria | 1 |
+| National University of Singapore | Singapore, Singapore | 1 |
+| Seoul National University Hospital Healthcare System Gangnam Center | Seoul, South Korea | 1 |
+| Sinopharm Dongfeng General Hospital | Shiyan, China | 1 |
 
 ## Studies running now
 

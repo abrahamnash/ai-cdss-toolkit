@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| Rocky Mountain Regional VA Medical Center, Aurora, CO | Aurora, United States | 1 |
-| VA Pittsburgh Healthcare System University Drive Division, Pittsburgh, PA | Pittsburgh, United States | 1 |
+| Affiliated 2 Hospital of Nantong University, Nantong, Jiangsu 0513 | Nantong, China | 1 |
+| Azienda U.S.L. - IRCCS di Reggio Emilia | Reggio Emilia, Italy | 1 |
+| Beijing Anzhen Hospital, Capital Medical University | Beijing, China | 1 |
+| CT machine | Beijing, China | 1 |
+| Cheng Hsin General Hospital | Taipei, Taiwan | 1 |
 | Children's National Hospital | Washington D.C., United States | 1 |
-| Ospedale Galeazzi-Sant'Ambrogio | Milan, Italy | 1 |
-| IRCCS Ospedale San Raffaele | Milan, Italy | 1 |
-| UF Health at Shands Hospital | Gainesville, United States | 1 |
-| UF Health Shands Hospital at the University of Florida | Gainesville, United States | 1 |
-| School and Graduate Institute of Physical Therapy, College of Medicine, National Taiwan Un | Taipei, Taiwan | 1 |
-| Fondazione Policlinico Universitario Campus Bio-Medico | Rome, Italy | 1 |
-| Royal Children's Hospital | Parkville, Australia | 1 |
-| Samsun Gazi State Hospital | Samsun, Turkey | 1 |
-| University of California Davis Health | Sacramento, United States | 1 |
+| China-Japan Friendship Hospital | Beijing, China | 1 |
+| Coastal Horizon | Wilmington, United States | 1 |
+| Dell Medical School, University of Texas at Austin | Austin, United States | 1 |
+| Elazığ Fethi Sekin City Hospital | Elâzığ, Turkey | 1 |
+| Faculty of Physical Therapy | Banhā, Egypt | 1 |
+| Faculty of Physical Therapy | Cairo, Egypt | 1 |
 
 ## Studies running now
 

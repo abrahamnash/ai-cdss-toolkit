@@ -11,17 +11,17 @@
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
 | Mayo Clinic in Rochester | Rochester, United States | 5 |
+| Brigham and Women's Hospital | Boston, United States | 4 |
+| Inha University Hospital | Incheon, South Korea | 4 |
 | Mayo Clinic | Rochester, United States | 4 |
 | Samsung Medical Center | Seoul, South Korea | 4 |
-| Brigham and Women's Hospital | Boston, United States | 4 |
-| Yale New Haven Health System | New Haven, United States | 4 |
 | Tri-Service General Hospital | Taipei, Taiwan | 4 |
-| Inha University Hospital | Incheon, South Korea | 4 |
-| Montreal Heart Institute | Montreal, Canada | 3 |
+| Yale New Haven Health System | New Haven, United States | 4 |
 | Clinique Rhéna | Strasbourg, France | 3 |
 | Korea University Guro Hospital | Seoul, South Korea | 3 |
-| Gyeongsang National University Changwon Hospital | Changwon, South Korea | 2 |
-| Ulsan University Hospital | Ulsan, South Korea | 2 |
+| Montreal Heart Institute | Montreal, Canada | 3 |
+| Ajou University Hospital | Suwon, South Korea | 2 |
+| Beijing Anzhen Hospital | Beijing, China | 2 |
 
 ## Studies running now
 

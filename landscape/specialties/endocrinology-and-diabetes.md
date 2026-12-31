@@ -12,16 +12,16 @@
 | :--- | :--- | ---: |
 | Clinical Research Center | Malmö, Sweden | 2 |
 | Sinopharm Dongfeng General Hospital | Shiyan, China | 2 |
-| Northwestern University | Chicago, United States | 1 |
-| Penn State Health St. Joseph Medical Center | Reading, United States | 1 |
-| Penn State Hershey Medical Center | Hershey, United States | 1 |
-| Johns Hopkins Pediatric Diabetes Center | Baltimore, United States | 1 |
-| West German Center of Diabetes and Health | Düsseldorf, Germany | 1 |
-| Sun Yat-sen Memorial Hospital | Guangzhou, China | 1 |
+| Affiliated 2 Hospital of Nantong University, Nantong, Jiangsu 0513 | Nantong, China | 1 |
+| Bakırçay University Faculty of Medicine Endocrinology Department | Izmir, Turkey | 1 |
+| Barts Health NHS Trust | London, United Kingdom | 1 |
 | CHU Besancon | Besançon, France | 1 |
-| UC San Diego | San Diego, United States | 1 |
-| University of Alabama, Birmingham | Birmingham, United States | 1 |
-| University of Washington | Seattle, United States | 1 |
+| CT machine | Beijing, China | 1 |
+| China Resources &amp; WISCO General Hospital | Wuhan, China | 1 |
+| Chinese PLA General Hosptial | Beijing, China | 1 |
+| Department of Endocrinology | Aalborg, Denmark | 1 |
+| Department of Endocrinology | Nanjing, China | 1 |
+| Department of Endocrinology, Nanjing First Hospital, Nanjing Medical University | Nanjing, China | 1 |
 
 ## Studies running now
 

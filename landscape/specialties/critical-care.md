@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| UF Health Shands Hospital | Gainesville, United States | 1 |
-| CHU Sainte-Justine | Montreal, Canada | 1 |
+| Ankara University Ibni Sina Research and Application Hospital | Ankara, Turkey | 1 |
 | Ann &amp; Robert H. Lurie Children's Hospital of Chicago | Chicago, United States | 1 |
+| Bakırköy Dr. Sadi Konuk Training and Research Hospital | Istanbul, Turkey | 1 |
+| Beijing Tiantan Hospital | Beijing, China | 1 |
+| Better Care Sl | Sabadell, Spain | 1 |
+| CHU Sainte-Justine | Montreal, Canada | 1 |
+| CHU de Limoges | Limoges, France | 1 |
+| Centre hospitalier de l'Université de Montréal (CHUM) | Montreal, Canada | 1 |
 | Children's Hospital of Wisconsin | Milwaukee, United States | 1 |
-| Ospedale Pediatrico Bambino Gesu | Roma, Italy | 1 |
-| University of Wisconsin-Madison | Madison, United States | 1 |
-| Penn State University | Hershey, United States | 1 |
-| University of Utah | Salt Lake City, United States | 1 |
-| Riley Hospital for Children | Indianapolis, United States | 1 |
-| Nice Hospital | Nice, France | 1 |
-| University of Florida Health Shands Hospital | Gainesville, United States | 1 |
-| Queensway Carleton Hospital | Ottawa, Canada | 1 |
+| Cipto Mangunkusumo National General Hospital (RSCM) | Jakarta, Indonesia | 1 |
+| Cleveland Clinic Foundation, Cleveland, USA | Cleveland, United States | 1 |
+| Critical Care Department, Parc Taulí Hospital Universitari, Institut d'Investigació I Inno | Sabadell, Spain | 1 |
 
 ## Studies running now
 

@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| National Cancer Institute of Naples | Naples, Italy | 1 |
 | A.O.U. Federico II | Naples, Italy | 1 |
-| Spaulding Hospital Cambridge | Cambridge, United States | 1 |
-| Womens Health Services of Central Virginia | Lynchburg, United States | 1 |
-| Cindy Basinski, MD | Forest Hill, United States | 1 |
-| New Horizons Clinical Trials | Chandler, United States | 1 |
-| Nezhat Surgery for Gynecology/Oncology | Valley Stream, United States | 1 |
-| Johns Hopkins School of Medicine | Baltimore, United States | 1 |
-| Velvet Clinical Research | Burbank, United States | 1 |
+| AZ Sint-Jan AV | Bruges, Belgium | 1 |
 | Advanced Women's Care Center | Stockbridge, United States | 1 |
-| Midtown OBGYN North | Columbus, United States | 1 |
-| Reproductive Associates of Delaware (RAD) | Newark, United States | 1 |
+| Ain shams university | Cairo, Egypt | 1 |
+| Amasya University | Amasya, Turkey | 1 |
+| Azienda Ospedaliera Universitaria San Giovanni di Dio e Ruggi d'Aragona | Salerno, Italy | 1 |
+| Bakırköy Dr. Sadi Konuk Training and Research Hospital | Istanbul, Turkey | 1 |
+| Balgrist University Hospital | Zurich, Switzerland | 1 |
+| Başakşehir Çam ve Sakura Şehir Hastanesi | Istanbul, Turkey | 1 |
+| Bursa Şehir Hastanesi | Bursa, Turkey | 1 |
+| CRR Suva (Clinique romande de réadaptation) | Sion, Switzerland | 1 |
+| CeMATA - Joint Center for Aerospace Medicine and Advanced Therapy | Milan, Italy | 1 |
 
 ## Studies running now
 

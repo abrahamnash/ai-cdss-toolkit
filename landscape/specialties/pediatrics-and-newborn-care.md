@@ -11,17 +11,17 @@
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
 | Guangzhou Women and Children's Medical Center | Guangzhou, China | 2 |
-| Hope for Haiti | Les Cayes, Haiti | 1 |
-| University College London Hospital | London, United Kingdom | 1 |
-| Mount Sinai Hospital | Toronto, Canada | 1 |
-| Cohen Children's Medical Center | Queens, United States | 1 |
-| UC Davis Medical Center | Davis, United States | 1 |
-| University of Utah Health Care | Salt Lake City, United States | 1 |
+| Bezmialem Vakif University | Istanbul, Turkey | 1 |
 | Boston Children's Hospital | Boston, United States | 1 |
-| Dora Nginza Hospital | Cape Town, South Africa | 1 |
-| Mulago National Referral Hospital | Kampala, Uganda | 1 |
-| Instituto Nacional de Saúde | Maputo, Mozambique | 1 |
+| Chang Gung Memorial Hospital | Taoyuan, Taiwan | 1 |
 | Chestnut Health Systems | Eugene, United States | 1 |
+| Children's Healthcare of Atlanta | Atlanta, United States | 1 |
+| Children's Hospital Los Angeles | Los Angeles, United States | 1 |
+| Cohen Children's Medical Center | Queens, United States | 1 |
+| Dora Nginza Hospital | Cape Town, South Africa | 1 |
+| Duke Cancer Institute | Durham, United States | 1 |
+| El Rio Health System | Tuscon, United States | 1 |
+| First Affiliated Hospital of Wenzhou Medical University | Wenzhou, China | 1 |
 
 ## Studies running now
 

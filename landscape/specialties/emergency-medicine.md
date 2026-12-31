@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| Lahore University of Management Sciences | Lahore, Pakistan | 2 |
 | Harvard Medical School | Boston, United States | 2 |
-| Haukeland Universitetssykehus, Kirurgisk serviceklinikk, Nasjonalt kompetansesenter for he | Bergen, Norway | 1 |
+| Lahore University of Management Sciences | Lahore, Pakistan | 2 |
+| Amsterdam UMC - location AMC | Amsterdam, Netherlands | 1 |
+| Beth Israel Deaconess Medical Center | Boston, United States | 1 |
+| Centre Hospitalier Universitaire de Yaoundé | Yaoundé, Cameroon | 1 |
+| Centre hospitalier de l'Université de Montréal (CHUM) | Montreal, Canada | 1 |
+| Centro de Emergencias Sanitarias 061 | Málaga, Spain | 1 |
 | Children's National Hospital | Washington D.C., United States | 1 |
+| Department of Internal Medicine II, University Hospital Cologne | Cologne, Germany | 1 |
+| Department of Prehospital Emergency Care, Sahlgrenska University Hospital | Gothenburg, Sweden | 1 |
 | Department of Prehospital Emergency Care, Skaraborg | Lidköping, Sweden | 1 |
 | Department of Prehospital Emergency Care,Region Halland | Kungsbacka, Sweden | 1 |
-| Department of Prehospital Emergency Care, Sahlgrenska University Hospital | Gothenburg, Sweden | 1 |
-| Centre hospitalier de l'Université de Montréal (CHUM) | Montreal, Canada | 1 |
-| McGill University Health Centre (MUHC) | Montreal, Canada | 1 |
-| Visual Attention Lab / Brigham and Women's Hospital | Boston, United States | 1 |
-| Amsterdam UMC - location AMC | Amsterdam, Netherlands | 1 |
-| University of Florida | Gainesville, United States | 1 |
 
 ## Studies running now
 

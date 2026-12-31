@@ -12,16 +12,16 @@
 | :--- | :--- | ---: |
 | Nanfang Hospital, Southern Medical University | Guangzhou, China | 2 |
 | The First Affiliated Hospital of Zhengzhou University | Zhengzhou, China | 2 |
-| Memorial Hermann Hospital | Houston, United States | 1 |
-| Department of Thoracic Surgery, Second Xiangya Hospital of Central South University, China | Changsha, China | 1 |
-| Memorial Sloan Kettering Cancer Center | New York, United States | 1 |
 | Corewell Health | Grand Rapids, United States | 1 |
-| UNC Medical Center | Chapel Hill, United States | 1 |
-| Mayo Clinic Jacksonville | Jacksonville, United States | 1 |
-| Montefiore Medical Center | The Bronx, United States | 1 |
+| Department of Thoracic Surgery, Second Xiangya Hospital of Central South University, China | Changsha, China | 1 |
+| Kasr Al-Aini Hospitals, Cairo University | Cairo, Egypt | 1 |
 | MD Anderson Cancer Center | Houston, United States | 1 |
-| UC San Diego | San Diego, United States | 1 |
-| The First Hospital Affiliated to AMU SOUTHWEST HOSPITAL | Chongqing, China | 1 |
+| Mayo Clinic Jacksonville | Jacksonville, United States | 1 |
+| Memorial Hermann Hospital | Houston, United States | 1 |
+| Memorial Sloan Kettering Cancer Center | New York, United States | 1 |
+| Montefiore Medical Center | The Bronx, United States | 1 |
+| Peking University People's Hospital | Beijing, China | 1 |
+| Sun Yat-sen Memorial Hospital of Sun Yat-sen University, Guangzhou, Guangdong | Guangzhou, China | 1 |
 
 ## Studies running now
 

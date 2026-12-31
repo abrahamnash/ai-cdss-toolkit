@@ -12,16 +12,16 @@
 | :--- | :--- | ---: |
 | West China Hospital | Chengdu, China | 4 |
 | the Fourth Hospital of Hebei Medical University | Shijiazhuang, China | 4 |
-| Shanghai Changhai Hospital | Shanghai, China | 3 |
-| Peking Union Medical College Hospital | Beijing, China | 3 |
-| Fujian Cancer Hospital | Fuzhou, China | 3 |
-| Sun Yat-sen University Cancer Center | Guangzhou, China | 3 |
-| Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology | Wuhan, China | 3 |
 | Fudan University Shanghai Cancer Center | Shanghai, China | 3 |
+| Fujian Cancer Hospital | Fuzhou, China | 3 |
 | Nanfang Hospital, Southern Medical University | Guangzhou, China | 3 |
+| Peking Union Medical College Hospital | Beijing, China | 3 |
+| Shanghai Changhai Hospital | Shanghai, China | 3 |
+| Sun Yat-sen University Cancer Center | Guangzhou, China | 3 |
 | Tongji Hospital | Wuhan, China | 3 |
-| IRCCS Ospedale San Raffaele | Milan, Italy | 2 |
-| Prince of Wales Hospital, Chinese University of Hong Kong | Hong Kong, Hong Kong | 2 |
+| Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology | Wuhan, China | 3 |
+| Department of General Surgery | Shijiazhuang, China | 2 |
+| Department of Radiation Oncology, Sun Yat-sen University Cancer Center | Guangzhou, China | 2 |
 
 ## Studies running now
 

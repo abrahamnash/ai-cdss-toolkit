@@ -11,17 +11,17 @@
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
 | Medical University of Vienna | Vienna, Austria | 3 |
-| Zhongshan Ophthalmic Center, Sun Yat-sen University | Guangzhou, China | 2 |
-| Queen's Unviversity Belfast | Belfast, United Kingdom | 2 |
-| Fundacio de Recerca Clinic Barcelona-Institut D Investigacions Biomed | Barcelona, Spain | 2 |
-| University Medical Center Ljubljana | Ljubljana, Slovenia | 2 |
-| Vista Klinik Binningen | Binningen, Switzerland | 2 |
 | CHU Dijon | Dijon, France | 2 |
-| University of Zürich | Zurich, Switzerland | 2 |
-| The Second Affiliated Hospital of Nanchang University | Nanchang, China | 2 |
-| Macau University of Science and Technology Hospital | Macao, Macau | 2 |
 | First Affiliated Hospital of Wenzhou Medical University | Wenzhou, China | 2 |
+| Fundacio de Recerca Clinic Barcelona-Institut D Investigacions Biomed | Barcelona, Spain | 2 |
+| Macau University of Science and Technology Hospital | Macao, Macau | 2 |
+| National Taiwan University Hospital | Taipei, Taiwan | 2 |
+| Queen's Unviversity Belfast | Belfast, United Kingdom | 2 |
 | The Eye Hospital of Wenzhou Medical University | Wenzhou, China | 2 |
+| The Second Affiliated Hospital of Nanchang University | Nanchang, China | 2 |
+| University Hospital of Alexandroupolis | Alexandroupoli, Greece | 2 |
+| University Medical Center Ljubljana | Ljubljana, Slovenia | 2 |
+| University of Zürich | Zurich, Switzerland | 2 |
 
 ## Studies running now
 

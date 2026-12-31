@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
+| Anhui women and children's Medical Center | Hefei, China | 1 |
 | Brigham and Women's Hospital | Boston, United States | 1 |
-| Johns Hopkins Internal Medicine at Green Spring Station | Lutherville, United States | 1 |
-| Scientific Institute Ospedale San Raffaele | Milan, Italy | 1 |
-| Montreal Heart Institute | Montreal, Canada | 1 |
-| Children's Hospital of Philadelphia | Philadelphia, United States | 1 |
-| Shanghai Health and Medical Center | Wuxi, China | 1 |
-| Instituto Universitario De Investigaciones Biomédicas y Sanitarias (IUIBS) | Las Palmas de Gran Canaria, Spain | 1 |
+| Calypta Systems, Inc | San Francisco, United States | 1 |
 | Central de Regulação Ambulatorial | Porto Alegre, Brazil | 1 |
+| Children's Hospital of Philadelphia | Philadelphia, United States | 1 |
+| Columbia University Irving Medical Center | New York, United States | 1 |
+| Instituto Universitario De Investigaciones Biomédicas y Sanitarias (IUIBS) | Las Palmas de Gran Canaria, Spain | 1 |
+| Johns Hopkins Internal Medicine at Green Spring Station | Lutherville, United States | 1 |
 | Kaiser Permanente Washington Health Research Institute | Seattle, United States | 1 |
-| NHS GP practices | London, United Kingdom | 1 |
-| The Second Affiliated Hospital of Wannan Medical University | Wuhu, China | 1 |
+| Longevity Metrics | Boulder, United States | 1 |
 | Ma'anshan Maternal and Child Health Care Hospital | Ma’anshan, China | 1 |
+| Montreal Heart Institute | Montreal, Canada | 1 |
 
 ## Studies running now
 

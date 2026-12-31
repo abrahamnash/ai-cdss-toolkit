@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| Taipei Veterans General Hospital | Taipei, Taiwan | 2 |
 | National Taiwan University Hospital | Taipei, Taiwan | 2 |
-| School and Graduate Institute of Physical Therapy, College of Medicine, National Taiwan Un | Taipei, Taiwan | 2 |
 | Samsung Medical Center | Seoul, South Korea | 2 |
-| University of Utah | Salt Lake City, United States | 1 |
+| School and Graduate Institute of Physical Therapy, College of Medicine, National Taiwan Un | Taipei, Taiwan | 2 |
+| Taipei Veterans General Hospital | Taipei, Taiwan | 2 |
+| Al-Nahrain University, College of Engineering | Baghdad, Iraq | 1 |
+| Alfarabi special education center | Islamabad, Pakistan | 1 |
+| Army special education Academy | Islamabad, Pakistan | 1 |
+| Asan Medical Center | Seoul, South Korea | 1 |
+| CHU de Limoges | Limoges, France | 1 |
+| Center for the study of movement, cognition and mobility | Tel Aviv, Israel | 1 |
 | Cleveland Clinic | Cleveland, United States | 1 |
-| University of California, Santa Barbara | Santa Barbara, United States | 1 |
-| University Miguel Hernandez | Elche, Spain | 1 |
-| National Taiwan University, College of Medicine, School and Graduate Institute of Physical | Taipei, Taiwan | 1 |
-| Policlinico Universitario Campus Bio Medico di Roma | Rome, Italy | 1 |
-| Institute for Biomedical Research and Innovation (IRIB) - National Research Council (CNR) | Messina, Italy | 1 |
-| IRCCS Mondino Foundation | Pavullo nel Frignano, Italy | 1 |
+| Department of Rehabilitation Sciences | Leuven, Belgium | 1 |
 
 ## Studies running now
 

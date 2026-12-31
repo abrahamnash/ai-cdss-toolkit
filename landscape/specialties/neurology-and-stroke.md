@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
+| Beijing Tiantan Hospital | Beijing, China | 2 |
 | Chinese PLA General Hospital | Beijing, China | 2 |
 | General University Hospital Prague | Prague, Czechia | 2 |
-| Katholisches Klinikum Bochum - St. Joseph-Hospital | Bochum, Germany | 2 |
-| The Second Affiliated Hospital of Zhejiang University School of Medicine | Hangzhou, China | 2 |
-| The Second Affiliated Hospital of Nanchang University | Nanchang, China | 2 |
-| Beijing Tiantan Hospital | Beijing, China | 2 |
 | Inha University Hospital | Incheon, South Korea | 2 |
+| Katholisches Klinikum Bochum - St. Joseph-Hospital | Bochum, Germany | 2 |
 | Peking Union Medical College Hospital | Beijing, China | 2 |
-| Xuanwu Hospital, Capital Medical University | Beijing, China | 2 |
+| The Second Affiliated Hospital of Nanchang University | Nanchang, China | 2 |
+| The Second Affiliated Hospital of Zhejiang University School of Medicine | Hangzhou, China | 2 |
 | University Hospital Basel | Basel, Switzerland | 2 |
-| Haukeland Universitetssykehus, Kirurgisk serviceklinikk, Nasjonalt kompetansesenter for he | Bergen, Norway | 1 |
-| Massachusetts Eye and Ear Infirmary | Boston, United States | 1 |
+| Xuanwu Hospital, Capital Medical University | Beijing, China | 2 |
+| ASST Papa Giovanni XXIII Bergamo | Bergamo, Italy | 1 |
+| Aerospace Center Hospital | Beijing, China | 1 |
 
 ## Studies running now
 

@@ -10,9 +10,9 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| University of Pittsburgh | Pittsburgh, United States | 1 |
-| University of Florida Health Internal Medicine and Family Medicine | Gainesville, United States | 1 |
 | Second Affiliated Hospital, Zhejiang University School of Medicine | Hangzhou, China | 1 |
+| University of Florida Health Internal Medicine and Family Medicine | Gainesville, United States | 1 |
+| University of Pittsburgh | Pittsburgh, United States | 1 |
 
 ## Studies running now
 

@@ -11,17 +11,17 @@
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
 | Harvard Medical School | Boston, United States | 2 |
-| Mund-, Kiefer- und Gesichtschirurgie, Universitätsspital Basel | Basel, Switzerland | 1 |
-| Gdański Uniwersytet Medyczny | Gdansk, Poland | 1 |
+| Ain shams university | Cairo, Egypt | 1 |
+| Ankara University Ibni Sina Research and Application Hospital | Ankara, Turkey | 1 |
+| Brooke Army Medical Center | Fort Sam Houston, United States | 1 |
 | Champalimaud Research and Clinical Centre, Champalimaud Foundation | Lisbon, Portugal | 1 |
-| IRCCS Ospedale San Raffaele | Milan, Italy | 1 |
 | Copernicus Mamma Centrum, Wojewodzkie Centrum Onkologii, Copernicus Podmiot Leczniczy | Gdansk, Poland | 1 |
-| Sheba Medical Center | Ramat Gan, Israel | 1 |
-| Universitätsklinikum Heidelberg | Heidelberg, Germany | 1 |
-| Massachusetts General Hospital | Boston, United States | 1 |
-| James A. Haley Veterans' Hospital, Tampa, FL | Tampa, United States | 1 |
-| Michael E. DeBakey VA Medical Center, Houston, TX | Houston, United States | 1 |
+| Duke University Hospital | Durham, United States | 1 |
 | Edward Hines Jr. VA Hospital, Hines, IL | Hines, United States | 1 |
+| Emory University / Grady Memorial Hospital | Atlanta, United States | 1 |
+| GSR Hospital Hyderabad | Hyderabad, India | 1 |
+| Gdański Uniwersytet Medyczny | Gdansk, Poland | 1 |
+| Hospital General Mateu Orfila | Mahón, Spain | 1 |
 
 ## Studies running now
 

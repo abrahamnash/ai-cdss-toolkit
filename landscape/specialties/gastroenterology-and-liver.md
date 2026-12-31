@@ -12,16 +12,16 @@
 | :--- | :--- | ---: |
 | Qilu Hospital of Shandong University | Jinan, China | 6 |
 | Tongji Hospital | Wuhan, China | 4 |
-| Shanghai Changhai Hospital | Shanghai, China | 3 |
-| Peking Union Medical College Hospital | Beijing, China | 3 |
-| Yunnan Cancer Hospital | Kunming, China | 3 |
-| Renmin Hospital of Wuhan University | Wuhan, China | 3 |
 | Changhai Hospital | Shanghai, China | 3 |
 | First Hospital of Jilin University | Changchun, China | 3 |
+| Peking Union Medical College Hospital | Beijing, China | 3 |
+| Renmin Hospital of Wuhan University | Wuhan, China | 3 |
+| Shanghai Changhai Hospital | Shanghai, China | 3 |
+| Yunnan Cancer Hospital | Kunming, China | 3 |
+| Department of General Surgery | Shijiazhuang, China | 2 |
+| Department of Surgery, Faculty of Medicine, the Chinese University of Hong Kong | Hong Kong, Hong Kong | 2 |
+| Prince of Wales Hospital | Hong Kong, Hong Kong | 2 |
 | San Raffaele University Hospital, Italy | Milan, Italy | 2 |
-| Zhuhai People's Hospital | Zhuhai, China | 2 |
-| Sixth Affiliated Hospital, Sun Yat-sen University | Guangzhou, China | 2 |
-| The First Affiliated Hospital of Soochow University | Suzhou, China | 2 |
 
 ## Studies running now
 

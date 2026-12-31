@@ -11,17 +11,17 @@
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
 | The First Affiliated Hospital of Nanjing Medical University (Jiangsu Provincial People's H | Nanjing, China | 3 |
-| The First Affiliated Hospital of Shandong First Medical University &amp; Shandong Provincial Q | Jinan, China | 2 |
 | Clinical Research Centre for Rare Diseases Aldo e Cele Daccò | Ranica, Italy | 2 |
 | Peking University First Hospital | Beijing, China | 2 |
-| Zealand University Hospital | Roskilde, Denmark | 1 |
-| University of Texas Southwestern | Dallas, United States | 1 |
-| Yingjie Xv | Chongqing, China | 1 |
-| CH de Valenciennes | Valenciennes, France | 1 |
-| CHRU de TOURS - Hôpital Bretonneau | Tours, France | 1 |
-| CHU de BESANCON | Besançon, France | 1 |
-| CHU de NICE | Nice, France | 1 |
+| The First Affiliated Hospital of Shandong First Medical University &amp; Shandong Provincial Q | Jinan, China | 2 |
+| AP-HM - Hôpital de la Conception | Marseille, France | 1 |
+| AP-HP - Hôpital Européen Georges Pompidou | Paris, France | 1 |
+| AP-HP - Hôpital H. Mondor | Créteil, France | 1 |
 | AP-HP - Hôpital Necker | Paris, France | 1 |
+| Arizona Heart Foundation | Phoenix, United States | 1 |
+| Aydin Adnan Menderes University, Department of Urology | Aydin, Turkey | 1 |
+| Aydin City Hospital, Department of Urology | Aydin, Turkey | 1 |
+| CH de Valenciennes | Valenciennes, France | 1 |
 
 ## Studies running now
 

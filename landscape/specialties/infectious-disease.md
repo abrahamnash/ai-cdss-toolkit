@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| Clinical Microbiology, University Hospital Basel | Basel, Switzerland | 1 |
-| Division Bacteriology Laboratory, University Hospital Geneva | Geneva, Switzerland | 1 |
-| Division Intensive Care Medicine, University Hospital Lausanne | Lausanne, Switzerland | 1 |
-| Division Infectious Diseases, University Hospital Geneva | Geneva, Switzerland | 1 |
-| Intensive Care Medicine, University Hospital Geneva | Geneva, Switzerland | 1 |
-| Institute for Infectious Diseases, University of Bern | Bern, Switzerland | 1 |
-| Service Infectious Diseases, University Hospital Lausanne | Lausanne, Switzerland | 1 |
-| Infectious Diseases and Hospital Epidemiology, University Hospital Basel | Basel, Switzerland | 1 |
-| Division Infectious Diseases, University Hospital Zurich | Zurich, Switzerland | 1 |
-| Institute for Intensive Medicine, University Hospital Zurich | Zurich, Switzerland | 1 |
-| Medical Intensive Care Unit; University Hospital Basel | Basel, Switzerland | 1 |
-| Surgical Intensive Care Unit, University Hospital Basel | Basel, Switzerland | 1 |
+| AMPATH | Eldoret, Kenya | 1 |
+| Augusta University Medical School | Augusta, United States | 1 |
+| Base Hospital Balapitiya | Balapitiya, Sri Lanka | 1 |
+| BayCare Health System | Clearwater, United States | 1 |
+| Bilecik Şeyh Edebali University | Bilecik, Turkey | 1 |
+| Brooklyn Chest Hospital | Cape Town, South Africa | 1 |
+| CHU de Bordeaux | Bordeaux, France | 1 |
+| Centre Hospitalier Universitaire de Yaoundé | Yaoundé, Cameroon | 1 |
+| Centre for Infectious Disease Research in Zambia | Lusaka, Zambia | 1 |
+| Centre hospitalier de l'Université de Montréal (CHUM) | Montreal, Canada | 1 |
+| Centro Sanitario Sandoval | Madrid, Spain | 1 |
+| Children's Community Pediatrics Brentwood | Pittsburgh, United States | 1 |
 
 ## Studies running now
 

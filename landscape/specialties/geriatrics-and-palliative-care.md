@@ -11,17 +11,17 @@
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
 | Brigham and Women's Hospital | Boston, United States | 2 |
-| OLVG | Amsterdam, Netherlands | 1 |
-| St. Antonius Ziekenhuis | Utrecht, Netherlands | 1 |
-| Ziekenhuis Amstelland | Amstelveen, Netherlands | 1 |
-| Spaarne Gasthuis | Haarlem, Netherlands | 1 |
-| Elisabeth-TweeSteden Ziekenhuis | Tilburg, Netherlands | 1 |
-| Medisch Centrum Leeuwarden | Leeuwarden, Netherlands | 1 |
-| Amsterdam UMC, locatie VUmc | Amsterdam, Netherlands | 1 |
 | Amsterdam UMC, locatie AMC | Amsterdam, Netherlands | 1 |
-| Radboud universitair medisch centrum | Nijmegen, Netherlands | 1 |
-| UMC Groningen | Groningen, Netherlands | 1 |
+| Amsterdam UMC, locatie VUmc | Amsterdam, Netherlands | 1 |
+| Broca Hospital | Paris, France | 1 |
 | CHU Amiens Picardie | Amiens, France | 1 |
+| Chang Gung Memorial Hospital, Linkou | Taoyuan, Taiwan | 1 |
+| China Center for Health Development Studies, Peking University | Haidian, China | 1 |
+| Clinica Universidad de los Andes | Santiago, Chile | 1 |
+| Dana-Farber Cancer Institute | Boston, United States | 1 |
+| Department of Clinical and Health Psychology; Universitat Autònoma de Barcelona | Cerdanyola del Vallès, Spain | 1 |
+| Department of Dermatology Lund, Skåne University Hospital | Lund, Sweden | 1 |
+| Department of Dermatology, Hospital Universitario 12 de Octubre | Madrid, Spain | 1 |
 
 ## Studies running now
 

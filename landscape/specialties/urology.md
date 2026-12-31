@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| Prince of Wales Hospital, Chinese University of Hong Kong | Hong Kong, Hong Kong | 2 |
 | Department of Urology, The First Affiliated Hospital of Chongqing Medical University | Chongqing, China | 2 |
-| Peking University First Hospital | Beijing, China | 2 |
 | German Oncology Center | Limassol, Cyprus | 2 |
 | Guangxi Medical University First Affiliated Hospital | Nan'ning, China | 2 |
-| Zuckerberg San Francisco General Hospital | San Francisco, United States | 1 |
-| University of California San Francisco | San Francisco, United States | 1 |
-| San Francisco Veterans Administration Medical Center | San Francisco, United States | 1 |
-| UCSF Cancer Center Berkeley | Berkeley, United States | 1 |
-| UCLA / Jonsson Comprehensive Cancer Center | Los Angeles, United States | 1 |
-| CHU Amiens Picardie | Amiens, France | 1 |
-| Imperial College Healthcare Nhs Trust | London, United Kingdom | 1 |
+| Peking University First Hospital | Beijing, China | 2 |
+| Prince of Wales Hospital, Chinese University of Hong Kong | Hong Kong, Hong Kong | 2 |
+| AOU Maggiore della Carità, Urology Division | Novara, Italy | 1 |
+| AOU san Luigi Gonzaga | Orbassano, Italy | 1 |
+| Amiens University Hospital | Amiens, France | 1 |
+| Amsterdam UMC | Amsterdam, Netherlands | 1 |
+| Aydin Adnan Menderes University, Department of Urology | Aydin, Turkey | 1 |
+| Aydin City Hospital, Department of Urology | Aydin, Turkey | 1 |
+| Beijing Hospital | Beijing, China | 1 |
 
 ## Studies running now
 

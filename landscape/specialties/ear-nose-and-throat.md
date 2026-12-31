@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| Roswell Park Cancer Institute | Buffalo, United States | 1 |
 | Aarhus University Hospital | Aarhus, Denmark | 1 |
-| Mayo Clinic in Rochester | Rochester, United States | 1 |
-| Keck Medicine of USC | Arcadia, United States | 1 |
+| Atteridgeville Community | Pretoria, South Africa | 1 |
 | Children's Hospital of Philadelphia | Philadelphia, United States | 1 |
+| Duzce University | Düzce, Turkey | 1 |
 | Hearing Organization | Gothenburg, Sweden | 1 |
-| Ruijin Hospital, Shanghai Jiao Tong University School of Medicine | Shanghai, China | 1 |
+| Keck Medicine of USC | Arcadia, United States | 1 |
+| Khayelitsha Community | Cape Town, South Africa | 1 |
+| Mayo Clinic in Rochester | Rochester, United States | 1 |
 | Nanjing Drum Tower Hospital | Nanjing, China | 1 |
 | National Health Research Institutes | Zhunan, Taiwan | 1 |
-| Khayelitsha Community | Cape Town, South Africa | 1 |
-| Atteridgeville Community | Pretoria, South Africa | 1 |
-| Duzce University | Düzce, Turkey | 1 |
+| Roswell Park Cancer Institute | Buffalo, United States | 1 |
+| Ruijin Hospital, Shanghai Jiao Tong University School of Medicine | Shanghai, China | 1 |
 
 ## Studies running now
 

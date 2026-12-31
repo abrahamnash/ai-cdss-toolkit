@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| Department of dermatology, Skane University Hospital | Lund, Sweden | 1 |
-| Princess Margaret Cancer Centre | Toronto, Canada | 1 |
-| CH du Mans | Le Mans, France | 1 |
-| Bichat Hospital - APHP | Paris, France | 1 |
-| Rouen University Hospital | Rouen, France | 1 |
-| Brest University Hospital | Brest, France | 1 |
-| Grenoble University Hospital | Grenoble, France | 1 |
-| Avicenne Hospital - APHP | Paris, France | 1 |
+| Ambroise Paré Hospital - APHP | Paris, France | 1 |
 | Angers University Hospital | Angers, France | 1 |
+| Avicenne Hospital - APHP | Paris, France | 1 |
+| Besancon University Hospital | Besançon, France | 1 |
+| Bichat Hospital - APHP | Paris, France | 1 |
+| Blois Hospital site | Blois, France | 1 |
+| Bordeaux University Hospital | Bordeaux, France | 1 |
+| Brest University Hospital | Brest, France | 1 |
+| CH du Mans | Le Mans, France | 1 |
+| CHU Helora - Hopital de Mons - Site Kennedy | Mons, Belgium | 1 |
+| CHU UCL Namur Site Sainte Elisabeth | Namur, Belgium | 1 |
 | CHU de La Rochelle | La Rochelle, France | 1 |
-| Nantes University Hospital | Nantes, France | 1 |
-| ICO | Saint-Herblain, France | 1 |
 
 ## Studies running now
 

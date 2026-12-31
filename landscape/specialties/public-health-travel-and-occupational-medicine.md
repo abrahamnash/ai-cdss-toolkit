@@ -10,8 +10,8 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| Renmin Hospital of Wuhan University | Wuhan, China | 1 |
 | Jinjiang Municipal Hospital, Shanghai Sixth People's Hospital Fujian Campus | Quanzhou, China | 1 |
+| Renmin Hospital of Wuhan University | Wuhan, China | 1 |
 | Shanghai Pudong Hospital | Shanghai, China | 1 |
 | The Eighth Hospital of Wuhan | Wuhan, China | 1 |
 | Zhejiang University International School of Medicine | Yiwu, China | 1 |

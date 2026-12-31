@@ -10,18 +10,18 @@
 
 | Hospital | Where | Studies |
 | :--- | :--- | ---: |
-| The University of Illinois at Chicago | Chicago, United States | 1 |
-| Northwestern University | Chicago, United States | 1 |
+| Cangzhou Central Hospital | Cangzhou, China | 1 |
 | Cedars-Sinai Medical Centre (Los Angeles) | Los Angeles, United States | 1 |
-| Georgetown Lombardi Comprehensive Cancer Center | Washington D.C., United States | 1 |
-| Rutgers Cancer Institute | New Brunswick, United States | 1 |
-| Vanderbilt University Medical | Nashville, United States | 1 |
-| HealthPartners Medical Group | Minneapolis, United States | 1 |
-| Faculty of Medicine Cairo University | Cairo, Egypt | 1 |
-| OpenGenome | Friedrichshain, Germany | 1 |
-| Wuhai People's Hospital | Wuhai, China | 1 |
-| Guizhou Provincial People's Hospital | Guiyang, China | 1 |
 | Dongguan People's Hospital | Dongguan, China | 1 |
+| Faculty of Medicine Cairo University | Cairo, Egypt | 1 |
+| First People's Hospital of Foshan | Foshan, China | 1 |
+| Georgetown Lombardi Comprehensive Cancer Center | Washington D.C., United States | 1 |
+| Guizhou Provincial People's Hospital | Guiyang, China | 1 |
+| HealthPartners Medical Group | Minneapolis, United States | 1 |
+| Jilin Central General Hospital | Jilin City, China | 1 |
+| Montefiore-Einstein | The Bronx, United States | 1 |
+| National Cancer Center Singapore | Singapore, Singapore | 1 |
+| Northwestern University | Chicago, United States | 1 |
 
 ## Studies running now
 
