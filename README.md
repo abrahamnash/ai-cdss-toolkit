@@ -10,6 +10,8 @@ It is for building AI clinical decision support systems (AI-CDSS): software that
 
 [`landscape/`](landscape/) lists who is working on AI for clinical decisions: hospitals with running studies, open code from published papers, open datasets, and the gaps between them. It also tests the three-layer idea below against published work.
 
+The bigger plan, about ten tested recipes that together cover most decisions, is in [`handoffs/`](handoffs/README.md).
+
 The decisions themselves are in the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas).
 
 ## From engineer to doctor

@@ -2,6 +2,8 @@
 
 Last updated 31 December 2026. The building work is **parked** while the Clinical Decision Atlas comes first. The search for existing work, in [`landscape/`](landscape/), is **active**: its next steps are in [`landscape/PLAN.md`](landscape/PLAN.md).
 
+**Two large searches are ready to start in new chats:** methods and open code, and open data. See [`handoffs/`](handoffs/README.md).
+
 ## State
 
 - Version 0.2 works from start to finish on made-up patients. All 24 tests pass.
