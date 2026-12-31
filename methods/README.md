@@ -1,6 +1,6 @@
 # The library: what to build on, layer by layer
 
-Found, then reviewed twice, by AI on 31 December 2026. **This is stage 2 of [job A](../../handoffs/A-methods.md), now finished. Most works were read as summaries only, and no code was run.** No clinician has checked it.
+Found, then reviewed twice, by AI on 31 December 2026. **This is stage 2 of [job A](../handoffs/A-methods.md), now finished. Most works were read as summaries only, and no code was run.** No clinician has checked it.
 
 | File | Holds |
 | --- | --- |
@@ -72,11 +72,11 @@ This is our reading across different trials, not proof. The clearest exception i
 
 | Idea | Field | What it would look like | Smallest test | The catch |
 | --- | --- | --- | --- | --- |
-| **"Why not the other option?"** | Robot planning | Tap the option you prefer, and see the two plans side by side | Ten Gaucher cases, two specialists list their "why nots" | Needs treatment rules people agree on |
+| **"Why not the other option?"** | Robot planning | Tap the option you prefer, and see the two plans side by side | Ten cases of one disease, two specialists list their "why nots" | Needs treatment rules people agree on |
 | **Confidence that updates after acting** | Aviation | After treatment starts, the tool says whether the response is on track | Replay old cases visit by visit | Pilots see results in seconds. Clinics wait months |
 | **"How did I do on patients like this?"** | Weather forecasting | The card shows the closest past cases and what really happened | 20 doctors, 12 cases, the tool wrong in half | **New doubt:** in [Norway](https://doi.org/10.1097/j.pain.0000000000003456), advice from similar past patients didn't help, and function was a little worse. It had only 105 past patients |
 
-The Gaucher tool is a natural place to try the first one, because it already shows options side by side. **One to skip:** the grid that spies use to weigh competing explanations. When tested, it didn't improve accuracy.
+**One to skip:** the grid that spies use to weigh competing explanations. When tested, it didn't improve accuracy.
 
 ## What we don't know
 

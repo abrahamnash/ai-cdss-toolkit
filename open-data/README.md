@@ -16,7 +16,7 @@ This is a list of medical datasets with links. It holds no patient data. An AI f
 | [International Stroke Trial](https://datashare.ed.ac.uk/handle/10283/124) | 19,435 people, 36 countries | Aspirin, two heparin doses, both or neither, picked by chance | **Open now.** Any use with credit | 1991-1996, before clot-dissolving drugs were common | Yes |
 | [CHAT sleep trial](https://sleepdata.org/datasets/chat) | 464 children | Tonsil surgery now, or watch and wait? | Account and request | Terms not seen | No |
 | [PRO-ACT](https://ncri1.partners.org/ProACT/Account/Register) | 13,717 people with ALS, a nerve disease (count seen once, not confirmed) | Real or dummy treatment, with repeat scores | Request with 18 terms | One term makes the user cover legal claims. Ask Oxford first | Yes |
-| [Vivli](https://vivli.org/resources/requestdata/) | 21 people in the Gaucher bone trial | Our Gaucher tool | Proposal, with a statistician on the team | One dose for all, so it can't compare treatments | Yes |
+| [Vivli](https://vivli.org/resources/requestdata/) | 21 people in the Gaucher bone trial | One rare bone disease | Proposal, with a statistician on the team | One dose for all, so it can't compare treatments | Yes |
 | [CRASH-2](https://datacompass.lshtm.ac.uk/id/eprint/34/) | 20,207 injured adults, 40 countries | A drug that slows bleeding, against a dummy | Download, then ask for the treatment column | The open file leaves out who got the drug | Yes |
 | **How much?** | | | | | |
 | [VitalDB](https://vitaldb.net/dataset/) | 6,388 operations, South Korea | Anaesthetic dose and the body's response | **Open now** | One hospital, one ethnic group | No |

@@ -2,7 +2,7 @@
 import csv
 from pathlib import Path
 
-LIB = Path(__file__).resolve().parents[1] / "landscape" / "library"
+LIB = Path(__file__).resolve().parents[1] / "methods"
 
 
 def rows(name):

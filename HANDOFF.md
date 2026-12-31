@@ -1,13 +1,22 @@
 # Handoff: AI-CDSS toolkit
 
-Last updated 31 December 2026. The building work is **parked** while the Clinical Decision Atlas comes first. The search for existing work, in [`landscape/`](landscape/), is **active**: its next steps are in [`landscape/PLAN.md`](landscape/PLAN.md).
+Last updated 31 December 2026.
 
-**Three jobs are ready, each for its own chat:** methods, open data, and hospitals. See [`handoffs/`](handoffs/README.md). The first findings are in [`landscape/library/`](landscape/library/README.md).
+| Part | Where it stands | Next |
+| --- | --- | --- |
+| [`explore/`](explore/) | The interactive page is done. Rules sort all decisions, and agree with two AI reviewers on 77 of 96 they had never seen | A clinician checks a sample |
+| [`methods/`](methods/README.md) | 344 works found and reviewed, mostly from summaries | [Read ten in full and run code](methods/STAGE3.md). **Waits for Abraham** |
+| [`open-data/`](open-data/README.md) | 77 of 244 datasets checked | Check the rest. **Waits for Abraham** |
+| [`hospitals/`](hospitals/README.md) | 40 profiles. About half passed a fact check, so treat them as leads | Parked. It is an extra, not a step |
+| [`cdss/`](cdss/README.md) | Works on made-up patients | See below |
+
+**Where things go.** Code, tables and pictures live here. Interactive pages are Claude artifacts, built from `explore/`. Large downloads stay out. Patient data never enters any repo. Each finished tool gets its own repo, and nothing about one disease belongs here.
+
+To rebuild the page: `python explore/build.py ../clinical-decision-atlas`.
 
 ## State
 
-- Version 0.2 works from start to finish on made-up patients. All 24 tests pass.
-- `landscape/` holds a first list of studies, code and datasets. The published works closest to ours are in its README. Read those before building more.
+- Version 0.2 works from start to finish on made-up patients. All tests pass.
 - It has never seen a real patient or a real language model. The sentences come from a simple stand-in.
 
 ## What we decided

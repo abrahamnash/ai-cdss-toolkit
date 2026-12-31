@@ -1,76 +1,52 @@
 # AI-CDSS toolkit
 
-AI models are usually explained in a language only engineers read: vectors, attribution scores, heat maps. This toolkit turns those into plain statements a doctor can use, and checks that nothing changed on the way.
+**Thousands of medical decisions. Four actions. A few designs that could serve most of them.**
 
-It is for building AI clinical decision support systems (AI-CDSS): software that helps a clinician make one specific decision.
+AI-CDSS stands for AI clinical decision support system: software that helps a clinician make one decision.
 
-**Status: version 0.2, runs on made-up patients only.** To pick up the work, start with [`HANDOFF.md`](HANDOFF.md). It proves that the parts fit together. It proves nothing about accuracy in real people. Not a medical device, and not for patient care.
+<img src="assets/actions.webp" alt="Dots, each a medical decision, flow from 37 specialties into a few kinds of action" width="100%">
 
-## The bigger plan
+### [Open the interactive page](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y)
 
-![How the projects fit together](assets/vision.svg)
+It is private for now. The same page is in [`explore/`](explore/).
 
-Four kinds of action cover about nine in ten decisions in a random sample of 200 from the Atlas. So the plan is a small set of tested recipes, not thousands of separate tools. The full plan, and three jobs ready to start, are in [`handoffs/`](handoffs/README.md).
+## The configurations
 
-## What already exists
+A doctor must **act**. A tool must first **work something out**.
 
-**What to build on, layer by layer, and six rules the evidence gives us:** [`landscape/library/`](landscape/library/README.md).
+<img src="assets/configurations.webp" alt="One configuration on screen: who does better with a treatment than without it" width="100%">
 
-[`landscape/`](landscape/) lists who is working on AI for clinical decisions: hospitals with running studies, open code from published papers, open datasets, and the gaps between them. It also tests the three-layer idea below against published work.
-
-The decisions themselves are in the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas).
-
-## From engineer to doctor
-
-`cdss/translate.py` handles five common kinds of explanation. Run `python examples/engineer_to_doctor.py` to see each one.
-
-| Engineer sees | Doctor reads (made-up example) |
+| Act | Work out |
 | --- | --- |
-| Attribution scores, such as SHAP | The platelet count of 114.9 raises the risk. |
-| A counterfactual: the nearest point with a different answer | If the spleen length were 13.7 cm instead of 14.5 cm, the model would put the risk below 50%. This describes the model, not a treatment. |
-| Nearest neighbours in the data or in a model's internal numbers | Of the 20 most similar past patients, 9 had the condition. |
-| Concept vectors: directions inside a network that stand for an idea | The model sees more marrow scarring than in a typical patient. |
-| A saliency map: a heat map of where the model looked | Warning: about 100% of the model's focus was outside every named part, so be wary of this result. |
+| Which treatment · How much, and when · Is another test worth it · Where, and how fast | Risk now · Risk later · Getting worse · See and measure · Has it changed · Read the record · Weigh it together |
 
-A translation is only as good as the explanation underneath. If a SHAP value or heat map misleads, the plain sentence will mislead more smoothly.
+## Five principles
 
-## Three layers
+1. **Start simple.** A clever model has to earn its place.
+2. **End in an action.** A number helps when it comes with a next step.
+3. **Let doctors correct it.**
+4. **Use plain, checked words.** Easy to believe is not the same as right.
+5. **Test it when it is wrong.**
 
-| Layer | File | What it does |
-| --- | --- | --- |
-| 1. Statistics | `cdss/model.py` | A weighted checklist that gives a risk, and answers yes, no or **not sure** |
-| 2. Explanation | `cdss/explain.py`, `cdss/translate.py` | Lists what raised or lowered this patient's risk, or translates another kind of explanation |
-| 3. Plain language | `cdss/language.py` | Turns layer 2 into two or three sentences, using any language model |
-| Safety check | `cdss/check.py` | Compares the sentences with layer 2. If anything differs, the plain list is shown instead |
+The studies behind them are in [`methods/`](methods/README.md).
 
-The language model never produces the risk, and never sees more than layer 2.
+## Find your way
 
-## Try it
+| Folder | What you get |
+| --- | --- |
+| [`explore/`](explore/) | The interactive page, and the rules that sort all 9,945 decisions |
+| [`methods/`](methods/README.md) | What works, from 344 papers and projects |
+| [`open-data/`](open-data/README.md) | 244 open datasets, and which are worth your time |
+| [`cdss/`](cdss/README.md) | Working code: predict, explain, put into words, check |
+| [`hospitals/`](hospitals/README.md) | Who already works this way |
+| [`landscape/`](landscape/README.md) | The wide search behind it all |
+| [`handoffs/`](handoffs/README.md) | The plan, and how to pick up the work |
 
-```
-pip install -r requirements.txt
-python examples/made_up_patients.py
-python -m pytest
-```
+## Its neighbors
 
-## What the checker catches
+- **The questions:** [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas), 9,945 decisions across 37 specialties.
+- **The tools:** each has its own repo. The first is [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss).
 
-Tests feed it six kinds of false note: a flipped direction, a wrong risk, an invented number, a dropped factor, added advice and hidden doubt. All are rejected, for every one of 300 made-up patients.
+---
 
-It reads wording by rule, so a clever sentence could still fool it, and it rejects some good notes. Before real use, test it on notes from a real language model, read by clinicians.
-
-## Terms
-
-- **Calibrated:** when it says 20%, about 20 in 100 such patients have the problem.
-- **Not sure:** given when neither answer can be ruled out at the chosen error rate (10% here). The method is called conformal prediction. Its promise holds only if new patients resemble the ones used to set it.
-
-## To use it for a real decision
-
-1. Choose one decision, for example from the Clinical Decision Atlas.
-2. Replace `examples/made_up_patients.py` with approved data. Never put patient data in this repository.
-3. Compare with what doctors do now, in a hospital the model has never seen.
-4. Test whether doctors catch it when it is wrong. Explanations alone do not make them.
-
-The thinking behind it, with references, is in [`docs/design.md`](docs/design.md).
-
-Licence: MIT.
+Research only, never patient care. No patient data here. AI found and checked almost everything in this repo, and no clinician has reviewed it. Licence: MIT.

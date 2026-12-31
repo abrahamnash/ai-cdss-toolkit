@@ -6,11 +6,11 @@
 | :--- | :--- |
 | [clinical-decision-atlas](https://github.com/abrahamnash/clinical-decision-atlas) | Which decisions exist? |
 | ai-cdss-toolkit, this folder | Who has already worked on them, with what code and data? |
-| ai-cdss-toolkit, [`library/`](library/README.md) | What should we build on, layer by layer? |
+| ai-cdss-toolkit, [`library/`](../methods/README.md) | What should we build on, layer by layer? |
 | ai-cdss-toolkit, the rest | How do we build a tool for one? |
 | Open data repo, next | What data can each decision use? ([job B](../handoffs/B-data.md)) |
 | Hospital map, next | Who would use it, and who holds the data? ([job C](../handoffs/C-hospitals.md)) |
-| [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss) | A worked example in one disease |
+| [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss) | A worked tool, kept in its own repo |
 
 **Keep them separate, joined by decision ID.** Each Atlas decision has an ID, such as `emerge-025`. If every tool, dataset and study is tagged with the IDs it serves, merging later is simple. This folder can become its own repo, `clinical-ai-landscape`, whenever Abraham creates one.
 

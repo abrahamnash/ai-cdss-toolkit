@@ -12,7 +12,7 @@ from rapidfuzz import fuzz
 import country_converter as coco
 
 repo, regdir, regmap = sys.argv[1:4]
-out = os.path.join(repo, 'landscape/hospitals/data')
+out = os.path.join(repo, 'hospitals/data')
 
 def fold(s):
     s = unicodedata.normalize('NFKD', s or '')

@@ -24,18 +24,18 @@ Two AI reviewers, working blind, each sorted the same 200 random decisions. They
 
 | Action | Share of decisions | Example |
 | --- | ---: | --- |
-| **Choose a treatment**, or none | 47% | Treat this Gaucher patient now, or keep watching? |
-| **How much, when, how long** | 18% | Space out the infusions? |
+| **Choose a treatment**, or none | 47% | Treat now, or keep watching? |
+| **How much, when, how long** | 18% | Space out the doses? |
 | **Order another test?** | 17% | An MRI after a normal X-ray? |
 | **Where, how fast, and by whom** | 8% | Home, ward or intensive care? |
-| Name the problem | 6% | Bone crisis or bone infection? |
+| Name the problem | 6% | Infection or inflammation? |
 | Everything else, such as consent or handing over safely | 5% | |
 
 **The ingredients: what the tool must work out first**
 
 Risk now. Risk later. Is it getting worse? What does the image show, and how big? Has it truly changed? What do the notes say? How does it all weigh together?
 
-Ingredients were almost never the question itself. "Has it changed?" and "read the record" never appeared as a main decision, yet the Gaucher tool needs both.
+Ingredients were almost never the question itself. "Has it changed?" and "read the record" never appeared as a main decision, yet most tools need both.
 
 **What this changes**
 
@@ -67,13 +67,13 @@ Layer 3 should end in one standard **answer card**: the answer, the doubt, the r
 | **Next** | Phone and tablet at the bedside; voice in the consultation | Is it safe when only part of the card fits, or when it is only heard? |
 | **Later** | Watch, glasses, a shared screen for doctor and patient, an assistant that listens and prepares the card before it is asked | Does it help, or does it interrupt? |
 
-Design the card first and the screens second. Then an old laptop and a future device can use the same tool. *Test it by* showing one Gaucher card on a desktop, on a phone and read aloud, and checking that a clinician reaches the same understanding from each.
+Design the card first and the screens second. Then an old laptop and a future device can use the same tool. *Test it by* showing one card on a desktop, on a phone and read aloud, and checking that a clinician reaches the same understanding from each.
 
 ## What every recipe must contain
 
 All three layers, one answer card, at least two screens, and a stop rule written before the work starts.
 
-[`gaucher-cdss`](https://github.com/abrahamnash/gaucher-cdss) is the first worked example. It joins three ingredients (measure, has it changed, weigh it together) to one action (start, change or keep a treatment), across all three layers: a measuring AI with error bars, an explanation tested by changing the picture, and a language model that only words the result.
+Each finished tool lives in its own repo. This one holds only what is true for all of them.
 
 ## Abraham's original proposal
 
