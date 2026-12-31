@@ -2,7 +2,7 @@
 
 ## Paste this into a new chat
 
-> Read `handoffs/README.md` and `handoffs/C-hospitals.md` in the private repo `abrahamnash/ai-cdss-toolkit`. Do stage 1 only: build the base list of US hospitals with their record systems, and show me 20 random rows to check. Wait for my go-ahead before stage 2.
+> Read `handoffs/README.md` and `handoffs/C-hospitals.md` in the private repo `abrahamnash/ai-cdss-toolkit`. Do stage 1 only: build the worldwide base list, fill 40 hospitals across every region, and show me 20 random rows to check. Wait for my go-ahead before stage 2.
 
 **Before you start,** the chat needs to reach a few public sites. In claude.ai, open Settings, then Capabilities, and allow: `healthit.gov`, `chpl.healthit.gov`, `data.cms.gov`, `clinicaltrials.gov`, `api.reporter.nih.gov`, `api.ror.org` and `api.openalex.org`. Or download the files named below and attach them.
 
@@ -10,9 +10,11 @@
 
 Someone should be able to open the map, pick a decision, and see **who could use it, who could pay, who holds the data, what computer system they run, and which door to knock on.** So that a tool can be used in real practice, not only built.
 
+**It is global.** More depth in Western countries is fine, but every region should be there. Patients come from everywhere, populations differ genetically, and a tool built on one group can fail in another. A good spread of hospitals matters more than finishing one country.
+
 ## What we already have
 
-`landscape/data/sites.csv` has 7,494 study sites from 4,317 studies. It shows who is *running a study*. Most hospitals run none, so most are missing. That is the gap.
+`landscape/data/sites.csv` has 7,494 study sites in 103 countries, from 4,317 studies. It shows who is *running a study*. Most hospitals run none, so most are missing. That is the gap.
 
 ## One row per hospital
 
@@ -20,6 +22,7 @@ Someone should be able to open the map, pick a decision, and see **who could use
 | --- | --- |
 | **Who** | Name, official ID, health system, city, state or province, country, coordinates |
 | **What kind** | Beds, teaching or not, children's, veterans', rural, ownership |
+| **Patients** | Who the hospital serves, and what published sources say about the population, including common gene changes where they matter |
 | **Record system** | Maker, product, whether outside apps can connect (SMART on FHIR, CDS Hooks), app store, year reported |
 | **Strengths** | Specialty centers, rare disease centers, cancer center status, transplant, stroke or trauma level |
 | **Data** | Known research datasets, research data warehouse, networks joined, who approves access |
@@ -48,7 +51,8 @@ Someone should be able to open the map, pick a decision, and see **who could use
 
 | Source | Gives | Note |
 | --- | --- | --- |
-| [US government: certified health technology reported by hospitals](https://healthit.gov/data/datasets/certified-health-information-technology-reported-by-hospitals-for-promoting-interoperability-performance/) | **Record system for each hospital,** with its official ID | The key file. Hospitals can report several products, so choose the main one with care |
+| [ROR](https://ror.org), the Research Organization Registry, as a file on Zenodo | **The worldwide start:** organizations by type, country and place | It favors places that do research. Find other lists for the rest |
+| [US government: certified health technology reported by hospitals](https://healthit.gov/data/datasets/certified-health-information-technology-reported-by-hospitals-for-promoting-interoperability-performance/) | **Record system for each US hospital,** with its official ID | The key file. Hospitals can report several products, so choose the main one with care |
 | Certified Health IT Product List (CHPL) | Maker and product details | Joins to the file above |
 | US government: hospital participation in health information networks | Which networks each hospital has joined, 2022 to 2024 | On the same site |
 | Medicare hospital list (Care Compare) | Every Medicare hospital, address, type, quality scores | The base list |
@@ -58,15 +62,15 @@ Someone should be able to open the map, pick a decision, and see **who could use
 | Statistics Canada's open hospital list | Canada | The record system will need searching by province |
 | ROR and OpenAlex | Clean names, and who publishes what | For matching |
 
-The market is concentrated. One 2026 industry report put Epic at about 44% of US acute care hospitals, Oracle Health at 22% and MEDITECH at 15%. **So a tool that works with three makers reaches about four in five US hospitals.** Check this against the government file.
+The US market is concentrated. We know of no list like this for the rest of the world, so record systems elsewhere start at country level and are marked as such. One 2026 industry report put Epic at about 44% of US acute care hospitals, Oracle Health at 22% and MEDITECH at 15%. **So a tool that works with three makers reaches about four in five US hospitals.** Check this against the government file.
 
 ## Stages
 
-1. **Base list, US.** Every Medicare hospital with its record system. *Done when* 20 random rows are right on the hospital's own website. *Fix and repeat if* fewer than 18 are.
+1. **Base list, worldwide.** Every hospital we can find in open lists, with US record systems, country-level systems elsewhere, and 40 hospitals filled in full across every region. *Done when* 20 random rows are right on the hospital's own website. *Fix and repeat if* fewer than 18 are.
 2. **Add strengths, studies, data and grants** by joining files, not by searching one hospital at a time.
 3. **Score the fit.** For each specialty, the 20 best places to approach, with the reason in one sentence. Start with Gaucher and other rare diseases.
-4. **Go deep on 50.** Read each hospital's own pages: AI committee, data access route, innovation office, what they already run.
-5. **Canada,** then other countries with open lists. Say plainly where the map is thin.
+4. **Go deep on 50 more,** spread across regions. Read each hospital's own pages: AI committee, data access route, innovation office, what they already run.
+5. **Fill the thin regions** next. Say plainly where the map is still weak.
 6. **Put it on the map.** Extend `map.html` with filters: specialty, record system, has data, runs AI studies, open to partners.
 7. **How to approach.** One page for each kind of place: what to offer, what to ask, how long approvals take, what it might cost.
 

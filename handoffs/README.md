@@ -6,7 +6,7 @@ Written 31 December 2026. Each file holds everything a new chat needs. Open a ne
 | --- | --- | --- |
 | **A. Methods:** papers and open code for AI decision support | [`A-methods.md`](A-methods.md) | About ten tested recipes in this repo |
 | **B. Data:** open medical datasets | [`B-data.md`](B-data.md) | A new repo that says which dataset can serve which decision |
-| **C. Hospitals:** who could use, fund and test a tool | [`C-hospitals.md`](C-hospitals.md) | A map of hospitals with their record systems, strengths, data and doors to knock on |
+| **C. Hospitals:** who could use, fund and test a tool | [`C-hospitals.md`](C-hospitals.md) | A worldwide map of hospitals with their record systems, strengths, data and doors to knock on |
 
 They can run at the same time in separate chats. They share only the decision IDs and the shapes below, so none has to wait.
 
@@ -98,7 +98,7 @@ From his 2020 PhD proposal, about heart disease. He says the vision has moved on
 - **Look beyond the famous groups.** At least half of what is recommended should come from outside Cambridge, Oxford, Stanford, MIT and Harvard. Search by problem as well as by name.
 - **No patient data in any repo.** Name and link to datasets. Never copy them.
 - **Nothing without a licence gets copied.** List it, and draft an email to its author for Abraham to send.
-- **North American focus** for guidelines, and don't use NICE.
+- **North American focus** for guidelines, and don't use NICE. The hospital map (job C) is global.
 - **AI checks are recorded as AI checks,** never as a clinician's review.
 - **Work in batches of about 25.** In the Atlas, small batches found more faults than large ones.
 - **Abraham writes in plain words and wants them back.** Explain every technical term.
