@@ -1,0 +1,8 @@
+reason,sites
+"not a hospital by name: university, company, clinic, community site",8332
+register site whose city is not in the country searched,5553
+"not a hospital: site label, primary care post, vendor",780
+looks like a person,129
+register site in a city name shared by two countries,111
+hospital word but no usable name,90
+"office or practice, not the hospital",76
