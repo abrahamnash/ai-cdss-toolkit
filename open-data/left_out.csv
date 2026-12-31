@@ -1,0 +1,185 @@
+id,name,reason,link
+brainxai-data,BrainX AI Data Catalogue,"a place to search, not a dataset",https://brainxai.org/data/
+ghdx,Global Health Data Exchange (GHDx),"a place to search, not a dataset",https://ghdx.healthdata.org/
+google-dataset-search,Google Dataset Search,"a place to search, not a dataset",https://datasetsearch.research.google.com/
+grand-challenge,Grand Challenge,"a place to search, not a dataset",https://grand-challenge.org/challenges/
+harvard-dataverse,Harvard Dataverse,"a place to search, not a dataset",https://dataverse.harvard.edu/
+hdr-gateway,Health Data Research Gateway,"a place to search, not a dataset",https://healthdatagateway.org/
+healthdata-gov,HealthData.gov,"a place to search, not a dataset",https://healthdata.gov/
+huggingface-datasets,Hugging Face Datasets,"a place to search, not a dataset",https://huggingface.co/datasets?search=medical
+icpsr,ICPSR,"a place to search, not a dataset",https://www.icpsr.umich.edu/
+kaggle,Kaggle Datasets,"a place to search, not a dataset",https://www.kaggle.com/datasets?tags=4202-Health
+meddatasets-py,meddatasets (Python package),"a place to search, not a dataset",https://pypi.org/project/meddatasets/
+mendeley-data,Mendeley Data,"a place to search, not a dataset",https://data.mendeley.com/
+mobilize-datasets,Mobilize Center Datasets,"a place to search, not a dataset",https://mobilize.stanford.edu/data/available-datasets/
+neurodatasets-r,NeuroDataSets (R package),"a place to search, not a dataset",https://lightbluetitan.github.io/neurodatasets/
+openneuro,OpenNeuro,"a place to search, not a dataset",https://openneuro.org/
+physionet,PhysioNet,"a place to search, not a dataset",https://physionet.org/
+aws-open-data,Registry of Open Data on AWS (life sciences),"a place to search, not a dataset",https://registry.opendata.aws/?search=tags:life%20sciences
+stanford-aimi,Stanford AIMI Shared Datasets,"a place to search, not a dataset",https://aimi.stanford.edu/shared-datasets
+synapse,Synapse,"a place to search, not a dataset",https://www.synapse.org/
+tcia,The Cancer Imaging Archive (TCIA),"a place to search, not a dataset",https://www.cancerimagingarchive.net/
+uci-ml,UCI Machine Learning Repository,"a place to search, not a dataset",https://archive.ics.uci.edu/
+ukds,UK Data Service,"a place to search, not a dataset",https://ukdataservice.ac.uk/
+who-ictrp,WHO ICTRP,"a place to search, not a dataset",https://trialsearch.who.int/
+zenodo,Zenodo,"a place to search, not a dataset",https://zenodo.org/
+chembl,ChEMBL,"facts about drugs or devices, not patients",https://www.ebi.ac.uk/chembl/
+dailymed,DailyMed,"facts about drugs or devices, not patients",https://dailymed.nlm.nih.gov/
+dilirank,DILIrank,"facts about drugs or devices, not patients",https://www.fda.gov/science-research/liver-toxicity-knowledge-base-ltkb/drug-induced-liver-injury-rank-dilirank-dataset
+drugbank,DrugBank Online,"facts about drugs or devices, not patients",https://go.drugbank.com/
+ai-cad-database,FDA AI-CAD Device Database,"facts about drugs or devices, not patients",https://github.com/lotterlab/ai_cad_database
+nsides,nSIDES (OFFSIDES & TWOSIDES),"facts about drugs or devices, not patients",https://nsides.io/
+pubchem,PubChem,"facts about drugs or devices, not patients",https://pubchem.ncbi.nlm.nih.gov/
+sider,SIDER,"facts about drugs or devices, not patients",http://sideeffects.embl.de/
+tdc,Therapeutics Data Commons (TDC),"facts about drugs or devices, not patients",https://tdcommons.ai/
+unitox,UniTox,"facts about drugs or devices, not patients",https://zenodo.org/records/11627822
+1000-genomes,1000 Genomes / IGSR,genetics or lab biology,https://www.internationalgenome.org/
+arrayexpress,ArrayExpress (BioStudies),genetics or lab biology,https://www.ebi.ac.uk/biostudies/arrayexpress
+bv-brc,BV-BRC,genetics or lab biology,https://www.bv-brc.org/
+cbioportal,cBioPortal for Cancer Genomics,genetics or lab biology,https://www.cbioportal.org/
+clinvar,ClinVar,genetics or lab biology,https://www.ncbi.nlm.nih.gov/clinvar/
+cosmic,COSMIC,genetics or lab biology,https://cancer.sanger.ac.uk/cosmic
+cellxgene,CZ CELLxGENE Discover,genetics or lab biology,https://cellxgene.cziscience.com/
+dbgap,dbGaP,genetics or lab biology,https://www.ncbi.nlm.nih.gov/gap/
+decipher,DECIPHER,genetics or lab biology,https://www.deciphergenomics.org/
+depmap,DepMap Portal,genetics or lab biology,https://depmap.org/portal/
+encode,ENCODE,genetics or lab biology,https://www.encodeproject.org/
+ega,European Genome-phenome Archive (EGA),genetics or lab biology,https://ega-archive.org/
+finngen,FinnGen (summary statistics),genetics or lab biology,https://www.finngen.fi/en/access_results
+gdsc,GDSC,genetics or lab biology,https://www.cancerrxgene.org/
+geo,Gene Expression Omnibus (GEO),genetics or lab biology,https://www.ncbi.nlm.nih.gov/geo/
+gisaid,GISAID,genetics or lab biology,https://gisaid.org/
+gnomad,gnomAD,genetics or lab biology,https://gnomad.broadinstitute.org/
+gtex,GTEx Portal,genetics or lab biology,https://gtexportal.org/
+gwas-catalog,GWAS Catalog,genetics or lab biology,https://www.ebi.ac.uk/gwas/
+hca,Human Cell Atlas Data Portal,genetics or lab biology,https://data.humancellatlas.org/
+hmp,Human Microbiome Project,genetics or lab biology,https://www.hmpdacc.org/
+hpa,Human Protein Atlas,genetics or lab biology,https://www.proteinatlas.org/
+icgc-argo,ICGC ARGO,genetics or lab biology,https://platform.icgc-argo.org/
+metabolights,MetaboLights,genetics or lab biology,https://www.ebi.ac.uk/metabolights/
+ncbi-pathogen,NCBI Pathogen Detection,genetics or lab biology,https://www.ncbi.nlm.nih.gov/pathogens/
+ncbi-virus,NCBI Virus,genetics or lab biology,https://www.ncbi.nlm.nih.gov/labs/virus/
+gdc,NCI Genomic Data Commons (TCGA & more),genetics or lab biology,https://portal.gdc.cancer.gov/
+nextstrain,Nextstrain,genetics or lab biology,https://nextstrain.org/
+open-targets,Open Targets Platform,genetics or lab biology,https://platform.opentargets.org/
+pan-ukbb,Pan-UK Biobank (summary statistics),genetics or lab biology,https://pan.ukbb.broadinstitute.org/
+pgc-gwas,PGC Psychiatric GWAS Summary Statistics,genetics or lab biology,https://pgc.unc.edu/for-researchers/download-results/
+pgs-catalog,PGS Catalog,genetics or lab biology,https://www.pgscatalog.org/
+pride,PRIDE Archive,genetics or lab biology,https://www.ebi.ac.uk/pride/
+pdc,Proteomic Data Commons (CPTAC),genetics or lab biology,https://pdc.cancer.gov/
+sra,Sequence Read Archive (SRA),genetics or lab biology,https://www.ncbi.nlm.nih.gov/sra
+tahoe-100m,Tahoe-100M,genetics or lab biology,https://huggingface.co/datasets/tahoebio/Tahoe-100M
+topmed-bravo,TOPMed BRAVO,genetics or lab biology,https://bravo.sph.umich.edu/
+eegmmidb,EEG Motor Movement/Imagery Dataset,"healthy volunteers, shapes, crowds or robots; no patient facts",https://physionet.org/content/eegmmidb/
+eegeyenet,EEGEyeNet,"healthy volunteers, shapes, crowds or robots; no patient facts",https://osf.io/ktv7m/
+flusense,FluSense,"healthy volunteers, shapes, crowds or robots; no patient facts",https://github.com/Forsad/FluSense-data
+google-rppg,Google Heart Rate Measurement (rPPG) Study Dataset,"healthy volunteers, shapes, crowds or robots; no patient facts",https://github.com/Google-Health/consumer-health-research/tree/main/rppg
+gr00t-h,GR00T-H Surgical Robot Data,"healthy volunteers, shapes, crowds or robots; no patient facts",https://huggingface.co/nvidia/GR00T-H
+hcp,Human Connectome Project,"healthy volunteers, shapes, crowds or robots; no patient facts",https://www.humanconnectome.org/study/hcp-young-adult
+ixi,IXI Dataset,"healthy volunteers, shapes, crowds or robots; no patient facts",https://brain-development.org/ixi-dataset/
+lifesnaps,LifeSnaps,"healthy volunteers, shapes, crowds or robots; no patient facts",https://zenodo.org/records/7229547
+medshapenet,MedShapeNet,"healthy volunteers, shapes, crowds or robots; no patient facts",https://medshapenet.ikim.nrw/
+ppg-dalia,PPG-DaLiA,"healthy volunteers, shapes, crowds or robots; no patient facts",https://archive.ics.uci.edu/dataset/495/ppg+dalia
+uci-har,UCI Human Activity Recognition (Smartphones),"healthy volunteers, shapes, crowds or robots; no patient facts",https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones
+wesad,WESAD,"healthy volunteers, shapes, crowds or robots; no patient facts",https://archive.ics.uci.edu/dataset/465/wesad+wearable+stress+and+affect+detection
+aci-bench,ACI-Bench,language model test or training text,https://github.com/wyim/aci-bench
+archehr-qa,ArchEHR-QA,language model test or training text,https://physionet.org/content/archehr-qa-bionlp-task-2025/
+bigbio,BigBIO,language model test or training text,https://github.com/bigscience-workshop/biomedical
+bioasq,BioASQ,language model test or training text,http://participants-area.bioasq.org/
+biomedica,BIOMEDICA,language model test or training text,https://huggingface.co/BIOMEDICA
+biomedparsedata,BiomedParseData,language model test or training text,https://huggingface.co/datasets/microsoft/BiomedParseData
+biored,BioRED,language model test or training text,https://ftp.ncbi.nlm.nih.gov/pub/lu/BioRED/
+bridge-open,BRIDGE-Open,language model test or training text,https://huggingface.co/datasets/YLab-Open/BRIDGE-Open
+cardiac-investigations-text,Cardiac Investigations Text (AMIE),language model test or training text,https://redivis.com/datasets/1z3x-2354972da
+chexthought,CheXthought,language model test or training text,https://stanford.redivis.com/datasets/ds7j-75krm2btv
+codiesp,CodiEsp,language model test or training text,https://zenodo.org/records/3837305
+coral,CORAL,language model test or training text,https://physionet.org/content/curated-oncology-reports/
+sgir-clinical-trials,CSIRO Clinical Trials Search Collection,language model test or training text,https://data.csiro.au/collection/csiro:17152
+cto-dataset,CTO (Clinical Trial Outcome) Dataset,language model test or training text,https://github.com/chufangao/CTOD
+dialogues-of-delivery,Dialogues of Delivery,language model test or training text,https://doi.org/10.7910/DVN/JS3ILT
+ecg-grounding,ECG-Grounding,language model test or training text,https://huggingface.co/datasets/LANSG/ECG-Grounding
+ekacare-datasets,EkaCare Medical Public Datasets,language model test or training text,https://huggingface.co/collections/ekacare/ekacare-medical-public-datasets
+emrqa,emrQA,language model test or training text,https://github.com/panushri25/emrQA
+equitymedqa,EquityMedQA,language model test or training text,https://huggingface.co/datasets/katielink/EquityMedQA
+egd-cxr,Eye Gaze Data for Chest X-rays (EGD-CXR),language model test or training text,https://physionet.org/content/egd-cxr/
+factehr,FactEHR,language model test or training text,https://arxiv.org/abs/2412.12422
+gptnermed,GPTNERMED,language model test or training text,https://huggingface.co/datasets/jfrei/GPTNERMED
+hc4,HC4,language model test or training text,https://huggingface.co/datasets/m42-health/HC4
+healthbench-professional,HealthBench Professional,language model test or training text,https://huggingface.co/datasets/openai/healthbench-professional
+ii-medical-reasoning,II-Medical-Reasoning-SFT,language model test or training text,https://huggingface.co/datasets/Intelligent-Internet/II-Medical-Reasoning-SFT
+llama2-medtuned,Llama2-MedTuned-Instructions,language model test or training text,https://huggingface.co/datasets/nlpie/Llama2-MedTuned-Instructions
+llava-rad,LLaVA-Rad training data,language model test or training text,https://github.com/microsoft/LLaVA-Rad
+med-halt,Med-HALT,language model test or training text,https://huggingface.co/datasets/MedHALT/Med-HALT
+medagentbench,MedAgentBench,language model test or training text,https://github.com/stanfordmlgroup/MedAgentBench
+medalign,MedAlign,language model test or training text,https://github.com/som-shahlab/medalign/
+medconceptsqa,MedConceptsQA,language model test or training text,https://huggingface.co/datasets/ofir408/MedConceptsQA
+medec,MEDEC,language model test or training text,https://github.com/abachaa/MEDEC
+openmed-reasoning-sft,Medical-Reasoning-SFT-GPT-OSS-120B,language model test or training text,https://huggingface.co/datasets/OpenMed/Medical-Reasoning-SFT-GPT-OSS-120B
+mediflow,MediFlow,language model test or training text,https://huggingface.co/datasets/microsoft/mediflow
+medinstruct-52k,MedInstruct-52k,language model test or training text,https://github.com/XZhang97666/AlpaCare
+medmcqa,MedMCQA,language model test or training text,https://medmcqa.github.io/
+mednli,MedNLI,language model test or training text,https://physionet.org/content/mednli/
+medqa,MedQA (USMLE),language model test or training text,https://github.com/jind11/MedQA
+medval-bench,MedVAL-Bench,language model test or training text,https://huggingface.co/datasets/stanfordmimi/MedVAL-Bench
+medvidbench,MedVidBench,language model test or training text,https://huggingface.co/datasets/UII-AI/MedVidBench
+meqsum,MeQSum,language model test or training text,https://github.com/abachaa/MeQSum
+mimic-iv-ext-medicalbench,MIMIC-IV-Ext-MedicalBench,language model test or training text,https://physionet.org/content/mimic-iv-ext-medicalbench/
+mts-dialog,MTS-Dialog,language model test or training text,https://github.com/abachaa/MTS-Dialog
+mtsamples,MTSamples,language model test or training text,https://www.mtsamples.com/
+nhse-synthetic-notes,NHS England Synthetic Clinical Notes,language model test or training text,https://huggingface.co/datasets/NHSEDataScience/synthetic_clinical_notes
+nhs-llm-opengpt,NHS-LLM / OpenGPT datasets,language model test or training text,https://github.com/CogStack/opengpt
+openbiomedvid,OpenBiomedVid,language model test or training text,https://github.com/zou-group/OpenBiomedVid
+openmedreason,OpenMedReason,language model test or training text,https://huggingface.co/datasets/neginb/OpenMedReason
+openpath,OpenPath (PLIP),language model test or training text,https://huggingface.co/spaces/vinid/webplip
+parrot-reports,PARROT,language model test or training text,https://github.com/PARROT-reports/PARROT_v1.0
+pgxcorpus,PGxCorpus,language model test or training text,https://doi.org/10.6084/m9.figshare.6025748
+primock57,PriMock57,language model test or training text,https://github.com/babylonhealth/primock57
+pubmedqa,PubMedQA,language model test or training text,https://pubmedqa.github.io/
+q-pain,Q-Pain,language model test or training text,https://physionet.org/content/q-pain/
+radevalx,RadEvalX,language model test or training text,https://physionet.org/content/rad-eval-x/
+radgraph,RadGraph & RadGraph2,language model test or training text,https://physionet.org/content/radgraph/
+red-teaming-llm-medicine,Red Teaming LLMs in Medicine,language model test or training text,https://daneshjoulab.github.io/Red-Teaming-Dataset/
+reflacx,REFLACX,language model test or training text,https://physionet.org/content/reflacx-xray-localization/
+rexerr,ReXErr-v1,language model test or training text,https://physionet.org/content/rexerr-v1/
+synthvision,SynthVision,language model test or training text,https://github.com/openmed-labs/synthvision
+trec-biomedical,TREC Biomedical Tracks,language model test or training text,http://www.trec-cds.org/
+ultramedical,UltraMedical,language model test or training text,https://github.com/TsinghuaC3I/UltraMedical
+verifact-bhc,VeriFact-BHC,language model test or training text,https://physionet.org/content/mimic-iii-ext-verifact-bhc/
+vita-healthbench,VITA HealthBench datasets,language model test or training text,https://figshare.com/articles/dataset/VITA_Benchmarking_Questions_and_Output_Dataset/33224340
+vqa-rad,VQA-RAD,language model test or training text,https://osf.io/89kps/
+woundcarevqa,WoundcareVQA,language model test or training text,https://osf.io/xsj5u/
+cord-19,CORD-19,"published papers, not patients",https://github.com/allenai/cord19
+pmc-oa,PMC Open Access Subset,"published papers, not patients",https://www.ncbi.nlm.nih.gov/pmc/tools/openftlist/
+pubmed,PubMed Baseline,"published papers, not patients",https://pubmed.ncbi.nlm.nih.gov/download/
+cdc-places,CDC PLACES,"totals only, no individual patients",https://www.cdc.gov/places/
+cdc-wonder,CDC WONDER,"totals only, no individual patients",https://wonder.cdc.gov/
+cms-data,CMS Data (data.cms.gov),"totals only, no individual patients",https://data.cms.gov/
+delphi-epidata,Delphi Epidata (COVIDcast),"totals only, no individual patients",https://delphi.cmu.edu/
+ecdc-atlas,ECDC Surveillance Atlas of Infectious Diseases,"totals only, no individual patients",https://atlas.ecdc.europa.eu/
+adrreports,EudraVigilance (adrreports.eu),"totals only, no individual patients",https://www.adrreports.eu/
+eurostat-health,Eurostat Health Statistics,"totals only, no individual patients",https://ec.europa.eu/eurostat/web/health/database
+gbd,GBD Results (IHME),"totals only, no individual patients",https://vizhub.healthdata.org/gbd-results/
+gco,Global Cancer Observatory (GLOBOCAN),"totals only, no individual patients",https://gco.iarc.who.int/
+hmd,Human Mortality Database,"totals only, no individual patients",https://www.mortality.org/
+jhu-csse,JHU CSSE COVID-19 Data (archived),"totals only, no individual patients",https://github.com/CSSEGISandData/COVID-19
+map,Malaria Atlas Project,"totals only, no individual patients",https://malariaatlas.org/
+nanda,NaNDA,"totals only, no individual patients",https://www.icpsr.umich.edu/web/ICPSR/series/1920
+owid,Our World in Data,"totals only, no individual patients",https://ourworldindata.org/
+project-tycho,Project Tycho,"totals only, no individual patients",https://www.tycho.pitt.edu/
+protective-policy-index,Protective Policy Index (PPI),"totals only, no individual patients",https://github.com/COVID-policy-response-lab/PPI-data
+resistancemap,ResistanceMap,"totals only, no individual patients",https://resistancemap.onehealthtrust.org/
+unaids,UNAIDS AIDSinfo,"totals only, no individual patients",https://aidsinfo.unaids.org/
+vigiaccess,VigiAccess,"totals only, no individual patients",https://www.vigiaccess.org/
+flunet,WHO FluNet,"totals only, no individual patients",https://www.who.int/tools/flunet
+glass,WHO GLASS,"totals only, no individual patients",https://www.who.int/initiatives/glass
+who-gho,WHO Global Health Observatory,"totals only, no individual patients",https://www.who.int/data/gho
+who-tb,WHO Global Tuberculosis Data,"totals only, no individual patients",https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/data
+who-mortality,WHO Mortality Database,"totals only, no individual patients",https://platform.who.int/mortality
+worldbank-hnp,"World Bank Health, Nutrition & Population Statistics","totals only, no individual patients",https://databank.worldbank.org/source/health-nutrition-and-population-statistics
+worldpop,WorldPop,"totals only, no individual patients",https://www.worldpop.org/datacatalog/
+icd-11,ICD-11,vocabulary or code list,https://icd.who.int/
+loinc,LOINC,vocabulary or code list,https://loinc.org/downloads/
+mesh,MeSH,vocabulary or code list,https://www.nlm.nih.gov/databases/download/mesh.html
+rxnorm,RxNorm,vocabulary or code list,https://www.nlm.nih.gov/research/umls/rxnorm/
+umls,UMLS Metathesaurus,vocabulary or code list,https://www.nlm.nih.gov/research/umls/
+atc-ddd,WHO ATC/DDD Index,vocabulary or code list,https://atcddd.fhi.no/atc_ddd_index/
