@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/pulmonology-and-sleep.md)
 
-**63 decisions in the Atlas · 58 studies running · 36 open code projects (12 with a licence) · 19 open datasets**
+**249 decisions in the Atlas · 58 studies running · 36 open code projects (12 with a licence) · 19 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

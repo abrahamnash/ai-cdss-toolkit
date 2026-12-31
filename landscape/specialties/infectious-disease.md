@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/infectious-disease.md)
 
-**61 decisions in the Atlas · 28 studies running · 79 open code projects (29 with a licence) · 11 open datasets**
+**303 decisions in the Atlas · 28 studies running · 79 open code projects (29 with a licence) · 11 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

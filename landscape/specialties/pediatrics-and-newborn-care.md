@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/pediatrics-and-newborn-care.md)
 
-**68 decisions in the Atlas · 29 studies running · 8 open code projects (6 with a licence) · 10 open datasets**
+**301 decisions in the Atlas · 29 studies running · 8 open code projects (6 with a licence) · 10 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

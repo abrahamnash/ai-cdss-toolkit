@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/primary-care-and-prevention.md)
 
-**67 decisions in the Atlas · 16 studies running · 0 open code projects (0 with a licence) · 0 open datasets**
+**308 decisions in the Atlas · 16 studies running · 0 open code projects (0 with a licence) · 0 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

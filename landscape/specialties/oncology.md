@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/oncology.md)
 
-**67 decisions in the Atlas · 234 studies running · 148 open code projects (52 with a licence) · 44 open datasets**
+**293 decisions in the Atlas · 234 studies running · 148 open code projects (52 with a licence) · 44 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

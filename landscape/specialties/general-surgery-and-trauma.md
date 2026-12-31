@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/general-surgery-and-trauma.md)
 
-**68 decisions in the Atlas · 33 studies running · 15 open code projects (1 with a licence) · 13 open datasets**
+**253 decisions in the Atlas · 33 studies running · 15 open code projects (1 with a licence) · 13 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/hematology-and-transfusion.md)
 
-**67 decisions in the Atlas · 20 studies running · 10 open code projects (3 with a licence) · 3 open datasets**
+**253 decisions in the Atlas · 20 studies running · 10 open code projects (3 with a licence) · 3 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

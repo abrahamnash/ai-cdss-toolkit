@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/obstetrics-and-gynecology.md)
 
-**71 decisions in the Atlas · 63 studies running · 25 open code projects (8 with a licence) · 13 open datasets**
+**313 decisions in the Atlas · 63 studies running · 25 open code projects (8 with a licence) · 13 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

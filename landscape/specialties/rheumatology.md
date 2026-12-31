@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/rheumatology.md)
 
-**74 decisions in the Atlas · 8 studies running · 4 open code projects (2 with a licence) · 1 open datasets**
+**252 decisions in the Atlas · 8 studies running · 4 open code projects (2 with a licence) · 1 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

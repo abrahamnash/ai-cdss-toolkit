@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/neurosurgery-and-spine.md)
 
-**71 decisions in the Atlas · 44 studies running · 35 open code projects (10 with a licence) · 22 open datasets**
+**256 decisions in the Atlas · 44 studies running · 35 open code projects (10 with a licence) · 22 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

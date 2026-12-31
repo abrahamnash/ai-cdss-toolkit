@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/allergy-and-immunology.md)
 
-**70 decisions in the Atlas · 0 studies running · 1 open code projects (0 with a licence) · 0 open datasets**
+**248 decisions in the Atlas · 0 studies running · 1 open code projects (0 with a licence) · 0 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

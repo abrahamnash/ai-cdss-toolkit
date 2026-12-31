@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/dental-and-oral-health.md)
 
-**75 decisions in the Atlas · 37 studies running · 3 open code projects (1 with a licence) · 16 open datasets**
+**251 decisions in the Atlas · 37 studies running · 3 open code projects (1 with a licence) · 16 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

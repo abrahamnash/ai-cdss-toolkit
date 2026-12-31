@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/dermatology.md)
 
-**68 decisions in the Atlas · 19 studies running · 13 open code projects (4 with a licence) · 5 open datasets**
+**248 decisions in the Atlas · 19 studies running · 13 open code projects (4 with a licence) · 5 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

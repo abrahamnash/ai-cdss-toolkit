@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/endocrinology-and-diabetes.md)
 
-**63 decisions in the Atlas · 65 studies running · 11 open code projects (3 with a licence) · 13 open datasets**
+**243 decisions in the Atlas · 65 studies running · 11 open code projects (3 with a licence) · 13 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

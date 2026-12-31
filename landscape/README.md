@@ -14,7 +14,7 @@ A first pass, made on 31 December 2026 by computer search and keyword sorting. I
 
 ## What we learned
 
-1. **The work and the need don't match.** About 70% of decisions in the [Atlas](https://github.com/abrahamnash/clinical-decision-atlas) are about *choosing* a test or treatment. Only 22 of the 1,294 open code projects we found come from a paper with a title about that. Most are about *seeing* something, such as a tumor on a scan.
+1. **The work and the need don't match.** About 86% of decisions in the [Atlas](https://github.com/abrahamnash/clinical-decision-atlas) are about *choosing* a test or treatment. Only 22 of the 1,294 open code projects we found come from a paper with a title about that. Most are about *seeing* something, such as a tumor on a scan.
 2. **Most shared code can't legally be reused.** We found no licence for 754 of the 1,294 (58%). With no licence, the author keeps all rights. An email to the author may be enough to fix it.
 3. **Most open datasets are small.** Of the 239 that state a number of people, half have about 150 or fewer.
 4. **Almost nobody joins all three layers.** Details are next.
@@ -62,12 +62,12 @@ A clear explanation can also make a bad model look good, as the Ethiopian study 
 
 | Kind of decision | In the Atlas | Open data | Could build now | Still missing |
 | :--- | ---: | :--- | :--- | :--- |
-| **See:** is something there? | 123 (4%) | Strong | Image and ECG readers, tested across countries | Everyday cases, and what happened later |
-| **Judge:** how likely, how severe? | 645 (23%) | Good for intensive care and emergency, thin elsewhere | Early warnings, trained in one hospital and tested in another | Clinic records over many years |
-| **Choose:** which test or treatment? | 1,935 (70%) | Weak | Checks against guidelines, and maps of what doctors do now | What happened after each option, trial data, and what patients wanted |
-| **Find:** what is already known? | 55 (2%) | Good | Search and summary with sources | Free-to-use guideline text |
+| **See:** is something there? | 142 (1%) | Strong | Image and ECG readers, tested across countries | Everyday cases, and what happened later |
+| **Judge:** how likely, how severe? | 1,077 (11%) | Good for intensive care and emergency, thin elsewhere | Early warnings, trained in one hospital and tested in another | Clinic records over many years |
+| **Choose:** which test or treatment? | 8,599 (86%) | Weak | Checks against guidelines, and maps of what doctors do now | What happened after each option, trial data, and what patients wanted |
+| **Find:** what is already known? | 127 (1%) | Good | Search and summary with sources | Free-to-use guideline text |
 
-The ratings are our judgment. The counts come from the Atlas.
+The ratings are our judgment. The counts come from the Atlas, which grew from 2,758 to 9,945 decisions on 31 December 2026. The "Choose" share rose from 70% to 86%. Part of that is a stricter rule: a decision now counts as "Judge" only when a tested score or model exists for it.
 
 **What we'd need most:** records that follow patients for years, link each choice to its result, cover ordinary clinics, and allow use with language models.
 
@@ -333,43 +333,43 @@ Each page lists the hospitals, running studies, code and datasets.
 <!-- auto:gaps -->
 | Specialty | Decisions | Studies running | Open code | With a licence | Open datasets |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| [Oncology](specialties/oncology.md) | 67 | 234 | 148 | 52 | 44 |
-| [Cardiology](specialties/cardiology.md) | 142 | 198 | 75 | 27 | 44 |
-| [Gastroenterology and liver](specialties/gastroenterology-and-liver.md) | 69 | 141 | 65 | 19 | 32 |
-| [Neurology and stroke](specialties/neurology-and-stroke.md) | 68 | 71 | 93 | 31 | 73 |
-| [Endocrinology and diabetes](specialties/endocrinology-and-diabetes.md) | 63 | 65 | 11 | 3 | 13 |
-| [Radiology](specialties/radiology.md) | 64 | 65 | 359 | 131 | 119 |
-| [Obstetrics and gynecology](specialties/obstetrics-and-gynecology.md) | 71 | 63 | 25 | 8 | 13 |
-| [Pulmonology and sleep](specialties/pulmonology-and-sleep.md) | 63 | 58 | 36 | 12 | 19 |
-| [Psychiatry and addiction](specialties/psychiatry-and-addiction.md) | 71 | 57 | 27 | 9 | 17 |
-| [Ophthalmology](specialties/ophthalmology.md) | 73 | 53 | 51 | 19 | 36 |
-| [Anesthesia and pain](specialties/anesthesia-and-pain.md) | 66 | 52 | 6 | 2 | 5 |
-| [Urology](specialties/urology.md) | 73 | 48 | 23 | 9 | 12 |
-| [Neurosurgery and spine](specialties/neurosurgery-and-spine.md) | 71 | 44 | 35 | 10 | 22 |
-| [Dental and oral health](specialties/dental-and-oral-health.md) | 75 | 37 | 3 | 1 | 16 |
-| [Nephrology](specialties/nephrology.md) | 67 | 35 | 9 | 4 | 2 |
-| [Geriatrics and palliative care](specialties/geriatrics-and-palliative-care.md) | 71 | 34 | 6 | 5 | 9 |
-| [General surgery and trauma](specialties/general-surgery-and-trauma.md) | 68 | 33 | 15 | 1 | 13 |
-| [Emergency medicine](specialties/emergency-medicine.md) | 137 | 31 | 7 | 3 | 3 |
-| [Rehabilitation medicine](specialties/rehabilitation-medicine.md) | 67 | 31 | 6 | 2 | 23 |
-| [Pediatrics and newborn care](specialties/pediatrics-and-newborn-care.md) | 68 | 29 | 8 | 6 | 10 |
-| [Infectious disease](specialties/infectious-disease.md) | 61 | 28 | 79 | 29 | 11 |
-| [Orthopedics and sports medicine](specialties/orthopedics-and-sports-medicine.md) | 66 | 28 | 16 | 4 | 17 |
-| [Hematology and transfusion](specialties/hematology-and-transfusion.md) | 67 | 20 | 10 | 3 | 3 |
-| [Critical care](specialties/critical-care.md) | 68 | 19 | 19 | 11 | 16 |
-| [Dermatology](specialties/dermatology.md) | 68 | 19 | 13 | 4 | 5 |
-| [Medication safety and care transitions](specialties/medication-safety-and-care-transitions.md) | 66 | 19 | 29 | 10 | 5 |
-| [Nutrition and obesity medicine](specialties/nutrition-and-obesity-medicine.md) | 72 | 17 | 2 | 1 | 0 |
-| [Primary care and prevention](specialties/primary-care-and-prevention.md) | 67 | 16 | 0 | 0 | 0 |
-| [Plastic surgery and burns](specialties/plastic-surgery-and-burns.md) | 66 | 14 | 5 | 1 | 1 |
-| [Genetics and rare disease](specialties/genetics-and-rare-disease.md) | 154 | 13 | 125 | 61 | 9 |
-| [Ear, nose and throat](specialties/ear-nose-and-throat.md) | 71 | 12 | 6 | 4 | 4 |
-| [Heart, chest and vascular surgery](specialties/heart-chest-and-vascular-surgery.md) | 67 | 8 | 1 | 0 | 1 |
-| [Pathology and laboratory](specialties/pathology-and-laboratory.md) | 70 | 8 | 46 | 17 | 21 |
-| [Rheumatology](specialties/rheumatology.md) | 74 | 8 | 4 | 2 | 1 |
-| [Toxicology and poisoning](specialties/toxicology-and-poisoning.md) | 68 | 3 | 2 | 1 | 1 |
-| [Public health, travel and occupational medicine](specialties/public-health-travel-and-occupational-medicine.md) | 69 | 2 | 0 | 0 | 3 |
-| [Allergy and immunology](specialties/allergy-and-immunology.md) | 70 | 0 | 1 | 0 | 0 |
+| [Oncology](specialties/oncology.md) | 293 | 234 | 148 | 52 | 44 |
+| [Cardiology](specialties/cardiology.md) | 375 | 198 | 75 | 27 | 44 |
+| [Gastroenterology and liver](specialties/gastroenterology-and-liver.md) | 307 | 141 | 65 | 19 | 32 |
+| [Neurology and stroke](specialties/neurology-and-stroke.md) | 307 | 71 | 93 | 31 | 73 |
+| [Endocrinology and diabetes](specialties/endocrinology-and-diabetes.md) | 243 | 65 | 11 | 3 | 13 |
+| [Radiology](specialties/radiology.md) | 237 | 65 | 359 | 131 | 119 |
+| [Obstetrics and gynecology](specialties/obstetrics-and-gynecology.md) | 313 | 63 | 25 | 8 | 13 |
+| [Pulmonology and sleep](specialties/pulmonology-and-sleep.md) | 249 | 58 | 36 | 12 | 19 |
+| [Psychiatry and addiction](specialties/psychiatry-and-addiction.md) | 249 | 57 | 27 | 9 | 17 |
+| [Ophthalmology](specialties/ophthalmology.md) | 260 | 53 | 51 | 19 | 36 |
+| [Anesthesia and pain](specialties/anesthesia-and-pain.md) | 250 | 52 | 6 | 2 | 5 |
+| [Urology](specialties/urology.md) | 256 | 48 | 23 | 9 | 12 |
+| [Neurosurgery and spine](specialties/neurosurgery-and-spine.md) | 256 | 44 | 35 | 10 | 22 |
+| [Dental and oral health](specialties/dental-and-oral-health.md) | 251 | 37 | 3 | 1 | 16 |
+| [Nephrology](specialties/nephrology.md) | 250 | 35 | 9 | 4 | 2 |
+| [Geriatrics and palliative care](specialties/geriatrics-and-palliative-care.md) | 255 | 34 | 6 | 5 | 9 |
+| [General surgery and trauma](specialties/general-surgery-and-trauma.md) | 253 | 33 | 15 | 1 | 13 |
+| [Emergency medicine](specialties/emergency-medicine.md) | 377 | 31 | 7 | 3 | 3 |
+| [Rehabilitation medicine](specialties/rehabilitation-medicine.md) | 246 | 31 | 6 | 2 | 23 |
+| [Pediatrics and newborn care](specialties/pediatrics-and-newborn-care.md) | 301 | 29 | 8 | 6 | 10 |
+| [Infectious disease](specialties/infectious-disease.md) | 303 | 28 | 79 | 29 | 11 |
+| [Orthopedics and sports medicine](specialties/orthopedics-and-sports-medicine.md) | 248 | 28 | 16 | 4 | 17 |
+| [Hematology and transfusion](specialties/hematology-and-transfusion.md) | 253 | 20 | 10 | 3 | 3 |
+| [Critical care](specialties/critical-care.md) | 240 | 19 | 19 | 11 | 16 |
+| [Dermatology](specialties/dermatology.md) | 248 | 19 | 13 | 4 | 5 |
+| [Medication safety and care transitions](specialties/medication-safety-and-care-transitions.md) | 239 | 19 | 29 | 10 | 5 |
+| [Nutrition and obesity medicine](specialties/nutrition-and-obesity-medicine.md) | 250 | 17 | 2 | 1 | 0 |
+| [Primary care and prevention](specialties/primary-care-and-prevention.md) | 308 | 16 | 0 | 0 | 0 |
+| [Plastic surgery and burns](specialties/plastic-surgery-and-burns.md) | 249 | 14 | 5 | 1 | 1 |
+| [Genetics and rare disease](specialties/genetics-and-rare-disease.md) | 327 | 13 | 125 | 61 | 9 |
+| [Ear, nose and throat](specialties/ear-nose-and-throat.md) | 251 | 12 | 6 | 4 | 4 |
+| [Heart, chest and vascular surgery](specialties/heart-chest-and-vascular-surgery.md) | 251 | 8 | 1 | 0 | 1 |
+| [Pathology and laboratory](specialties/pathology-and-laboratory.md) | 250 | 8 | 46 | 17 | 21 |
+| [Rheumatology](specialties/rheumatology.md) | 252 | 8 | 4 | 2 | 1 |
+| [Toxicology and poisoning](specialties/toxicology-and-poisoning.md) | 249 | 3 | 2 | 1 | 1 |
+| [Public health, travel and occupational medicine](specialties/public-health-travel-and-occupational-medicine.md) | 251 | 2 | 0 | 0 | 3 |
+| [Allergy and immunology](specialties/allergy-and-immunology.md) | 248 | 0 | 1 | 0 | 0 |
 <!-- /auto:gaps -->
 
 A study can count in two specialties. A zero means our search found none.

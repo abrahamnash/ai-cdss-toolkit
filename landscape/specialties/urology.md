@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/urology.md)
 
-**73 decisions in the Atlas · 48 studies running · 23 open code projects (9 with a licence) · 12 open datasets**
+**256 decisions in the Atlas · 48 studies running · 23 open code projects (9 with a licence) · 12 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/ophthalmology.md)
 
-**73 decisions in the Atlas · 53 studies running · 51 open code projects (19 with a licence) · 36 open datasets**
+**260 decisions in the Atlas · 53 studies running · 51 open code projects (19 with a licence) · 36 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 
