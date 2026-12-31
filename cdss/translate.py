@@ -12,13 +12,14 @@ def _s(kind, plain, must, direction=None):
     return {"kind": kind, "plain": plain, "must": [m.lower() for m in must], "numbers": _numbers(plain), "direction": direction}
 
 def from_attributions(values, names, x, units=None, top=3):
-    """Feature attributions such as SHAP or LIME: one signed number per fact."""
+    """Feature attributions such as SHAP or LIME: one signed number per fact. Give a fact the unit "yes/no" if it is 0 or 1."""
     v, x, units = np.asarray(values, float), np.asarray(x, float), units or {}
     out = []
     for i in np.argsort(-np.abs(v))[:top]:
         if abs(v[i]) < 1e-9: continue
         d = "raises" if v[i] > 0 else "lowers"; u = units.get(names[i], "")
-        out.append(_s("attribution", f"The {names[i]} of {x[i]:g}{' ' + u if u else ''} {d} the risk.", [names[i]], d))
+        if u == "yes/no": out.append(_s("attribution", f"{'Having' if x[i] >= .5 else 'Not having'} {names[i]} {d} the risk.", [names[i]], d)); continue
+        out.append(_s("attribution", f"The {names[i]} of {x[i]:g}{'%' if u == '%' else ' ' + u if u else ''} {d} the risk.", [names[i]], d))
     return out
 
 def from_counterfactual(risk, x, names, spread, units=None, line=0.5):

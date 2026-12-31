@@ -1,7 +1,18 @@
-"""Three-layer clinical decision support: a readable model, a structured explanation, a checked plain-language note."""
-from .model import RiskModel
-from .explain import explain
-from .language import write_note, build_prompt
+"""The building blocks of an AI clinical decision support system. Start in decisions.py.
+
+    decisions.py    five kinds of decision, each a ready-made mix of ingredients
+    ingredients.py  layer 1: the seven ingredients (machine learning base)
+    xai.py          layer 2: open a black box (explainable AI)
+    trust.py        layer 2: test the explanation before anyone sees it
+    translate.py    from what an engineer sees to what a doctor reads
+    language.py     layer 3: plain words, checked against the numbers
+    model.py        the smallest complete example: one readable model, start to finish
+"""
+from . import decisions, ingredients, translate, trust, xai
 from .check import check_note
-from . import translate
-__all__ = ["RiskModel", "explain", "write_note", "build_prompt", "check_note", "translate"]
+from .decisions import AnotherTest, Answer, HowMuchWhen, Rule, WhatIsWrong, WhereHowFast, WhichTreatment
+from .explain import explain
+from .ingredients import GettingWorse, HasItChanged, ReadTheRecord, RiskLater, RiskNow, SeeAndMeasure, WeighItTogether, choose_model
+from .language import TERMS, answer_question, build_prompt, explain_term, write_checked, write_note
+from .model import RiskModel
+from .xai import Explainer
