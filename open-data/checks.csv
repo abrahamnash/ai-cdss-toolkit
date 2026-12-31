@@ -1,0 +1,21 @@
+id,result,what_was_wrong,fixed
+mc-med,fully right,,
+acrin-6698,fully right,,
+mimic-iv-ed,fully right,,
+health-gym-hiv,fully right,,
+eicu-crd,fully right,,
+iwpc-warfarin,fully right,,
+vivli,fully right,,
+oasis,fully right,,
+shanghai-diabetes,fully right,,
+uci-diabetes-130,fully right,,
+ribeirao-preto,fully right,,
+pk-db,small slip,"Said 10 drugs. It is 9 drugs and glucose. One reason for hidden studies was missing",yes
+mama-mia,small slip,"Country was left blank, but a table in the paper says United States",yes
+cms-synpuf,small slip,"Said the made-up claims were generated from real ones. The page read does not say so",yes
+ehrshot,small slip,"The access step came from the catalog, not the page, and was not marked as such",yes
+upenn-gbm,small slip,"Said everyone had a scan before surgery. 19 of 630 did not",yes
+nida-datashare,small slip,"Some of the description came from the catalog and was not marked; access said 'free account' though downloads are paused",yes
+freebird,small slip,"Says a free account is needed. The page read does not say so",marked as not confirmed
+zigong-icu-infection,real error,"Said no licence was named. The page names one",yes
+pro-act,real error,"Said a free account was enough. It is a request that describes the research, with 18 terms to accept",yes
