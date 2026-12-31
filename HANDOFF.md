@@ -1,10 +1,11 @@
 # Handoff: AI-CDSS toolkit
 
-Last updated 31 December 2026. **Parked** while the Clinical Decision Atlas comes first. Start here to pick it up in a new chat.
+Last updated 31 December 2026. The building work is **parked** while the Clinical Decision Atlas comes first. The search for existing work, in [`landscape/`](landscape/), is **active**: its next steps are in [`landscape/PLAN.md`](landscape/PLAN.md).
 
 ## State
 
 - Version 0.2 works from start to finish on made-up patients. All 24 tests pass.
+- `landscape/` holds a first list of studies, code and datasets. The published works closest to ours are in its README. Read those before building more.
 - It has never seen a real patient or a real language model. The sentences come from a simple stand-in.
 
 ## What we decided
@@ -14,7 +15,7 @@ Last updated 31 December 2026. **Parked** while the Clinical Decision Atlas come
 - **It stays general.** It isn't tied to one product or disease yet.
 - **The language model only words the result.** It never produces the risk, and a checker compares its words with the numbers.
 
-## Next steps, in order
+## Next steps for building, in order
 
 1. **Connect a real language model** in `cdss/language.py`. Count how often the checker rejects its notes, and how often a wrong note gets through.
 2. **Ask three to five clinicians** to read about 20 notes each. Do they understand them, and can they spot a wrong one?

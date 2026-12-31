@@ -1,0 +1,75 @@
+Project-MONAI/MONAI|1|Medical imaging deep learning toolkit
+MIC-DKFZ/nnUNet|1|Self-configuring outlining of organs and lesions on scans
+wasserth/TotalSegmentator|1|Outlines over 100 structures on CT and MRI
+bowang-lab/MedSAM|1|Outlines almost anything a user points at on a medical image
+Slicer/Slicer|1|Free medical image viewer and add-on platform
+mlmed/torchxrayvision|1|Ready-trained chest X-ray models
+rmaphoh/RETFound|1|General eye-image model to adapt to new tasks
+mahmoodlab/UNI|1|General pathology-slide model
+mahmoodlab/CLAM|1|Classifies whole pathology slides
+rajpurkarlab/CheXzero|1|Chest X-ray reading learned from reports
+echonet/dynamic|1|Heart ultrasound function
+sunlabuiuc/PyHealth|1|Prediction models on hospital records
+theislab/ehrapy|1|Explore and model hospital records
+OHDSI/PatientLevelPrediction|1|Risk models on a shared hospital-record format
+OHDSI/CommonDataModel|1|Shared hospital-record format (OMOP)
+OHDSI/Atlas|1|Design studies on OMOP records
+Medical-Event-Data-Standard/meds|1|Simple shared format for hospital events
+som-shahlab/ehrshot-benchmark|1|Tests general models on hospital records
+som-shahlab/femr|1|Builds general models from hospital records
+MIT-LCP/mimic-code|1|Community code for the MIMIC data
+MIT-LCP/eicu-code|1|Community code for the eICU data
+eth-mds/ricu|1|One interface to several intensive care datasets
+rvandewater/YAIB|1|Benchmark for intensive care prediction
+YerevaNN/mimic3-benchmarks|1|Classic intensive care benchmark
+vanderschaarlab/autoprognosis|1|Cambridge: builds risk models automatically
+vanderschaarlab/temporai|1|Cambridge: models of patients over time
+vanderschaarlab/synthcity|1|Cambridge: makes synthetic patient data
+synthetichealth/synthea|1|Makes synthetic patients with full histories
+shap/shap|2|Scores how much each input moved a prediction
+marcotcr/lime|2|Explains one prediction with a simple local model
+interpretml/interpret|2|Models that are readable by design (EBM)
+interpretml/DiCE|2|"What would have to change" explanations
+meta-pytorch/captum|2|Explains neural networks
+SeldonIO/alibi|2|Several explanation methods in one library
+tensorflow/tcav|2|Tests whether a network uses a human concept
+mateoespinosa/cem|2|Cambridge: predicts through human concepts
+pietrobarbiero/pytorch_explain|2|Cambridge: turns concept networks into logic rules
+yewsiang/ConceptBottleneck|2|Predicts through human concepts
+understandable-machine-intelligence-lab/Quantus|2|Checks how good an explanation is
+vanderschaarlab/interpretability|2|Cambridge: explanation methods for medicine
+jacobgil/pytorch-grad-cam|2|Heat maps of where an image model looked
+ustunb/risk-slim|2|Learns simple point scores, like a bedside score
+csinva/imodels|2|Collection of readable models
+scikit-learn-contrib/MAPIE|2|Adds honest uncertainty to any model
+henrikbostrom/crepes|2|Adds honest uncertainty to any model
+fairlearn/fairlearn|2|Checks for unfair differences between groups
+ustunb/actionable-recourse|2|Finds changes a person could act on
+epfLLM/meditron|3|Open medical language model
+microsoft/LLaVA-Med|3|Answers questions about medical images
+chaoyi-wu/PMC-LLaMA|3|Language model trained on medical papers
+kbressem/medAlpaca|3|Open medical language models
+microsoft/BioGPT|3|Language model trained on PubMed
+Teddy-XiongGZ/MedRAG|3|Language model that looks up sources before answering
+SamuelSchmidgall/AgentClinic|3|Tests language models in simulated consultations
+mitmedialab/MDAgents|3|Several language models discuss a case
+CogStack/MedCAT|3|Turns clinical notes into coded facts
+allenai/scispacy|3|Finds medical terms in text
+medspacy/medspacy|3|Reads clinical notes, including "no sign of"
+apache/ctakes|3|Reads clinical notes
+FreedomIntelligence/HuatuoGPT-II|3|Medical language model, mainly Chinese
+jind11/MedQA|3|Medical exam questions
+openai/simple-evals|3|Includes HealthBench, which tests health answers
+cqframework/clinical_quality_language|G|Language for writing guidelines as computer logic
+cqframework/opioid-cds-r4|G|US opioid prescribing guideline as computer logic
+cds-hooks/docs|G|Standard for showing advice inside a hospital record
+AHRQ-CDS-Connect/AHRQ-CDS-Connect-Authoring-Tool|G|US government tool for building guideline logic
+WorldHealthOrganization/smart-anc|G|WHO pregnancy care guideline as computer logic
+WorldHealthOrganization/smart-hiv|G|WHO HIV guideline as computer logic
+WorldHealthOrganization/smart-immunizations|G|WHO vaccine schedules as computer logic
+gdl-lang/common-clinical-models|G|Hundreds of bedside scores as open rules
+hapifhir/hapi-fhir|G|Software for exchanging health records (FHIR)
+smart-on-fhir/client-js|G|Runs an app inside a hospital record
+openmrs/openmrs-core|G|Open hospital record used in low-income countries
+openemr/openemr|G|Open hospital record
+DBCG/cql_execution_service|G|Runs guideline logic

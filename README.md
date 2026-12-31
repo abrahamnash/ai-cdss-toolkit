@@ -4,7 +4,13 @@ AI models are usually explained in a language only engineers read: vectors, attr
 
 It is for building AI clinical decision support systems (AI-CDSS): software that helps a clinician make one specific decision.
 
-**Status: version 0.2, parked, runs on made-up patients only.** To pick it up, start with [`HANDOFF.md`](HANDOFF.md). It proves that the parts fit together. It proves nothing about accuracy in real people. Not a medical device, and not for patient care.
+**Status: version 0.2, runs on made-up patients only.** To pick up the work, start with [`HANDOFF.md`](HANDOFF.md). It proves that the parts fit together. It proves nothing about accuracy in real people. Not a medical device, and not for patient care.
+
+## What already exists
+
+[`landscape/`](landscape/) lists who is working on AI for clinical decisions: hospitals with running studies, open code from published papers, open datasets, and the gaps between them. It also tests the three-layer idea below against published work.
+
+The decisions themselves are in the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas).
 
 ## From engineer to doctor
 

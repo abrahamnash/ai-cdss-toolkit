@@ -11,3 +11,4 @@ jobs:
       - run: python -m pytest -q
       - run: python examples/made_up_patients.py
       - run: python examples/engineer_to_doctor.py
+      - run: python landscape/scripts/build.py && git diff --exit-code

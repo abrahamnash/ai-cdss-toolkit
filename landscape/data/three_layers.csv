@@ -1,0 +1,9 @@
+name,link,topic,layers,tested,code,note
+SurvXAI,https://doi.org/10.1093/bioinformatics/btag806,Cancer survival,Survival model → SHAP → local language model,Six datasets; seven experts rated the notes blind,"[Yes](https://github.com/AI-for-Genome-Interpretation-lab/SurvXAI_stories), no licence found",Its authors show the language model inventing a reason for one factor
+Falls in older adults,https://doi.org/10.1145/3761712.3761774,Fall risk,Risk model → SHAP → written report,One dataset; right 71% of the time,No link found,Modest accuracy
+"Heart disease, Ethiopia",https://doi.org/10.1371/journal.pone.0342256,Heart disease,Risk model → SHAP → Gemini,"20,960 records; no outside test",No link found,"99% accuracy, but the care plan and diagnosis were among its strongest inputs. The answer may have been in the question"
+TRIAGE,https://doi.org/10.1016/j.artmed.2026.103606,Five disease datasets,"Model → explanation → language model with sources, plus a step that can refuse to answer",Compared on five datasets,Not checked,Language model versions predicted worse than plain models
+Blood cell reader,https://doi.org/10.1016/j.artmed.2026.103560,White blood cells,Image model → feature scores → language model,12 clinicians tried it,Not checked,Images only
+Schizophrenia scans,https://doi.org/10.3389/fnins.2025.1732013,Schizophrenia,"Scan model → ""what would change it"" → language model",Five datasets,No link found,Hard to act on at the bedside
+ALEX,https://doi.org/10.64898/2026.04.23.26351510,Who benefits from a treatment,Treatment-effect model → explanation → language model agents,"Five trials; blinded doctors. Preprint, not peer reviewed",Not checked,"Closest to a treatment choice, so worth reading first"
+CardioTrust,https://doi.org/10.21203/rs.3.rs-10613529/v1,Heart disease,Risk model → SHAP → language model with sources and a checker,"Public datasets. Preprint, not peer reviewed",Not checked,Very high scores on old public data; treat with care

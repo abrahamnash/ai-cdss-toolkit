@@ -1,0 +1,31 @@
+group,name,size,where,access,link,good_for,limit
+Hospital records,MIMIC-IV,"364,627 patients, 94,458 intensive care stays","One Boston hospital, 2008–2022",Training and signed agreement,https://physionet.org/content/mimiciv/,Predicting who gets worse; testing the whole toolkit,"One hospital, mostly emergency and intensive care"
+Hospital records,eICU,"Over 200,000 intensive care admissions",Many US hospitals,Training and signed agreement,https://doi.org/10.1038/sdata.2018.178,Checking whether a MIMIC model works elsewhere,Intensive care only
+Hospital records,AmsterdamUMCdb,"20,109 patients, 23,106 admissions",One Dutch hospital,Request and agreement,https://doi.org/10.1097/ccm.0000000000004916,Checking a model in Europe,Intensive care only
+Hospital records,MC-MED,"About 118,000 visits, 70,000 patients","One US emergency department, 2020–2022",Training and signed agreement,https://arxiv.org/abs/2510.14286,Emergency triage and early warning,One department
+Hospital records,EHRSHOT,"6,739 patients, 921,499 visits",Stanford,Signed agreement,https://github.com/som-shahlab/ehrshot-benchmark,"Following patients over years, outside intensive care",Small
+Hospital records,All of Us,"More than 747,000 people, about 482,000 with health records",Across the US,"Free, but your institution must sign; computing may cost",https://www.nih.gov/news-events/news-releases/nihs-all-us-research-program-now-largest-integrated-genomics-health-database-world,"Prevention, long-term disease, genetics","Records have gaps; volunteers, not all patients"
+Hospital records,CardioEHR,"Two sets: 35,243 and 37,975 patients","One hospital in Wuhan, 2010–2024",See paper,https://doi.org/10.1038/s41597-026-06855-7,Heart disease over time,One hospital
+Hospital records,ISARIC COVID-19,"More than 705,000 patients",Over 60 countries,See paper,https://doi.org/10.1038/s41597-022-01534-9,Infection outcomes across countries,One disease
+Hospital records,Brazil tuberculosis,"964,099 records","Brazil, 2001–2020",See paper,https://doi.org/10.1038/s41597-022-01892-4,Tuberculosis outcomes,"Notification forms, not full records"
+Surgery,INSPIRE,"About 130,000 operations","One hospital in South Korea, 2011–2020",See paper,https://doi.org/10.1038/s41597-024-03517-4,Risk before and after surgery,One hospital
+Surgery,VitalDB,"6,388 operations with second-by-second monitoring",South Korea,See paper,https://doi.org/10.1038/s41597-022-01411-5,Low blood pressure and other alarms in surgery,One hospital
+Surgery,Jiangsu orthopedics,"55,791 hospital stays","One county hospital in China, 2014–2025",See paper,https://doi.org/10.1038/s41597-026-08153-8,"Which operation was done, and length of stay",No long-term results
+Children,PIC,Intensive care admissions (size in paper),One children's hospital in China,Training and signed agreement,https://doi.org/10.1038/s41597-020-0355-4,"Predicting who gets worse, in children",One hospital
+Children,NCH Sleep DataBank,"3,984 sleep studies, 3,673 patients",One US children's hospital,See paper,https://doi.org/10.1038/s41597-022-01545-6,Sleep apnea in children,Sleep only
+Heart signals,Harvard-Emory ECG,"11.6 million ECGs, about 2.2 million patients","Two US hospital systems, 1980–2022",See paper,https://doi.org/10.1038/s41597-026-06861-9,Detecting heart disease from an ECG,Few linked outcomes beyond death
+Heart signals,PTB-XL,"21,837 ECGs, 18,885 patients",Germany,Open download,https://doi.org/10.1038/s41597-020-0495-6,A fair common test for ECG models,Short recordings only
+Chest X-ray,MIMIC-CXR,"377,110 images, 65,379 patients","One Boston hospital, 2011–2016",Training and signed agreement,https://doi.org/10.1038/s41597-019-0322-0,"Reading X-rays, and writing the report",One hospital
+Chest X-ray,PadChest,"Over 160,000 images, 67,000 patients","One Spanish hospital, 2009–2017",Request form,https://doi.org/10.1016/j.media.2020.101797,Checking a US model in Europe,Most labels made by computer
+Chest X-ray,TAIX-Ray,"215,381 images, 47,724 patients","One German hospital, 2010–2023",See paper,https://doi.org/10.1038/s41597-026-07271-7,Severity in intensive care,Intensive care only
+Brain,BIND,"1.8 million scans, 38,942 patients",Three US centers,See paper,https://doi.org/10.1038/s41597-026-07421-x,Brain scans linked to their reports,Specialist centers only
+Brain,ISLES 2022,400 MRI cases,Several centers,Open download,https://doi.org/10.1038/s41597-022-01875-5,Outlining stroke damage,Small
+Cancer,VinDr-Mammo,"5,000 mammogram exams",Vietnam,Signed agreement,https://doi.org/10.1038/s41597-023-02100-7,Breast screening,No long-term results
+Cancer,Whole-body PET/CT,"1,014 scans",One German center,Open download,https://doi.org/10.1038/s41597-022-01718-3,Finding and measuring tumors,One scanner
+Skin,HAM10000,"10,015 images",Several sources,Open download,https://doi.org/10.1038/sdata.2018.161,Pigmented skin lesions,Specialist camera images
+Skin,SLICE-3D,"Over 400,000 skin lesions",Seven centers,Open download,https://doi.org/10.1038/s41597-024-03743-w,Skin cancer from phone-like images,Few cancers among many harmless spots
+Gut,HyperKvasir,"110,079 images, 374 videos",One Norwegian hospital,Open download,https://doi.org/10.1038/s41597-020-00622-y,Finding polyps and other lesions,One hospital
+Eye,BRSET,"16,266 photos, 8,524 patients",Three Brazilian centers,Signed agreement,https://doi.org/10.1371/journal.pdig.0000454,Diabetic eye disease,Photos only
+Bones,GRAZPEDWRI-DX,"20,327 images, 6,091 children","One Austrian hospital, 2008–2018",Open download,https://doi.org/10.1038/s41597-022-01328-z,Wrist fractures in children,One bone area
+Text,PMC-Patients,"About 167,000 patient summaries",Published case reports,Open download,https://doi.org/10.1038/s41597-023-02814-8,Finding similar patients and papers,"Unusual cases, not everyday ones"
+Made-up,Synthea,As many as you generate,Made-up patients,Open source,https://github.com/synthetichealth/synthea,Building and testing software safely,Proves nothing about real patients

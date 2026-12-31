@@ -1,0 +1,485 @@
+title,doi,year,cited,people,people_word,specialties
+"HENA, heterogeneous network-based data set for Alzheimer's disease",10.1038/s41597-019-0152-0,2019,38,,,Neurology and stroke
+"Dataset on equine cartilage near infrared spectra, composition, and functional properties",10.1038/s41597-019-0170-y,2019,9,,,Orthopedics and sports medicine
+A database for using machine learning and data mining techniques for coronary artery disease diagnosis,10.1038/s41597-019-0206-3,2019,31,,,Cardiology
+An accurate registration of the BigBrain dataset with the MNI PD25 and ICBM152 atlases,10.1038/s41597-019-0217-0,2019,57,,,Radiology; Neurology and stroke
+"The ProMotion LMU dataset, prostate intra-fraction motion recorded by transperineal ultrasound",10.1038/s41597-019-0280-6,2019,4,28,patients,Urology; Radiology
+Dataset supporting blood pressure prediction for the management of chronic hemodialysis,10.1038/s41597-019-0319-8,2019,9,,,Nephrology
+"MIMIC-CXR, a de-identified publicly available database of chest radiographs with free-text reports",10.1038/s41597-019-0322-0,2019,648,65379,patients,Critical care; Radiology
+Facial model collection for medical augmented reality in oncologic cranio-maxillofacial surgery,10.1038/s41597-019-0327-8,2019,13,,,Dental and oral health
+"HyperKvasir, a comprehensive multi-class image and video dataset for gastrointestinal endoscopy",10.1038/s41597-020-00622-y,2020,171,,,Gastroenterology and liver
+A relational database to identify differentially expressed genes in the endometrium and endometriosis lesions,10.1038/s41597-020-00623-x,2020,67,115,patients,Obstetrics and gynecology
+An Asian-centric human movement database capturing activities of daily living,10.1038/s41597-020-00627-7,2020,24,10,participants,Rehabilitation medicine
+"TILES-2018, a longitudinal physiologic and behavioral data set of hospital workers",10.1038/s41597-020-00655-3,2020,25,212,participants,Dental and oral health; Orthopedics and sports medicine
+"CT-ORG, a new dataset for multiple organ segmentation in computed tomography",10.1038/s41597-020-00715-8,2020,84,,,Radiology
+The SUSTech-SYSU dataset for automated exudate detection and diabetic retinopathy grading,10.1038/s41597-020-00755-0,2020,21,,,Ophthalmology; Endocrinology and diabetes
+Multichannel acoustic source and image dataset for the cocktail party effect in hearing aid and implant users,10.1038/s41597-020-00777-8,2020,10,20,people,"Ear, nose and throat"
+A dataset of EEG and EOG from an auditory EOG-based communication system for patients in locked-in state,10.1038/s41597-020-00789-4,2021,9,,,Neurology and stroke
+Dataset of spiking and LFP activity invasively recorded in the human amygdala during aversive dynamic stimuli,10.1038/s41597-020-00790-x,2021,4,,,Neurology and stroke
+"PIC, a paediatric-specific intensive care database",10.1038/s41597-020-0355-4,2020,124,,,Critical care; Pediatrics and newborn care
+"Dataset of human medial temporal lobe neurons, scalp and intracranial EEG during a verbal working memory task",10.1038/s41597-020-0364-3,2020,30,,,Neurology and stroke
+"A 12-lead electrocardiogram database for arrhythmia research covering more than 10,000 patients",10.1038/s41597-020-0386-x,2020,184,10646,patients,Cardiology
+A dataset of radar-recorded heart sounds and vital signs including synchronised reference sensor signals,10.1038/s41597-020-0390-1,2020,25,11,subjects,Cardiology
+A 12-Lead ECG database to identify origins of idiopathic ventricular arrhythmia containing 334 patients,10.1038/s41597-020-0440-8,2020,17,334,subjects,Cardiology
+"GaiTRec, a large-scale ground reaction force dataset of healthy and impaired gait",10.1038/s41597-020-0481-z,2020,43,2084,patients,Rehabilitation medicine
+"PTB-XL, a large publicly available electrocardiography dataset",10.1038/s41597-020-0495-6,2020,484,18885,patients,Cardiology
+"BAGLS, a multihospital Benchmark for Automatic Glottis Segmentation",10.1038/s41597-020-0526-3,2020,50,,,"Ear, nose and throat"
+Multicenter intracranial EEG dataset for classification of graphoelements and artifactual signals,10.1038/s41597-020-0532-5,2020,12,,,Neurology and stroke
+"IDEAL, the Infectious Diseases of East African Livestock project open access database and biobank",10.1038/s41597-020-0559-7,2020,3,,,Infectious disease
+A non-invasive multimodal foetal ECG-Doppler dataset for antenatal cardiology research,10.1038/s41597-021-00811-3,2021,14,39,women,Cardiology; Obstetrics and gynecology
+A patient-centric dataset of images and metadata for identifying melanomas using clinical context,10.1038/s41597-021-00815-z,2021,159,2056,patients,Dermatology
+"The DecNef collection, fMRI data from closed-loop decoded neurofeedback experiments",10.1038/s41597-021-00845-7,2021,16,60,participants,Radiology
+"LoDoPaB-CT, a benchmark dataset for low-dose computed tomography reconstruction",10.1038/s41597-021-00893-z,2021,48,800,patients,Radiology
+In vivo human whole-brain Connectom diffusion MRI dataset at 760 µm isotropic resolution,10.1038/s41597-021-00904-z,2021,81,,,Radiology
+"Kvasir-Capsule, a video capsule endoscopy dataset",10.1038/s41597-021-00920-z,2021,87,,,Gastroenterology and liver
+A deep database of medical abbreviations and acronyms for natural language processing,10.1038/s41597-021-00929-4,2021,23,,,
+A DICOM dataset for evaluation of medical image de-identification,10.1038/s41597-021-00967-y,2021,19,,,Radiology; Critical care
+A multispeaker dataset of raw and reconstructed speech production real-time MRI video and 3D volumetric images,10.1038/s41597-021-00976-x,2021,35,75,participants,Radiology
+"PSG-Audio, a scored polysomnography dataset with simultaneous audio recordings for sleep apnea studies",10.1038/s41597-021-00977-w,2021,18,,,Pulmonology and sleep
+ACO2 clinicobiological dataset with extensive phenotype ontology annotation,10.1038/s41597-021-00984-x,2021,8,,,Genetics and rare disease
+An annotated T2-weighted magnetic resonance image collection of testicular germ and non-germ cell tumors,10.1038/s41597-021-00990-z,2021,3,42,patients,Radiology; Oncology
+"A multi-site, multi-disorder resting-state magnetic resonance image database",10.1038/s41597-021-01004-8,2021,138,1421,individuals,Radiology
+Dataset for predicting single-spot proton ranges in proton therapy of prostate cancer,10.1038/s41597-021-01028-0,2021,2,,,Urology; Oncology
+"Segmentation of vestibular schwannoma from MRI, an open annotated dataset and baseline algorithm",10.1038/s41597-021-01064-w,2021,50,242,patients,Radiology
+Histopathological whole slide image dataset for classification of treatment effectiveness to ovarian cancer,10.1038/s41597-022-01127-6,2022,19,,,Obstetrics and gynecology; Oncology
+A multi-modal open dataset for mental-disorder analysis,10.1038/s41597-022-01211-x,2022,118,55,participants,Psychiatry and addiction
+Multi-scanner and multi-modal lumbar vertebral body and intervertebral disc segmentation database,10.1038/s41597-022-01222-8,2022,9,,,Neurosurgery and spine; Radiology
+1H NMR based urinary metabolites profiling dataset of canine mammary tumors,10.1038/s41597-022-01229-1,2022,8,49,subjects,Oncology; Urology
+The Mexican magnetic resonance imaging dataset of patients with cocaine use disorder: SUDMEX CONN,10.1038/s41597-022-01251-3,2022,39,,,Radiology
+OSASUD: A dataset of stroke unit recordings for the detection of Obstructive Sleep Apnea Syndrome,10.1038/s41597-022-01272-y,2022,18,30,patients,Neurology and stroke; Pulmonology and sleep
+A pediatric wrist trauma X-ray dataset (GRAZPEDWRI-DX) for machine learning,10.1038/s41597-022-01328-z,2022,34,6091,patients,Orthopedics and sports medicine; General surgery and trauma
+"Motor evoked potentials for multiple sclerosis, a multiyear follow-up dataset",10.1038/s41597-022-01335-0,2022,7,963,patients,Neurology and stroke
+A multimodal sensor dataset for continuous stress detection of nurses in a hospital,10.1038/s41597-022-01361-y,2022,43,,,
+A longitudinal multi-scanner multimodal human neuroimaging dataset,10.1038/s41597-022-01386-3,2022,10,,,Radiology
+PAPILA: Dataset with fundus images and clinical data of both eyes of the same patient for glaucoma assessment,10.1038/s41597-022-01388-1,2022,41,,,Ophthalmology
+A large-scale multi-label 12-lead electrocardiogram database with standardized diagnostic statements,10.1038/s41597-022-01403-5,2022,16,24666,patients,Cardiology
+The two decades brainclinics research archive for insights in neurophysiology (TDBRAIN) database,10.1038/s41597-022-01409-z,2022,55,1274,patients,Neurology and stroke
+"VitalDB, a high-fidelity multi-parameter vital signs database in surgical patients",10.1038/s41597-022-01411-5,2022,147,,,General surgery and trauma
+A dataset of simulated patient-physician medical interviews with a focus on respiratory cases,10.1038/s41597-022-01423-1,2022,15,,,Pulmonology and sleep
+PSHG-TISS: A collection of polarization-resolved second harmonic generation microscopy images of fixed tissues,10.1038/s41597-022-01477-1,2022,11,,,Pathology and laboratory
+A human single-neuron dataset for face perception,10.1038/s41597-022-01482-4,2022,13,,,Ophthalmology; Neurology and stroke
+The RETA Benchmark for Retinal Vascular Tree Analysis,10.1038/s41597-022-01507-y,2022,17,,,Ophthalmology
+"Automatic question answering for multiple stakeholders, the epidemic question answering dataset",10.1038/s41597-022-01533-w,2022,2,,,"Public health, travel and occupational medicine"
+"ISARIC-COVID-19 dataset: A Prospective, Standardized, Global Dataset of Patients Hospitalized with COVID-19",10.1038/s41597-022-01534-9,2022,65,705000,patients,Infectious disease
+Dataset of Speech Production in intracranial.Electroencephalography,10.1038/s41597-022-01542-9,2022,29,10,participants,Neurology and stroke
+A large collection of real-world pediatric sleep studies,10.1038/s41597-022-01545-6,2022,45,3673,patients,Pulmonology and sleep; Pediatrics and newborn care
+FIVES: A Fundus Image Dataset for Artificial Intelligence based Vessel Segmentation,10.1038/s41597-022-01564-3,2022,83,,,Ophthalmology
+Cov-caldas: A new COVID-19 chest X-Ray dataset from state of Caldas-Colombia,10.1038/s41597-022-01576-z,2022,4,,,Radiology
+"The ProMotion LMU dataset (2022 edition), prostate intra-fraction motion recorded by transperineal ultrasound",10.1038/s41597-022-01583-0,2022,6,126,patients,Urology; Radiology
+"BRAX, Brazilian labeled chest x-ray dataset",10.1038/s41597-022-01608-8,2022,29,,,Radiology
+An Electroencephalography-based Database for studying the Effects of Acoustic Therapies for Tinnitus Treatment,10.1038/s41597-022-01622-w,2022,4,,,Psychiatry and addiction
+Real-world behavioral dataset from two fully remote smartphone-based randomized clinical trials for depression,10.1038/s41597-022-01633-7,2022,16,,,Psychiatry and addiction
+TILES-2019: A longitudinal physiologic and behavioral data set of medical residents in an intensive care unit,10.1038/s41597-022-01636-4,2022,8,,,Critical care
+RSDB: A rare skin disease database to link drugs with potential drug targets for rare skin diseases,10.1038/s41597-022-01654-2,2022,11,8,patients,Dermatology
+A behavioral and brain imaging dataset with focus on emotion regulation of women with fibromyalgia,10.1038/s41597-022-01677-9,2022,20,33,patients,Radiology; Psychiatry and addiction
+Movement-related artefacts (MR-ART) dataset of matched motion-corrupted and clean structural MRI brain scans,10.1038/s41597-022-01694-8,2022,49,148,adults,Radiology
+The ImSURE phantoms: a digital dataset for radiomic software benchmarking and investigation,10.1038/s41597-022-01715-6,2022,4,,,
+A whole-body FDG-PET/CT Dataset with manually annotated Tumor Lesions,10.1038/s41597-022-01718-3,2022,143,501,patients,Radiology; Oncology
+Multi-omics HeCaToS dataset of repeated dose toxicity for cardiotoxic & hepatotoxic compounds,10.1038/s41597-022-01825-1,2022,16,,,Cardiology; Gastroenterology and liver
+"TractoInferno - A large-scale, open-source, multi-site database for machine learning dMRI tractography",10.1038/s41597-022-01833-1,2022,39,,,
+ISLES 2022: A multi-center magnetic resonance imaging stroke lesion segmentation dataset,10.1038/s41597-022-01875-5,2022,96,,,Radiology
+The LUMIERE dataset: Longitudinal Glioblastoma MRI with expert RANO evaluation,10.1038/s41597-022-01881-7,2022,27,,,Radiology; Neurosurgery and spine
+"A Brazilian classified data set for prognosis of tuberculosis, between January 2001 and April 2020",10.1038/s41597-022-01892-4,2022,2,927909,patients,Infectious disease
+"MIMIC-IV, a freely accessible electronic health record dataset",10.1038/s41597-022-01899-x,2023,2562,,,Critical care
+Multimodality annotated hepatocellular carcinoma data set including pre- and post-TACE with imaging segmentation,10.1038/s41597-023-01928-3,2023,42,,,Radiology; Gastroenterology and liver
+Establishment of a Chinese critical care database from electronic healthcare records in a tertiary care medical center,10.1038/s41597-023-01952-3,2023,16,,,Critical care
+A multi-centre polyp detection and segmentation dataset for generalisability assessment,10.1038/s41597-023-01981-y,2023,70,300,patients,Gastroenterology and liver
+An Open Dataset of Annotated Metaphase Cell Images for Chromosome Identification,10.1038/s41597-023-02003-7,2023,12,,,Obstetrics and gynecology; Genetics and rare disease
+A multi-sensor dataset with annotated activities of daily living recorded in a residential setting,10.1038/s41597-023-02017-1,2023,6,,,
+An Online Mammography Database with Biopsy Confirmed Types,10.1038/s41597-023-02025-1,2023,19,1775,patients,Radiology; Pathology and laboratory
+WAVES - The Lucile Packard Children's Hospital Pediatric Physiological Waveforms Dataset,10.1038/s41597-023-02037-x,2023,5,,,Pediatrics and newborn care
+A collection of read depth profiles at structural variant breakpoints,10.1038/s41597-023-02076-4,2023,3,,,Genetics and rare disease
+VinDr-Mammo: A large-scale benchmark dataset for computer-aided diagnosis in full-field digital mammography,10.1038/s41597-023-02100-7,2023,82,,,Radiology
+"PediCXR: An open, large-scale chest radiograph dataset for interpretation of common thoracic diseases in children",10.1038/s41597-023-02102-5,2023,35,,,Radiology
+A comprehensive dataset of annotated brain metastasis MR images with clinical and radiomic data,10.1038/s41597-023-02123-0,2023,32,75,patients,Oncology; Neurosurgery and spine
+A Large-scale Synthetic Pathological Dataset for Deep Learning-enabled Segmentation of Breast Cancer,10.1038/s41597-023-02125-y,2023,34,,,Radiology; Pathology and laboratory
+"PTB-XL+, a comprehensive electrocardiographic feature dataset",10.1038/s41597-023-02153-8,2023,36,,,Cardiology
+MSHF: A Multi-Source Heterogeneous Fundus (MSHF) Dataset for Image Quality Assessment,10.1038/s41597-023-02188-x,2023,21,,,Ophthalmology
+"POLCOVID: a multicenter multiclass chest X-ray database (Poland, 2020-2021)",10.1038/s41597-023-02229-5,2023,7,,,Infectious disease; Radiology
+"The daily updated Dutch national database on COVID-19 epidemiology, vaccination and sewage surveillance",10.1038/s41597-023-02232-w,2023,24,,,"Public health, travel and occupational medicine; Infectious disease"
+Children's dental panoramic radiographs dataset for caries segmentation and dental disease detection,10.1038/s41597-023-02237-5,2023,36,106,patients,Dental and oral health; Radiology
+An EEG database for the cognitive assessment of motor imagery during walking with a lower-limb exoskeleton,10.1038/s41597-023-02243-7,2023,7,,,Rehabilitation medicine; Neurology and stroke
+High-density scalp electroencephalogram dataset during sensorimotor rhythm-based brain-computer interfacing,10.1038/s41597-023-02260-6,2023,5,,,Neurology and stroke
+Bimodal electroencephalography-functional magnetic resonance imaging dataset for inner-speech recognition,10.1038/s41597-023-02286-w,2023,13,,,Radiology
+KINECAL: A Dataset for Falls-Risk Assessment and Balance Impairment Analysis,10.1038/s41597-023-02375-w,2023,2,90,individuals,Geriatrics and palliative care
+A high-resolution large-scale dataset of pathological and normal white blood cells,10.1038/s41597-023-02378-7,2023,9,,,Pathology and laboratory
+An open presurgery MRI dataset of people with epilepsy and focal cortical dysplasia type II,10.1038/s41597-023-02386-7,2023,43,85,people,Neurology and stroke; Radiology
+A paired dataset of T1- and T2-weighted MRI at 3 Tesla and 7 Tesla,10.1038/s41597-023-02400-y,2023,26,10,subjects,Radiology
+A cardiotoxicity dataset for breast cancer patients,10.1038/s41597-023-02419-1,2023,5,531,women,Cardiology
+A Multi-Stain Breast Cancer Histological Whole-Slide-Image Data Set from Routine Diagnostics,10.1038/s41597-023-02422-6,2023,18,1153,patients,Pathology and laboratory
+GRAPE: A multi-modal dataset of longitudinal follow-up visual field and fundus images for glaucoma management,10.1038/s41597-023-02424-4,2023,20,,,Ophthalmology
+A large public dataset of annotated clinical MRIs and metadata of patients with acute stroke,10.1038/s41597-023-02457-9,2023,22,,,Neurology and stroke
+A Real-world Dataset and Benchmark For Foundation Model Adaptation in Medical Image Classification,10.1038/s41597-023-02460-0,2023,40,,,
+A Dementia mortality rates dataset in Italy (2012-2019),10.1038/s41597-023-02461-z,2023,11,280,people,Neurology and stroke
+DiaTrend: A dataset from advanced diabetes technology to enable development of novel analytic solutions,10.1038/s41597-023-02469-5,2023,21,54,patients,Endocrinology and diabetes
+Aci-bench: a Novel Ambient Clinical Intelligence Dataset for Benchmarking Automatic Visit Note Generation,10.1038/s41597-023-02487-3,2023,38,,,
+TIHM: An open dataset for remote healthcare monitoring in dementia,10.1038/s41597-023-02519-y,2023,14,,,Neurology and stroke
+Multimodal video and IMU kinematic dataset on daily life activities using affordable devices,10.1038/s41597-023-02554-9,2023,6,54,subjects,Rehabilitation medicine
+A Spitzoid Tumor dataset with clinical metadata and Whole Slide Images for Deep Learning models,10.1038/s41597-023-02585-2,2023,8,,,Oncology; Pathology and laboratory
+A multi-omics dataset for the analysis of frontotemporal dementia genetic subtypes,10.1038/s41597-023-02598-x,2023,27,,,Neurology and stroke; Genetics and rare disease
+"IRIDIA-AF, a large paroxysmal atrial fibrillation long-term electrocardiogram monitoring database",10.1038/s41597-023-02621-1,2023,8,152,patients,Cardiology
+Contact Endoscopy - Narrow Band Imaging (CE-NBI) data set for laryngeal lesion assessment,10.1038/s41597-023-02629-7,2023,16,210,patients,"Ear, nose and throat; Gastroenterology and liver"
+A dataset of skin lesion images collected in Argentina for the evaluation of AI tools in this population,10.1038/s41597-023-02630-0,2023,21,623,patients,Dermatology
+A multimodal dataset of real world mobility activities in Parkinson's disease,10.1038/s41597-023-02663-5,2023,15,,,Neurology and stroke
+An Open Science MRI Database of over 100 Synaesthetic Brains and Accompanying Deep Phenotypic Information,10.1038/s41597-023-02664-4,2023,6,,,Plastic surgery and burns; Radiology
+OIMHS: An Optical Coherence Tomography Image Dataset Based on Macular Hole Manual Segmentation,10.1038/s41597-023-02675-1,2023,10,119,patients,Ophthalmology; Radiology
+A brain MRI dataset and baseline evaluations for tumor recurrence prediction after Gamma Knife radiotherapy,10.1038/s41597-023-02683-1,2023,5,,,Oncology
+3D surgical instrument collection for computer vision and extended reality,10.1038/s41597-023-02684-0,2023,9,,,General surgery and trauma
+A uniform human multimodal dataset for emotion perception and judgment,10.1038/s41597-023-02693-z,2023,4,97,participants,Ophthalmology; Neurology and stroke
+T1DiabetesGranada: a longitudinal multi-modal dataset of type 1 diabetes mellitus,10.1038/s41597-023-02737-4,2023,15,,,Endocrinology and diabetes
+An EEG motor imagery dataset for brain computer interface in acute stroke patients,10.1038/s41597-023-02787-8,2024,45,50,patients,Neurology and stroke
+"The BrainLat project, a multimodal neuroimaging dataset of neurodegeneration from underrepresented backgrounds",10.1038/s41597-023-02806-8,2023,54,780,participants,Neurology and stroke
+A large-scale dataset of patient summaries for retrieval-based clinical decision support systems,10.1038/s41597-023-02814-8,2023,34,,,
+Annotated dataset for training deep learning models to detect astrocytes in human brain tissue,10.1038/s41597-024-02908-x,2024,7,8,patients,Psychiatry and addiction; Neurology and stroke
+Dataset of human-single neuron activity during a Sternberg working memory task,10.1038/s41597-024-02943-8,2024,8,21,patients,Neurology and stroke
+A public dataset of dogs vital signs recorded with ultra wideband radar and reference sensors,10.1038/s41597-024-02947-4,2024,2,,,
+A clinical microscopy dataset to develop a deep learning diagnostic test for urinary tract infection,10.1038/s41597-024-02975-0,2024,4,,,Urology; Infectious disease
+Patient level dataset to study the effect of COVID-19 in people with Multiple Sclerosis,10.1038/s41597-024-02978-x,2024,4,,,Infectious disease; Neurology and stroke
+Curated benchmark dataset for ultrasound based breast lesion analysis,10.1038/s41597-024-02984-z,2024,41,256,patients,Radiology
+The Swedish National Facility for Magnetoencephalography Parkinson's disease dataset,10.1038/s41597-024-02987-w,2024,11,,,Neurology and stroke
+An open relaxation-diffusion MRI dataset in neurosurgical studies,10.1038/s41597-024-03013-9,2024,5,18,patients,Neurosurgery and spine; Radiology
+A large open access dataset of brain metastasis 3D segmentations on MRI with clinical and imaging information,10.1038/s41597-024-03021-9,2024,24,200,patients,Radiology; Neurosurgery and spine
+A Clinical Breathomics Dataset,10.1038/s41597-024-03052-2,2024,8,,,Pulmonology and sleep
+Leuven-Haifa High-Resolution Fundus Image Dataset for Retinal Blood Vessel Segmentation and Glaucoma Diagnosis,10.1038/s41597-024-03086-6,2024,11,224,patients,Ophthalmology
+Lumbar spine segmentation in MR images: a dataset and a public benchmark,10.1038/s41597-024-03090-w,2024,47,218,patients,Neurosurgery and spine
+BM-BronchoLC - A rich bronchoscopy dataset for anatomical landmarks and lung cancer lesion recognition,10.1038/s41597-024-03145-y,2024,13,102,patients,Pulmonology and sleep
+Harnessing Big Data in Critical Care: Exploring a new European Dataset,10.1038/s41597-024-03164-9,2024,20,27386,admissions,Critical care
+Large-scale uterine myoma MRI dataset covering all FIGO types with pixel-level annotations,10.1038/s41597-024-03170-x,2024,12,,,Obstetrics and gynecology
+OCTDL: Optical Coherence Tomography Dataset for Image-Based Deep Learning Methods,10.1038/s41597-024-03182-7,2024,57,,,Ophthalmology
+Dataset of weekly intra-treatment diffusion weighted imaging in head and neck cancer patients treated with MR-Linac,10.1038/s41597-024-03217-z,2024,7,,,Oncology; Radiology
+BOLD: Blood-gas and Oximetry Linked Dataset,10.1038/s41597-024-03225-z,2024,5,,,Critical care
+The Mexican dataset of a repetitive transcranial magnetic stimulation clinical trial on cocaine use disorder patients: SUDMEX TMS,10.1038/s41597-024-03242-y,2024,18,,,Psychiatry and addiction; Medication safety and care transitions
+"FastMRI Prostate: A public, biparametric MRI dataset to advance machine learning for prostate cancer imaging",10.1038/s41597-024-03252-w,2024,18,312,patients,Radiology
+An aggregated dataset of serial morbidity and titer measurements from influenza A virus-infected ferrets,10.1038/s41597-024-03256-6,2024,9,,,Infectious disease
+Type B Aortic Dissection CTA Collection with True and False Lumen Expert Annotations for the Development of AI-based Algorithms,10.1038/s41597-024-03284-2,2024,8,,,"Heart, chest and vascular surgery"
+ReMIND: The Brain Resection Multimodal Imaging Database,10.1038/s41597-024-03295-z,2024,36,114,patients,Radiology
+The SPECTRAL Perfusion Arm Clamping dAtaset (SPECTRALPACA) for video-rate functional imaging of the skin,10.1038/s41597-024-03307-y,2024,4,,,Radiology
+"A large and diverse brain organoid dataset of 1,400 cross-laboratory images of 64 trackable brain organoids",10.1038/s41597-024-03330-z,2024,19,,,Pathology and laboratory
+SAROS: A dataset for whole-body region and organ segmentation in CT imaging,10.1038/s41597-024-03337-6,2024,14,882,patients,Radiology
+Dataset of Finite Element Models of Normal and Deformed Thoracolumbar Spine,10.1038/s41597-024-03351-8,2024,8,,,Neurosurgery and spine
+REAL-Colon: A dataset for developing real-world AI applications in colonoscopy,10.1038/s41597-024-03359-0,2024,19,,,Gastroenterology and liver
+A fundus image dataset for intelligent retinopathy of prematurity system,10.1038/s41597-024-03362-5,2024,8,483,infants,Ophthalmology
+Head model dataset for mixed reality navigation in neurosurgical interventions for intracranial lesions,10.1038/s41597-024-03385-y,2024,5,19,patients,Neurosurgery and spine; General surgery and trauma
+Retinal Image Dataset of Infants and Retinopathy of Prematurity,10.1038/s41597-024-03409-7,2024,8,,,Pediatrics and newborn care; Ophthalmology
+Multiparametric MRI dataset for susceptibility-based radiomic feature extraction and analysis,10.1038/s41597-024-03418-6,2024,16,,,Radiology
+3D motion analysis dataset of healthy young adult volunteers walking and running on overground and treadmill,10.1038/s41597-024-03420-y,2024,8,30,participants,Orthopedics and sports medicine; Rehabilitation medicine
+A multimodal physiological and psychological dataset for human with mental stress induced myocardial ischemia,10.1038/s41597-024-03462-2,2024,6,,,Cardiology
+An AS-OCT image dataset for deep learning-enabled segmentation and 3D reconstruction for keratitis,10.1038/s41597-024-03464-0,2024,9,6,patients,Radiology; Ophthalmology
+HVSMR-2.0: A 3D cardiovascular MR dataset for whole-heart segmentation in congenital heart disease,10.1038/s41597-024-03469-9,2024,12,,,Cardiology
+Microscopy Image Dataset for Deep Learning-Based Quantitative Assessment of Pulmonary Vascular Changes,10.1038/s41597-024-03473-z,2024,4,,,Pulmonology and sleep; Pathology and laboratory
+An EEG & eye-tracking dataset of ALS patients & healthy people during eye-tracking-based spelling system usage,10.1038/s41597-024-03501-y,2024,8,,,Neurology and stroke
+Histological Hyperspectral Glioblastoma Dataset (HistologyHSI-GB),10.1038/s41597-024-03510-x,2024,6,13,patients,Neurosurgery and spine
+"INSPIRE, a publicly available research dataset for perioperative medicine",10.1038/s41597-024-03517-4,2024,70,,,Anesthesia and pain
+The Swedish Cervical Screening Cohort,10.1038/s41597-024-03519-2,2024,6,670000,women,Obstetrics and gynecology
+CMRxRecon: A publicly available k-space dataset and benchmark to advance deep learning for cardiac MRI,10.1038/s41597-024-03525-4,2024,9,300,subjects,Cardiology; Radiology
+"A compound-target pairs dataset: differences between drugs, clinical candidates and other bioactive compounds",10.1038/s41597-024-03582-9,2024,7,,,
+FHIR-standardized data collection on the clinical rehabilitation pathway of trans-femoral amputation patients,10.1038/s41597-024-03593-6,2024,5,,,Rehabilitation medicine
+Voice signals database of ALS patients with different dysarthria severity and healthy controls,10.1038/s41597-024-03597-2,2024,12,153,participants,Neurology and stroke
+The Human Connectome Project of adolescent anxiety and depression dataset,10.1038/s41597-024-03629-x,2024,21,,,Psychiatry and addiction
+A Curated Cell Life Imaging Dataset of Immune-enriched Pancreatic Cancer Organoids with Pre-trained AI Models,10.1038/s41597-024-03631-3,2024,15,,,Oncology; Gastroenterology and liver
+"A Multi-Center, Multi-Parametric MRI Dataset of Primary and Secondary Brain Tumors",10.1038/s41597-024-03634-0,2024,10,67,patients,Neurosurgery and spine; Oncology
+A Lung Nodule Dataset with Histopathology-based Cancer Type Annotation,10.1038/s41597-024-03658-6,2024,9,95,patients,Pulmonology and sleep; Oncology
+Soul: An OCTA dataset based on Human Machine Collaborative Annotation Framework,10.1038/s41597-024-03665-7,2024,3,,,Ophthalmology
+"An improved dataset of force fields, electronic and physicochemical descriptors of metabolic substrates",10.1038/s41597-024-03707-0,2024,5,,,
+"The SLICE-3D dataset: 400,000 skin lesion image crops extracted from 3D TBP for skin cancer detection",10.1038/s41597-024-03743-w,2024,26,,,Dermatology
+"The Aphasia Recovery Cohort, an open-source chronic stroke repository",10.1038/s41597-024-03819-7,2024,30,,,Neurology and stroke
+AMD-SD: An Optical Coherence Tomography Image Dataset for wet AMD Lesions Segmentation,10.1038/s41597-024-03844-6,2024,6,138,patients,Radiology; Ophthalmology
+A Cross Spatio-Temporal Pathology-based Lung Nodule Dataset,10.1038/s41597-024-03851-7,2024,4,109,patients,Pulmonology and sleep
+A comprehensive dataset of pattern electroretinograms for ocular electrophysiology research,10.1038/s41597-024-03857-1,2024,8,,,Ophthalmology
+The Journey to a FAIR CORE DATA SET for Diabetes Research in Germany,10.1038/s41597-024-03882-0,2024,5,,,Endocrinology and diabetes
+A multicenter dataset for lymph node clinical target volume delineation of nasopharyngeal carcinoma,10.1038/s41597-024-03890-0,2024,9,,,Oncology
+"FARFUM-RoP, A dataset for computer-aided detection of Retinopathy of Prematurity",10.1038/s41597-024-03897-7,2024,9,68,patients,Ophthalmology
+An open-access lumbosacral spine MRI dataset with enhanced spinal nerve root structure resolution,10.1038/s41597-024-03919-4,2024,10,14,adults,Neurosurgery and spine
+A large multi-focus dataset for white blood cell classification,10.1038/s41597-024-03938-1,2024,3,72,patients,Obstetrics and gynecology
+LungHist700: A dataset of histological images for deep learning in pulmonary pathology,10.1038/s41597-024-03944-3,2024,14,45,patients,Pathology and laboratory
+ProstateZones - Segmentations of the prostatic zones and urethra for the PROSTATEx dataset,10.1038/s41597-024-03945-2,2024,6,200,patients,Urology; Radiology
+A multicenter bladder cancer MRI dataset and baseline evaluation of federated learning in clinical application,10.1038/s41597-024-03971-0,2024,15,,,Urology; Oncology
+A dataset of Solicited Cough Sound for Tuberculosis Triage Testing,10.1038/s41597-024-03972-z,2024,12,2143,individuals,Emergency medicine; Infectious disease
+Clinical benchmark dataset for AI accuracy analysis: quantifying radiographic annotation of pelvic tilt,10.1038/s41597-024-04003-7,2024,1,,,Radiology
+"A Biomechanical Dataset of 1,798 Healthy and Injured Subjects During Treadmill Walking and Running",10.1038/s41597-024-04011-7,2024,8,,,Geriatrics and palliative care; Rehabilitation medicine
+A multiple session dataset of NIRS recordings from stroke patients controlling brain-computer interface,10.1038/s41597-024-04012-6,2024,6,,,Neurology and stroke
+Intracranial aneurysm CTA images and 3D models dataset with clinical morphological and hemodynamic data,10.1038/s41597-024-04056-8,2024,17,99,patients,Neurology and stroke
+Annotated test-retest dataset of lung cancer CT scan images reconstructed at multiple imaging parameters,10.1038/s41597-024-04085-3,2024,5,,,Radiology; Oncology
+Open ultrawidefield fundus image dataset with disease diagnosis and clinical image quality assessment,10.1038/s41597-024-04113-2,2024,7,,,Ophthalmology
+A multimodal dental dataset facilitating machine learning research and clinic services,10.1038/s41597-024-04130-1,2024,10,169,patients,Dental and oral health
+A 3D dental model dataset with pre/post-orthodontic treatment for automatic tooth alignment,10.1038/s41597-024-04138-7,2024,8,435,patients,Dental and oral health
+A digital phenotyping dataset for impending panic symptoms: a prospective longitudinal study,10.1038/s41597-024-04147-6,2024,7,43,patients,Psychiatry and addiction
+A Rectal Cancer Surgery Dataset: Use of artificial intelligence to aid automation of error identification,10.1038/s41597-024-04152-9,2025,1,,,Oncology; General surgery and trauma
+NasalSeg: A Dataset for Automatic Segmentation of Nasal Cavity and Paranasal Sinuses from 3D CT Images,10.1038/s41597-024-04176-1,2024,8,,,Radiology
+Mapping Pituitary Neuroendocrine Tumors: An Annotated MRI Dataset Profiling Tumor and Carotid Characteristics,10.1038/s41597-024-04218-8,2025,5,136,patients,Endocrinology and diabetes
+IPD-Brain: An Indian histopathology dataset for glioma subtype classification,10.1038/s41597-024-04225-9,2024,5,367,patients,Neurosurgery and spine
+A human single-neuron dataset for object recognition,10.1038/s41597-024-04265-1,2025,3,,,Neurology and stroke; Neurosurgery and spine
+"A Radiograph Dataset for the Classification, Localization, and Segmentation of Primary Bone Tumors",10.1038/s41597-024-04311-y,2025,17,,,Radiology; Oncology
+BMT: A Cross-Validated ThinPrep Pap Cervical Cytology Dataset for Machine Learning Model Training and Validation,10.1038/s41597-024-04328-3,2024,6,180,patients,Obstetrics and gynecology
+An image dataset for surveillance of personal protective equipment adherence in healthcare,10.1038/s41597-024-04355-0,2025,1,,,"Public health, travel and occupational medicine; Emergency medicine"
+"OBF-Psychiatric, a motor activity dataset of patients diagnosed with major depression, schizophrenia, and ADHD",10.1038/s41597-025-04384-3,2025,1,162,individuals,Psychiatry and addiction
+GastroHUN an Endoscopy Dataset of Complete Systematic Screening Protocol for the Stomach,10.1038/s41597-025-04401-5,2025,6,387,patients,Gastroenterology and liver
+A dataset for evaluating clinical research claims in large language models,10.1038/s41597-025-04417-x,2025,3,,,
+"COph100: A comprehensive fundus image registration dataset from infants constituting the ""RIDIRP"" database",10.1038/s41597-025-04426-w,2025,3,,,Ophthalmology
+TOM500: A Multi-Organ Annotated Orbital MRI Dataset for Thyroid Eye Disease,10.1038/s41597-025-04427-9,2025,8,500,patients,Ophthalmology; Radiology
+A large histological images dataset of gastric cancer with tumour microenvironment annotation for AI,10.1038/s41597-025-04489-9,2025,9,,,Oncology; Gastroenterology and liver
+BUS-UCLM: Breast ultrasound lesion segmentation dataset,10.1038/s41597-025-04562-3,2025,22,,,Radiology
+An EEG dataset for interictal epileptiform discharge with spatial distribution information,10.1038/s41597-025-04572-1,2025,4,84,patients,Neurology and stroke
+LapEx: A new multimodal dataset for context recognition and practice assessment in laparoscopic surgery,10.1038/s41597-025-04588-7,2025,4,,,General surgery and trauma
+A comprehensive dataset of germinoma on MRI/CT with clinical and radiomic data,10.1038/s41597-025-04596-7,2025,3,,,Radiology
+Lower limb motor imagery EEG dataset based on the multi-paradigm and longitudinal-training of stroke patients,10.1038/s41597-025-04618-4,2025,16,27,patients,Neurology and stroke
+"Iranian 6-11 years age population-based EEG, ERP, and cognition dataset",10.1038/s41597-025-04624-6,2025,4,,,Neurology and stroke
+"A portable retina fundus photos dataset for clinical, demographic, and diabetic retinopathy prediction",10.1038/s41597-025-04627-3,2025,10,1291,patients,Ophthalmology
+In-depth profile of biosignatures for T2DM cohort utilizing an integrated targeted LC-MS platform,10.1038/s41597-025-04652-2,2025,0,200,individuals,Endocrinology and diabetes
+A large-scale multicenter breast cancer DCE-MRI benchmark dataset with expert segmentations,10.1038/s41597-025-04707-4,2025,29,,,Radiology
+An Evaluation Benchmark for Adverse Drug Event Prediction from Clinical Trial Results,10.1038/s41597-025-04718-1,2025,14,,,Medication safety and care transitions
+A labeled Clinical-MRI dataset of Nigerian brains,10.1038/s41597-025-04743-0,2025,4,31,individuals,Radiology
+A clinical prostate biopsy dataset with undetected cancer,10.1038/s41597-025-04758-7,2025,6,,,Oncology; Urology
+A comprehensive dataset of magnetic resonance enterography images with intestinal segment annotations,10.1038/s41597-025-04760-z,2025,5,114,patients,Radiology
+TCMEval-SDT: a benchmark dataset for syndrome differentiation thought of traditional Chinese medicine,10.1038/s41597-025-04772-9,2025,12,,,Genetics and rare disease
+SHDB-AF: a Japanese Holter ECG database of atrial fibrillation,10.1038/s41597-025-04777-4,2025,6,122,patients,Cardiology
+An fMRI dataset for appetite neural correlates in people living with Motor Neuron Disease,10.1038/s41597-025-04828-w,2025,9,,,Neurology and stroke
+Open multi-center intracranial electroencephalography dataset with task probing conscious visual perception,10.1038/s41597-025-04833-z,2025,4,38,patients,Neurology and stroke
+Large open access database of echocardiogram reports in intensive care unit patients,10.1038/s41597-025-04849-5,2025,1,,,Cardiology; Critical care
+Open Access Dataset and Common Data Model for Pulse Oximeter Performance Data,10.1038/s41597-025-04870-8,2025,4,,,
+The Transdiagnostic Connectome Project: an open dataset for studying brain-behavior relationships in psychiatry,10.1038/s41597-025-04895-z,2025,23,241,individuals,Psychiatry and addiction
+A multiomics dataset of paired CT image and plasma cell-free DNA end motif for patients with pulmonary nodules,10.1038/s41597-025-04912-1,2025,4,2032,patients,Radiology; Pulmonology and sleep
+An Audio-Ultrasound Synchronized Database of Tongue Movement for Mandarin speech,10.1038/s41597-025-04917-w,2025,2,11,patients,Radiology
+7 Tesla multimodal MRI dataset of ex-vivo human brain,10.1038/s41597-025-04932-x,2025,10,,,Radiology
+LUND-PROBE - LUND Prostate Radiotherapy Open Benchmarking and Evaluation dataset,10.1038/s41597-025-04954-5,2025,5,432,patients,Urology; Oncology
+A Knee Rehabilitation Exercises Dataset for Postural Assessment using Wearable Devices,10.1038/s41597-025-04963-4,2025,4,267,patients,Rehabilitation medicine; Orthopedics and sports medicine
+SLIMBRAIN database: A multimodal image database of in vivo human brains for tumour detection,10.1038/s41597-025-04993-y,2025,12,193,patients,Oncology
+A multimodal dataset for coronary microvascular disease biomarker discovery,10.1038/s41597-025-05022-8,2025,3,80,patients,Cardiology
+Dataset of long-term multi-site LFP activity with spontaneous chronic seizures in temporal lobe epilepsy rats,10.1038/s41597-025-05023-7,2025,2,,,Neurology and stroke
+Mesoscale insights in Epileptic Networks: A Multimodal Intracranial Dataset,10.1038/s41597-025-05026-4,2025,3,5,patients,Neurology and stroke
+An EEG-EMG dataset from a standardized reaching task for biomarker research in upper limb assessment,10.1038/s41597-025-05042-4,2025,3,40,participants,Neurology and stroke
+A Dataset for Understanding Radiologist-Artificial Intelligence Collaboration,10.1038/s41597-025-05054-0,2025,2,,,Radiology
+Multimodal sensor dataset for monitoring older adults post lower limb fractures in community settings,10.1038/s41597-025-05069-7,2025,7,,,Orthopedics and sports medicine; Geriatrics and palliative care
+"BoneDat, a database of standardized bone morphology for in silico analyses",10.1038/s41597-025-05161-y,2025,5,,,Neurosurgery and spine; Orthopedics and sports medicine
+CholecInstanceSeg: A Tool Instance Segmentation Dataset for Laparoscopic Surgery,10.1038/s41597-025-05163-w,2025,6,,,General surgery and trauma
+Large Scale MRI Collection and Segmentation of Cirrhotic Liver,10.1038/s41597-025-05201-7,2025,7,,,Gastroenterology and liver; Radiology
+MCOA: A Comprehensive Multimodal Dataset for Advancing Deep Learning in Corneal Opacity Assessment,10.1038/s41597-025-05205-3,2025,4,,,Ophthalmology
+A pediatric ECG database with disease diagnosis covering 11643 children,10.1038/s41597-025-05225-z,2025,9,11643,children,Pediatrics and newborn care; Cardiology
+MSLesSeg: baseline and benchmarking of a new Multiple Sclerosis Lesion Segmentation dataset,10.1038/s41597-025-05250-y,2025,14,75,patients,Neurology and stroke; Radiology
+Polyp-Size: A Precise Endoscopic Dataset for AI-Driven Polyp Sizing,10.1038/s41597-025-05251-x,2025,8,,,Gastroenterology and liver
+Dynamic key vascular anatomy dataset for D2 lymph node dissection during laparoscopic gastric cancer surgery,10.1038/s41597-025-05255-7,2025,2,,,General surgery and trauma; Oncology
+HVAngleEst: A Dataset for End-to-end Automated Hallux Valgus Angle Measurement from X-Ray Images,10.1038/s41597-025-05261-9,2025,2,1150,patients,Radiology
+A Multi-Pathology Ballistocardiogram Dataset for Cardiac Function Monitoring and Arrhythmia Assessment,10.1038/s41597-025-05287-z,2025,5,,,Cardiology
+A Multimodal Dataset Addressing Motor Function in Autism,10.1038/s41597-025-05313-0,2025,1,20,participants,Psychiatry and addiction
+A textual dataset of de-identified health records in Spanish and Catalan for medical entity recognition and anonymization,10.1038/s41597-025-05320-1,2025,4,19,patients,Cardiology
+PediMS: A Pediatric Multiple Sclerosis Lesion Segmentation Dataset,10.1038/s41597-025-05346-5,2025,7,9,patients,Neurology and stroke; Radiology
+Concurrent single-pulse TMS-fMRI dataset to reveal the causal connectome in healthy and patient populations,10.1038/s41597-025-05377-y,2025,5,152,participants,Psychiatry and addiction
+A Fundus Image Dataset for AI-based Artery-Vein Vessel Segmentation,10.1038/s41597-025-05381-2,2025,6,,,Ophthalmology
+MMDental - A multimodal dataset of tooth CBCT images with expert medical records,10.1038/s41597-025-05398-7,2025,11,660,patients,Dental and oral health
+Multi-modal and Multi-view Cervical Spondylosis Imaging Dataset,10.1038/s41597-025-05403-z,2025,4,250,patients,Radiology; Rheumatology
+A Multi-view Open-access Dataset of Paired Knee MRI for Motion Artifact Removal,10.1038/s41597-025-05439-1,2025,1,1190,patients,Radiology; Orthopedics and sports medicine
+"PW-BALFC, a clinical dataset for detection and instance segmentation of bronchoalveolar lavage fluid cell",10.1038/s41597-025-05452-4,2025,3,,,Pulmonology and sleep
+A Structural Vibration-based Dataset for Human Gait Recognition,10.1038/s41597-025-05517-4,2025,1,100,subjects,Rehabilitation medicine
+TCMP-300: A Comprehensive Traditional Chinese Medicinal Plant Dataset for Plant Recognition,10.1038/s41597-025-05522-7,2025,5,,,
+Mapping the colon through the colonoscope's coordinates - The Copenhagen Colonoscopy Coordinate Database,10.1038/s41597-025-05530-7,2025,3,,,Gastroenterology and liver
+A Benchmark Dataset for Automatic Cephalometric Landmark Detection and CVM Stage Classification,10.1038/s41597-025-05542-3,2025,10,,,Dental and oral health
+A comprehensive database for identifying and interpreting ctDNA driver genes and variants in cancer,10.1038/s41597-025-05550-3,2025,2,,,Oncology; Genetics and rare disease
+"A combined naturalistic driving, clinical, and neurobehavioral data set for investigating aging and dementia",10.1038/s41597-025-05554-z,2025,8,,,Neurology and stroke; Geriatrics and palliative care
+SeizeIT2: Wearable Dataset Of Patients With Focal Epilepsy,10.1038/s41597-025-05580-x,2025,5,125,patients,Neurology and stroke
+A multimodal dataset for training deep learning models aimed at detecting and analyzing sleep apnea,10.1038/s41597-025-05583-8,2025,3,,,Pulmonology and sleep
+Comprehensive Benchmark Dataset for Pathological Lymph Node Metastasis in Breast Cancer Sections,10.1038/s41597-025-05586-5,2025,4,,,Oncology; Pathology and laboratory
+A Large-Scale Dataset of Pre-Treatment TCR Repertoires in Colorectal Cancer Patients,10.1038/s41597-025-05611-7,2025,0,,,Gastroenterology and liver; Oncology
+A Multidimensional Dataset of Student Gaming Behavior and Academic Correlates in Bangladesh,10.1038/s41597-025-05614-4,2025,2,,,
+A Multi-Modal Pelvic MRI Dataset for Deep Learning-Based Pelvic Organ Segmentation in Endometriosis,10.1038/s41597-025-05623-3,2025,3,81,subjects,Radiology
+TEMSET-24K: Densely Annotated Dataset for Indexing Multipart Endoscopic Videos using Surgical Timeline Segmentation,10.1038/s41597-025-05646-w,2025,1,,,Gastroenterology and liver; General surgery and trauma
+A fully annotated pathology slide dataset for early gastric cancer and precancerous lesions,10.1038/s41597-025-05679-1,2025,3,,,Gastroenterology and liver
+A Longitudinal Multimodal Dataset of Type 1 Diabetes,10.1038/s41597-025-05695-1,2025,6,,,Endocrinology and diabetes
+NLSTseg: A Pixel-level Lung Cancer Dataset Based on NLST LDCT Images,10.1038/s41597-025-05742-x,2025,2,605,patients,Oncology; Radiology
+MultiD4CAD: Multimodal Dataset composed of CT and Clinical Features for Coronary Artery Disease Analysis,10.1038/s41597-025-05743-w,2025,1,,,Cardiology; Radiology
+DOSAGE: Dataset for Optimized Safe Antibiotic Guidelines and Estimates,10.1038/s41597-025-05761-8,2025,0,,,Infectious disease; Nephrology
+Enhancing classification of a large lower-limb motor imagery EEG dataset for BCI in knee pain patients,10.1038/s41597-025-05767-2,2025,3,30,patients,Orthopedics and sports medicine; Neurology and stroke
+Construction and curation of a data set of historical mental health incidence in Norway,10.1038/s41597-025-05795-y,2025,1,,,Psychiatry and addiction
+A continuous real-world dataset comprising wearable-based heart rate variability alongside sleep diaries,10.1038/s41597-025-05801-3,2025,7,49,individuals,Cardiology
+A dataset of primary nasopharyngeal carcinoma MRI with multi-modalities segmentation,10.1038/s41597-025-05815-x,2025,5,,,Radiology
+A Multimodal Depression Consultation Dataset of Speech and Text with HAMD-17 Assessments,10.1038/s41597-025-05817-9,2025,6,,,Psychiatry and addiction
+Lung Ultrasound Imaging Dataset for Accurate Detection and Localization of LUS Vertical Artifact,10.1038/s41597-025-05854-4,2025,2,152,patients,Radiology
+A comprehensive EEG dataset of laser-evoked potentials for pain research,10.1038/s41597-025-05900-1,2025,0,678,participants,Neurology and stroke; Anesthesia and pain
+"JinhuaNSICU, an open accessible Neurosurgical Intensive Care Database",10.1038/s41597-025-05915-8,2025,1,8773,individuals,Neurosurgery and spine; Critical care
+A ballistocardiogram dataset with reference ECG signals for bed-based heart rhythm assessment,10.1038/s41597-025-05936-3,2025,2,46,participants,Cardiology
+The RESILIENT Dataset: Multimodal Monitoring of Ageing-Related Comorbidities and Cognitive Decline,10.1038/s41597-025-05958-x,2025,4,,,Geriatrics and palliative care
+"A Dataset of Clinical Gait Signals with Wearable Sensors from Healthy, Neurological, and Orthopedic Cohorts",10.1038/s41597-025-05959-w,2025,5,260,participants,Rehabilitation medicine; Neurology and stroke
+The community acquired pneumonia endotypes and phenotypes dataset,10.1038/s41597-025-05963-0,2025,3,768,patients,Pulmonology and sleep
+The Duke University Cervical Spine MRI Segmentation Dataset (CSpineSeg),10.1038/s41597-025-05975-w,2025,3,1232,patients,Radiology
+A large dataset of bone marrow cells in myelodysplastic syndrome for classification systems,10.1038/s41597-025-06027-z,2025,1,125,patients,Hematology and transfusion
+A Mandibular Defect Dataset for Autonomous Reconstruction Planning in Oral and Maxillofacial Surgery,10.1038/s41597-025-06048-8,2025,1,,,Dental and oral health
+"An Integrated Dataset of Metastatic Breast Cancer to the Brain with Imaging, Radiomics, and Tumor Genetics",10.1038/s41597-025-06066-6,2025,1,165,patients,Oncology; Radiology
+HEFMI-ICH: a hybrid EEG-fNIRS motor imagery dataset for brain-computer interface in intracerebral hemorrhage,10.1038/s41597-025-06100-7,2025,2,20,patients,Neurology and stroke
+"A longitudinal MRI dataset of brain metastases with tumor segmentations, clinical & radiomic data",10.1038/s41597-025-06131-0,2025,3,40,patients,Oncology; Radiology
+Histological Hyperspectral Breast Cancer Recurrence Database (HistologyHSI-BC Recurrence),10.1038/s41597-025-06157-4,2025,0,,,Oncology; Pathology and laboratory
+Upper Airway Anatomical Landmark Dataset for Automated Bronchoscopy and Intubation,10.1038/s41597-025-06169-0,2025,4,82,patients,Anesthesia and pain; Pulmonology and sleep
+An EEG Dataset of Exploring Navigation in Virtual Reality,10.1038/s41597-025-06175-2,2025,1,,,Neurology and stroke
+Dataset on Gait Analysis of Parkinsonian Subjects: Effect of Nordic Walking,10.1038/s41597-025-06209-9,2025,1,24,individuals,Neurology and stroke; Rehabilitation medicine
+Renji endoscopic submucosal dissection video data set for Esophagus,10.1038/s41597-025-06252-6,2025,1,,,Gastroenterology and liver
+RIVA: An Image Dataset of Conventional Pap Smear Cytology with Multiple Independent Annotations,10.1038/s41597-025-06280-2,2025,3,115,patients,Pathology and laboratory; Obstetrics and gynecology
+"The COMPWALK-ACL: A Dataset of Multi-pace IMU Gait Kinematics in Adolescents, Adults, and ACL Injured Patients",10.1038/s41597-025-06307-8,2025,3,92,participants,Rehabilitation medicine
+A large-scale dataset of pre- and postsurgical MRI data from patients with chronic trigeminal neuralgia,10.1038/s41597-025-06311-y,2025,5,112,patients,Radiology; General surgery and trauma
+Clinical and dosimetric dataset of time-to-event normal tissue complication probability for osteoradionecrosis,10.1038/s41597-025-06321-w,2026,2,,,"Ear, nose and throat"
+EPIStress: A multimodal dataset of Physiological signals to measure cognitive stress in epilepsy patients,10.1038/s41597-025-06328-3,2025,1,,,Neurology and stroke
+"A dataset of word recognition accuracy, times, and prevalence for 4,562 verbs and 4,562 pseudoverbs of Spanish",10.1038/s41597-025-06339-0,2025,0,,,
+BRAR-anchored multimodal dataset of panoramic radiographs for periodontal bone resorption grading,10.1038/s41597-025-06400-y,2025,0,1104,patients,Dental and oral health
+Organ retrieval and collection of health information for donation: The ORCHID dataset,10.1038/s41597-025-06435-1,2026,3,100000,people,
+GAITEX: Human motion dataset of impaired gait and rehabilitation exercises using inertial and optical sensors,10.1038/s41597-025-06439-x,2025,2,19,subjects,Rehabilitation medicine
+A Comprehensive Dataset of Lipid Nanoparticle Compositions and Properties for Nucleic Acid Delivery,10.1038/s41597-025-06456-w,2025,6,,,Cardiology; Gastroenterology and liver
+Skin tone and clinical dataset from a prospective trial on acute care patients,10.1038/s41597-025-06457-9,2026,0,128,patients,
+Multimodal biomechanical dataset from transtibial amputees and able-bodied adults across five locomotion tasks,10.1038/s41597-025-06472-w,2025,1,45,adults,
+A MultiRater MultiOrgan Abdominal CT Dataset for Calibration Analysis and Uncertainty Modeling in Segmentation,10.1038/s41597-025-06473-9,2026,1,,,Radiology
+A single-center 3D reconstruction image dataset for exploring inferior mesenteric artery and vein types,10.1038/s41597-025-06481-9,2025,1,147,patients,Gastroenterology and liver; Anesthesia and pain
+Comprehensive 3D Optical Coherence Tomography Dataset for AMD and DME: Facilitating Deep-Learning-Based 3D Segmentation,10.1038/s41597-025-06497-1,2026,1,,,Radiology; Ophthalmology
+The University of California San Diego Post-Treatment Glioblastoma (UCSD-PTGBM) annotated multimodal MRI Dataset,10.1038/s41597-025-06499-z,2026,4,178,subjects,Neurosurgery and spine; Radiology
+A Full-Body Motion Capture Gait Dataset of Healthy Young Adults Walking Ramps Up and Down,10.1038/s41597-025-06535-y,2026,0,13,adults,Rehabilitation medicine
+PhysioMio: bilateral and longitudinal HD-sEMG dataset of 16 hand gestures from 48 stroke patients,10.1038/s41597-026-06557-0,2026,1,48,patients,Neurology and stroke
+PlaTiF: A pioneering dataset for orthopedic insights in AI-powered diagnosis of tibial plateau fractures,10.1038/s41597-026-06560-5,2026,0,186,patients,Orthopedics and sports medicine
+"BreastDCEDL: A standardized deep learning-ready breast DCE-MRI dataset of 2,070 patients",10.1038/s41597-026-06589-6,2026,3,2070,patients,Radiology
+A CT Dataset with RECIST Measurements and Comprehensive Segmentation Masks for Tumors and Lymph Nodes,10.1038/s41597-026-06597-6,2026,1,22,patients,Radiology; Oncology
+PMCanalSeg: A dataset for automatic segmentation of the pterygopalatine and mandibular canals from 3D CBCT images,10.1038/s41597-026-06620-w,2026,1,,,Dental and oral health; Radiology
+A Dataset for Addressing Patient's Information Needs related to Clinical Course of Hospitalization,10.1038/s41597-026-06639-z,2026,2,,,Critical care; Emergency medicine
+A multi-level annotated sensor dataset of gait freezing manifestations and severity in Parkinson's disease,10.1038/s41597-026-06645-1,2026,1,22,participants,Neurology and stroke; Rehabilitation medicine
+The 2024 Brain Tumor Segmentation Challenge Meningioma Radiotherapy (BraTS-MEN-RT) dataset,10.1038/s41597-026-06649-x,2026,6,,,Neurosurgery and spine; Oncology
+An annotated dataset of Gram stains from positive blood cultures,10.1038/s41597-026-06651-3,2026,1,,,Obstetrics and gynecology
+A Comprehensive X-ray Dataset for Pediatric Ulna and Radius Fractures Analysis,10.1038/s41597-026-06666-w,2026,1,,,Orthopedics and sports medicine; Pediatrics and newborn care
+Large-Scale Histological Image Dataset with Metadata for Colorectal Cancer Microenvironment,10.1038/s41597-026-06675-9,2026,1,,,Gastroenterology and liver; Oncology
+MediQAl: A French Medical Question Answering Dataset for Knowledge and Reasoning Evaluation,10.1038/s41597-026-06680-y,2026,2,41,subjects,
+A fine-grained fundus image dataset for cataract severity assessment and diagnosis,10.1038/s41597-026-06684-8,2026,1,,,Ophthalmology
+RVO-ME: A Dual-Task OCT Dataset for Segmentation and Detection of Macular Lesions in Retinal Vein Occlusion,10.1038/s41597-026-06695-5,2026,1,130,patients,Ophthalmology
+A Chain-of-thought Reasoning Breast Ultrasound Dataset Covering All Histopathology Categories,10.1038/s41597-026-06702-9,2026,1,4838,patients,Radiology; Pathology and laboratory
+A multimodal dataset of harmful simulated behaviours in high-risk clinical settings using radar,10.1038/s41597-026-06703-8,2026,1,23,individuals,Cardiology
+Single-lead Thigh ECG Dataset (tOLIet) with Analysis of BMI Effects on Cardiac Signal Quality,10.1038/s41597-026-06713-6,2026,0,86,individuals,Cardiology
+A High Magnifications Histopathology Image Dataset for Oral Squamous Cell Carcinoma Diagnosis and Prognosis,10.1038/s41597-026-06736-z,2026,1,,,Oncology; Pathology and laboratory
+Polysomnography Dataset for Sleep Analysis in Ischemic Stroke Patients,10.1038/s41597-026-06747-w,2026,1,,,Pulmonology and sleep; Neurology and stroke
+A Multimodal Dataset for Neurophysiological and AI Applications,10.1038/s41597-026-06758-7,2026,2,,,Psychiatry and addiction
+A Large-Scale Peripheral Blood Cell Dataset for Automated Hematological Analysis,10.1038/s41597-026-06761-y,2026,0,,,Hematology and transfusion
+HMI-LUSC: A Histological Hyperspectral Imaging Dataset for Lung Squamous Cell Carcinoma,10.1038/s41597-026-06766-7,2026,1,10,patients,Pathology and laboratory; Oncology
+A dataset of midpalatal suture maturation stage in cone-beam computed tomography,10.1038/s41597-026-06778-3,2026,1,,,Dental and oral health; Radiology
+RadRepro CBCT: An Open-Access CBCT Phantom Dataset for Improved Standardization and Reproducibility of Radiomics Research,10.1038/s41597-026-06781-8,2026,1,,,Radiology
+"MEETI: A Multimodal ECG Dataset from MIMIC-IV-ECG with Signals, Images, Features and Interpretations",10.1038/s41597-026-06796-1,2026,1,,,Cardiology; Critical care
+WearGait-PD: An Open-Access Wearables Dataset for Gait in Parkinson's Disease and Age-Matched Controls,10.1038/s41597-026-06806-2,2026,11,100,individuals,Neurology and stroke; Rehabilitation medicine
+A comprehensive European Colorectal Cancer Cohort dataset,10.1038/s41597-026-06822-2,2026,1,,,Gastroenterology and liver; Oncology
+Database for Prevalence and Determinants of Frailty in the Elderly with Quantifying Functional Mobility,10.1038/s41597-026-06854-8,2026,1,668,participants,Geriatrics and palliative care
+CardioEHR: A longitudinal electronic health record dataset of cardiovascular patients from central China,10.1038/s41597-026-06855-7,2026,0,37975,patients,Cardiology
+The Harvard-Emory ECG Database,10.1038/s41597-026-06861-9,2026,13,1818247,patients,Cardiology
+A dense longitudinal multimodal single-subject rs-fMRI dataset acquired by self-administered scanning,10.1038/s41597-026-06879-z,2026,1,,,Ophthalmology; Medication safety and care transitions
+CystoDS: a multiclass endoscopy image dataset for artificial intelligence-assisted bladder cancer detection,10.1038/s41597-026-06887-z,2026,1,160,patients,Urology; Gastroenterology and liver
+CLWD: a Chinese histopathology dataset for lung adenocarcinoma subtype classification,10.1038/s41597-026-06906-z,2026,1,210,patients,Oncology; Pathology and laboratory
+A bimodal dataset for diabetes research,10.1038/s41597-026-06923-y,2026,0,,,Endocrinology and diabetes
+Motion capture dataset of 137 post-operative total hip replacement patients performing activities of daily living,10.1038/s41597-026-06925-w,2026,1,,,Orthopedics and sports medicine
+A Four-Wavelength Photoplethysmography dataset for non-invasive hemoglobin assessment,10.1038/s41597-026-06945-6,2026,0,252,subjects,Cardiology; Endocrinology and diabetes
+An open B-mode ultrasound database for deep learning-based atherosclerotic plaque segmentation,10.1038/s41597-026-06952-7,2026,0,,,Radiology; Cardiology
+A Smartphone-based Comprehensive Dataset of Annotated Oral Cavity Images for Enhanced Oral Disease Diagnosis,10.1038/s41597-026-06954-5,2026,1,331,subjects,Dental and oral health
+A validated Mandarin Chinese Auditory Emotion Database of Subject-Personal-Pronoun Sentences (MCAE-SPPS),10.1038/s41597-026-06976-z,2026,0,,,
+"MeMoSA dataset: A multi-country collection of over 30,000 oral mucosa images with clinically labelled lesions",10.1038/s41597-026-06998-7,2026,0,,,
+A multimodal retinal image dataset for diabetic retinopathy detection using foundation models,10.1038/s41597-026-07005-9,2026,3,,,Ophthalmology; Endocrinology and diabetes
+BPD-Neo: An MRI Dataset for Lung-Trachea Segmentation with Clinical Data for Neonatal Bronchopulmonary Dysplasia,10.1038/s41597-026-07006-8,2026,1,40,neonates,Pulmonology and sleep; Radiology
+A Subphase-Labeled Mitotic Dataset for AI-powered Cell Division Analysis,10.1038/s41597-026-07007-7,2026,0,,,Obstetrics and gynecology
+A multi-focus oral panoramic x-ray image dataset based on pixel-level annotations,10.1038/s41597-026-07021-9,2026,1,,,Radiology
+SMC-LUD:Large-Scale B-Mode Liver Ultrasound Dataset for Hepatocellular Carcinoma and Hemangioma Classification,10.1038/s41597-026-07023-7,2026,1,1021,patients,Gastroenterology and liver
+A Benchmark X-ray Dataset for Pediatric Supracondylar Humerus Fractures with Improved YOLOv11-Based Detection,10.1038/s41597-026-07029-1,2026,1,5163,patients,Orthopedics and sports medicine; Pediatrics and newborn care
+A longitudinal dataset of hypertensive osteoporotic fracture patients: treatments and long-term outcomes,10.1038/s41597-026-07031-7,2026,2,4782,patients,Cardiology; Endocrinology and diabetes
+A human EEG dataset to study cognitive flexibility during auditory discrimination under real-world distractors,10.1038/s41597-026-07041-5,2026,0,,,Neurology and stroke
+100 Normative Gait Profiles with 5-year fall tracking: Benchmark Dataset for Southeast Asian Movement Science,10.1038/s41597-026-07042-4,2026,1,100,adults,Geriatrics and palliative care; Rehabilitation medicine
+Advance Learning in Oncology - A CT Imaging Dataset of Lung Nodule Metastases from Bone and Soft Tissue Tumors,10.1038/s41597-026-07051-3,2026,1,59,patients,Oncology; Radiology
+PETWB-REP: A Multi-Cancer Whole-Body FDG PET/CT Dataset with Corresponding Radiology Reports,10.1038/s41597-026-07058-w,2026,1,490,patients,Radiology
+VitalDB Arrhythmia Database: An Anesthesiologist-Validated Large-scale Intraoperative Arrhythmia Dataset with Beat and Rhythm Labels,10.1038/s41597-026-07076-8,2026,1,482,patients,Anesthesia and pain; Cardiology
+A fundus image dataset for intelligent diabetic retinopathy system,10.1038/s41597-026-07093-7,2026,1,809,patients,Ophthalmology
+A digital biomarker dataset from hematopoietic cell transplant caregivers and patients,10.1038/s41597-026-07107-4,2026,0,,,Cardiology
+Dental Odontogenic Lesion CBCT and Histopathology Integrated Dataset for Benchmarking Deep Learning Algorithms,10.1038/s41597-026-07112-7,2026,1,,,Dental and oral health; Pathology and laboratory
+PhysioMotion Artifact: A task-driven EEG dataset with point-wise motion artifact annotations,10.1038/s41597-026-07120-7,2026,0,30,participants,Neurology and stroke
+Medical Spine Sagittal MRI Dataset for Segmentation and Foraminal Stenosis detection,10.1038/s41597-026-07138-x,2026,3,500,patients,Radiology; Neurosurgery and spine
+Brain MRI Dataset Featuring a Full Clinical Protocol With and Without Intentional Motion,10.1038/s41597-026-07144-z,2026,0,,,Neurology and stroke; Radiology
+Adults' dental cone beam computed tomography images dataset for detecting and classifying missing teeth,10.1038/s41597-026-07156-9,2026,1,158,patients,Dental and oral health
+Extensive Age-Balanced and Subject-Varied mmWave Radar Dataset of Referenced Records for Vital Signs,10.1038/s41597-026-07172-9,2026,1,110,participants,Cardiology
+A Multiple Sclerosis MRI Dataset with Tri-Mask Annotations for Lesion Segmentation,10.1038/s41597-026-07184-5,2026,6,,,Radiology; Neurology and stroke
+Speech Database of Consonant-based Articulation Assessment Battery plus Sustained Vowels for Oral and Oropharyngeal Cancers,10.1038/s41597-026-07214-2,2026,0,209,patients,Oncology
+Sharing a whole-/total-body [<sup>18</sup>F]FDG-PET/CT dataset with CT-derived segmentations: an ENHANCE.PET initiative,10.1038/s41597-026-07218-y,2026,6,,,Radiology
+A dataset of patients with isolated and syndromic optic neuropathies linked to RTN4IP1 genetic variants,10.1038/s41597-026-07226-y,2026,1,,,Genetics and rare disease; Neurology and stroke
+SAIT-EMA: A Tridimensional Electromagnetic Articulography Database for Mandarin with Diverse Language Backgrounds,10.1038/s41597-026-07237-9,2026,1,18,participants,Rehabilitation medicine
+A Virtual Reality Dataset to Support Hand Action Observation in Rehabilitation and Motor Learning Studies,10.1038/s41597-026-07252-w,2026,1,,,Rehabilitation medicine
+A Dataset for Evaluating Large Language Models on Chinese National Medical Licensing Examinations,10.1038/s41597-026-07261-9,2026,8,,,
+"A comprehensive bedside chest radiography dataset with structured, itemized and graded radiologic reports",10.1038/s41597-026-07271-7,2026,0,47724,patients,Radiology
+"A large-scale 12-lead electrocardiogram dataset for acute coronary syndrome prediction containing 19,955 ECGs",10.1038/s41597-026-07278-0,2026,1,18909,patients,Cardiology
+HealthRing: Physiology Dataset for Health Sensing on Rings,10.1038/s41597-026-07289-x,2026,0,54,adults,Cardiology
+MPU-rPPG: A Comprehensive and High-Fidelity Dataset for Remote Photoplethysmography Across Diverse Conditions and Demographics,10.1038/s41597-026-07310-3,2026,0,,,
+CAD-SEL: A dual-modal colonoscopy dataset of subepithelial lesion,10.1038/s41597-026-07331-y,2026,0,641,patients,Gastroenterology and liver
+"MIMIC-III-Ext-PPG, a PPG-based Benchmark Dataset for Cardiovascular and Respiratory Signal Analysis",10.1038/s41597-026-07335-8,2026,4,6189,subjects,Cardiology; Pulmonology and sleep
+A benchmark multimodal oro-dental dataset for large vision-language models,10.1038/s41597-026-07342-9,2026,3,4800,patients,Dental and oral health
+A dataset of rare copy number variants associated with neurodevelopmental and neuropsychiatric disorders,10.1038/s41597-026-07345-6,2026,1,,,Psychiatry and addiction; Genetics and rare disease
+A dataset of EEG and ECG recordings around the onset of NREM sleep from infancy to adolescence,10.1038/s41597-026-07356-3,2026,2,1032,subjects,Neurology and stroke; Cardiology
+UCOPhyRehab++: A multi-modal and multi-view dataset for human rehabilitation analysis,10.1038/s41597-026-07362-5,2026,1,,,Rehabilitation medicine
+An Annotated Corneal Confocal Microscopy Dataset for Nerve Segmentation and Clinical Characterization,10.1038/s41597-026-07418-6,2026,1,88,participants,Ophthalmology; Radiology
+The Brain Imaging and Neurophysiology Dataset of large-scale multimodal neural data,10.1038/s41597-026-07421-x,2026,0,38942,patients,Radiology
+Amsterdam IMAging and Clinical GliOma Dataset; IMAGO,10.1038/s41597-026-07424-8,2026,1,1700,patients,Neurosurgery and spine; Radiology
+Dataset for rapid estimation of femoral neck loading during gait and dynamic exercises,10.1038/s41597-026-07429-3,2026,1,40,participants,Rehabilitation medicine; Orthopedics and sports medicine
+ERDES: A Benchmark Video Dataset for Retinal Detachment and Macular Status Classification in Ocular Ultrasound,10.1038/s41597-026-07453-3,2026,1,,,Ophthalmology
+Cataract-LMM Large-Scale Multi-Source Multi-Task Benchmark for Deep Learning in Surgical Video Analysis,10.1038/s41597-026-07464-0,2026,1,,,Ophthalmology; General surgery and trauma
+A longitudinal whole-body CT dataset with manually annotated tumor lesions,10.1038/s41597-026-07466-y,2026,1,300,patients,Oncology; Radiology
+"A multicenter COVID-19 database from four waves in the south metropolitan area of Barcelona, Catalonia",10.1038/s41597-026-07479-7,2026,0,5813,patients,Infectious disease
+A Multi-center Gadolinium-ethoxybenzyl-diethylenetriamine Pentaacetic Acid (Gd-EOB-DTPA) MRI Dataset with Expert Annotations and clinicopathological data,10.1038/s41597-026-07483-x,2026,0,220,patients,Radiology; Gastroenterology and liver
+A Dataset of Microelectrode Recordings from Deep Brain Stimulation Procedures,10.1038/s41597-026-07492-w,2026,0,132,patients,Neurology and stroke
+HORDB 2.0: a comprehensive dataset of peptide hormones,10.1038/s41597-026-07514-7,2026,0,,,Endocrinology and diabetes
+A multimodal vision dataset for nursing action recognition and quality assessment in NICU,10.1038/s41597-026-07533-4,2026,0,,,Critical care
+A multimodal epilepsy dataset of paired 3-Tesla and 7-Tesla MRI and intracranial EEG,10.1038/s41597-026-07540-5,2026,0,30,patients,Neurology and stroke
+An X-ray Dataset and Benchmark for AI-Based Diagnosis of Monteggia Fractures,10.1038/s41597-026-07547-y,2026,1,1482,patients,Radiology; Orthopedics and sports medicine
+Hepatic Vessel Map (HVM): An Expert-Annotated CT Dataset for Clinically Applicable AI in Liver Vascular Segmentation and Surgical Planning,10.1038/s41597-026-07550-3,2026,2,282,patients,Gastroenterology and liver; Radiology
+A Curated Dataset for Question Answering on Laboratory Test Reference Ranges and Interpretation,10.1038/s41597-026-07554-z,2026,2,,,Pathology and laboratory
+A histopathologically verified dataset of magnifying narrow-band imaging endoscopy for classifying the gastric precancerous cascade,10.1038/s41597-026-07567-8,2026,0,868,patients,Gastroenterology and liver
+A benchmark dataset for evaluating Syndrome Differentiation and Treatment in large language models,10.1038/s41597-026-07587-4,2026,0,,,
+SONIVA database: Speech recognition validation in aphasia,10.1038/s41597-026-07596-3,2026,1,,,Neurology and stroke
+Respiratory mechanics and patient-ventilator interaction dataset from the ICU,10.1038/s41597-026-07598-1,2026,0,155,adults,Critical care
+PituPhase65: An endoscopic pituitary surgery dataset for surgical phase recognition,10.1038/s41597-026-07620-6,2026,0,,,General surgery and trauma
+A multimodal dataset and predictive model for the treatment of uterine fibroids with focused ultrasound ablation surgery,10.1038/s41597-026-07637-x,2026,1,,,Radiology; Obstetrics and gynecology
+In vivo tissue bioimpedance dataset,10.1038/s41597-026-07652-y,2026,1,,,Gastroenterology and liver
+An open dataset of cerebral tau deposition in young healthy adults based on [<sup>18</sup>F]MK6240 positron emission tomography,10.1038/s41597-026-07656-8,2026,2,9,participants,Neurology and stroke
+EGID: A Comprehensive Multi-label Endoscopic Image Dataset for Gastritis Classification,10.1038/s41597-026-07666-6,2026,1,229,patients,Gastroenterology and liver
+Curated endoscopic retrograde cholangiopancreatography images dataset,10.1038/s41597-026-07679-1,2026,0,602,patients,Gastroenterology and liver
+A large-scale heterogeneous 3D magnetic resonance brain imaging dataset for self-supervised learning,10.1038/s41597-026-07688-0,2026,3,55378,subjects,Radiology
+A Pulmonary Ultrasound Dataset for Tumor Segmentation and Classification,10.1038/s41597-026-07715-0,2026,2,2756,patients,Radiology; Pulmonology and sleep
+An Upper-Limb Motor Imagery EEG Dataset of Chronic Stroke Patients,10.1038/s41597-026-07742-x,2026,1,14,patients,Neurology and stroke
+LumbarSR: A Paired Clinical CT and Photon-Counting Micro-CT Dataset for Human Lumbar Vertebrae,10.1038/s41597-026-07748-5,2026,1,,,Neurosurgery and spine
+A comprehensive dataset comparing endogenous and exogenous HIL interference across diverse clinical immunoassays,10.1038/s41597-026-07760-9,2026,1,,,Endocrinology and diabetes
+"A real-world Fitbit-derived dataset of activity, sleep, and heart rate with matched clinical factors in on-treatment lung cancer patients",10.1038/s41597-026-07762-7,2026,0,178,patients,Cardiology; Oncology
+"BEAMSTER: Brain mEtAstases segMentation for STEreotactic Radiotherapy, A Retrospective MRI Dataset with Expert Segmentations",10.1038/s41597-026-07777-0,2026,1,140,patients,Oncology; Radiology
+"A multi-paradigm and longitudinal EEG dataset including the ""sixth-finger"" and ""affected-hand"" motor imagery of stroke patients",10.1038/s41597-026-07787-y,2026,1,24,patients,Neurology and stroke
+A Multimodal Dataset for Clinical Gait Analysis compromising Optical Motion Capture and Textual Gait Analyses from Patients undergoing Total Knee Arthroplasty,10.1038/s41597-026-07791-2,2026,1,23,patients,Orthopedics and sports medicine
+The PAR dataset: Prostate biopsy whole slide images from an underrepresented Middle Eastern population,10.1038/s41597-026-07798-9,2026,1,185,patients,Pathology and laboratory; Urology
+A wearable sensor-based kinematic dataset collected under standardized rehabilitation tasks from 120 post-stroke patients,10.1038/s41597-026-07802-2,2026,1,120,patients,Neurology and stroke; Rehabilitation medicine
+A Whole-Body PSMA-PET/CT dataset with manually annotated tumor lesions,10.1038/s41597-026-07821-z,2026,7,378,patients,Radiology
+A high-fidelity synthetic colon dataset for 3D reconstruction applications,10.1038/s41597-026-07832-w,2026,1,,,Gastroenterology and liver
+A dataset of paired auscultatory and oscillometric blood pressure measurements from routine clinical practice,10.1038/s41597-026-07843-7,2026,1,,,Cardiology
+Compound muscle action potential scan dataset in adults with spinal cord injury and healthy controls,10.1038/s41597-026-07864-2,2026,1,13,participants,Neurosurgery and spine; Radiology
+A multicenter ROI-level SLE neuroimaging dataset of rs-fMRI time series and DTI connectivity matrices from 631 participants,10.1038/s41597-026-07914-9,2026,0,631,participants,Radiology
+"Glioblastoma MRI Dataset with Standardized Preprocessing, Expert-Validated Segmentation, and MGMT Profiling",10.1038/s41597-026-07953-2,2026,4,337,patients,Radiology
+A multi-task benchmark dataset for assessing large language models in traditional Chinese medicine,10.1038/s41597-026-07967-w,2026,0,,,
+"Atieh Schizophrenia EEG, a novel high-quality dataset designed to advance biomarker and machine learning research",10.1038/s41597-026-07968-9,2026,1,101,subjects,Psychiatry and addiction; Neurology and stroke
+A multimodal paired slit-lamp photography and anterior segment optical coherence tomography dataset for anterior chamber biometry and cross-modality modelling,10.1038/s41597-026-07992-9,2026,0,286,participants,Ophthalmology
+MindTS-MMD: A Chinese Multimodal Dataset for Emotion Expression Analysis in Children with Tourette Syndrome,10.1038/s41597-026-08006-4,2026,1,60,children,Pediatrics and newborn care
+CAVRI-H5: A Homogeneous OCT Dataset for Retinal Classification Featuring VMA-VMT Pathologies,10.1038/s41597-026-08009-1,2026,0,,,Ophthalmology
+A Non-enhanced CT Dataset for Differential Diagnosis of Pediatric Extracranial Germ Cell Tumors,10.1038/s41597-026-08023-3,2026,0,,,Radiology; Oncology
+An optical coherence tomography image dataset for intelligent diagnosis of macular diseases,10.1038/s41597-026-08033-1,2026,0,296,patients,Ophthalmology
+A Digital Holography-Based Dataset of Red Blood Cells for Machine and Deep Learning Analysis of Hereditary Anemias,10.1038/s41597-026-08070-w,2026,0,,,Genetics and rare disease; Hematology and transfusion
+A Dataset for Evaluating the Effectiveness of Two Exercise Programs in Older Adults using Inertial Gait Analysis and Functional Assessments,10.1038/s41597-026-08077-3,2026,0,127,participants,Geriatrics and palliative care; Rehabilitation medicine
+"A publicly available dataset of 12-lead electrocardiogram critical values that covers 20,126 records",10.1038/s41597-026-08108-z,2026,0,16421,patients,Cardiology
+An Acupuncture Clinical Practice Guideline Dataset for Enhancing Clinical Usability,10.1038/s41597-026-08112-3,2026,0,,,
+A multi-task full-body motion capture and ground reaction force dataset of children and adolescents,10.1038/s41597-026-08140-z,2026,1,43,participants,Pediatrics and newborn care
+An open multimodal database of non-pharmacological interventions in older adults,10.1038/s41597-026-08150-x,2026,0,,,Geriatrics and palliative care
+"A 12-Year Orthopedic Discharge Dataset from a County-Level Hospital in Jiangsu Province, China (2014-2025)",10.1038/s41597-026-08153-8,2026,0,,,Orthopedics and sports medicine; Medication safety and care transitions
+COVID Data for Shared Learning (CDSL): a multimodal publicly accessible dataset of electronic health records and chest imaging from hospitalized COVID-19 patients,10.1038/s41597-026-08184-1,2026,0,,,Radiology
+A Multi-Source Pixel-Level Annotated Dataset for Hemorrhage Recognition in Laparoscopic Cholecystectomy,10.1038/s41597-026-08194-z,2026,0,,,General surgery and trauma
+Cesarean Scar Defect Segmentation in Transvaginal Ultrasound Images: a Dataset and Benchmark,10.1038/s41597-026-08213-z,2026,1,186,patients,Radiology
+Microscopy Image Dataset of pulmonary vessels for Quantitative assessment of fibrosis,10.1038/s41597-026-08214-y,2026,1,,,Pulmonology and sleep; Pathology and laboratory
+Understanding Brain-Computer Interfaces training:a longitudinal and multimodal dataset,10.1038/s41597-026-08237-5,2026,1,19,subjects,Neurology and stroke
+North-West China Snakebite Longitudinal Laboratory and Treatment Dataset,10.1038/s41597-026-08250-8,2026,1,68,patients,Toxicology and poisoning; Pathology and laboratory
+A Large-Scale Standardized Pediatric Normal Electrocardiogram Dataset,10.1038/s41597-026-08301-0,2026,0,,,Cardiology
+A Multicenter Swedish Histopathology Image Dataset of Pediatric Central Nervous System Tumors,10.1038/s41597-026-08748-1,2026,1,516,subjects,Oncology; Pediatrics and newborn care
+Global database of matched Plasmodium falciparum and P. vivax incidence and prevalence records from 1985-2013,10.1038/sdata.2015.12,2015,26,,,Obstetrics and gynecology
+Multi-contrast submillimetric 3 Tesla hippocampal subfield segmentation protocol and dataset,10.1038/sdata.2015.59,2015,71,25,subjects,Radiology
+A structural and functional magnetic resonance imaging dataset of brain tumour patients,10.1038/sdata.2016.3,2016,20,22,patients,Radiology; Neurosurgery and spine
+"MIMIC-III, a freely accessible critical care database",10.1038/sdata.2016.35,2016,3801,,,Critical care
+A curated collection of tissue microarray images and clinical outcome data of prostate cancer patients,10.1038/sdata.2017.14,2017,19,,,Urology; Oncology
+A dataset quantifying polypharmacy in the United States,10.1038/sdata.2017.167,2017,54,,,Medication safety and care transitions; Gastroenterology and liver
+Dataset of human medial temporal lobe single neuron activity during declarative memory encoding and recognition,10.1038/sdata.2018.10,2018,35,42,patients,Neurology and stroke
+"The HAM10000 dataset, a large collection of multi-source dermatoscopic images of common pigmented skin lesions",10.1038/sdata.2018.161,2018,954,,,Dermatology
+"The eICU Collaborative Research Database, a freely available multi-center database for critical care research",10.1038/sdata.2018.178,2018,1482,200000,admissions,Critical care
+"A new, short-recorded photoplethysmogram dataset for blood pressure monitoring in China",10.1038/sdata.2018.20,2018,69,219,subjects,Cardiology
+A dataset of clinically generated visual questions and answers about radiology images,10.1038/sdata.2018.251,2018,93,,,Radiology
+"A mind-brain-body dataset of MRI, EEG, cognition, emotion, and peripheral physiology in young and old adults",10.1038/sdata.2018.308,2019,297,227,participants,Neurology and stroke; Radiology
+Computed tomography data collection of the complete human mandible and valid clinical ground truth models,10.1038/sdata.2019.3,2019,25,,,Dental and oral health; Radiology
+A dataset of neonatal EEG recordings with seizure annotations,10.1038/sdata.2019.39,2019,97,79,neonates,Neurology and stroke
