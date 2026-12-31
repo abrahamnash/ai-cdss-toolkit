@@ -59,9 +59,20 @@ All three layers, one answer card, at least two screens, and a stop rule written
 
 [`gaucher-cdss`](https://github.com/abrahamnash/gaucher-cdss) is the first worked example. It covers shapes 7, 8 and 10, and all three layers: a measuring AI with error bars, an explanation tested by changing the picture, and a language model that only words the result.
 
-## Start from Abraham's own proposal
+## Abraham's original proposal
 
-**To be added:** Abraham's original PhD proposal, which describes the AI-CDSS as he first pictured it. Ask him for it before Job A's stage 2. Where it differs from this page, the proposal wins until he says otherwise.
+From his 2020 PhD proposal, about heart disease. He says the vision has moved on, so use these as starting ideas and not as limits.
+
+| Idea in the proposal | Layer | What to look for now | Be careful |
+| --- | --- | --- | --- |
+| Pull a short set of readable rules out of a complex model (Müller and Liò 2019) | 1 and 2 | Rule lists, small scores, models that are readable from the start | Do the rules still predict as well at another hospital? |
+| Join scans, blood tests and symptoms | 1 | Models that take several kinds of data and still work when one is missing | A scan can add nothing once the blood test is known. Always test with and without it |
+| Ask what causes what, not only what goes together | 1 | Causal graphs, treatment-effect models, trials copied from records | Cause can't be proved from past records alone |
+| Let the doctor add or drop a factor and see the answer change | 2 and screens | Interactive "what if" tools, tested with clinicians | People may drop the facts they don't like. Record what was dropped |
+| Show likely paths ahead, with safe, uncertain and dangerous zones | Screens | Ways to show future risk that people understand correctly | Green can look like permission |
+| Several doctors reasoning together | Screens | Tools for team decisions, and AI as one voice among several | Groups can agree on the wrong answer |
+| Learn from what happened next | 1 | Safe ways to update a model after release | An updated model needs testing again |
+| Shared decisions with patients and families | 3 and screens | Patient-facing explanations that were tested with patients | Simple must not mean falsely certain |
 
 ## Rules for both jobs
 
