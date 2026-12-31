@@ -1,0 +1,305 @@
+place,country,how_well_searched,main_people_or_groups,best_find,found_in
+Nanjing Medical University (First Affiliated),China,well,Minglong Chen; Mingfang Li; Huijuan Mao,MIRACLE-AF: fewer heart events,second search: Asia and Middle East
+Capital Medical University and Beijing Tiantan,China,well,Yongjun Wang; Zixiao Li,GOLDEN BRIDGE II (already in works_treatment),second search: Asia and Middle East
+Peking University First Hospital,China,well,Li Yang; Xizi Zheng,Null kidney advice trial,second search: Asia and Middle East
+Fuwai Hospital and Chinese Academy of Medical Sciences,China,well,Xin Zheng; Jiali Song,LIGHT blood pressure trial,second search: Asia and Middle East
+Duke Kunshan and Wuhan University,China,well,Lijing Yan; Xingxing Chen,SINEMA six-year deaths,second search: Asia and Middle East
+"Fudan University and Zhongshan Hospital, Shanghai",China,lightly,Ying Chen; Zhiyuan Hou,Insulin dosing trial; HPV chatbot trial,second search: Asia and Middle East
+Shanghai Jiao Tong University,China,lightly,Xiaodong Sun; Bin Sheng,Inherited eye disease trial (diagnosis only),second search: Asia and Middle East
+"PLA General Hospital, Beijing",China,lightly,Yutao Guo; Yundai Chen,mAFA-II; TARGET heart scan trial,second search: Asia and Middle East
+Tsinghua and Peking Union,China,lightly,Tien Yin Wong; Shuyang Zhang,RaDaR (already in library),second search: Asia and Middle East
+Guizhou Medical University,China,lightly,Yue Chang,Antibiotic pop-ups; effect faded when stopped,second search: Asia and Middle East
+Xuzhou Medical University,China,lightly,Chi Zhang; Jia-Yu Zhang,Diabetic foot tool; only advice quality was scored,second search: Asia and Middle East
+"China Medical University, Shenyang",China,lightly,Yingxian Sun,"Village doctor blood pressure trial (a care programme, not a decision tool)",second search: Asia and Middle East
+"Sichuan University, West China Hospital",China,lightly,Bing Hu,Endoscopy trials (images only),second search: Asia and Middle East
+Sun Yat-sen University,China,lightly,HongNing Xie,Baby brain ultrasound trial (images only),second search: Asia and Middle East
+Zhejiang University,China,lightly,,No outcome trial found,second search: Asia and Middle East
+USTC Hefei,China,not searched,,,second search: Asia and Middle East
+Hong Kong (HKU; CUHK),Hong Kong,lightly,Philip Li,"Penicillin allergy tool, crossover study (no abstract to read)",second search: Asia and Middle East
+National Defense Medical Center and Tri-Service General,Taiwan,well,Chin Lin; Chin-Sheng Lin; Hung-Sheng Shang,Heart-tracing alert trials,second search: Asia and Middle East
+"Chi Mei Medical Center, Tainan",Taiwan,lightly,Chung-Feng Liu,Heart attack model fell from 0.822 to 0.63 outside,second search: Asia and Middle East
+National Taiwan University,Taiwan,not searched,,,second search: Asia and Middle East
+Taipei Medical University,Taiwan,lightly,Jason Hsu,Outside tester of the Chi Mei model,second search: Asia and Middle East
+"China Medical University Hospital, Taichung",Taiwan,not searched,,,second search: Asia and Middle East
+Samsung Medical Center and Sungkyunkwan,South Korea,well,Won Chul Cha,SERP outside test,second search: Asia and Middle East
+"Inha, Shihwa and Hallym hospitals",South Korea,well,Jung Soo Kim; Gyu Chong Cho,Heart arrest alarm studies,second search: Asia and Middle East
+Seoul National; Asan,South Korea,lightly,,No outcome trial of decision support found,second search: Asia and Middle East
+Yonsei; KAIST,South Korea,lightly,Jae Yong Yu,Shared triage score across three hospitals,second search: Asia and Middle East
+Kyoto University,Japan,lightly,Kosuke Inoue,Who-benefits method,second search: Asia and Middle East
+Tokyo; Osaka; Keio; RIKEN,Japan,lightly,,Nothing beyond images and teaching found,second search: Asia and Middle East
+Duke-NUS and Singapore General,Singapore,well,Nan Liu; Yu He Ke; Marcus Ong,AutoScore and SERP,second search: Asia and Middle East
+National University of Singapore,Singapore,lightly,Ching-Hui Sia,"Gene-guided warfarin trial, subgroup analysis",second search: Asia and Middle East
+Nanyang Technological University,Singapore,not searched,,,second search: Asia and Middle East
+Mahidol Oxford unit; Chulalongkorn; Chiang Mai,Thailand,lightly,Yoel Lubell; Chatree Chai-Adisaksopha,Clot drug app tested on paper cases only,second search: Asia and Middle East
+OUCRU and Hospital for Tropical Diseases,Vietnam,lightly,Ho Quang Chanh; Sophie Yacoub,"Dengue tools, no trial result yet",second search: Asia and Middle East
+"Angkor Hospital for Children, Siem Reap",Cambodia,lightly,Arjun Chandna,Spot Sepsis cohort,second search: Asia and Middle East
+"Brawijaya University, Malang",Indonesia,lightly,Sujarwoto Sujarwoto,Tablet heart risk care in eight villages,second search: Asia and Middle East
+Malaysia (UiTM and others),Malaysia,lightly,,No trial found,second search: Asia and Middle East
+Philippines,Philippines,lightly,,Nothing strong found,second search: Asia and Middle East
+"icddr,b Dhaka and Matlab",Bangladesh,well,Ashraful Khan; Anisur Rahman,Diarrhoea tools; pregnancy register trial with no main gain,second search: Asia and Middle East
+Aga Khan and LUMS,Pakistan,lightly,,Already covered in the first wave,second search: Asia and Middle East
+Kathmandu University and Dhulikhel Hospital,Nepal,lightly,Abha Shrestha; Seema Das,Pregnancy tool: use faded and prompts were ignored (preprint),second search: Asia and Middle East
+Sri Lanka,Sri Lanka,lightly,,Nothing found,second search: Asia and Middle East
+Technion and Rambam,Israel,well,Roy Kishony; Shahar Shelly,SHAKED; antibiotic prediction,second search: Asia and Middle East
+Tel Aviv University and Maccabi,Israel,well,Shirley Shapiro Ben David; Gabriel Chodick,UTI Smart-Set,second search: Asia and Middle East
+Hebrew University; Ben-Gurion; Clalit,Israel,lightly,,Prediction models only,second search: Asia and Middle East
+Reichman University,Israel,lightly,Anat Shoshani,Chatbot against group therapy in 995 students,second search: Asia and Middle East
+Tehran; Mashhad,Iran,lightly,Keyhan Mohammadi,Before-and-after albumin study,second search: Asia and Middle East
+Saudi Arabia,Saudi Arabia,lightly,,SCREEN sepsis trial already in library,second search: Asia and Middle East
+"M42 and MBZUAI, Abu Dhabi",United Arab Emirates,lightly,,Med42 open weights; page says not ready for clinical use,second search: Asia and Middle East
+Hamad and Qatar University,Qatar,lightly,,No tested tool found,second search: Asia and Middle East
+Egypt; Jordan,Egypt; Jordan,lightly,,No outcome trial of decision support found,second search: Asia and Middle East
+"Lebanese Hospital Geitaoui, Beirut",Lebanon,lightly,Mouin Jammal; Jean-Baptiste Lamy (Paris),Orient-COVID: a readable tree beat paper guidelines on six test cases,second search: Asia and Middle East
+"Gazi University, Ankara",Turkiye,lightly,Yavuz Selim Kiyak,A warning line under AI advice changed nothing (15.3% against 15.9%),second search: Asia and Middle East
+"van der Schaar lab and CCAIM, University of Cambridge",United Kingdom,well,"van der Schaar, Ruhrberg Estevez, Saveliev, Kacprzyk, Amad",AgentScore (2026),second search: Cambridge
+Alumni of the van der Schaar lab,several,lightly,"Imrie, Lee, Curth, Alaa, Seedat, Holt, Jarrett",Most named have left clinical AI for industry or drug design,second search: Cambridge
+"Lio group, Computer Science, University of Cambridge",United Kingdom,lightly,"Lio, Norcliffe, Buterez","Random wiring matches biology (2026, with Turin)",second search: Cambridge
+"Centre for Cancer Genetic Epidemiology, University of Cambridge",United Kingdom,well,"Antoniou, Easton, Ficorella",CanRisk and its missing-facts method (2026),second search: Cambridge
+"Primary Care Unit, University of Cambridge",United Kingdom,well,"Usher-Smith, Archer, Taylor",14-point list for risk tools (2026),second search: Cambridge
+"Cardiovascular Epidemiology Unit, University of Cambridge",United Kingdom,lightly,"Wood, Di Angelantonio, Pennells, Kaptoge",SCORE2 chart against calculator (2026),second search: Cambridge
+Cambridge University Hospitals (Addenbrooke's),United Kingdom,well,"Jena, Ercole, Menon",OSAIRIS,second search: Cambridge
+"Early Cancer Institute, University of Cambridge",United Kingdom,lightly,"Fitzgerald, di Pietro","Capsule sponge, DELTA (2025)",second search: Cambridge
+"Radiology and Oncology, University of Cambridge",United Kingdom,lightly,"Gilbert, Crispin-Ortuzar, Rothwell",Eight breast AIs head to head (2026),second search: Cambridge
+"Applied Mathematics, University of Cambridge",United Kingdom,lightly,"Schönlieb, Roberts",Review: most heart-scan AI not fit for clinics (2025),second search: Cambridge
+"Psychology and Clinical Neurosciences, University of Cambridge",United Kingdom,lightly,"Kourtzi, Menon, Rowe",Dementia model tested in Singapore (2024),second search: Cambridge
+"Pathology, University of Cambridge, and Lyzeum",United Kingdom,lightly,"Soilleux, Jaeckle",Readable coeliac biopsy AI (2026),second search: Cambridge
+"Mobile Systems, Computer Science, University of Cambridge",United Kingdom,lightly,Mascolo,Outside evidence against cough diagnosis,second search: Cambridge
+"Beresford and Gkrania-Klotsas, hospital infection work",United Kingdom,lightly,"Gkrania-Klotsas, Beresford",No model tested on patients found,second search: Cambridge
+Royal Papworth Hospital,United Kingdom,lightly,Floto,"Cystic fibrosis home AI trial, no results found",second search: Cambridge
+"MRC Biostatistics Unit, Cambridge",United Kingdom,not searched,,,second search: Cambridge
+"THIS Institute, Cambridge",United Kingdom,not searched,,,second search: Cambridge
+"Erasmus MC, Rotterdam (as outside tester)",Netherlands,lightly,"Steyerberg, van Klaveren, Verheul",PREDICT v3.1 test (2026),second search: Cambridge
+Radboud University Medical Center (as outside tester),Netherlands,lightly,"Peters, Broeders",Four breast models in Dutch screening (2026),second search: Cambridge
+Amsterdam UMC (as outside tester),Netherlands,lightly,"Elbers, Hilders, Dam",Logistic regression beat AutoPrognosis (2026),second search: Cambridge
+Copenhagen University Hospital (as outside tester),Denmark,lightly,"Bojesen, Pedersen",PRSONAL trial (2026),second search: Cambridge
+Trinity College Dublin (as outside tester),Ireland,lightly,"McGarrigle, Bennett",Cochrane review (2026),second search: Cambridge
+University of Mons (as outside tester),Belgium,lightly,"Hani, Mahmoudi",Missing-value contest (2026),second search: Cambridge
+Jilin University (as critic),China,lightly,"Huang, Chang",Balancing step does not help (2024),second search: Cambridge
+University of Luxembourg (as critic),Luxembourg,lightly,Panagopoulos,Simulated tests pick the wrong treatment model (2026 preprint),second search: Cambridge
+Imperial College London (as critic),United Kingdom,lightly,"de Montjoye, Yao",Common privacy check for synthetic data fails (2025),second search: Cambridge
+Leiden University Medical Center,Netherlands,well,"Nan van Geloven, Jasper van Egeraat, Ilaria Prosepe, Hilde van der Staaij",Platelet choice model and the ipeval tool,second search: mainland Europe
+UMC Utrecht and St Antonius Hospital,Netherlands,well,"Jasmijn Smits, Thijs Schouten, Hjalmar van Santvoort",PORSCH daily checklist app,second search: mainland Europe
+Amsterdam UMC,Netherlands,well,"Tinka Bakker, Paul Elbers, Nathalie van der Velde",Fewer drug alerts trial in nine units,second search: mainland Europe
+Maastricht,Netherlands,well,"Paul van Dam, William van Doorn, Steven Meex",MARS-ED trial,second search: mainland Europe
+Erasmus MC Rotterdam,Netherlands,lightly,Covered by earlier searches; chronic pancreatitis algorithm trial,Algorithm care missed its target for pain and quality of life,second search: mainland Europe
+Twente and Enschede,Netherlands,lightly,"Anna Florax, Jan-Willem Potters",Plain alarm as good as AI (already in library),second search: mainland Europe
+Groningen,Netherlands,lightly,Hospital pharmacy alert studies,Nothing strong enough to list,second search: mainland Europe
+Nijmegen,Netherlands,lightly,Radboud imaging group,"PI-CAI prostate study, seen as title only",second search: mainland Europe
+Eindhoven,Netherlands,not searched,,Co-author institution on platelet model only,second search: mainland Europe
+Tilburg,Netherlands,not searched,,Already in library (skin checklist),second search: mainland Europe
+KU Leuven and Jessa Hospital Hasselt,Belgium,well,"Dieter Mesotten, Jasperina Dubois, Jan Gunst, Annemie Heselmans",LOGIC-Insulin,second search: mainland Europe
+Ghent,Belgium,not searched,,Covered by earlier searches,second search: mainland Europe
+Antwerp,Belgium,not searched,,Covered by earlier searches,second search: mainland Europe
+Liège,Belgium,lightly,"Thomas Desaive, Marie Seret","STAR sugar control, no randomized result found",second search: mainland Europe
+Dresden,Germany,well,"Christina Pamporaki, Graeme Eisenhofer, Jakob Kather",Five equal models that disagree,second search: mainland Europe
+Bielefeld and Bochum,Germany,well,"Philipp Cimiano, Felix Liedeker",Arguments tested with 7 and 8 specialists,second search: mainland Europe
+Lübeck,Germany,lightly,"Nora Eisemann, Alexander Katalinic","PRAIM breast screening in 463,094 women",second search: mainland Europe
+Munich,Germany,lightly,Isabel Deisenhofer; surgery clearance tool (Kagerbauer),AI-guided heart ablation trial,second search: mainland Europe
+Witten/Herdecke,Germany,lightly,"Anja Rieckert, Andreas Sönnichsen","PRIMA-eDS polypharmacy trial, 3,904 people",second search: mainland Europe
+Mannheim and Heidelberg,Germany,lightly,Ulrich Reininghaus; oncology agent teams,Small trial of timed phone prompts,second search: mainland Europe
+"Aachen, Jena and the SMITH hospitals",Germany,lightly,Names not checked,"Only trial plans found, no results",second search: mainland Europe
+Berlin Charité,Germany,not searched,,Covered by earlier searches,second search: mainland Europe
+Tübingen,Germany,not searched,,,second search: mainland Europe
+Münster,Germany,not searched,,Already in library (Hegselmann),second search: mainland Europe
+Leipzig,Germany,not searched,,Already in library (AMPEL),second search: mainland Europe
+"Marburg, Göttingen and Essen",Germany,not searched,,Covered by earlier searches,second search: mainland Europe
+Bern,Switzerland,well,"Wolf Hautz, Katharina Jungo, Sven Streit",DDX-BRO trial,second search: mainland Europe
+Basel,Switzerland,well,"Arnaud Champetier, Pedro Lopez-Ayala",FAST-NSTEMI,second search: mainland Europe
+Geneva and Ticino,Switzerland,lightly,"Gaud Catho, Benedikt Huttner","COMPASS antibiotic trial, no overall fall in use",second search: mainland Europe
+EPFL and Lausanne,Switzerland,lightly,MoDN team (names not checked),"MoDN, modules that cope with missing answers",second search: mainland Europe
+ETH and Zurich,Switzerland,not searched,,Covered by earlier searches,second search: mainland Europe
+Graz,Austria,well,"Julia Mader, Stefanie Jauk, Klaus Donsa",GlucoTab and live confusion alerts,second search: mainland Europe
+Vienna,Austria,lightly,"Daniel Laxar, Oliver Kimberger",Explanations did not change reliance,second search: mainland Europe
+Linz,Austria,not searched,,Already in library,second search: mainland Europe
+Inria and Paris,France,well,"Gaël Varoquaux, Matthieu Doutreligne, Alexandre Perez-Lebel, Jean-Baptiste Lamy",How to pick a model for treatment choice,second search: mainland Europe
+Nantes and Antibioclic,France,well,"Pauline Jeanmougin, Cédric Rat, Tristan Delory","Antibioclic trial, 2,501 doctors",second search: mainland Europe
+Grenoble,France,lightly,Tobias Gauss,ShockMatrix live comparison,second search: mainland Europe
+Lille,France,lightly,"Patrick Saux, François Pattou","SOPHIA weight loss trees, checked in ten countries",second search: mainland Europe
+Lyon,France,lightly,Hospices Civils de Lyon,Partner in the Aarhus critique,second search: mainland Europe
+Rennes,France,not searched,,,second search: mainland Europe
+Bordeaux,France,not searched,,,second search: mainland Europe
+Montpellier,France,not searched,,Already in library,second search: mainland Europe
+Barcelona and Catalonia,Spain,lightly,Hospital Clínic; Tarragona intensive care,No outcome trial found,second search: mainland Europe
+Murcia,Spain,lightly,Bernardo Cánovas-Segura,"Antibiotic rules engine, small check only",second search: mainland Europe
+Madrid and Parla,Spain,well,"José Luis Gracia Martínez, Luis Enrique Muñoz Alameda","Automatic test orders before surgery, 228,671 operations",second search: mainland Europe
+Valencia and Alicante,Spain,lightly,"Begoña Laíz-Marro, Emilio Flores","Laboratory prompts to find kidney disease, no control group",second search: mainland Europe
+Canary Islands and Córdoba,Spain,lightly,Imaging and endoscopy trials,Titles only,second search: mainland Europe
+Coimbra and Leiria,Portugal,well,"Francisco Valente, João Morais",Personal rules with a trust score,second search: mainland Europe
+Porto,Portugal,lightly,"Alberto Freitas, Ricardo Correia","Design study only, no results",second search: mainland Europe
+Milan,Italy,lightly,"Lorenzo Moja, Stefanos Bonovas, Arsela Prelaj","CODES trial, small change in practice, no patient gain; I3LUNG drug choice model fell outside",second search: mainland Europe
+Milano-Bicocca,Italy,lightly,"Andrea Campagner, Federico Cabitza",Sepsis from blood counts at five Italian hospitals; can decline to answer,second search: mainland Europe
+Pavia,Italy,well,"Enea Parimbelli, Laura Bergomi",Which explanations clinicians prefer,second search: mainland Europe
+Modena,Italy,lightly,"Marianna Meschiari, Cristina Mussini",Antibiotic use fell after a tool plus expert review,second search: mainland Europe
+"Turin, Trento and Naples",Italy,lightly,Aniello Murano (Naples),"ARGO, no clinicians involved",second search: mainland Europe
+Aarhus,Denmark,well,"Simon Vistisen, Johannes Enevoldsen",Critique of the blood pressure AI,second search: mainland Europe
+Copenhagen,Denmark,lightly,"Stig Nikolaj Blomberg, Kristoffer Barfod","Emergency call trial, no clear gain",second search: mainland Europe
+Odense,Denmark,lightly,Louise Fleng Sandal,selfBACK trial,second search: mainland Europe
+Uppsala,Sweden,well,"Douglas Spangler, Hans Blomberg",MADLAD ambulance trial,second search: mainland Europe
+Jönköping,Sweden,well,"Helena Löfström, Tuwe Löfström, Ulf Johansson",Calibrated Explanations,second search: mainland Europe
+Linköping,Sweden,lightly,"Lars Karlsson, Magnus Janzon","Clot-prevention alert, small gain in guideline use",second search: mainland Europe
+Gothenburg,Sweden,lightly,Johan Fistouris,Early pregnancy model was no better than the usual rule,second search: mainland Europe
+Lund and Malmö,Sweden,lightly,Fredrik Sjövall,"Sepsis model checked live, maker involved",second search: mainland Europe
+Karolinska,Sweden,not searched,,Covered by earlier searches,second search: mainland Europe
+Trondheim,Norway,well,"Kerstin Bach, Paul Jarle Mork, Fredrik Granviken",SupportPrim trial,second search: mainland Europe
+Oslo,Norway,lightly,"Per Olav Vandvik, Birk Hunskaar","MATCH-IT, a screen that compares many treatments",second search: mainland Europe
+Tromsø,Norway,lightly,Thyroid dose tool team,"Thyroid dose tool, trial plan only",second search: mainland Europe
+Bergen,Norway,not searched,,Covered by earlier searches,second search: mainland Europe
+"Helsinki, Turku and Oulu",Finland,lightly,Klinik Healthcare; Turku ear study,No outcome trial found,second search: mainland Europe
+Tartu,Estonia,lightly,Radwa Elshawi,"Language model plus explanations, no clinicians",second search: mainland Europe
+"Vilnius, Kaunas and Riga",Lithuania and Latvia,lightly,,Nothing strong enough to list,second search: mainland Europe
+Warsaw and Silesia,Poland,lightly,Explainable AI group (names not checked),"Survival explanation tools, titles only",second search: mainland Europe
+"Prague, Brno and Košice",Czechia and Slovakia,lightly,Brno is a FAST-NSTEMI site,Nothing locally led that was strong enough,second search: mainland Europe
+Budapest and Szeged,Hungary,lightly,,Nothing strong enough to list,second search: mainland Europe
+Ljubljana and Maribor,Slovenia,well,"Aleksander Sadikov, Ivan Bratko, Polona Rus Prelog",Doctors argue with the model; screen that held up in Croatia,second search: mainland Europe
+Split and Zagreb,Croatia,lightly,"Ivan Males, Josip Vrdoljak","Child appendicitis model, one hospital",second search: mainland Europe
+Belgrade and Novi Sad,Serbia,lightly,,Nothing strong enough to list,second search: mainland Europe
+"Athens, Thessaloniki and Crete",Greece,lightly,Nikolaos Spanoudakis,Argument engine used with Naples,second search: mainland Europe
+"Bucharest, Timișoara and Cluj",Romania,lightly,,Mostly reviews; one trial already in library,second search: mainland Europe
+Plovdiv,Bulgaria,lightly,,Reviews only,second search: mainland Europe
+Cork,Ireland,lightly,"Geraldine Boylan, Andreea Pavel",Newborn seizure trial,second search: mainland Europe
+Dublin and Galway,Ireland,lightly,,Nothing strong enough to list,second search: mainland Europe
+Nicosia,Cyprus,well,"Nicoletta Prentzas, Antonis Kakas, Constantinos Pattichis","ArgEML, open code",second search: mainland Europe
+"Istanbul, Ankara and Erzincan",Türkiye,lightly,Deniz Tekin (ANKUTRIAGE); Mehmet Huyut,"Child triage tool agrees with others, no outcome trial",second search: mainland Europe
+"Toronto (UHN, ICES, Vector, SickKids, Unity Health)",Canada,well,Douglas Lee; Lillian Sung; Mamatha Bhat,COACH heart failure trial,second search: North America
+McMaster University,Canada,lightly,None picked out,Nothing that met the bar,second search: North America
+University of Ottawa and Ottawa Hospital,Canada,lightly,"Sebastien Gilbert (chest tube adviser, 50 patients)",Too small to list,second search: North America
+McGill University and Mila,Canada,lightly,Ahmad Haidar; Emily McDonald; Todd Lee,Weekly insulin adviser; MedSafer,second search: North America
+Universite de Montreal and Montreal Heart Institute,Canada,lightly,Robert Avram,"DeepECG, public weights, no licence shown",second search: North America
+Universite Laval,Canada,lightly,None picked out,Nothing that met the bar,second search: North America
+University of Calgary,Canada,lightly,Matthew James,Dye and fluid limits for heart scans,second search: North America
+University of Alberta and Amii,Canada,lightly,Neesh Pannu; Michelle Graham,Partner in the Calgary trials,second search: North America
+University of British Columbia,Canada,lightly,Corinne Hohl (ActionADE),Drug harm sharing with pharmacies; no patient outcome found,second search: North America
+Dalhousie University,Canada,lightly,Jafna Cox; Jo-Anne Wilson,IMPACT-AF: 84.0% against 77.1% treated by guideline,second search: North America
+University of Manitoba,Canada,lightly,Tangri (searched by surname),No trial of the kidney failure equation found,second search: North America
+University of Saskatchewan,Canada,lightly,None picked out,Nothing that met the bar,second search: North America
+University of Waterloo,Canada,lightly,None picked out,Nothing that met the bar,second search: North America
+Queen's University,Canada,lightly,None picked out,Nothing that met the bar,second search: North America
+New Brunswick care homes (Horizon Health),Canada,lightly,Carole Goodine,"MedSafer trial, 36.4% against 12.7%",second search: North America
+University of Michigan,United States,lightly,Jenna Wiens; Corey Lester; Barnes (blood thinner prompts),Showing AI doubt to pharmacists,second search: North America
+Johns Hopkins University,United States,lightly,Emily Haroz; Roy Adams,Tribal suicide risk models,second search: North America
+Vanderbilt University,United States,well,Derek Williams; Shannon Walker; Colin Walsh; Michael Ward,Three honest null trials in children,second search: North America
+University of Pennsylvania,United States,lightly,Scott Halpern; Meeta Kerlin,Ventilator nudges did not help,second search: North America
+University of Pittsburgh,United States,lightly,Gellad (protocol only),Overdose nudge trial running,second search: North America
+Carnegie Mellon University,United States,lightly,None picked out,Nothing that met the bar,second search: North America
+University of Utah,United States,well,Kensaku Kawamoto; Polina Kukhareva; Josef Stehlik,MyLungHealth trial and free plug-in,second search: North America
+Intermountain Health,United States,well,Nathan Dean,ePNa pneumonia support,second search: North America
+University of Washington,United States,lightly,Patricia Pavlinac (partner in Emory work),Nothing new beyond the library,second search: North America
+Oregon Health and Science University; OCHIN; Kaiser Portland,United States,lightly,David Dorr; Rachel Gold and Brenda McGrath (OCHIN),Social risk tool improved blood pressure control in community clinics,second search: North America
+University of California San Francisco,United States,lightly,Sharon Chiang,"Epilepsy dashboard, 39 people, small",second search: North America
+University of California Los Angeles,United States,lightly,Aaron Chin; Paul Lukac,Epic AI chart summary trial,second search: North America
+University of California San Diego,United States,not searched,Already in the library,"COMPOSER, found earlier by others",second search: North America
+University of California Irvine,United States,well,Shruti Gohil; Susan Huang,INSPIRE antibiotic prompts,second search: North America
+Emory University,United States,lightly,Allison Codi; David Benkeser,drotr treatment rule package,second search: North America
+Georgia Institute of Technology,United States,lightly,None picked out,Nothing that met the bar,second search: North America
+Duke University,United States,lightly,None picked out,"Child urine infection support, before and after only",second search: North America
+University of North Carolina,United States,lightly,None picked out,Nothing that met the bar,second search: North America
+University of Virginia,United States,lightly,Jessica Keim-Malpass; Randall Moorman,"CoMET display, no benefit",second search: North America
+Mayo Clinic,United States,lightly,Douglas Simonetto,Heart tracing found more hidden liver disease (1.0% against 0.5%),second search: North America
+University of Minnesota,United States,lightly,Christopher Tignanelli; Alison Galdys,"Plug-in clot trial for head injury, result not found",second search: North America
+HealthPartners Institute and Essentia Health (rural),United States,lightly,Rebecca Rossom; Elyse Kharbanda; Patrick O'Connor,Opioid support and rural child blood pressure trials,second search: North America
+University of Wisconsin-Madison,United States,well,Matthew Churpek; Majid Afshar,"Ten-treatment model, Apache 2.0",second search: North America
+University of Chicago,United States,lightly,Dana Edelson; Matthew Churpek (now Wisconsin),"Model-led kidney visits, no benefit",second search: North America
+Rush University,United States,lightly,Juan Rojas,Second test of the opioid note reader,second search: North America
+Northwestern University,United States,lightly,Jeffrey Linder,Opioid prompts cut dose prescribed,second search: North America
+University of Illinois,United States,not searched,,,second search: North America
+Indiana University and Regenstrief,United States,lightly,Boustani; Olena Mazurenko,"Dementia finding: AI alone did nothing, AI plus questions helped",second search: North America
+Ohio State University,United States,lightly,None picked out,Nothing that met the bar,second search: North America
+Cleveland Clinic,United States,lightly,Michael Rothberg,Clot score used for only 24% of patients; clots not clearly fewer,second search: North America
+Case Western Reserve and MetroHealth,United States,lightly,Yasir Tarabichi,"Sepsis flag plus pharmacist, one hospital, 598 patients",second search: North America
+Washington University in St. Louis,United States,lightly,Sunny Lou; Thomas Kannampallil,S-PATH blood test skipper,second search: North America
+Yale University,United States,lightly,Perry Wilson; Dennis Shung,"Drug-specific kidney alerts, no clear benefit",second search: North America
+Columbia University,United States,lightly,Katherine Crew; Rita Kukafka,Breast cancer prevention aid missed its main goal,second search: North America
+Cornell University,United States,not searched,,,second search: North America
+Mount Sinai,United States,lightly,Joseph Friedman; Ira Hofer,Delirium model held at a sister hospital; surgery prompt trial null,second search: North America
+New York University,United States,lightly,Saul Blecker,Already in the library,second search: North America
+Northwell Health,United States,lightly,Alex Spyropoulos; Mark Goldin,IMPROVE-DD clot support,second search: North America
+"RWJBarnabas Health, New Jersey",United States,lightly,Thomas Nahass,"Rapid response set off by Epic score, before and after",second search: North America
+University of Florida,United States,lightly,Lo-Ciganic; Md Mahmudul Hasan,"Opioid model tested at Pittsburgh, 0.756",second search: North America
+"Texas (Houston, UT Southwestern, Austin)",United States,lightly,Ambarish Pandey; Prakash Jayakumar,"Knee surgery decision aid, 201 people",second search: North America
+University of Alabama at Birmingham,United States,lightly,None picked out,Nothing that met the bar,second search: North America
+University of Arkansas,United States,lightly,None picked out,Nothing that met the bar,second search: North America
+University of Colorado,United States,lightly,Halden Scott; Leigh Perreault,Child sepsis prompt changed nothing,second search: North America
+University of Arizona,United States,lightly,None picked out,Nothing that met the bar,second search: North America
+University of New Mexico,United States,lightly,None picked out,Nothing that met the bar,second search: North America
+University of Nebraska,United States,lightly,None picked out,Nothing that met the bar,second search: North America
+University of Iowa,United States,lightly,Michihiko Goto,"Personal resistance forecast from veterans' hospitals, not yet live",second search: North America
+Kaiser Permanente,United States,lightly,Gabriel Escobar; Bobbi Jo Yarborough,Older ward alarm study; suicide model trial running,second search: North America
+Geisinger,United States,lightly,Eric Wright,Partner in the opioid trial,second search: North America
+Veterans Affairs,United States,well,Kiersten Strombotne; Josef Stehlik,STORM; heart failure patch trial null,second search: North America
+Meharry Medical College,United States,lightly,None picked out,No tested support tool found,second search: North America
+Howard University,United States,lightly,None picked out,No tested support tool found,second search: North America
+Morehouse and Charles R. Drew,United States,lightly,None picked out,No tested support tool found,second search: North America
+"Indian Health Service, Navajo Nation, White Mountain Apache",United States,well,Emily Haroz; Novalene Alsenay Goklish,Suicide model test and running trial,second search: North America
+Alaska Native health system,United States,lightly,Vanessa Hiratsuka,Discussion paper only,second search: North America
+Stanford University,United States,lightly,ChatEHR team,ChatEHR use report,second search: North America
+Harvard and its hospitals,United States,lightly,Julie Lauffenburger; Marinka Zitnik; Nancy Latham,Early-visit message to stop risky drugs,second search: North America
+Massachusetts Institute of Technology,United States,lightly,None picked out,No tool newly tested in patients found,second search: North America
+"PubMed, July to December 2026, all journals",Worldwide,well,About 25 dated searches by problem,AURA; ScreenTrustMRI; kidney trial,second search: July to December 2026
+"Nature Medicine, Lancet Digital Health, JAMA family, NEJM AI",Worldwide,well,Searched by journal and date,NEJM AI: AURA and test costs,second search: July to December 2026
+"npj Digital Medicine, JAMIA, JMIR, PLOS Digital Health",Worldwide,lightly,"Searched by problem, not issue by issue","Diabetes screening drift, Korea",second search: July to December 2026
+medRxiv,Worldwide,lightly,No word search in the tool; found through web search,Time pressure; misleading chatbot,second search: July to December 2026
+arXiv,Worldwide,lightly,"Web search only, by problem and month code",Language model writes the formula,second search: July to December 2026
+NeurIPS 2026 and ICML 2026,Worldwide,lightly,Found only through arXiv or titles,ICML position paper on treatment outcomes,second search: July to December 2026
+"KDD, MLHC, ML4H, CHI, CSCW and AMIA 2026",Worldwide,not searched,One web search each at most; MLHC page would not load,None,second search: July to December 2026
+ESC and AHA heart congresses 2026,Worldwide,lightly,Fuwai Hospital; Asklepios Hamburg,"LIGHT-precision, results behind a login",second search: July to December 2026
+"United States regulators (FDA, ONC)",United States,well,FDA; ONC,HTI-5 final rule,second search: July to December 2026
+European Union law,European Union,well,Parliament and Council,Regulation 2026/1744 moves the dates,second search: July to December 2026
+Health Canada,Canada,lightly,Two news pages read,Nothing new on decision software found,second search: July to December 2026
+Charité and DHZC Berlin,Germany,well,Nicolas Frey; Felix Balzer; Tobias Roeschl,Time pressure study,second search: July to December 2026
+Karolinska Institutet and KTH,Sweden,well,Fredrik Strand; Kevin Smith,ScreenTrustMRI,second search: July to December 2026
+"Technion and Rambam, Haifa",Israel,well,Dvir Aran; Shahar Shelly; Joseph Bingham,Language model test costs,second search: July to December 2026
+Vanderbilt University Medical Center,United States,well,April Barnado; Edward Qian,AURA,second search: July to December 2026
+Wisconsin and Chicago,United States,well,Matthew Churpek; Dana Edelson; Jay Koyner,Kidney trial with no effect,second search: July to December 2026
+Amiens University Hospital,France,lightly,Olivier Georges,"Drift code, MIT",second search: July to December 2026
+TU Dresden,Germany,lightly,Jakob Kather,Hospital-run agent that knows when to hand over,second search: July to December 2026
+Tianjin Medical University,China,lightly,Xinyu Yang,Formula written by a language model,second search: July to December 2026
+"Peking, Fudan and Hong Kong (Sichuan field trial)",China,lightly,Yuyu Chen; Hongbin Li (Stanford),Patient chatbot changed doctors' orders,second search: July to December 2026
+Korea University,South Korea,lightly,Seoung-Ho Choi; Inyong Jeong,Adjusting a frozen model locally,second search: July to December 2026
+"Africa, Latin America, South Asia, Australia",Several,lightly,Only what dated searches returned,Three-country test of doctors with GPT-4o,second search: July to December 2026
+Exeter,United Kingdom,well,"Dennis, Hattersley, Shields, Jones; Pearn, Allen, James; Hamilton",TriMaster test of treatment-choice methods (2026),second search: rest of UK
+Leeds,United Kingdom,lightly,"Gale, Nadarajah; Clegg; Johnson",FIND-AF 2.0 in five countries (2026),second search: rest of UK
+Nottingham,United Kingdom,lightly,"Crooks, Humes; Selby (kidney alerts, five hospitals)",COLOFIT,second search: rest of UK
+Sheffield,United Kingdom,lightly,"Ball, Kurien; Goodacre",Whole-region test of COLOFIT (2026),second search: rest of UK
+Swansea,United Kingdom,lightly,"Snooks, Kingston, Watkins; Battle",PRISMATIC trial: a risk score raised admissions,second search: rest of UK
+Dundee,United Kingdom,well,"Dillon, Brennan; Guthrie (now Edinburgh), Marwick",iLFT automatic liver testing,second search: rest of UK
+Liverpool,United Kingdom,lightly,"Broadbent, Harding, García-Fiñana; Walker (DynAIRx)",ISDR trial of personal eye check gaps,second search: rest of UK
+Durham,United Kingdom,lightly,"Liley, Aslett",Why updating a live score adds bias; SPARRAv4 open code,second search: rest of UK
+Queen Mary University of London,United Kingdom,well,"Marsh, Kyrimi, Tai, Perkins",Readable trauma model entering a trial,second search: rest of UK
+Imperial College London,United Kingdom,well,"Toni, Dejl; Bolton, Rawson, Holmes, Georgiou; Faisal, Komorowski, Gordon, Festor; Peters",Explanations opened 9% of the time,second search: rest of UK
+University College London and Moorfields,United Kingdom,lightly,"Balaskas, Keane; Harris, King, Crowe; Shah; Lumbers",HERMES trial,second search: rest of UK
+Oxford,United Kingdom,lightly,"Soltan, Clifton; Watkinson, Pimentel; Eyre; Sheppard; Nicholson, Tamm; Bean, Mahdi",COLOFIT outside test with reusable code; CURIAL and HAVEN noted,second search: rest of UK
+King's College London,United Kingdom,lightly,"Dobson, Teo, Kraljevic; Gulliford; Shennan; Fusar-Poli",REDUCE trial: prompts plus feedback cut antibiotics 12%,second search: rest of UK
+Edinburgh,United Kingdom,lightly,"Mills, Doudesis; Vallejos; Guthrie","CoDE-ACS heart attack score, seven outside groups",second search: rest of UK
+Birmingham,United Kingdom,lightly,"Archer, Riley, Ensor (already mapped); Sapey",eFI+ (with Leeds),second search: rest of UK
+Keele,United Kingdom,lightly,"Hill, Foster",STarT MSK trial: matched care gave no gain,second search: rest of UK
+Manchester,United Kingdom,lightly,"Sperrin, Martin, Jenkins, Peek; van Staa","BRIT2 trial finished, no results found",second search: rest of UK
+Bradford,United Kingdom,lightly,"Faisal, Mohammed",CARSS death score tested in Rotherham,second search: rest of UK
+York,United Kingdom,lightly,"Habli, Jia, Sujan; Lawton (Bradford)",Safety case for a live AI tool (2025),second search: rest of UK
+Bristol,United Kingdom,lightly,"Blair, Hay; Payne (now Exeter)",CHICO trial: no fall in child antibiotics,second search: rest of UK
+Portsmouth,United Kingdom,lightly,"Kostakis, Prytherch, Ehmann",Trends plus simple regression beat the national warning score (one hospital),second search: rest of UK
+Leicester,United Kingdom,lightly,Doe; Gray,Breathing test AI trial: 9 points better diagnosis (written cases),second search: rest of UK
+Aberdeen,United Kingdom,lightly,"Reiter, Sivaprasad, McLernon",What IVF patients ask that the model cannot answer,second search: rest of UK
+Lincoln,United Kingdom,lightly,"Sklar, Castagna","EQRbot chatbot, no patient test found",second search: rest of UK
+Glasgow,United Kingdom,lightly,Lowe; Sattar; Germeni,CT head AI trial (ACCEPT-AI) protocol only,second search: rest of UK
+Southampton,United Kingdom,lightly,Chmiel,"Emergency return model, one hospital",second search: rest of UK
+Sussex and Brighton,United Kingdom,lightly,"Ford, Greenwood",London psychosis score fell from 0.85 to 0.71 locally,second search: rest of UK
+Newcastle,United Kingdom,lightly,"Hogg, Rees",Review of staff views only,second search: rest of UK
+Cardiff,United Kingdom,lightly,Furby (already mapped),Nothing new,second search: rest of UK
+Hull and Hull York Medical School,United Kingdom,lightly,Ravindhran,Review only; no tested tool found,second search: rest of UK
+Queen's University Belfast and Ulster,United Kingdom,lightly,"Wright, Peto; Bond",Eye injection model that weakened outside,second search: rest of UK
+Warwick,United Kingdom,lightly,"Taylor-Phillips, Freeman",Seen in search titles only; not read,second search: rest of UK
+Plymouth,United Kingdom,lightly,"Dhanda, Endacott (co-authors only)",No tested tool found,second search: rest of UK
+St Andrews,United Kingdom,lightly,Moffat (SPARRA partner),None,second search: rest of UK
+Strathclyde,United Kingdom,lightly,"Kavanagh, Bennie",Partner in the Dundee feedback trial,second search: rest of UK
+City St George's,United Kingdom,lightly,Lawrenson (HERMES partner),None of its own found,second search: rest of UK
+Cambridge,United Kingdom,not searched,Left to another topic,,second search: rest of UK
+Bournemouth,United Kingdom,not searched,,,second search: rest of UK
+Surrey,United Kingdom,not searched,,,second search: rest of UK
+Bath,United Kingdom,not searched,,,second search: rest of UK
+East Anglia,United Kingdom,not searched,,,second search: rest of UK
+Kent,United Kingdom,not searched,,,second search: rest of UK
+Reading,United Kingdom,not searched,,,second search: rest of UK
+Lancaster,United Kingdom,not searched,,,second search: rest of UK
+London School of Hygiene and Tropical Medicine,United Kingdom,not searched,,,second search: rest of UK
+Heriot-Watt,United Kingdom,not searched,,,second search: rest of UK
+Loughborough and Brunel,United Kingdom,not searched,,,second search: rest of UK
