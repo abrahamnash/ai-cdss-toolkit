@@ -1,57 +1,87 @@
 # The library: what to build on, layer by layer
 
-Found and judged by AI on 31 December 2026. **This is stage 2 of [job A](../../handoffs/A-methods.md): most works were read as summaries only, and no code was run.** No clinician has checked it.
+Found, then reviewed twice, by AI on 31 December 2026. **This is stage 2 of [job A](../../handoffs/A-methods.md), now finished. Most works were read as summaries only, and no code was run.** No clinician has checked it.
 
 | File | Holds |
 | --- | --- |
-| [`works.csv`](works.csv) | 141 entries across the three layers and the screens, each with its result, how it could be wrong, its licence and a verdict |
-| [`other_fields.csv`](other_fields.csv) | 22 ideas from aviation, weather, law, nuclear safety and other fields, each with "could medicine use it?" |
-| [`datasets.csv`](datasets.csv) | 40 datasets for the scarce problems, with access, licence and known faults |
+| [`REVIEW.md`](REVIEW.md) | What changed in the picks and rules, and why. **Read this first** |
+| [`STAGE3.md`](STAGE3.md) | The plan for reading ten works in full and running code. **Waiting for Abraham's go-ahead** |
+| [`works.csv`](works.csv) | 344 works, each with its result, how it could be wrong, its licence, a verdict, and how its numbers were checked |
+| [`people.csv`](people.csv) | 383 people and groups: what they work on, open code, and who overlaps with whom |
+| [`coverage.csv`](coverage.csv) | Which places we searched well (58), lightly (209) or not at all (37) |
+| [`notes/`](notes/) | One page per search: contradictions, failures, and what we could not find |
+| [`other_fields.csv`](other_fields.csv) | 22 ideas from aviation, weather, law and other fields |
+| [`datasets.csv`](datasets.csv) | 40 datasets for the scarce problems |
 
-Every paper with a DOI was checked against its registered title. For 19 of the claims that matter most, the numbers were also compared with the paper's own summary, and all matched.
+**The big list is for looking things up. The picks below are the answer.** About nine in ten works come from outside Cambridge, Oxford, Stanford, MIT and Harvard.
+
+**One term used throughout.** A "score" of 0.5 to 1 says how well a tool ranks people from low to high risk: 0.5 is guessing and 1 is perfect. It doesn't say whether the percentages are true.
+
+## The most important finding
+
+**Tools helped patients when they were tied to a clear next action. Showing a better prediction alone mostly didn't.**
+
+| Tied to an action | Result | Prediction alone | Result |
+| --- | --- | --- | --- |
+| [COACH](https://doi.org/10.1056/NEJMoa2211680), Canada: a heart failure score decides home or hospital, with a fast clinic visit | Death or heart admission 12.1%, against 14.5% | [MARS-ED](https://doi.org/10.1038/s41467-025-66947-7), Netherlands: ranked risk better than doctors | Changed 1 plan in 644 |
+| [PORSCH](https://doi.org/10.1016/S0140-6736(22)00182-9), Netherlands: a daily checklist after pancreas surgery says when to scan, drain or treat | Serious harm 8%, against 14% | [CoMET](https://doi.org/10.1038/s41598-026-39051-z), US: a risk picture on the ward | No gain |
+| [Dundee](https://doi.org/10.1056/NEJMsa1508955): a list of fixable drug risks, with paid review time | Stomach bleed and ulcer admissions fell by a third | [Swansea](https://doi.org/10.1136/bmjqs-2018-007976): a general risk list for family doctors | Admissions rose about 1% |
+
+This is our reading across different trials, not proof. The clearest exception is a [heart-tracing alert in Taiwan](https://doi.org/10.1038/s41591-024-02961-4), which only messaged the doctor, and deaths fell from 4.3% to 3.6%.
 
 ## The picks
 
-| Layer | Start with | Why | Its limit |
-| --- | --- | --- | --- |
-| **1. Base: risk** | A simple score. Study [Smart Triage](https://doi.org/10.1371/journal.pdig.0000466) (Kenya, Uganda) for how to roll one out | Antibiotics came 98 minutes sooner in Kenya | No lasting gain in Uganda. Not randomized |
-| **1. Base: which treatment** | Baseline risk times the average trial effect | Claims built this way were credible in 20 of 23 reports, against 10 of 31 for models that predict benefit directly ([review](https://doi.org/10.1001/jamanetworkopen.2025.22390)) | It can miss people who truly respond differently |
-| **1. Base: how much** | Drug-level models, such as [tdmore](https://github.com/tdmore-dev/tdmore) (Belgium) or [posologyr](https://github.com/levenc/posologyr) (France) | In a trial of 293 kidney transplant patients, 52% reached the target against 36% | Hitting a drug level isn't the same as better health. AGPL licence: a product built on it must share its code |
-| **1. Base: images** | [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) (Germany) | Held up against newer methods | Its own makers ran the comparison |
-| **2. Explanation** | A model readable from the start, edited by clinicians with [GAM Changer](https://arxiv.org/abs/2206.15465) | In Germany, clinicians deleted 18 of 85 curves and accuracy held ([study](https://doi.org/10.3389/fmed.2022.960296)) | Three people did the checking |
-| **3. Language** | Fixed-rule sentences. A language model has to earn its place | We found no clinical trial where a language model beat a good template | Few have looked |
-| **Screens** | [CDS Hooks](https://github.com/cds-hooks/docs) inside the record system | Open, and tested in a trial | Use rose only from 2.6% to 6.0% of visits |
-| **All together** | [AICare](https://doi.org/10.1145/3772318.3791458) (Peking) for design, [AMPEL](https://arxiv.org/abs/2611.30990) (Leipzig) for the hospital engine | The closest anyone has come | AICare was tried on 16 clinicians. AMPEL has no language layer |
+| Layer | Start with | Why | Its limit | Review |
+| --- | --- | --- | --- | --- |
+| **1. Risk** | A simple score tied to an action. It is also the one to beat | COACH above. In [Saudi Arabia](https://doi.org/10.1001/jama.2024.25982) (60,055 patients), a three-sign alert cut deaths by about 15% | Good AI can rank better, mostly when it sees more facts, such as blood tests | Keep, new example |
+| **1. Which treatment** | Baseline risk and the average trial effect, **plus one test: does the effect change with risk?** | Best when the effect really is steady ([648 simulated trials](https://doi.org/10.1186/s12874-023-01889-6)). [PETRUSHKA](https://doi.org/10.1001/jama.2026.1327) partly uses this sum: 17% stopped their antidepressant, against 27% | The evidence we gave before didn't test this. PETRUSHKA's gain could be chance, depending on who went missing | Keep, with a big limit |
+| **1. How much** | Drug-level models: [posologyr](https://github.com/levenc/posologyr) (France) to run, [tdmore](https://doi.org/10.1002/cpt.70090) (Belgium) for trial evidence | 52% of kidney transplant patients reached the target, against 36% | No trial here showed better health, and [one](https://doi.org/10.1007/s00134-022-06921-9) showed no gain at all. AGPL licence: a product built on it must share its code | Keep, with a limit |
+| **1. Which test** | One fixed list per complaint, with an agreed "you can stop now" line | [MODIGLIANI](https://doi.org/10.1001/jama.2021.20750) (France, Spain): lung scans fell from 40% to 30% safely. [ELMO](https://doi.org/10.1186/s13012-020-01059-y) (Belgium): fewer, better blood tests | Works as the agreed pathway. As optional advice it [changed nothing](https://doi.org/10.1001/jama.2024.27853) in Germany | New |
+| **1. Images** | [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) (Germany) | Held up against newer methods | Its own makers ran the comparison | Keep, with a limit |
+| **2. Explanation** | A model readable from the start, which clinicians can correct. Refit it when a fact is dropped | In [Germany](https://doi.org/10.3389/fmed.2022.960296), a team of three deleted 18 of 85 curves and lost little accuracy | A weak model (0.68), and never carried unchanged to a second hospital | Keep, with a limit |
+| **3. Language** | Fixed-rule sentences. A language model has to earn its place | Two small trials found no clear gain from a language model over fixed text ([diet](https://aclanthology.org/2025.inlg-main.44/), [mood](https://doi.org/10.2196/67365)) | None tested an explanation written for clinicians | Keep, with a limit |
+| **Teamwork** | The doctor answers first, then sees the tool. A second doctor settles disagreements | Beat showing AI advice in [all 10 datasets](https://arxiv.org/abs/2603.29866) (Berlin) | Old data, not live care. Did worse when the AI was wrong | New, to try |
+| **Screens** | [CDS Hooks](https://github.com/cds-hooks/docs), a standard doorway into hospital record systems | Open, and tested in a trial | It is plumbing: use rose only from 2.6% to 6.0% of visits | Keep, with a limit |
+| **All together** | [AICare](https://arxiv.org/abs/2602.00726) (Peking) for design ideas. [AMPEL](https://arxiv.org/abs/2611.30990) (Leipzig) to study as a hospital engine | The closest anyone has come | AICare: 16 clinicians, no clear gain in accuracy, no licence. AMPEL: one live kidney rule, no prediction model | Keep, for ideas only |
+
+**Dropped:** GAM Changer (seven data scientists tested it, no doctors) and Smart Triage as the lead example (one hospital with it and one without in each country).
 
 **Nobody we found has all of it:** open, three layers, a checker, many screens and proven benefit. That is the gap.
 
 ## Six rules this gives us
 
-1. **Start simple, and make complexity prove itself.** A free bedside score beat one company's AI. But another AI beat that same score, and an AI that reads heart tracings cut deaths in Taiwan. So test both, every time.
-2. **Test with wrong advice on purpose.** In a [US trial](https://doi.org/10.1001/jama.2023.22295) of 457 clinicians, biased AI cut accuracy by 11 points, and explanations won back too little to be sure of. In [Pakistan](https://doi.org/10.1056/aioa2501001), doctors scored 73% with some wrong advice and 85% without.
-3. **Persuasive isn't the same as correct.** Plain words make doctors follow advice more. That is good only when the advice is right.
-4. **Interrupt only when it is urgent and the next step is clear.** A pop-up got doctors to act in 42% of visits, a quiet icon in 4%. But kidney pop-ups helped nobody overall, and at two smaller hospitals more people died.
-5. **A finding must speed up the next step.** AI sorted 93,326 chest X-rays by urgency in the UK. The wait for a CT scan stayed at 53 days.
-6. **Check and adjust at every new hospital.** Intensive care models lost up to 0.20 on a scale where 0.5 is guessing and 1 is perfect.
+1. **Start simple, tie it to an action, and make complexity prove itself.** *Fairly sure.* In [15 Danish hospitals](https://doi.org/10.1101/2025.10.12.25337794), a complex model found at most 1.9 more true cases per 10,000 patients than a simple score. Among the sickest it was 78 per 10,000. So test both, and look at who gains.
+2. **Test with wrong advice, right advice, and a clock running.** *Sure for written cases, unknown at the bedside.* In a [US study](https://doi.org/10.1001/jama.2023.22295) of 457 clinicians, biased AI cut accuracy by 11 points. Good AI raised it by 3. [Rushed doctors](https://doi.org/10.64898/2026.10.29.26366324) took more wrong advice. Never plant wrong advice in live care.
+3. **Persuasive isn't the same as correct.** *Fairly sure.* In [Seoul](https://doi.org/10.1038/s41746-025-01958-8), plain words made 63 doctors follow advice more. That is one study, and it measured agreement, not whether they were right.
+4. **Prompt at the moment of decision, for few well-chosen patients, with an action known to help. Block the screen only if delay does harm.** *Unsure.* We used to say "only when urgent". That was too strong: a [non-urgent prompt](https://doi.org/10.1016/j.jacc.2023.02.005) got a missing heart drug started in 30% of visits, against 12%. But a [kidney alert](https://doi.org/10.1136/bmj.m4786) with ready-made orders helped nobody overall. An order button isn't enough.
+5. **A finding must change what happens next, and that next step must be known to work.** *Likely.* Sorting chest X-rays by AI [didn't shorten](https://doi.org/10.1038/s41591-026-04253-5) the 53-day wait for a scan. A [kidney warning](https://doi.org/10.1001/jamanetworkopen.2026.22554) did bring a specialist sooner, and nothing improved.
+6. **Check at every new hospital, and keep checking. Adjust only if the check says so, by the smallest change that works.** *Sure about checking.* Intensive care models lose [0.04 on average](https://doi.org/10.1186/s12911-024-02830-7). Our old figure of 0.20 was the worst case. Count events, not patients: aim for at least 100 people who had the outcome.
+
+## The threads Abraham named
+
+| Thread | What we found | Verdict |
+| --- | --- | --- |
+| **Swarm intelligence** (doctors nudge a shared answer together) | [84% right](https://doi.org/10.1038/s41746-019-0189-7), against 80% for a plain average of the same doctors: two more X-rays in 50. Four authors work for the seller. An [outside test](https://doi.org/10.1007/s10278-022-00662-3) was too small to settle it | Avoid the product. Use separate votes |
+| **DJINN** (a neural network shaped by decision trees) | Open licence, but its authors call it a black box, and it has no weight per factor. No patient study found | Avoid for a personal, weighted system |
+| **PECLIDES** (rules pulled from a forest of trees) | It re-ranks old rules and never refits. No repeat or follow-up found | Keep the idea, not the code |
+| **CME and MEME** (pulling readable ideas out of a trained model) | CME was tested on shapes and birds. MEME copied an intensive care model, and dropped from 86% to 80% | Watch |
+| **Adding or dropping a factor honestly** | Medical statistics does it better: [Utrecht](https://doi.org/10.1093/eurjpc/zwad187) adds a factor by simple arithmetic. [Vanderbilt](https://doi.org/10.1093/biostatistics/kxy040) drops one by refitting | **Start here** |
+| **van der Schaar and the Cambridge centre** | Many open libraries, almost no outside test on patients. In a [Dutch test](https://doi.org/10.1016/j.jcrc.2025.155247), plain regression won. Cambridge tools in real use, such as CanRisk and PREDICT, came from other groups | Use as research code |
 
 ## Ideas from other fields worth trying
 
-Asked not only "does medicine use this?" but "could it?"
-
 | Idea | Field | What it would look like | Smallest test | The catch |
 | --- | --- | --- | --- | --- |
-| **"How did I do on patients like this?"** | Weather forecasting | The card shows the closest past cases and what really happened | 20 doctors, 12 cases, the tool wrong in half | Rare diseases have few similar cases |
 | **"Why not the other option?"** | Robot planning | Tap the option you prefer, and see the two plans side by side | Ten Gaucher cases, two specialists list their "why nots" | Needs treatment rules people agree on |
 | **Confidence that updates after acting** | Aviation | After treatment starts, the tool says whether the response is on track | Replay old cases visit by visit | Pilots see results in seconds. Clinics wait months |
+| **"How did I do on patients like this?"** | Weather forecasting | The card shows the closest past cases and what really happened | 20 doctors, 12 cases, the tool wrong in half | **New doubt:** in [Norway](https://doi.org/10.1097/j.pain.0000000000003456), advice from similar past patients didn't help, and function was a little worse. It had only 105 past patients |
 
-The Gaucher tool is a natural place to try the second one, because it already shows options side by side.
-
-**One to skip:** the grid that spies use to weigh competing explanations. When tested, it didn't improve accuracy.
+The Gaucher tool is a natural place to try the first one, because it already shows options side by side. **One to skip:** the grid that spies use to weigh competing explanations. When tested, it didn't improve accuracy.
 
 ## What we don't know
 
-- Most works were read as summaries. Job A, stage 3, reads the best in full and runs their code.
-- "Which test next?" is thin: one benchmark and no clinician trial.
-- Little was found from Latin America, Australia or India on prediction, and no African study of explanations.
-- Company products were barely covered.
-- An independent review of these picks was planned and did not finish. **Job A should start there.**
+- **Which treatment for one person?** No trial we found let a "personal benefit" model choose the treatment. Cancer gene-matching trials were not searched.
+- **Which test next, as results come in?** No machine learning tool for this has been tried on patients, as far as we found.
+- **Explanations in Africa:** no study we could open asked clinicians or patients there to judge the explanation of a prediction. A Sydney thesis on West Africa would not open, so don't claim nobody has done it.
+- **Thin places:** eastern Europe, Portugal, Greece, Türkiye, Latin America in Spanish and Portuguese, Chinese-language papers, and US universities that serve minorities. See [`coverage.csv`](coverage.csv).
+- **Computer science conferences** were searched far less than medical journals.
