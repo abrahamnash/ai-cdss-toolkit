@@ -79,6 +79,7 @@ Licences for the last two still need checking before any copying.
 - Locations are the city, not the building.
 - The 40 were chosen for spread and for Gaucher or rare disease work. They aren't a ranking.
 - For places in Gaucher work, we suggested matching decisions from the Atlas. The rest wait for stage 3.
+- Quotes from papers and study records were matched to the source by machine. Quotes from hospital websites were not: an AI reader reported them, and a few are shortened.
 - 99 of the 100 web searches and page reads were used. That counts 37 requests that were refused before being sent. Searches of PubMed and the study register were separate.
 
 ## Never found for any hospital
