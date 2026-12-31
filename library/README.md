@@ -1,17 +1,28 @@
-# The library: what to build on, layer by layer
+# The library: everything we found
 
-Found, then reviewed twice, by AI on 31 December 2026. **This is stage 2 of [job A](../handoffs/A-methods.md), now finished. Most works were read as summaries only, and no code was run.** No clinician has checked it.
+Papers, open code and people, for each layer of an AI-CDSS. **Search it all on the [Library page](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y#library)** (private for now).
 
-| File | Holds |
-| --- | --- |
-| [`REVIEW.md`](REVIEW.md) | What changed in the picks and rules, and why. **Read this first** |
-| [`STAGE3.md`](STAGE3.md) | The plan for reading ten works in full and running code. **Waiting for Abraham's go-ahead** |
-| [`works.csv`](works.csv) | 344 works, each with its result, how it could be wrong, its licence, a verdict, and how its numbers were checked |
-| [`people.csv`](people.csv) | 383 people and groups: what they work on, open code, and who overlaps with whom |
-| [`coverage.csv`](coverage.csv) | Which places we searched well (58), lightly (209) or not at all (37) |
-| [`notes/`](notes/) | One page per search: contradictions, failures, and what we could not find |
-| [`other_fields.csv`](other_fields.csv) | 22 ideas from aviation, weather, law and other fields |
-| [`datasets.csv`](datasets.csv) | 40 datasets for the scarce problems |
+**It isn't everything that exists.** AI collected and sorted it on 31 December 2026, and no clinician has checked it.
+
+| Folder or file | Holds | How well read |
+| --- | --- | --- |
+| [`explanation.csv`](explanation.csv) | 203 works on interpretability and XAI, from medicine and 40 or so other fields: what each gives us, its code and its licence | About half as summaries. The rest by title, with a line from general knowledge |
+| [`van-der-schaar/`](van-der-schaar/README.md) | The whole lab: 467 papers and 74 code projects | Code described one by one. Papers sorted by keyword |
+| [`other_groups.csv`](other_groups.csv) | 638 papers from 12 other people who lead the field | Sorted by keyword, not read |
+| [`works.csv`](works.csv) | 344 works, each with its result, how it could be wrong, and a verdict. **The most carefully checked list** | Mostly summaries |
+| [`other_fields.csv`](other_fields.csv) | 22 ideas from aviation, weather, law and more, with how each would look here | Summaries |
+| [`people.csv`](people.csv) | 383 people and groups | |
+| [`datasets.csv`](datasets.csv) | 40 datasets for the scarce problems. The full 244 are in [`open-data/`](../open-data/) | |
+| [`coverage.csv`](coverage.csv) · [`notes/`](notes/) | Where we searched, how well, and what we could not find | |
+| [`REVIEW.md`](REVIEW.md) · [`STAGE3.md`](STAGE3.md) | What a second look changed, and the plan for reading ten in full | |
+
+The 1,368 code projects from medical papers are in [`landscape/data/code.csv`](../landscape/data/code.csv).
+
+**Still missing:** a list of existing AI-CDSS systems, and a closer read of the best code. That is [job D](../handoffs/D-library-and-kits.md).
+
+## What we would build on
+
+Reviewed twice by AI. Most works were read as summaries only, and no code was run.
 
 **The big list is for looking things up. The picks below are the answer.** About nine in ten works come from outside Cambridge, Oxford, Stanford, MIT and Harvard.
 

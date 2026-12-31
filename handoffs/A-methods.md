@@ -2,7 +2,7 @@
 
 ## Paste this into a new chat, once you approve stage 3
 
-> Read `handoffs/README.md`, `handoffs/A-methods.md` and `methods/README.md` in the private repo `abrahamnash/ai-cdss-toolkit`. Stage 2 is finished and I approve stage 3. Do it as written in `methods/STAGE3.md`, and report to me after number 4. Be critical and keep it plain.
+> Read `handoffs/README.md`, `handoffs/A-methods.md` and `library/README.md` in the private repo `abrahamnash/ai-cdss-toolkit`. Stage 2 is finished and I approve stage 3. Do it as written in `library/STAGE3.md`, and report to me after number 4. Be critical and keep it plain.
 
 ## What we already have
 
@@ -17,8 +17,8 @@
 ## Stages
 
 1. **Test the shapes.** Done on 31 December 2026. See [`README.md`](README.md): four actions cover about nine in ten decisions, and the rest of the old list are ingredients.
-2. **Find the candidates, layer by layer.** Done on 31 December 2026: 344 works, with picks, a map of 383 people and a list of places searched, in [`methods/`](../methods/README.md). A skeptical review changed several picks and softened the rules: see [`REVIEW.md`](../methods/REVIEW.md).
-3. **Next, once Abraham says go.** The plan is in [`STAGE3.md`](../methods/STAGE3.md). **Read the best few per layer in full, and run their code** on public or made-up data. *Drop any* whose main result can't be repeated.
+2. **Find the candidates, layer by layer.** Done on 31 December 2026: 344 works, with picks, a map of 383 people and a list of places searched, in [`library/`](../library/README.md). A skeptical review changed several picks and softened the rules: see [`REVIEW.md`](../library/REVIEW.md).
+3. **Next, once Abraham says go.** The plan is in [`STAGE3.md`](../library/STAGE3.md). **Read the best few per layer in full, and run their code** on public or made-up data. *Drop any* whose main result can't be repeated.
 4. **Write one recipe per action:** choose a treatment, how much, which test, and where or how fast. Each gives the simple baseline, the better method, the explanation, the doubt, the wording check and the stop rule, with code that runs on made-up patients.
 5. **Prove one recipe on real data.** Suggested: early warning in intensive care, because two public databases allow a true outside test.
 

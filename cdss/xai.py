@@ -13,7 +13,7 @@ So the same code explains a neural network, a forest, a survival model, or the *
     ex.curve("age")        how one fact moves the answer, all else fixed
 
 For images: occlusion_map(). For ideas inside a neural network: concept_test().
-Always test an explanation before showing it: see trust.py. Papers, licences and other tools: methods/xai.csv.
+Always test an explanation before showing it: see trust.py. Papers, licences and other tools: library/explanation.csv.
 """
 from dataclasses import dataclass, field
 from itertools import combinations

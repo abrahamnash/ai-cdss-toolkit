@@ -6,7 +6,7 @@
 | :--- | :--- |
 | [clinical-decision-atlas](https://github.com/abrahamnash/clinical-decision-atlas) | Which decisions exist? |
 | ai-cdss-toolkit, this folder | Who has already worked on them, with what code and data? |
-| ai-cdss-toolkit, [`library/`](../methods/README.md) | What should we build on, layer by layer? |
+| ai-cdss-toolkit, [`library/`](../library/README.md) | What should we build on, layer by layer? |
 | ai-cdss-toolkit, the rest | How do we build a tool for one? |
 | Open data repo, next | What data can each decision use? ([job B](../handoffs/B-data.md)) |
 | Hospital map, next | Who would use it, and who holds the data? ([job C](../handoffs/C-hospitals.md)) |

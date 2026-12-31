@@ -8,6 +8,13 @@
 
 It is private for now. The same page is in [`explore/`](explore/).
 
+| You are | Start here |
+| --- | --- |
+| **Curious** | The interactive page above |
+| **A developer** | `pip install -r requirements.txt`, then `python examples/five_decisions.py`. Then read [`cdss/`](cdss/README.md) |
+| **A researcher** | [`library/`](library/README.md) for papers and code, [`open-data/`](open-data/README.md) for datasets |
+| **Picking up the work** | [`HANDOFF.md`](HANDOFF.md) |
+
 ## 1. It is built in layers
 
 A machine learning base, an explanation, plain language, then the screen.
@@ -17,7 +24,7 @@ A machine learning base, an explanation, plain language, then the screen.
 | Layer | Its job | Common techniques |
 | --- | --- | --- |
 | **1. Machine learning base** | Work it out: measure or predict, and say how sure it is | Risk scores, regression, boosted trees, neural networks |
-| **2. Interpretability and explainability** | Show why, in a way you can test. *Interpretable* means the model itself is simple enough to read. *Explainable* means a second method explains a complex one afterwards | Point scores, rule lists. SHAP, "what if" changes, heat maps |
+| **2. Interpretability and explainability (XAI)** | Show why, in a way you can test. *Interpretable* means a person can read the whole model. *Explainable* means the model is a black box, so a second method explains it from outside | Readable: points scores, rule lists. Black box: SHAP, LIME, counterfactuals, rule extraction, similar patients, heat maps |
 | **3. Language** | Say it plainly, with every number checked | Fixed sentences, language models |
 | **4. Interface** | Show it where the choice is made | A card in the hospital record |
 
@@ -41,7 +48,15 @@ One decision, plus the ingredients it needs.
 | **Is another test worth it?** | Risk now, risk later |
 | **Where, and how fast?** | Risk later, getting worse, weigh it together |
 
-These are starting points, from 200 decisions sorted by two AI reviewers.
+These are starting points, from 200 decisions sorted by two AI reviewers. **Each one runs as code, on invented patients:**
+
+```python
+from cdss import AnotherTest
+
+ask = AnotherTest("scan", "condition A", sensitivity=.90, specificity=.85, benefit=4, harm=1, test_harm=.02)
+print(ask(0.30).text())   # Do the scan. The result decides what happens next.
+print(ask(0.02).text())   # Skip the scan. Even a positive result wouldn't justify treating.
+```
 
 ## 4. Build it well
 
@@ -51,16 +66,16 @@ These are starting points, from 200 decisions sorted by two AI reviewers.
 4. **Use plain, checked words.** Easy to believe is not the same as right.
 5. **Test it when it is wrong.**
 
-The studies behind them are in [`methods/`](methods/README.md).
+The studies behind them are in [`library/`](library/README.md).
 
 ## Find your way
 
 | Folder | What you get |
 | --- | --- |
 | [`explore/`](explore/) | The interactive pages, and the rules that sort all 9,945 decisions |
-| [`methods/`](methods/README.md) | What works, from 344 papers and projects |
+| [`library/`](library/README.md) | Papers, open code and people for each layer, from medicine and far beyond. Includes the whole van der Schaar lab |
 | [`open-data/`](open-data/README.md) | 244 open datasets, and which are worth your time |
-| [`cdss/`](cdss/README.md) | Working code: predict, explain, put into words, check |
+| [`cdss/`](cdss/README.md) | Working code: five decisions, seven ingredients, seven XAI methods, and the checks on them |
 | [`hospitals/`](hospitals/README.md) | Who already works this way |
 | [`landscape/`](landscape/README.md) | The wide search behind it all |
 | [`handoffs/`](handoffs/README.md) | The plan, and how to pick up the work |
@@ -70,6 +85,7 @@ The studies behind them are in [`methods/`](methods/README.md).
 Each lives in its own repo, with its own evidence.
 
 - [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss): measuring bone disease in Gaucher disease on MRI.
+- [iv-to-oral-cdss](https://github.com/abrahamnash/iv-to-oral-cdss): who could switch from antibiotics by drip to tablets today.
 
 The decisions themselves are in the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas).
 

@@ -1,12 +1,47 @@
 # The engine
 
-Small, working code for the middle of any decision tool: predict, explain, put into words, check. **Version 0.2, on made-up patients only.** It shows that the parts fit together, and nothing about accuracy in real people.
+The parts of a decision tool, as working code. **Version 0.3, on invented patients only.** It shows that the parts fit together, and nothing about accuracy in real people.
 
 ```
 pip install -r requirements.txt
-python examples/made_up_patients.py
+python examples/five_decisions.py
 python -m pytest
 ```
+
+## Start from the nearest decision
+
+| Decision | Class | It answers |
+| --- | --- | --- |
+| What is wrong? | `WhatIsWrong` | The likely answers, and the test that would best tell them apart |
+| Which treatment? | `WhichTreatment` | What each option would do for this person, weighed by what they mind most |
+| How much, when, how long? | `HowMuchWhen` | Keep going, change now, repeat, or check sooner. Never a dose |
+| Is another test worth it? | `AnotherTest` | Test, or skip it because the result wouldn't change the plan |
+| Where, and how fast? | `WhereHowFast` | Home, ward or intensive care, and who to see first |
+
+Each returns an `Answer`: the headline, the reasons, what would change it, what is still unknown, and the next steps. Safety rules outrank every model. "Nobody knows" is never treated as "no".
+
+## Swap in your own parts
+
+| Layer | File | Holds |
+| --- | --- | --- |
+| **1. Machine learning base** | `ingredients.py` | `RiskNow`, `RiskLater`, `GettingWorse`, `SeeAndMeasure`, `HasItChanged`, `ReadTheRecord`, `WeighItTogether` |
+| | | `choose_model()` keeps the readable model unless the black box is clearly better |
+| **2. Interpretability and XAI** | `xai.py` | SHAP, LIME, counterfactuals, rule extraction, similar patients, importance, effect curves, image occlusion, concept tests. All work on any model |
+| | `trust.py` | Tests of the explanation itself: does it add up, is it steady, do two methods agree? |
+| | `translate.py` | From what an engineer sees to what a doctor reads |
+| **3. Language** | `language.py`, `check.py` | A language model may reword the reasons, explain the jargon and answer follow-up questions. It can't add anything |
+
+```python
+from cdss import RiskNow, Explainer, trust, choose_model
+from cdss.ingredients import black_box
+
+model = RiskNow(names, units, black_box()).fit(X, y, X_check, y_check)
+ex = model.explainer()
+ex.shap(x); ex.counterfactual(x); ex.rules(x)   # why, what would flip it, and the rule it follows
+trust.report(ex, X_new[:40])                    # can those be trusted?
+```
+
+**Written from the original papers, to be small and easy to read.** For large data or neural networks, use the well-known libraries listed in [`library/explanation.csv`](../library/explanation.csv). `model.py` is the smallest complete example.
 
 ## From engineer to doctor
 
@@ -21,17 +56,6 @@ python -m pytest
 | A saliency map: a heat map of where the model looked | Warning: about 100% of the model's focus was outside every named part, so be wary of this result. |
 
 A translation is only as good as the explanation underneath. If a SHAP value or heat map misleads, the plain sentence will mislead more smoothly.
-
-## Three layers
-
-| Layer | File | What it does |
-| --- | --- | --- |
-| 1. Statistics | `model.py` | A weighted checklist that gives a risk, and answers yes, no or **not sure** |
-| 2. Explanation | `explain.py`, `translate.py` | Lists what raised or lowered this patient's risk, or translates another kind of explanation |
-| 3. Plain language | `language.py` | Turns layer 2 into two or three sentences, using any language model |
-| Safety check | `check.py` | Compares the sentences with layer 2. If anything differs, the plain list is shown instead |
-
-The language model never produces the risk, and never sees more than layer 2.
 
 ## What the checker catches
 

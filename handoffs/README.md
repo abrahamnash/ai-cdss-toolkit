@@ -1,4 +1,4 @@
-# Handoffs: three searches, three new chats
+# Handoffs: the jobs, and how to start each one
 
 Written 31 December 2026. Each file holds everything a new chat needs. Open a new chat, attach or link this repo, and paste the prompt at the top of the file.
 
@@ -7,6 +7,7 @@ Written 31 December 2026. Each file holds everything a new chat needs. Open a ne
 | **A. Methods:** papers and open code for AI decision support | [`A-methods.md`](A-methods.md) | About ten tested recipes in this repo |
 | **B. Data:** open medical datasets | [`B-data.md`](B-data.md) | A new repo that says which dataset can serve which decision |
 | **C. Hospitals:** who could use, fund and test a tool | [`C-hospitals.md`](C-hospitals.md) | A worldwide map of hospitals with their record systems, strengths, data and doors to knock on |
+| **D. Library and starting kits. Do this one next** | [`D-library-and-kits.md`](D-library-and-kits.md) | Every paper, system and open tool we can find, and five kits to build from |
 
 They can run at the same time in separate chats. They share only the decision IDs and the shapes below, so none has to wait.
 

@@ -2,13 +2,15 @@
 
 Last updated 31 December 2026.
 
+**Do this next: [job D](handoffs/D-library-and-kits.md).** Fill the library far and wide, then build five starting kits. Abraham asked for it on 31 December 2026, and is running it in its own chat.
+
 | Part | Where it stands | Next |
 | --- | --- | --- |
-| [`explore/`](explore/) | Three pages in one file: AI-CDSS explained, open data, hospitals. Rules sort all decisions, and agree with two AI reviewers on 77 of 96 they had never seen | A clinician checks a sample |
-| [`methods/`](methods/README.md) | 344 works found and reviewed, mostly from summaries | [Read ten in full and run code](methods/STAGE3.md). **Waits for Abraham** |
+| [`explore/`](explore/) | Four pages in one file: AI-CDSS explained, library, open data, hospitals. Rules sort all decisions, and agree with two AI reviewers on 77 of 96 they had never seen | A clinician checks a sample |
+| [`library/`](library/README.md) | About 1,650 papers and 1,440 code projects listed. 344 of them reviewed | [Job D](handoffs/D-library-and-kits.md) |
 | [`open-data/`](open-data/README.md) | 77 of 244 datasets checked | Check the rest. **Waits for Abraham** |
 | [`hospitals/`](hospitals/README.md) | 40 profiles. About half passed a fact check, so treat them as leads | Parked. It is an extra, not a step |
-| [`cdss/`](cdss/README.md) | Works on made-up patients | See below |
+| [`cdss/`](cdss/README.md) | Five decisions, seven ingredients and the XAI methods work on made-up patients. 75 tests | Five starting kits, in job D |
 
 **Where things go.** Code, tables and pictures live here. Interactive pages are Claude artifacts, built from `explore/`. Large downloads stay out. Patient data never enters any repo. Each finished tool gets its own repo, and nothing about one disease belongs here.
 
@@ -16,7 +18,7 @@ To rebuild the page: `python explore/build.py ../clinical-decision-atlas`.
 
 ## State
 
-- Version 0.2 works from start to finish on made-up patients. All tests pass.
+- Version 0.3 works from start to finish on made-up patients. All tests pass.
 - It has never seen a real patient or a real language model. The sentences come from a simple stand-in.
 
 ## What we decided
