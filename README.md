@@ -10,16 +10,16 @@ It is private for now. The same page is in [`explore/`](explore/).
 
 ## 1. It is built in layers
 
-Three layers think. The fourth shows.
+A machine learning base, an explanation, plain language, then the screen.
 
 ![One layer on screen: tap a fact to take it away and watch the answer change](assets/layers.webp)
 
 | Layer | Its job | Common techniques |
 | --- | --- | --- |
-| **1. Work it out** | Measure or predict, and say how sure it is | Statistics, machine learning |
-| **2. Explain it** | Show why, in a way you can test | Readable models, SHAP, "what if" changes |
-| **3. Say it plainly** | Put it into words, with every number checked | Fixed sentences, language models |
-| **4. Show it** | Put it where the choice is made | A card in the hospital record |
+| **1. Machine learning base** | Work it out: measure or predict, and say how sure it is | Risk scores, regression, boosted trees, neural networks |
+| **2. Interpretability and explainability** | Show why, in a way you can test. *Interpretable* means the model itself is simple enough to read. *Explainable* means a second method explains a complex one afterwards | Point scores, rule lists. SHAP, "what if" changes, heat maps |
+| **3. Language** | Say it plainly, with every number checked | Fixed sentences, language models |
+| **4. Interface** | Show it where the choice is made | A card in the hospital record |
 
 ## 2. It helps with one of five kinds of decision
 
