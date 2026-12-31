@@ -17,12 +17,24 @@
 ## Stages
 
 1. **Test the ten shapes.** Take 100 random Atlas decisions, sort each into a shape twice, and count the disagreements. *Done when* the list is settled.
-2. **Find the candidates.** For each shape, find about ten works: the best-known, the newest, and at least three from outside the usual groups. Record what each needs, what it was tested on, its licence, and how it could be wrong.
-3. **Read the best three per shape in full, and run their code** on public or made-up data. *Drop any* whose main result can't be repeated.
+2. **Find the candidates, layer by layer.** Fill the grid below. For each layer, find about 25 works: the best-known, the newest, and at least half from outside the usual groups. Tag each with the shapes it serves. Record what it needs, what it was tested on, its licence, and how it could be wrong.
+3. **Read the best few per layer in full, and run their code** on public or made-up data. *Drop any* whose main result can't be repeated.
 4. **Write one recipe per shape.** Each gives the simple baseline, the better method, the explanation, the doubt, the wording check and the stop rule, with code that runs on made-up patients.
 5. **Prove one recipe on real data.** Suggested: early warning in intensive care, because two public databases allow a true outside test.
 
 *Stop and rethink if,* after stage 3, fewer than five shapes have a method that works outside the hospital it came from. That would be an important finding in itself.
+
+## The grid to fill
+
+| | Best-known | Newest | From elsewhere | Open code we ran | Verdict |
+| --- | --- | --- | --- | --- | --- |
+| **1. Base** | | | | | |
+| **2. Explanation** | | | | | |
+| **3. Language** | | | | | |
+| **Screens** | | | | | |
+| **All layers together** | SurvXAI, TRIAGE, ALEX (in `landscape/`) | | | | |
+
+Keep one grid per layer, then one page that shows how the winners fit together. Works that join all the layers matter most, because almost nobody does it.
 
 ## Where to start looking
 
@@ -33,6 +45,8 @@
 - **Models simple enough to read:** Rudin at Duke, and Caruana at Microsoft.
 - **Which treatment for whom:** Susan Athey and Stefan Wager at Stanford, and Uri Shalit at the Technion.
 - **Do doctors use it well?** Suchi Saria at Johns Hopkins, Marzyeh Ghassemi at MIT, and studies of doctors following wrong advice.
+- **Putting explanations into words:** start with the closest works in `landscape/README.md`, then search for language models paired with explanation methods, and for checkers that catch invented reasons.
+- **Screens:** CDS Hooks and SMART on FHIR, studies of alert fatigue (staff ignoring warnings because there are too many), listening assistants in clinics, and design studies on phones, wearables and glasses.
 - **Judging prediction models:** Richard Riley, Gary Collins, Ewout Steyerberg and Ben Van Calster. Use their checklists, TRIPOD+AI and PROBAST+AI.
 
 The names above come from general knowledge and were not looked up for this note. Check them first.

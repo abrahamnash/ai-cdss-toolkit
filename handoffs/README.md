@@ -30,16 +30,38 @@ The Clinical Decision Atlas lists 9,945 decisions. Nobody can build 9,945 tools 
 
 This list is a guess. Job A's first task is to test it on 100 random Atlas decisions. *Change it if* more than 15 don't fit.
 
+## The layers
+
+Three layers do the thinking. Screens sit on top and only show the result.
+
+| Layer | Its job | It must never | What to search for |
+| --- | --- | --- | --- |
+| **1. Base:** statistics and machine learning | Predict or measure, with a margin of error and the right to say "not sure" | Be complex without beating a simple model at another hospital | Methods, code, outside tests |
+| **2. Explanation** | Show why, in a way that is true to the model. Tested by changing the input and watching the answer | Look convincing while being wrong | Models simple enough to read; ways to explain ones that aren't; tests of whether explanations are true |
+| **3. Language** | Put layer 2 into plain words for a doctor or a patient. Read notes into boxes | Make the prediction, or add a fact. A checker compares its words with the numbers | Translators, plug-ins, checkers, and studies of how often they invent things |
+| **Screens** | Show the answer where the decision happens | Hide the doubt, or change the answer | Hospital record add-ons, phone, voice, wearables, and studies of what busy clinicians really use |
+
+### One answer card, any screen
+
+Layer 3 should end in one standard **answer card**: the answer, the doubt, the reasons, what is missing, the sources, and who decides. Every screen draws the same card in its own way.
+
+| When | Screens | What to check |
+| --- | --- | --- |
+| **Now** | Desktop, and inside the hospital record system | Two open standards, SMART on FHIR and CDS Hooks, let outside tools appear inside a record system |
+| **Next** | Phone and tablet at the bedside; voice in the consultation | Is it safe when only part of the card fits, or when it is only heard? |
+| **Later** | Watch, glasses, a shared screen for doctor and patient, an assistant that listens and prepares the card before it is asked | Does it help, or does it interrupt? |
+
+Design the card first and the screens second. Then an old laptop and a future device can use the same tool. *Test it by* showing one Gaucher card on a desktop, on a phone and read aloud, and checking that a clinician reaches the same understanding from each.
+
 ## What every recipe must contain
 
-1. **A sound base.** A simple statistical model first. A complex one only if it beats the simple one on people from another hospital.
-2. **Honest doubt.** A margin of error, and the right to answer "not sure".
-3. **An explanation that is true to the model,** tested by changing the input and seeing whether the answer changes.
-4. **Plain words.** A language model may word the result and read notes. It never makes the prediction, and a checker compares its words with the numbers.
-5. **A screen a busy person can use.**
-6. **A stop rule,** written before the work starts.
+All three layers, one answer card, at least two screens, and a stop rule written before the work starts.
 
-[`gaucher-cdss`](https://github.com/abrahamnash/gaucher-cdss) is the first worked example. It covers shapes 7, 8 and 10.
+[`gaucher-cdss`](https://github.com/abrahamnash/gaucher-cdss) is the first worked example. It covers shapes 7, 8 and 10, and all three layers: a measuring AI with error bars, an explanation tested by changing the picture, and a language model that only words the result.
+
+## Start from Abraham's own proposal
+
+**To be added:** Abraham's original PhD proposal, which describes the AI-CDSS as he first pictured it. Ask him for it before Job A's stage 2. Where it differs from this page, the proposal wins until he says otherwise.
 
 ## Rules for both jobs
 
