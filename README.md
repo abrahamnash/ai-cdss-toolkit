@@ -1,26 +1,49 @@
 # AI-CDSS toolkit
 
-**Thousands of medical decisions. Four actions. A few designs that could serve most of them.**
+**AI that helps a doctor decide.** An AI clinical decision support system, or AI-CDSS, takes what is known about one patient and helps with one decision. The doctor makes it.
 
-AI-CDSS stands for AI clinical decision support system: software that helps a clinician make one decision.
-
-<img src="assets/actions.webp" alt="Dots, each a medical decision, flow from 37 specialties into a few kinds of action" width="100%">
+[![One example patient: what is known, the tool, and the doctor's decision](assets/opening.webp)](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y)
 
 ### [Open the interactive page](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y)
 
 It is private for now. The same page is in [`explore/`](explore/).
 
-## The configurations
+## 1. It is built in layers
 
-A doctor must **act**. A tool must first **work something out**.
+Three layers think. The fourth shows.
 
-<img src="assets/configurations.webp" alt="One configuration on screen: who does better with a treatment than without it" width="100%">
+![One layer on screen: tap a fact to take it away and watch the answer change](assets/layers.webp)
 
-| Act | Work out |
+| Layer | Its job | Common techniques |
+| --- | --- | --- |
+| **1. Work it out** | Measure or predict, and say how sure it is | Statistics, machine learning |
+| **2. Explain it** | Show why, in a way you can test | Readable models, SHAP, "what if" changes |
+| **3. Say it plainly** | Put it into words, with every number checked | Fixed sentences, language models |
+| **4. Show it** | Put it where the choice is made | A card in the hospital record |
+
+## 2. It helps with one of five kinds of decision
+
+<img src="assets/actions.webp" alt="Dots, each a medical decision, flow from 37 specialties into five kinds of decision" width="100%">
+
+**What is wrong? Which treatment? How much, when, how long? Is another test worth it? Where, and how fast?** By our rules, 97 in 100 of the 9,945 decisions in the Atlas are one of these.
+
+## 3. A configuration is a recipe
+
+One decision, plus the ingredients it needs.
+
+![A decision with its ingredients lit up](assets/recipe.webp)
+
+| Decision | Usual ingredients |
 | --- | --- |
-| Which treatment · How much, and when · Is another test worth it · Where, and how fast | Risk now · Risk later · Getting worse · See and measure · Has it changed · Read the record · Weigh it together |
+| **What is wrong?** | Risk now, see and measure, read the record, weigh it together |
+| **Which treatment?** | Risk later, risk now, weigh it together |
+| **How much, and when?** | Risk later, getting worse, has it changed |
+| **Is another test worth it?** | Risk now, risk later |
+| **Where, and how fast?** | Risk later, getting worse, weigh it together |
 
-## Five principles
+These are starting points, from 200 decisions sorted by two AI reviewers.
+
+## 4. Build it well
 
 1. **Start simple.** A clever model has to earn its place.
 2. **End in an action.** A number helps when it comes with a next step.
@@ -34,7 +57,7 @@ The studies behind them are in [`methods/`](methods/README.md).
 
 | Folder | What you get |
 | --- | --- |
-| [`explore/`](explore/) | The interactive page, and the rules that sort all 9,945 decisions |
+| [`explore/`](explore/) | The interactive pages, and the rules that sort all 9,945 decisions |
 | [`methods/`](methods/README.md) | What works, from 344 papers and projects |
 | [`open-data/`](open-data/README.md) | 244 open datasets, and which are worth your time |
 | [`cdss/`](cdss/README.md) | Working code: predict, explain, put into words, check |
@@ -42,10 +65,13 @@ The studies behind them are in [`methods/`](methods/README.md).
 | [`landscape/`](landscape/README.md) | The wide search behind it all |
 | [`handoffs/`](handoffs/README.md) | The plan, and how to pick up the work |
 
-## Its neighbors
+## Tools built this way
 
-- **The questions:** [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas), 9,945 decisions across 37 specialties.
-- **The tools:** each has its own repo. The first is [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss).
+Each lives in its own repo, with its own evidence.
+
+- [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss): measuring bone disease in Gaucher disease on MRI.
+
+The decisions themselves are in the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas).
 
 ---
 

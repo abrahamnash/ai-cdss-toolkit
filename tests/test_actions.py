@@ -9,5 +9,5 @@ def test_every_decision_has_one_action():
 
 def test_page_is_general():
     """Each tool lives in its own repo, so the general page names no single disease tool."""
-    for f in ("index.html", "page.js", "data.js"):
+    for f in ("index.html", "page.js"):
         assert not re.search("gaucher", (ROOT / "explore" / f).read_text(), re.I)

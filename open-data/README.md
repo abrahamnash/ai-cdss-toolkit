@@ -1,5 +1,7 @@
 # Clinical open data
 
+[![Every dataset as a dot, by how hard it is to get](../assets/data.webp)](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y)
+
 **For this decision, what data could I use, how do I get it, and what is wrong with it?**
 
 This is a list of medical datasets with links. It holds no patient data. An AI filled it in on 31 December 2026, and no clinician has checked it.

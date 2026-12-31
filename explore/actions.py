@@ -1,12 +1,12 @@
-"""Sorts every Atlas decision by what the clinician must do: choose a treatment, how much and when, order a test,
-where and how fast, name the problem, or something else. Rules only, so anyone can read why a decision landed where it did.
+"""Sorts every Atlas decision by what the clinician must do: find what is wrong, choose a treatment, how much and when,
+order a test, where and how fast, or something else. Rules only, so anyone can read why a decision landed where it did.
 The rules were written looking at one half of landscape/data/shapes_sample.csv and scored on the other half.
     python explore/actions.py <atlas folder>     prints the score and the counts"""
 import csv, collections, hashlib, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SAMPLE = os.path.join(HERE, '../landscape/data/shapes_sample.csv')
 CODE = {'4': 'treat', '5': 'dose', '6': 'test', '11': 'where', '1': 'name', '7': 'name'}
-NAMES = {'treat': 'Choose a treatment', 'dose': 'How much, when, how long', 'test': 'Order another test?', 'where': 'Where, how fast, by whom', 'name': 'Name the problem', 'other': 'Something else'}
+NAMES = {'name': 'What is wrong?', 'treat': 'Which treatment?', 'dose': 'How much, when, how long?', 'test': 'Is another test worth it?', 'where': 'Where, and how fast?', 'other': 'Something else'}
 has = lambda p, t: re.search(p, t) is not None
 TEST = r'^(test|order|screen|scan|image|measure|biops|culture|swab|x-ray|sample)\b|^(get|do|repeat|offer|add|use|send|arrange|book|obtain|request|run|check|look for|perform|follow|recheck|re-?image|confirm|go on to|rely on|start with|begin with)\b.*\b(tests?|testing|mri|ct|scans?|x-?rays?|ultrasound|biops\w+|screen\w*|imaging|ecg|echo\w*|angiogra\w+|endoscop\w+|colonoscop\w+|culture\w*|levels?|lumbar puncture|monitoring|eeg|spirometry|sleep study|panel|swab|mammogra\w+|dexa|bone density|smear|genetic|sequencing|assay|catheterization|amniocentesis)\b|^(which|what) (\w+ ){0,4}(tests?|scan|imaging|biopsy|marker|biomarker|sample|screening|image|study|studies|mri|view)\b|^how (often|closely) (to|should) .*(check|scan|image|test|screen|monitor|measure)|look for '
 WHERE = r'^(admit|discharge|refer|transfer|send|triage|hospitali[sz]e|keep .* in hospital|observe .* (hospital|unit))\b|\b(admit|admission|discharge|intensive care|icu|home or|at home, or|outpatient or|or outpatient|to hospital|emergency department|same-day|clinic visit|telehealth|in person|step.?down|hand (it|over)|transport|trauma cent|level of care)\b'

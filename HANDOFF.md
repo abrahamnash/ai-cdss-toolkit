@@ -4,7 +4,7 @@ Last updated 31 December 2026.
 
 | Part | Where it stands | Next |
 | --- | --- | --- |
-| [`explore/`](explore/) | The interactive page is done. Rules sort all decisions, and agree with two AI reviewers on 77 of 96 they had never seen | A clinician checks a sample |
+| [`explore/`](explore/) | Three pages in one file: AI-CDSS explained, open data, hospitals. Rules sort all decisions, and agree with two AI reviewers on 77 of 96 they had never seen | A clinician checks a sample |
 | [`methods/`](methods/README.md) | 344 works found and reviewed, mostly from summaries | [Read ten in full and run code](methods/STAGE3.md). **Waits for Abraham** |
 | [`open-data/`](open-data/README.md) | 77 of 244 datasets checked | Check the rest. **Waits for Abraham** |
 | [`hospitals/`](hospitals/README.md) | 40 profiles. About half passed a fact check, so treat them as leads | Parked. It is an extra, not a step |
