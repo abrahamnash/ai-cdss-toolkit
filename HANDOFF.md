@@ -1,18 +1,19 @@
 # Handoff: AI-CDSS toolkit
 
-Last updated 31 December 2026.
+Last updated 1 January 2027.
 
-**New: any decision becomes code.** `python -m cdss new <atlas-id>` makes a runnable three-layer kit from [`cdss/starter/`](cdss/starter/). A random 60 were made and all passed their own tests. After the Atlas changes, run `python scripts/update_starter.py ../clinical-decision-atlas`. **When job D lands,** connect its richer kits in `configurations/` to this command, so there is one way in and not two.
+**New: any decision becomes code.** `python -m cdss new <atlas-id>` makes a runnable three-layer kit from [`cdss/starter/`](cdss/starter/). A random 60 were made and all passed their own tests. After the Atlas changes, run `python scripts/update_starter.py ../clinical-decision-atlas`. **Job D has landed on the branch `job-d-library`:** the library is filled and the first kit works. Connect `configurations/which-treatment/` to this command, so there is one way in and not two.
 
-**Do this next: [job D](handoffs/D-library-and-kits.md).** Fill the library far and wide, then build five starting kits. Abraham asked for it on 31 December 2026, and is running it in its own chat.
+**Do this next:** the rest of [job D](handoffs/D-library-and-kits.md). Fix the engine faults listed there first, then run the best code (stage 2), then build the other four kits.
 
 | Part | Where it stands | Next |
 | --- | --- | --- |
 | [`explore/`](explore/) | Four pages in one file: AI-CDSS explained, library, open data, hospitals. Rules sort all decisions, and agree with two AI reviewers on 77 of 96 they had never seen | A clinician checks a sample |
-| [`library/`](library/README.md) | About 1,650 papers and 1,440 code projects listed. 344 of them reviewed | [Job D](handoffs/D-library-and-kits.md) |
+| [`library/`](library/README.md) | About 3,200 papers, 2,200 code projects and 353 existing systems. Nine short pages say [what to build with](library/build-with/README.md) | Run the best code. Search computer science conferences |
+| [`configurations/`](configurations/README.md) | **"Which treatment?" works** on invented people: 120 tests. Reviewed by a second AI, which found serious faults, now fixed. No clinician has tested it | Four more kits |
 | [`open-data/`](open-data/README.md) | 77 of 244 datasets checked | Check the rest. **Waits for Abraham** |
 | [`hospitals/`](hospitals/README.md) | 40 profiles. About half passed a fact check, so treat them as leads | Parked. It is an extra, not a step |
-| [`cdss/`](cdss/README.md) | Five decisions, seven ingredients and the XAI methods work on made-up patients. The starter command turns any decision into a kit. 85 tests | Richer kits for the five kinds, in job D |
+| [`cdss/`](cdss/README.md) | Five decisions, seven ingredients and the XAI methods work on made-up patients. The starter command turns any decision into a kit. 85 tests | Fix the faults job D found, listed in [its handoff](handoffs/D-library-and-kits.md) |
 
 **Where things go.** Code, tables and pictures live here. Interactive pages are Claude artifacts, built from `explore/`. Large downloads stay out. Patient data never enters any repo. Each finished tool gets its own repo, and nothing about one disease belongs here.
 

@@ -96,7 +96,8 @@ The studies behind them are in [`library/`](library/README.md).
 | Folder | What you get |
 | --- | --- |
 | [`explore/`](explore/) | The interactive pages, and the rules that sort all 9,945 decisions |
-| [`library/`](library/README.md) | Papers, open code and people for each layer, from medicine and far beyond. Includes the whole van der Schaar lab |
+| [`configurations/`](configurations/README.md) | Full starting kits. The first, "Which treatment?", runs with one command |
+| [`library/`](library/README.md) | Papers, open code, existing systems and people for each layer, from medicine and far beyond. Start with [what to build with, and why](library/build-with/README.md) |
 | [`open-data/`](open-data/README.md) | 244 open datasets, and which are worth your time |
 | [`cdss/`](cdss/README.md) | Working code: five decisions, seven ingredients, seven XAI methods, the checks on them, and the starter command |
 | [`hospitals/`](hospitals/README.md) | Who already works this way |

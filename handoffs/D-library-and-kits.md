@@ -1,5 +1,67 @@
 # Job D: fill the library, then build the five starting kits
 
+## Where it stands, 1 January 2027
+
+| Stage | State |
+| --- | --- |
+| **1. Collect** | **Done.** 20 searches, 2,821 new entries, each with its evidence and weakness. One in ten re-checked. Ten searches failed that check and were gone through again. Pages: [`library/build-with/`](../library/build-with/README.md) |
+| **2. Run the best code** | **Not started.** The three to run for each ingredient are below |
+| **3. Kits** | **One of five.** [`configurations/which-treatment/`](../configurations/which-treatment/README.md) works. 120 tests |
+
+### Pick up here, in this order
+
+**1. Fix these faults in `cdss/`.** The searchers and the reviewer found them by running the engine on invented people. Each needs a test.
+
+| Where | Fault |
+| --- | --- |
+| `WhereHowFast`, `WhichTreatment` | No check on the facts. A blood count in the wrong unit gave "Home". Move `check_facts` from the kit into the engine |
+| `WhereHowFast` | Checks its stop rules after the risk, so getting worse can make them disappear. Ignores how many beds there are. Adds a fixed 0.1 for getting worse, with no source |
+| `HowMuchWhen` | One trend line straight through a dose change, so it often says "keep going" when things are climbing again |
+| `HasItChanged` | Assumes every test swings by 5%. Use the [open table](https://github.com/caraulani/biological-variation) |
+| `AnotherTest` | Says "do the test" when the chance is blank |
+| `WhatIsWrong.best_test` | Picks the test that removes most doubt, even if no result would change the plan |
+| `WhatIsWrong` | One blank fact stops everything. No "two illnesses at once", and no "none of these" |
+| `check_note`, `check_statements` | Let swapped numbers and added facts through. The kit's `strict_check` doesn't |
+| Done | `check_rules` read "yes" as safe. Now only a real True or False counts |
+
+**2. Run the best code (stage 2).** Each in its own sealed environment, on invented people only.
+
+| Ingredient | Run these |
+| --- | --- |
+| Risk now | venn-abers, rms, TabPFN scored with dcurves |
+| Risk later | SurvivalEVAL, JMbayes2, scikit-survival |
+| Getting worse | bayesian_changepoint_detection, landmaRk, Chronos |
+| Has it changed | The Bergen method (we write it), refineR |
+| See and measure | nnU-Net, SynthSeg, BraTS Orchestrator |
+| Weigh it together | rsmaa, dampack, pyAgrum |
+| Which treatment | grf, CRE, evalITR, LIFT-XAI |
+
+**3. Build the other kits.** Start with "Is another test worth it?" or "Where, and how fast?": both have real decisions with good trials behind them. The steps for each are in [`library/build-with/`](../library/build-with/README.md). Copy the shape of the first kit, and have a fresh agent try to break each one before you believe it.
+
+**4. Test the first kit on real trial data.** The International Stroke Trial is open now: 19,435 people, chosen by chance.
+
+### Searches still to do
+
+- Computer science conferences. arXiv refused us, and the other sites were blocked. Cambridge's Liò, Jamnik and Weller, and Munich's Feuerriegel, mostly publish there.
+- Chinese databases (CNKI, Wanfang), and Arabic, French, Turkish, Vietnamese, Thai and Indonesian on the open web.
+- Which CDS Hooks Epic and Oracle really support. English family doctor systems. FDA entries before November 2024. European certificates.
+- Aviation's collision alarms and the 737 MAX, alarm standards, bank rules for models, and England's 2020 exam grades.
+- Corrections to published papers that we couldn't open. Each row says so.
+
+### What the run cost, and what got in the way
+
+- 97 of the 100 web lookups. arXiv and Crossref couldn't be reached, and the literature review skill wasn't there.
+- Helper scripts are in [`library/scripts/`](../library/scripts/): `known.py` (do we have it?), `repo.py` (open a project safely), `check_inbox.py`, `merge.py`, `check_pages.py`. The briefs beside them list the mistakes agents made. **Read those before sending out more.**
+- After any change to a file in `library/inbox/`, run `merge.py`, then `explore/build.py`.
+
+### The one decision for Abraham
+
+**Which real decision should the first kit rebuild?** We suggest closing a small hole in the heart after a stroke (`neurol-046`): few facts, and published trial figures by group. It would get its own repo.
+
+---
+
+# The original brief
+
 **The goal.** Someone with a new medical decision should be able to open this repo, copy a kit, and see the best papers and code for each layer, without starting from a blank page.
 
 ## What we already have. Don't repeat it
