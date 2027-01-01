@@ -1,6 +1,6 @@
 # The engine
 
-The parts of a decision tool, as working code. **Version 0.4, on invented patients only.** It shows that the parts fit together, and nothing about accuracy in real people.
+The parts of a decision tool, as working code. **Version 0.5, on invented patients only.** It shows that the parts fit together, and nothing about accuracy in real people.
 
 ```
 pip install -e .
@@ -19,7 +19,7 @@ python -m pytest
 | Is another test worth it? | `AnotherTest` | Test, or skip it because the result wouldn't change the plan |
 | Where, and how fast? | `WhereHowFast` | Home, ward or intensive care, and who to see first |
 
-Each returns an `Answer`: the headline, the reasons, what would change it, what is still unknown, and the next steps. Safety rules outrank every model. "Nobody knows" is never treated as "no".
+Each returns an `Answer`: the headline, the reasons, what would change it, what is still unknown, and the next steps. Facts are checked first, so a wrong unit stops it. Safety rules outrank every model. "Nobody knows" is never treated as "no".
 
 ## Swap in your own parts
 
@@ -27,10 +27,12 @@ Each returns an `Answer`: the headline, the reasons, what would change it, what 
 | --- | --- | --- |
 | **1. Machine learning base** | `ingredients.py` | `RiskNow`, `RiskLater`, `GettingWorse`, `SeeAndMeasure`, `HasItChanged`, `ReadTheRecord`, `WeighItTogether` |
 | | | `choose_model()` keeps the readable model unless the black box is clearly better |
+| | `facts.py` | Blank, impossible, wrong unit, or a person unlike those it learned from |
+| | [`open_tables/`](open_tables/README.md) | How much 123 lab tests swing in one healthy person, so nobody has to guess |
 | **2. Interpretability and XAI** | `xai.py` | SHAP, LIME, counterfactuals, rule extraction, similar patients, importance, effect curves, image occlusion, concept tests. All work on any model |
 | | `trust.py` | Tests of the explanation itself: does it add up, is it steady, do two methods agree? |
 | | `translate.py` | From what an engineer sees to what a doctor reads |
-| **3. Language** | `language.py`, `check.py` | A language model may reword the reasons, explain the jargon and answer follow-up questions. It can't add anything |
+| **3. Language** | `language.py`, `check.py` | A language model may put the reasons in a better order and join them, word for word. It may also explain the jargon and answer follow-up questions. Those two are checked less strictly, so test them with people |
 
 ```python
 from cdss import RiskNow, Explainer, trust, choose_model
@@ -71,3 +73,11 @@ It reads wording by rule, so a clever sentence could still fool it, and it rejec
 
 
 The thinking behind it, with references, is in [`docs/design.md`](../docs/design.md).
+
+## What it can't do yet
+
+- **It has only met invented people.** Nothing here shows it works on real ones.
+- **"What is wrong?" sees one illness at a time,** unless you give it a yes/no model for each (`separate=`). It notices about two in three people whose illness isn't on its list, in our invented test. It misses the rest.
+- **A few rules are ours, not from a study.** Going up one place when someone is getting worse, and how soon to look again. Settle them with clinicians.
+- **The swing table is for healthy adults.** Ill people can swing more.
+- **Follow-up answers** can't bring in a new fact or number, but our own words could still be twisted.

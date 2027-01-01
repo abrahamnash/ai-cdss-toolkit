@@ -1,46 +1,42 @@
-"""The checker: does the note match the explanation? It errs towards rejecting, because the fallback is always safe."""
+"""The checker: does the note match the explanation? It errs towards rejecting, because our own fixed sentences are always there.
+
+A looser check asks "does each number appear somewhere?", and misses swapped values ("age 2.1, creatinine 81") and added facts ("poorly
+controlled diabetes"). So strict_check allows almost nothing: every one of our sentences must appear once, word for word, apart from a few
+swaps that can't change the meaning. They may come in another order, and be joined with "and". (A looser version let 27 of 34 dishonest notes through.)
+"""
 import re
 
-UP = r"\b(rais\w*|increas\w*|higher|push\w* up|adds? to)\b"
-DOWN = r"\b(lower\w*|reduc\w*|decreas\w*|push\w* down|protect\w*)\b"
 ADVICE = r"\b(should|must|recommend\w*|start|stop|prescribe|order|treat|admit|discharge|diagnos\w*|because of|caused by)\b"
-UNSURE = r"\b(not sure|unsure|uncertain|cannot tell|can't tell)\b"
 
 def _numbers(t):
     return [float(n) for n in re.findall(r"(?<![\w.])-?\d+(?:\.\d+)?", t.replace(",", ""))]
 
+SWAPS = [(r"\bof 100 people like this\b", "out of 100 people like this"), (r"\bout out of\b", "out of"), (r"\b(roughly|around)\b", "about"), (r"\bincreases\b", "raises"), (r"\b(reduces|decreases)\b", "lowers")]
+JOINERS = {"and", "also", "meanwhile"}
+
+def _pieces(text):
+    t = text.lower().replace("\u2019", "'")
+    for a, b in SWAPS: t = re.sub(a, b, t)
+    return re.findall(r"\d+(?:\.\d+)?%?|[a-z']+|[^\sa-z']", t)      # anything unusual, such as another alphabet, stays as a piece of its own and so matches nothing
+
+def strict_check(note, statements, names=None):
+    """An empty list means the note may be shown."""
+    src = [_pieces(s["plain"]) for s in statements]; src = [p[:-1] if p and p[-1] == "." else p for p in src]; got = _pieces(note)
+    def fits(k, left):
+        if not left: return k == len(got)
+        for i in left:
+            a = k + 1 if k and k < len(got) and got[k] in JOINERS and got[k: k + len(src[i])] != src[i] else k; b = a + len(src[i])
+            if got[a:b] == src[i] and b < len(got) and got[b] in ".,;" and fits(b + 1, left - {i}): return True
+        return False
+    if not got and not src or got and got[-1] == "." and fits(0, frozenset(range(len(src)))): return []
+    known = {w for p in src for w in p} | JOINERS | set(".,;"); new = list(dict.fromkeys(w for w in got if w not in known)); return ["not our sentences" + (", and these aren't ours at all: " + " ".join(new[:12]) if new else "")]
+
+def sentences(e):
+    """The explanation from explain(), as the only sentences a note may use."""
+    L = [f"The model puts the chance at {e['risk_percent']}%" + (", and it is not sure either way." if e["answer"] == "not sure" else ".")]
+    L += [f"The {f['name']} of {f['value']}{' ' + f['unit'] if f['unit'] else ''} {f['direction']} the risk." for f in e["factors"]]
+    return [{"plain": t} for t in L + (["This patient differs from those the model learned from."] if e["unusual"] else [])]
+
 def check_note(note, e):
     """Return a list of problems. An empty list means the note may be shown."""
-    bad, low = [], note.lower()
-    allowed = {e["risk_percent"], float(round(e["risk_percent"])), float(e["error_rate_percent"])} | {f["value"] for f in e["factors"]}
-    names = " ".join([e["outcome"]] + [f["name"] + " " + f["unit"] for f in e["factors"]])
-    allowed |= set(_numbers(names))
-    bad += [f"number not in the explanation: {n:g}" for n in _numbers(note) if n not in allowed]
-    if not {e["risk_percent"], float(round(e["risk_percent"]))} & set(_numbers(note)):
-        bad.append("the risk is missing")
-    # Direction is read clause by clause, from the words nearest each factor.
-    for f in e["factors"]:
-        if f["name"].lower() not in low:
-            bad.append(f"factor missing: {f['name']}")
-    for clause in re.split(r"\.(?:\s|$)|;|\bbut\b|\bwhile\b|\bwhereas\b|\balthough\b", low):
-        inside = [f for f in e["factors"] if f["name"].lower() in clause]
-        if not inside:
-            continue
-        rest = clause
-        for f in inside:
-            rest = rest.replace(f["name"].lower(), " ")
-        up, down = bool(re.search(UP, rest)), bool(re.search(DOWN, rest))
-        if up == down:
-            bad.append("direction unclear for: " + ", ".join(f["name"] for f in inside)); continue
-        bad += [f"wrong direction: {f['name']}" for f in inside if (f["direction"] == "raises") != up]
-    if re.search(r"\b(not|no|never|n't)\s+(?:\w+\s+)?(rais|increas|lower|reduc|decreas)", low) or re.search(r"n't\s+(rais|increas|lower|reduc)", low):
-        bad.append("a negated direction can't be checked")
-    if e["answer"] == "not sure" and not re.search(UNSURE, low):
-        bad.append("doesn't say the model is not sure")
-    if e["answer"] != "not sure" and re.search(UNSURE, low):
-        bad.append("says not sure when the model gave an answer")
-    if e["unusual"] and not re.search(r"\b(differs?|different|unlike|unusual|outside)\b", low):
-        bad.append("doesn't warn that this patient is unusual")
-    if re.search(ADVICE, low):
-        bad.append("contains advice or a cause: " + re.search(ADVICE, low).group(0))
-    return bad
+    return strict_check(note, sentences(e))

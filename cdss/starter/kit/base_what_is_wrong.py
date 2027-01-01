@@ -4,12 +4,12 @@ It gives the chance of each answer, says "not sure" when it can't rule one out, 
 """
 from cdss import RiskNow, Rule, WhatIsWrong, choose_model, guarded
 from cdss.ingredients import black_box
-from data.invented import KIT, people
+from data.invented import KIT, OTHER_UNITS, RANGES, people
 
 FACTS = [f["name"] for f in KIT["facts"]]; UNITS = {f["name"]: f["unit"] for f in KIT["facts"]}; OPTIONS = [o["name"] for o in KIT["options"]]
 X, y = people(2500, 1); C, d = people(1200, 2)                      # learn on some people, set the "not sure" limits on others
-model = RiskNow(FACTS, UNITS).fit(X, y, C, d); tool = WhatIsWrong(model, tests=KIT["tests"])
-PERSON = people(40, 9)[0][3]                                       # one invented person, to try it on
+model = RiskNow(FACTS, UNITS, possible=RANGES, other_units=OTHER_UNITS).fit(X, y, C, d); tool = WhatIsWrong(model, tests=KIT["tests"])
+PERSON = next(x for x in people(40, 9)[0][3:] if not model.problems(x))                                       # one invented person, to try it on
 
 RULES = [Rule(r["ask"], r["fact"], r["stops_when"]) for r in KIT["safety"]]        # these outrank the model
 

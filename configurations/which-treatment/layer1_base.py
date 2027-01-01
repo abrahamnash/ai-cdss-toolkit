@@ -13,35 +13,14 @@ from dataclasses import dataclass, field
 import numpy as np
 from scipy import stats
 from cdss import RiskLater, WeighItTogether, choose_model
+from cdss.facts import check_facts
 from cdss.ingredients import black_box
 
 to_lp = lambda p: np.log(-np.log1p(-np.clip(p, 1e-6, 1 - 1e-6))); to_p = lambda z: -np.expm1(-np.exp(np.clip(z, -20, 4)))
 
 
 # --- Step 1. Are the facts fit to use? ----------------------------------------------------------------------------------
-def check_facts(spec, x, seen=None):
-    """Returns a list of problems, each {"kind", "fact", "text"}. Nothing is ever corrected silently. seen: the people it learned from."""
-    bad = []
-    if len(x) != len(spec): raise ValueError(f"Expected {len(spec)} facts, in the order of kit.json, and got {len(x)}.")
-    for f, v in zip(spec, x):
-        n, u = f["name"], f["unit"]; lo, hi = f["possible"]; say = lambda k, t: bad.append({"kind": k, "fact": n, "text": t})
-        try: v = float("nan") if v is None or v == "" else float(v)
-        except (TypeError, ValueError): say("impossible", f"The {n} is not a number: {v!r}."); continue
-        if np.isnan(v): say("missing", f"What is the {n}?" if u != "yes/no" else f"Has this person had {n}?"); continue
-        if u == "yes/no":
-            if v not in (0, 1): say("impossible", f"{n[0].upper() + n[1:]} should be yes or no, not {v:g}.")
-            continue
-        if not lo <= v <= hi:
-            fits = [o for o in f.get("other_units", []) if lo <= v * o["times"] <= hi]
-            say("unit" if fits else "impossible", f"The {n} of {v:g} {u} isn't possible. " + (f"It looks like {fits[0]['unit']}. In {u} that would be {v * fits[0]['times']:.1f}. Check it, and enter it again." if fits else "Check it, and enter it again."))
-    if not bad and seen is not None:
-        S = np.asarray(seen, float); z = np.asarray(x, float); lo, hi = np.percentile(S, .5, axis=0), np.percentile(S, 99.5, axis=0)
-        odd = [(f, v) for f, v, a, b in zip(spec, z, lo, hi) if f["unit"] != "yes/no" and not a <= v <= b]
-        for f, v in odd: bad.append({"kind": "unlike", "fact": f["name"], "text": f"The {f['name']} of {v:g} {f['unit']} is outside almost everyone it learned from."})
-        if not odd:            # each fact can be ordinary while the mix is not
-            C = np.linalg.pinv(np.cov(S.T)); m = S.mean(0); d = lambda Z: np.einsum("ij,jk,ik->i", Z - m, C, Z - m)
-            if d(z[None])[0] > np.percentile(d(S), 99.9): bad.append({"kind": "unlike", "fact": "", "text": "Each fact is ordinary, but this mix of facts is very rare among the people it learned from."})
-    return bad
+# check_facts is the engine's own: cdss/facts.py
 
 
 # --- Step 2. This person's risk -----------------------------------------------------------------------------------------

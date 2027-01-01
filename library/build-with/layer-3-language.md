@@ -5,7 +5,7 @@
 | Job | Use | Licence | Its limit |
 | --- | --- | --- | --- |
 | Say it | Fixed sentences: `translate.py`, or the kit's `layer3_words.py` | Ours | Plain |
-| Check by rule | The kit's `strict_check`. It catches swapped numbers, which the engine's checker misses | Ours | Rejects nearly every rewording, on purpose. A looser version let 27 of 34 dishonest notes through |
+| Check by rule | The engine's `strict_check`. It catches swapped numbers and added facts | Ours | Rejects nearly every rewording, on purpose. A looser version let 27 of 34 dishonest notes through |
 | Check by model | [MedVAL](https://doi.org/10.1038/s41746-026-03084-5), small enough to run on your own computer | MIT | Let about a quarter of unsafe texts through |
 | The rival checker | [MiniCheck](https://github.com/Liyan06/MiniCheck) | Apache-2.0. To sell with its best version, you must ask the company | No medical test in its readme |
 | Show which part of the record each claim came from | [OpenMRS Chart Search AI](https://github.com/openmrs/openmrs-module-chartsearchai) | MPL-2.0 in its readme | No clinic study |

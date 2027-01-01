@@ -14,18 +14,18 @@ NAMES, UNITS = ["temperature", "age", "a recent fall", "fluid on the scan"], {"t
 
 def later(n, seed):
     """Another invented world: who gets worse over 24 hours. Some people leave before then."""
-    r = np.random.default_rng(seed); X = np.column_stack([r.normal(82, 14, n), r.normal(96, 2.2, n), r.normal(60, 15, n)]); h = .012 * np.exp(.055 * (X[:, 0] - 82) - .38 * (X[:, 1] - 96) + .02 * (X[:, 2] - 60)); t = r.exponential(1 / h); leave = r.uniform(6, 40, n); T = np.minimum(np.minimum(t, leave), 24)
+    r = np.random.default_rng(seed); X = np.column_stack([r.normal(82, 14, n), np.minimum(r.normal(96, 2.2, n), 100), r.normal(60, 15, n)]); h = .012 * np.exp(.055 * (X[:, 0] - 82) - .38 * (X[:, 1] - 96) + .02 * (X[:, 2] - 60)); t = r.exponential(1 / h); leave = r.uniform(6, 40, n); T = np.minimum(np.minimum(t, leave), 24)
     return X, T, (t <= leave) & (t <= 24), h
 
 def what_is_wrong():
     X, y = people(3000, 1); C, d = people(1500, 2)
-    return WhatIsWrong(RiskNow(NAMES, UNITS).fit(X, y, C, d), tests={"joint fluid test": {"condition A": .9, "condition B": .05, "condition C": .05}, "X-ray": {"condition A": .1, "condition B": .7, "condition C": .3}},
+    return WhatIsWrong(RiskNow(NAMES, UNITS, possible={"temperature": (80, 112), "age": (0, 120), "fluid on the scan": (0, 5000)}, other_units={"temperature": [{"unit": "°C plus 32", "times": 1.8}]}).fit(X, y, C, d), tests={"joint fluid test": {"condition A": .9, "condition B": .05, "condition C": .05}, "X-ray": {"condition A": .1, "condition B": .7, "condition C": .3}},
                        record=ReadTheRecord({"a recent fall": ["fell", "fall", "tripped"]}), pictures={"fluid on the scan": SeeAndMeasure("fluid on the scan", (1., 1.))})
 
 def scan(area, seed=0):
     r = np.random.default_rng(seed); q = np.sqrt(area / np.pi); b, a = np.mgrid[:64, :64]; return ((a - 32) ** 2 + (b - 32) ** 2 < q * q) * 1. + r.normal(0, .08, (64, 64))
 
-def survival(): X, T, E, _ = later(2500, 3); return RiskLater(["heart rate", "oxygen level", "age"], {"heart rate": "a minute", "oxygen level": "%", "age": "years"}).fit(X, T, E)
+def survival(): X, T, E, _ = later(2500, 3); return RiskLater(["heart rate", "oxygen level", "age"], {"heart rate": "a minute", "oxygen level": "%", "age": "years"}, possible={"heart rate": (20, 250), "oxygen level": (40, 100), "age": (0, 120)}).fit(X, T, E)
 
 def which_treatment(risk):
     return WhichTreatment(risk, "getting worse", 24, {"watchful waiting": {"effect": 1., "harms": {"a bad bleed": .002}}, "medicine one": {"effect": (.6, .45, .8), "harms": {"a bad bleed": (.03, .02, .04)}}, "medicine two": {"effect": (.7, .5, .95), "harms": {"a bad bleed": (.01, .005, .02)}}},

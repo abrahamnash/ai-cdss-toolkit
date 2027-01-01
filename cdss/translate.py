@@ -2,11 +2,10 @@
 
 Each function takes one kind of raw explanation and returns statements:
     {"kind", "plain", "must": words a note has to keep, "numbers": the only numbers it may use, "direction"}
-`plain` is always safe to show as it is. A language model may reword it, and check_statements() compares the result.
+`plain` is always safe to show as it is. A language model may put statements in another order, and check_statements() compares the result.
 """
-import re
 import numpy as np
-from .check import UP, DOWN, ADVICE, _numbers
+from .check import _numbers, strict_check
 
 def _s(kind, plain, must, direction=None):
     return {"kind": kind, "plain": plain, "must": [m.lower() for m in must], "numbers": _numbers(plain), "direction": direction}
@@ -63,26 +62,5 @@ def from_saliency_map(heat, regions, top=2):
     return out
 
 def check_statements(note, statements):
-    """Compare a reworded note with the statements it came from. An empty list means it may be shown."""
-    low, bad = note.lower(), []
-    allowed = {n for s in statements for n in s["numbers"]}
-    bad += [f"number not in the explanation: {n:g}" for n in _numbers(note) if n not in allowed]
-    for s in statements:
-        gone = [m for m in s["must"] if m not in low]
-        if gone: bad.append(f"left out of the {s['kind']} statement: {', '.join(gone)}"); continue
-        if s["numbers"] and not set(s["numbers"]) <= set(_numbers(note)): bad.append(f"a number is missing from the {s['kind']} statement")
-        if s["direction"]:
-            here = [c for c in re.split(r"\.(?:\s|$)|;|\bbut\b|\bwhile\b|\bwhereas\b", low) if s["must"][0] in c]
-            text = " ".join(here).replace(s["must"][0], " ")
-            up = bool(re.search(UP, text)) if s["kind"] == "attribution" else bool(re.search(r"\bmore\b", text))
-            down = bool(re.search(DOWN, text)) if s["kind"] == "attribution" else bool(re.search(r"\bless\b", text))
-            if up == down: bad.append(f"direction unclear: {s['must'][0]}")
-            elif up != (s["direction"] in ("raises", "more")): bad.append(f"wrong direction: {s['must'][0]}")
-    # An option's own name may hold a word such as "stop". The name is fine inside a sentence, but not alone, where it reads as an order
-    names = sorted({m for s in statements for m in s["must"] if re.search(ADVICE, m)}, key=len, reverse=True); left = low.replace("not a treatment", "")
-    for n in names:
-        if any(n in c and len(re.sub(r"[^a-z]", "", c.replace(n, ""))) < 8 for c in re.split(r"[.!?;:]\s*", low)): bad.append(f"reads as an instruction: {n}")
-        left = left.replace(n, " ")
-    advice = re.search(ADVICE, left)
-    if advice: bad.append("contains advice or a cause: " + advice.group(0))
-    return bad
+    """Compare a note with the statements it came from. An empty list means it may be shown. See check.py for why it is strict."""
+    return strict_check(note, statements)

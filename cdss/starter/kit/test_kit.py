@@ -8,6 +8,10 @@ SAFE = {r["fact"]: not r["stops_when"] for r in base.KIT["safety"]}
 def test_it_answers_and_says_what_to_do_next(): a = base.ask(facts=SAFE); assert a.headline and a.next_steps and a.why
 def test_nobody_knows_is_never_treated_as_no():
     if base.KIT["decision"]["kind"] != "where-how-fast": assert base.ask(facts={}).answer == "need_facts"
+def test_a_blank_or_impossible_fact_stops_it():
+    if base.KIT["decision"]["kind"] == "how-much-when": t, v = base.PERSON; assert base.ask((t, v[:-1] + [None]), SAFE).answer == "need_facts"; return
+    x = list(base.PERSON); x[0] = 999; assert base.ask(x, SAFE).answer == "check_facts"
+    if base.KIT["decision"]["kind"] != "what-is-wrong": x[0] = None; assert base.ask(x, SAFE).answer == "need_facts"      # that kind can sometimes answer with a gap, and says so
 def test_a_safety_rule_outranks_the_model():
     r = base.KIT["safety"][0]; a = base.ask(facts={r["fact"]: r["stops_when"]}); k = base.KIT["decision"]["kind"]
     if k == "which-treatment": assert r["applies_to"] in a.numbers["barred"]

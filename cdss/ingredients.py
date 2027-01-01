@@ -10,7 +10,7 @@
 
 Each one gives a number, how sure it is, and a reason. Swap any of them for your own: the decisions only use the methods below.
 """
-import json, re
+import csv, difflib, json, pathlib, re
 from dataclasses import dataclass, field
 import numpy as np
 from scipy import ndimage, stats
@@ -19,6 +19,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
+from .facts import Checked
 from .translate import _s
 from .xai import Explainer
 
@@ -28,15 +29,18 @@ def black_box(): return HistGradientBoostingClassifier(max_iter=200, learning_ra
 
 
 @dataclass
-class RiskNow:
+class RiskNow(Checked):
     """How likely is each answer today? Calibrated, and allowed to say "not sure".
 
     learner: any scikit-learn classifier with predict_proba. Start with readable(). See choose_model() before using a black box.
+    possible: fact -> (lowest, highest) a living person can have. other_units: fact -> [{"unit": "g/L", "times": 0.1}]. Both catch slips: see facts.py.
     """
     names: list
     units: dict = field(default_factory=dict)
     learner: object = None
     miss: float = 0.1            # each true answer should be ruled out at most this often
+    possible: dict = field(default_factory=dict)
+    other_units: dict = field(default_factory=dict)
 
     def fit(self, X, y, X_check, y_check):
         """Learn on (X, y). Set the "not sure" limits on different people (X_check, y_check)."""
@@ -44,7 +48,31 @@ class RiskNow:
         self.model_ = (self.learner or readable()).fit(X, y); self.answers_ = [c.item() if hasattr(c, 'item') else c for c in self.model_.classes_]; P = self.model_.predict_proba(self.X_check_); self.limit_ = {}
         for j, c in enumerate(self.answers_):
             s = np.sort(1 - P[yc == c, j]); k = int(np.ceil((len(s) + 1) * (1 - self.miss))); self.limit_[c] = float(s[k - 1]) if 0 < k <= len(s) else 1.
-        self.low_, self.high_ = np.percentile(X, .5, axis=0), np.percentile(X, 99.5, axis=0); return self
+        self.low_, self.high_ = np.percentile(X, .5, axis=0), np.percentile(X, 99.5, axis=0); self.shape_ = {}; self.y_check_ = yc; pooled = np.diag(X.var(0) + 1e-12) * .01
+        for c in self.answers_:          # what people with each answer look like, and how far from that 99 in 100 of them stay
+            Z = X[y == c]; m = Z.mean(0); C = np.linalg.inv(np.atleast_2d(np.cov(Z.T)) + pooled); D = np.sort(self._far(self.X_check_[yc == c], m, C)); k = int(np.ceil((len(D) + 1) * .99)); self.shape_[c] = (m, C, float(D[k - 1]) if 0 < k <= len(D) else np.inf)
+        return self
+
+    @staticmethod
+    def _far(Z, m, C): return np.einsum("ij,jk,ik->i", Z - m, C, Z - m)
+
+    def fits(self, x):
+        """answer -> does this person look like the people who had it? If none fits, the true answer may not be on the list."""
+        x = np.atleast_2d(np.asarray(x, float)); return {c: bool(self._far(x, m, C)[0] <= far) for c, (m, C, far) in self.shape_.items()}
+
+    def with_gaps(self, x, near=200, rare=.05):
+        """An answer when some facts are blank. Each gap is filled with what the most similar people had, many times over. A yes/no gap is always tried both ways.
+
+        Returns chances, the answers still possible under any likely filling, and the blanks, the one that matters most first.
+        """
+        x = np.asarray(x, float); gap = [i for i, v in enumerate(x) if np.isnan(v)]; known = [i for i in range(len(x)) if i not in gap]; sd = self.X_.std(0) + 1e-12
+        N = self.X_[np.argsort((((self.X_[:, known] - x[known]) / sd[known]) ** 2).sum(1))[:near]]; F = np.repeat(x[None], len(N), 0); F[:, gap] = N[:, gap]; P = self.model_.predict_proba(F); sets = [F]
+        for i in gap:
+            if self.units.get(self.names[i]) == "yes/no":
+                for v in (0., 1.): G = F.copy(); G[:, i] = v; sets.append(G)
+        left = [c for c in self.answers_ if any(np.mean([c in self.still_possible(z) for z in G]) >= rare for G in sets)]; mid = np.median(F, 0); moves = {}
+        for i in gap: G = np.repeat(mid[None], len(F), 0); G[:, i] = F[:, i]; G = np.vstack([G, *([np.r_[mid[:i], v, mid[i + 1:]][None] for v in (0., 1.)] if self.units.get(self.names[i]) == "yes/no" else [])]); moves[i] = float(np.ptp(self.model_.predict_proba(G), axis=0).sum())
+        return dict(zip(self.answers_, P.mean(0).tolist())), left, sorted(gap, key=moves.get, reverse=True)
 
     def chances(self, x): return dict(zip(self.answers_, self.model_.predict_proba(np.atleast_2d(np.asarray(x, float)))[0].tolist()))
     def chance(self, X, answer=1): return self.model_.predict_proba(np.atleast_2d(np.asarray(X, float)))[:, self.answers_.index(answer)]
@@ -84,7 +112,7 @@ def choose_model(simple, complex_, X, y, margin=0.02, draws=500, seed=0):
 
 
 @dataclass
-class RiskLater:
+class RiskLater(Checked):
     """How likely is it by a given time? People who left early still count for the time they were watched.
 
     A discrete-time survival model: a readable risk for each period, multiplied up. Assumes leaving early isn't itself a sign of illness.
@@ -93,6 +121,8 @@ class RiskLater:
     units: dict = field(default_factory=dict)
     periods: int = 8
     learner: object = None
+    possible: dict = field(default_factory=dict)        # as in RiskNow
+    other_units: dict = field(default_factory=dict)
 
     def fit(self, X, time, event):
         X, time, event = np.asarray(X, float), np.asarray(time, float), np.asarray(event).astype(bool); self.X_ = X; self.edges_ = np.linspace(0, time.max(), self.periods + 1)[1:]; self.width_ = self.edges_[0]
@@ -124,7 +154,9 @@ class GettingWorse:
     bad: str = "above"           # is it bad to be "above" or "below" the limit?
 
     def fit(self, times, values):
-        t, v = np.asarray(times, float), np.asarray(values, float); o = np.argsort(t); self.t_, self.v_ = t[o], v[o]; n = len(t)
+        t, v = np.asarray(times, float), np.asarray(values, float); o = np.argsort(t, kind="stable")
+        if not (np.isfinite(t).all() and np.isfinite(v).all()): raise ValueError("A trend can't use blank readings.")
+        self.t_, self.v_ = t[o], v[o]; n = len(t)
         if n < 3 or np.ptp(t) == 0: raise ValueError("A trend needs at least three readings at different times.")
         self.slope_, self.start_ = np.polyfit(self.t_, self.v_, 1); r = self.v_ - self.start_ - self.slope_ * self.t_; self.df_ = n - 2
         self.s_ = float(np.sqrt((r ** 2).sum() / self.df_)); self.mt_ = self.t_.mean(); self.sxx_ = ((self.t_ - self.mt_) ** 2).sum(); return self
@@ -153,18 +185,39 @@ class GettingWorse:
 class HasItChanged:
     """Is the change bigger than two readings of an unchanged person would differ by? (Reference change value, Harris and Yasaka 1983.)
 
-    test_noise, natural_swing: each as a percentage of the value (coefficient of variation).
+    test_noise: how much your own lab's test varies. natural_swing: how much the real value moves in one person. Each as a percentage of the value.
+    Neither has a default, because tests differ: sodium hardly moves, and some hormones swing by a fifth. from_table() looks the swing up.
+    Limits are worked out on a log scale, so a rise needs to be larger than a fall, and a test that swings a lot can still show a real fall
+    (Fernández-Calle 2022, https://doi.org/10.1515/cclm-2021-0904).
     """
     name: str
     unit: str = ""
-    test_noise: float = 5.
-    natural_swing: float = 5.
+    test_noise: float = None
+    natural_swing: float = None
+    source: str = ""             # where the swing came from
 
-    def needed(self): return 1.96 * np.sqrt(2) * np.hypot(self.test_noise, self.natural_swing)
+    def __post_init__(self):
+        for what, v in (("test_noise (from your own lab)", self.test_noise), ("natural_swing (see from_table)", self.natural_swing)):
+            if v is None or not np.isfinite(v) or v < 0: raise ValueError(f"Say how much the {self.name} can swing by itself: {what}, in percent. It isn't guessed.")
+
+    @classmethod
+    def from_table(cls, test, unit="", test_noise=None):
+        """The swing of 123 lab tests in healthy people, from open_tables/swing.csv. Ill people can swing more. Name the test as the table does, or by its short name."""
+        R = list(csv.DictReader(open(pathlib.Path(__file__).parent / "open_tables/swing.csv", encoding="utf-8"))); by = {k.lower(): r for r in R for k in (r["test"], r["short_name"]) if k}; r = by.get(test.lower())
+        if r is None: raise ValueError(f"The table has no {test}. " + (f"Did you mean {', '.join(near)}? " if (near := difflib.get_close_matches(test.lower(), by, 3)) else "") + "Find its swing in a paper and pass it as natural_swing.")
+        if test_noise is None: raise ValueError(f"Ask your own lab how much its {test} test varies over months, in percent, and pass it as test_noise.")
+        return cls(test, unit, test_noise, float(r["swing_percent"]), f"Healthy adults, https://doi.org/{r['doi']}")
+
+    def limits(self):
+        """(the fall, the rise) in percent that chance alone would rarely pass."""
+        w = 1.96 * np.sqrt(2 * (np.log1p((self.test_noise / 100) ** 2) + np.log1p((self.natural_swing / 100) ** 2))); return float(-100 * np.expm1(-w)), float(100 * np.expm1(w))
+
     def check(self, before, after):
-        c = 100 * (after - before) / before; real = abs(c) > self.needed(); u = f" {self.unit}" if self.unit else ""
+        u = f" {self.unit}" if self.unit else ""
+        if before <= 0 or after < 0: return {"real": None, "percent": None, "needed": None, "source": self.source, "statement": _s("change", f"The {self.name} went from {before:g}{u} to {after:g}{u}. A change from there can't be judged as a percentage.", [self.name, "can't be judged"])}
+        fall, rise = self.limits(); c = 100 * (after - before) / before; need = rise if c > 0 else fall; real = abs(c) > need
         text = f"The {self.name} went from {before:g}{u} to {after:g}{u}. " + ("That is more than chance alone would explain." if real else "A change that size can happen by chance, so repeat it before acting.")
-        return {"real": bool(real), "percent": float(c), "needed": float(self.needed()), "statement": _s("change", text, [self.name, "more than chance" if real else "by chance"])}
+        return {"real": bool(real), "percent": float(c), "needed": need, "source": self.source, "statement": _s("change", text, [self.name, "more than chance" if real else "by chance"])}
 
 
 @dataclass

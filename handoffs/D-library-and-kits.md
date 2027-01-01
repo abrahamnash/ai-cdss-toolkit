@@ -10,6 +10,26 @@
 
 ### Pick up here, in this order
 
+**1. The engine faults are fixed** (1 January 2027). Each has a test that failed before the fix, in [`tests/test_faults.py`](../tests/test_faults.py).
+
+| Where | What it does now |
+| --- | --- |
+| `WhereHowFast`, `WhichTreatment` | Check the facts first ([`cdss/facts.py`](../cdss/facts.py)). A likely wrong unit is named and nothing is worked out |
+| `WhereHowFast` | Safety rules come before the risk. A full ward is said out loud and never means a less watched place. The hidden 0.1 is gone: order is by place, then chance |
+| `HowMuchWhen` | Tell it when the dose changed (`changed_at`) and it looks only at readings since. Untold, it still notices a clear turn towards the limit |
+| `HasItChanged` | No default swing. `from_table()` uses the open table. Your own lab's noise must be given |
+| `AnotherTest` | Asks for a blank chance. Questions one typed as 30 in place of 0.30 |
+| `WhatIsWrong.best_test` | Picks the test most likely to change the plan, or says none would |
+| `WhatIsWrong` | Can answer with a gap if it makes no difference, can say "none of these", and sees two at once if given a model for each |
+| `check_note`, `check_statements` | Now use the kit's strict check, moved to [`cdss/check.py`](../cdss/check.py) |
+
+Still open: no clinician has read these rules, and a fresh reviewer should try to break them again.
+
+**2. Run the best code** | **Not started.** The three to run for each ingredient are below |
+| **3. Kits** | **One of five.** [`configurations/which-treatment/`](../configurations/which-treatment/README.md) works. 120 tests |
+
+### Pick up here, in this order
+
 **1. Fix these faults in `cdss/`.** The searchers and the reviewer found them by running the engine on invented people. Each needs a test.
 
 | Where | Fault |

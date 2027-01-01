@@ -1,18 +1,14 @@
 """Layer 3, the words. Fixed sentences first. A language model may smooth them, and only a version that passes `strict_check` is shown.
 
-The engine's own checker asks whether each number appears somewhere. That misses swapped values ("age 2.1, creatinine 81") and added
-facts ("poorly controlled diabetes"). strict_check is much harder to fool, because it allows almost nothing: every one of our sentences must
-appear once, word for word, apart from a few swaps that can't change the meaning. They may come in another order, and be joined with "and".
-So a language model can only do a little here. That is the price of being sure. (A looser version let 27 of 34 dishonest notes through.)
+strict_check is the engine's own, in cdss/check.py. It allows our sentences, word for word, in any order. That is the price of being sure.
 """
 import re
 import numpy as np
 from cdss import TERMS, Answer
+from cdss.check import strict_check
 from cdss.translate import _s
 from . import layer2_xai as L2
 
-SWAPS = [(r"\bof 100 people like this\b", "out of 100 people like this"), (r"\bout out of\b", "out of"), (r"\b(roughly|around)\b", "about"), (r"\bincreases\b", "raises"), (r"\b(reduces|decreases)\b", "lowers")]
-JOINERS = {"and", "also", "meanwhile"}
 WORDS = {**TERMS,
     "this time span": ("The chance counts everyone who has it in that time, allowing for people who die of something else first.", "It says nothing about what happens later."),
     "average effect": ("How much the medicine changed things across everyone in the trial.", "One person can do better or worse than the average, and often nobody can tell who."),
@@ -22,23 +18,6 @@ n100 = lambda p: "0" if p == 0 else "fewer than 1" if p < .005 else "more than 9
 join = lambda L: L[0] if len(L) < 2 else ", ".join(L[:-1]) + " and " + L[-1]
 cap = lambda t: t[:1].upper() + t[1:]
 
-
-def _pieces(text):
-    t = text.lower().replace("\u2019", "'")
-    for a, b in SWAPS: t = re.sub(a, b, t)
-    return re.findall(r"\d+(?:\.\d+)?%?|[a-z']+|[^\sa-z']", t)      # anything unusual, such as another alphabet, stays as a piece of its own and so matches nothing
-
-def strict_check(note, statements, names=None):
-    """An empty list means the note may be shown. It errs towards rejecting, because the fixed sentences are always there."""
-    src = [_pieces(s["plain"]) for s in statements]; src = [p[:-1] if p and p[-1] == "." else p for p in src]; got = _pieces(note)
-    def fits(k, left):
-        if not left: return k == len(got)
-        for i in left:
-            a = k + 1 if k and k < len(got) and got[k] in JOINERS and got[k: k + len(src[i])] != src[i] else k; b = a + len(src[i])
-            if got[a:b] == src[i] and b < len(got) and got[b] in ".,;" and fits(b + 1, left - {i}): return True
-        return False
-    if got and got[-1] == "." and fits(0, frozenset(range(len(src)))): return []
-    known = {w for p in src for w in p} | JOINERS | set(".,;"); new = list(dict.fromkeys(w for w in got if w not in known)); return ["not our sentences" + (", and these aren't ours at all: " + " ".join(new[:12]) if new else "")]
 
 def say(statements, names=None, llm=None):
     plain = " ".join(s["plain"] for s in statements)

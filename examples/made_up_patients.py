@@ -25,7 +25,7 @@ def build(seed=1):
 def good_llm(e):  # stands in for a language model that behaves
     s = f"The model puts the chance at {e['risk_percent']}%"
     s += ", and it is not sure either way." if e["answer"] == "not sure" else "."
-    s += "".join(f" The {f['name']} of {f['value']} {f['direction']} the risk." for f in e["factors"])
+    s += "".join(f" The {f['name']} of {f['value']}{' ' + f['unit'] if f['unit'] else ''} {f['direction']} the risk." for f in e["factors"])
     return s + (" This patient differs from those the model learned from." if e["unusual"] else "")
 
 def stand_in(prompt):  # a real language model gets the same prompt

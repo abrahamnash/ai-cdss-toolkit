@@ -20,7 +20,7 @@ def test_best_test_is_the_one_that_separates_them(): assert W.best_test({"condit
 
 def test_treatment_rules_outrank_the_sums():
     x = [105, 92, 75]; assert T(x, {"past_bleed": True}).numbers["best"] != "medicine one" and "ruled out" in T(x, {"past_bleed": True}).text() and T(x).answer == "need_facts"
-def test_low_risk_people_gain_little_from_treatment(): assert T([60, 101, 35], {"past_bleed": False}).numbers["best"] == "watchful waiting"
+def test_low_risk_people_gain_little_from_treatment(): assert T([60, 99, 35], {"past_bleed": False}).numbers["best"] == "watchful waiting"
 def test_what_they_mind_can_change_the_answer():
     x = [96, 93, 70]; a = T(x, {"past_bleed": False}); t = {h: T.weigh.tipping_point(a.numbers["options"], h) for h in T.weigh.minds}; h, v = next((h, v) for h, v in t.items() if v); assert WeighItTogether({**T.weigh.minds, h: v["minds"]}).weigh(a.numbers["options"], 1)["best"] == v["then"] != a.numbers["best"]
 

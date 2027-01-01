@@ -2,9 +2,9 @@
 
 Last updated 1 January 2027.
 
-**New: any decision becomes code.** `python -m cdss new <atlas-id>` makes a runnable three-layer kit from [`cdss/starter/`](cdss/starter/). A random 60 were made and all passed their own tests. After the Atlas changes, run `python scripts/update_starter.py ../clinical-decision-atlas`. **Job D has landed on the branch `job-d-library`:** the library is filled and the first kit works. Connect `configurations/which-treatment/` to this command, so there is one way in and not two.
+**New: any decision becomes code.** `python -m cdss new <atlas-id>` makes a runnable three-layer kit from [`cdss/starter/`](cdss/starter/). A random 60 were made and all passed their own tests. After the Atlas changes, run `python scripts/update_starter.py ../clinical-decision-atlas`. **Job D has landed:** the library is filled and the first kit works. Connect `configurations/which-treatment/` to this command, so there is one way in and not two.
 
-**Do this next:** the rest of [job D](handoffs/D-library-and-kits.md). Fix the engine faults listed there first, then run the best code (stage 2), then build the other four kits.
+**Do this next:** the rest of [job D](handoffs/D-library-and-kits.md). The engine faults are fixed. Run the best code (stage 2), then build the other four kits.
 
 | Part | Where it stands | Next |
 | --- | --- | --- |
@@ -13,7 +13,7 @@ Last updated 1 January 2027.
 | [`configurations/`](configurations/README.md) | **"Which treatment?" works** on invented people: 120 tests. Reviewed by a second AI, which found serious faults, now fixed. No clinician has tested it | Four more kits |
 | [`open-data/`](open-data/README.md) | 77 of 244 datasets checked | Check the rest. **Waits for Abraham** |
 | [`hospitals/`](hospitals/README.md) | 40 profiles. About half passed a fact check, so treat them as leads | Parked. It is an extra, not a step |
-| [`cdss/`](cdss/README.md) | Five decisions, seven ingredients and the XAI methods work on made-up patients. The starter command turns any decision into a kit. 85 tests | Fix the faults job D found, listed in [its handoff](handoffs/D-library-and-kits.md) |
+| [`cdss/`](cdss/README.md) | Five decisions, seven ingredients and the XAI methods work on made-up patients. The starter command turns any decision into a kit. The eight faults job D found are fixed. 133 tests, and 120 more for the first kit | A clinician reads the rules |
 
 **Where things go.** Code, tables and pictures live here. Interactive pages are Claude artifacts, built from `explore/`. Large downloads stay out. Patient data never enters any repo. Each finished tool gets its own repo, and nothing about one disease belongs here.
 
@@ -21,9 +21,9 @@ To rebuild the page: `python explore/build.py ../clinical-decision-atlas`.
 
 ## State
 
-- **Going public.** Abraham decided this on 1 January 2027, for this repo and the Atlas. He has to flip the switch himself on GitHub (Settings, General, Danger Zone). Treat everything pushed here as visible to anyone, every branch included. Check for contact details, private notes and file paths before each push.
+- **Going public.** Abraham decided this on 1 January 2027, for this repo and the Atlas. Both have been public since then. Treat everything pushed here as visible to anyone, every branch included. Check for contact details, private notes and file paths before each push.
 
-- Version 0.4 works from start to finish on made-up patients. All tests pass.
+- Version 0.5 works from start to finish on made-up patients. All tests pass.
 - The toolkit itself has never seen a real patient or a real language model. One tool built this way, `iv-to-oral-cdss`, has been run on 50 real anonymous records. The sentences come from a simple stand-in.
 
 ## What we decided
