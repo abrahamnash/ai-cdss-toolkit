@@ -20,7 +20,7 @@ To rebuild the page: `python explore/build.py ../clinical-decision-atlas`.
 
 ## State
 
-- **Public since 1 January 2027,** with the Atlas, at Abraham's request. Everything pushed here is visible to anyone at once, every branch included. Check for contact details, private notes and file paths before each push.
+- **Going public.** Abraham decided this on 1 January 2027, for this repo and the Atlas. He has to flip the switch himself on GitHub (Settings, General, Danger Zone). Treat everything pushed here as visible to anyone, every branch included. Check for contact details, private notes and file paths before each push.
 
 - Version 0.4 works from start to finish on made-up patients. All tests pass.
 - The toolkit itself has never seen a real patient or a real language model. One tool built this way, `iv-to-oral-cdss`, has been run on 50 real anonymous records. The sentences come from a simple stand-in.
