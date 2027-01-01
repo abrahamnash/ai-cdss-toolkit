@@ -39,6 +39,6 @@ def gate(x):
 data = [[x['name'], x['kind'], gate(x), [wd[y.strip()] for y in x['actions'].split(';') if y.strip() in wd], x['link'], x['people'][:80], x['known_faults'][:170], ['start here', 'useful', 'only if needed', ''].index(x['verdict'])] for x in ds]
 placed = {s['nct_id'] for s in L('landscape/data/sites.csv') if s['lat']}; trials = [t for t in T.values() if t['status'] in run and t['nct_id'] in placed]
 import library; count, fields = library.build(); print('library.js', count, fields, 'other fields')
-out = dict(lib=[*count.values(), fields], data=data, trials=len(trials), made='31 December 2026', sp=sp, act=[act.NAMES[k] for k in K], mix=mix, hosp=hosp, land=geo)
+out = dict(lib=[*count.values(), fields], data=data, trials=len(trials), made='1 January 2027', sp=sp, act=[act.NAMES[k] for k in K], mix=mix, hosp=hosp, land=geo)
 open(os.path.join(act.HERE, 'data.js'), 'w').write('/* made by explore/build.py. Do not edit by hand. */\nconst ALL=' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print('data.js', os.path.getsize(os.path.join(act.HERE, 'data.js')) // 1024, 'KB;', {act.NAMES[k]: sum(r[4] == i for r in rows) for i, k in enumerate(K)}, '; checks', '%d of %d' % (sum(a == b for _, a, b in S[1]), len(S[1])))

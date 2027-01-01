@@ -1,0 +1,25 @@
+file,name,link,verdict,what_was_wrong,column,correct_value,source_seen
+19,COMPAS data and notebook: the case that started the fairness row,https://github.com/propublica/compas-analysis,right,,,,repo.py readme and the header line of compas-scores-two-years.csv
+19,Ground warning systems and hitting the ground under control,https://pubmed.ncbi.nlm.nih.gov/7150168/,right,,,,PubMed abstract
+19,A conflict detector helps controllers until it is wrong,https://doi.org/10.1518/0018720053653802,right,,,,PubMed abstract
+19,Mars exploration drill with a live ranked list of samples,https://doi.org/10.1089/ast.2018.1837,right,,,,PubMed abstract and full text (PMC6442282)
+19,Risk scores go stale as society changes,https://doi.org/10.1073/pnas.2301990120,right,,,,PubMed abstract and full text (PMC10265989)
+19,Near-perfect automation: two in three missed its miss,https://doi.org/10.1177/00187208211032889,right,,,,PubMed abstract
+19,"Calling it ""AI"" makes people more forgiving of its mistakes",https://doi.org/10.1177/00187208231202572,right,,,,PubMed abstract and full text (PMC11141081)
+19,"Is there a ""cry wolf"" effect? 495 real collision alerts in air traffic control",https://doi.org/10.1177/0018720809344720,slip,Says the alerts were few. The abstract does not say that.,how_it_could_be_wrong,"Observational. Controllers could see the traffic forming, unlike a doctor with a hidden blood result, and only one kind of alert was studied.",PubMed abstract
+19,The same risk score helped richer defendants and hurt poorer ones,https://doi.org/10.1037/lhb0000360,right,,,,PubMed abstract
+20,Simulated cases stop an unsafe antibiotic adviser before use,https://doi.org/10.1111/imj.70470,right,,,,PubMed abstract and full text (PMC13458242)
+20,How many patients to check a yes/no prediction model?,https://doi.org/10.1002/sim.9025,right,,,,PubMed abstract
+20,SWSamp: sample size for stepped wedge trials,https://github.com/giabaio/SWSamp,right,,,,repo.py readme and licence
+20,Calibration: the Achilles heel of predictive models,https://doi.org/10.1186/s12916-019-1466-7,slip,"Title is misquoted: the paper says predictive analytics, not predictive models.",name,Calibration: the Achilles heel of predictive analytics,PubMed abstract and full text (PMC6912996)
+20,Shadow mode used to set chest X-ray alerts in seven NHS trusts,https://doi.org/10.1093/bjrai/ubag007,wrong,"Says No code, but the full text links a public repository with the Excel tool (GPL-3.0). Also leaves out that the 1,282 cancers were only those with something visible on the X-ray.",code | licence | last_change | evidence,"https://github.com/naidihr/AI_Prioritisation_Tool_Demo | GPL-3.0 | 2025-11-12 | 1,282 people with lung cancer already visible on the X-ray, and 13,802 GP-referred X-rays. The chosen set found 95.87% of those cancers, with an estimated specificity of 79.11%.",PubMed abstract and full text (PMC13070793); repo.py on the linked repository
+20,FUTURE-AI: 30 practices for trustworthy health AI,https://doi.org/10.1136/bmj-2024-081554,right,,,,PubMed abstract; the correction (PMC11832024) only fixes the spelling of an author name
+20,How many patients to build a prediction model?,https://doi.org/10.1136/bmj.m441,right,,,,PubMed record (no abstract)
+20,"Prove that the human check works, don't assume it",https://doi.org/10.2196/108868,right,,,,PubMed abstract and full text (PMC13899919)
+20,Poisoning a model with altered breast cancer notes,https://pubmed.ncbi.nlm.nih.gov/40417494/,right,,,,PubMed abstract (full text came back empty)
+20,EU AI Act: a four-step plan for hospitals,https://doi.org/10.3389/fdgth.2026.1808373,right,,,,"PubMed abstract and full text (PMC13292296); the move to August 2028 was only compared with another row in search file 20, not opened"
+20,US FDA town hall on the January 2026 decision support guidance,https://www.fda.gov/media/191560/download,right,,,,"FDA transcript, through a page summary tool"
+20,Digital Clinical Safety Platform,https://github.com/turva-uk/digital-clinical-safety-platform,right,,,,repo.py readme and licence
+20,"Same average score, different number of dangerous answers",https://doi.org/10.1007/s10916-026-02459-1,right,,,,PubMed abstract and full text (PMC13601161)
+20,Hospital AI rules scaled to risk,https://doi.org/10.1055/a-2921-5990,slip,The abstract calls it a proposal. It does not say whether a hospital has tried it.,how_it_could_be_wrong,A proposal built from a narrative review. The abstract reports no test of it in a hospital.,PubMed abstract (full text came back empty)
+20,US HTI-5 final rule: AI model cards no longer required in certified records,https://www.akingump.com/en/insights/ai-law-and-regulation-tracker/onc-issues-hti-5-final-rule-removing-model-card-and-risk-management-requirements-for-predictive-decision-support-interventions,right,,,,"Akin page, through a page summary tool: rule published 28 October 2026, changes start 28 December 2026"

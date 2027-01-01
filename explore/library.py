@@ -8,7 +8,7 @@ ACT = {'find what is wrong': 0, 'name the problem': 0, 'choose a treatment': 1, 
 kinds = lambda t: sorted({k for k, r in WORD if re.search(r, t, re.I)}); cut = lambda t, n=190: t if len(t) <= n else t[:n].rsplit(' ', 1)[0].rstrip(',;') + ' …'
 def build():
     G = []; out = []; add = lambda **k: out.append([k['n'], k.get('w', ''), k['u'], k['t'], k.get('l', []), k.get('d', []), k.get('s', ''), k.get('c', ''), k.get('lic', ''), k.get('v', 9), k.get('f', ''), k.get('g', -1)])
-    # t: 0 research, 1 code, 2 data. l: layers. v: order, lower first. g: group inside "explain it"
+    # t: 0 research, 1 code, 2 data, 3 existing systems. l: layers. v: order, lower first. g: group inside "explain it"
     for x in L('library/explanation.csv'):
         if x['group_name'] not in G: G.append(x['group_name'])
         add(n=x['name'], w=f"{x['who']}, {x['year']}", u=x['link'], t=1 if 'github.com' in x['link'] else 0, l=[1, 2] if x['group'] == 'words' else [1], s=x['what_it_gives_us'], c=x['code'], lic=x['licence'], v=1 if x['in_our_code'] != 'no' else 2, f=x['field'], g=G.index(x['group_name']))
@@ -16,6 +16,11 @@ def build():
     for x in L('library/works.csv'):
         if x['link'].lower() in links: continue
         a, d = PART[x['part']]; add(n=x['name'], w=f"{x['who']}, {x['year']}", u=x['link'], t=0, l=[a], d=d or kinds(x['name'] + ' ' + x['does']), s=cut(x['result'] or x['does']), c=x['code'] if x['code'].startswith('http') else '', lic=x['licence'], v={'use': 1, 'try': 2, 'watch': 4, 'avoid': 7}[x['verdict']], f='medicine')
+    links = {o[2].lower() for o in out}; DEC = {k: i for i, k in enumerate(('what is wrong', 'which treatment', 'how much when', 'another test', 'where how fast'))}; split = lambda t: [k.strip() for k in t.split(';')]
+    for f, kind in (('library/systems.csv', 3), ('library/papers.csv', 0), ('library/code.csv', 1)):       # the twenty searches of job D. Each row says how it was tested and how it could be wrong
+        for x in L(f):
+            if not x['found_by'][:2].isdigit() or x['link'].lower() in links: continue
+            links.add(x['link'].lower()); add(n=x['name'], w=', '.join(k for k in (cut(x['who'], 70), x['year']) if k), u=x['link'], t=kind, l=sorted({'1': 0, '2': 1, '3': 2, 'screen': 3}[k] for k in split(x['layer'])), d=sorted(DEC[k] for k in split(x['decision']) if k in DEC), s=cut(x['what_it_does'] + ' ' + x['evidence'], 330), c=x['code'] if kind != 1 and x['code'].startswith('http') else '', lic='' if x['licence'].startswith(('No code', 'Not stated', 'No link')) else ('No licence found' if kind == 1 or x['code'].startswith('http') else '') if x['licence'].startswith('None found') else x['licence'], v={'in use': 2, 'tested outside': 2, 'stopped': 4, 'prototype': 4}.get(x['status'], 5), f='another industry' if x['found_by'].startswith('19') else 'medicine')
     TOP = {'Which treatment works for whom': 1, 'Risk and prognosis': 0, 'Dose': 2, 'Which test next': 3}; links = {o[2].lower() for o in out}; V = 'van der Schaar lab'
     for x in L('library/van-der-schaar/code.csv'):
         if x['last_change'] == 'gone' or x['link'].lower() in links: continue
@@ -32,7 +37,7 @@ def build():
         t = x['what'] or x['paper_title']; add(n=x['repo'], w=x['year'], u='https://github.com/' + x['repo'], t=1, l=[int(c) - 1 for c in x['layers']] or ([3] if x['kind'] == 'guideline' else []), d=kinds(t), s=cut(t), lic=x['licence'], v=3 if x['kind'] != 'paper' else 5 if x['says_outside_test'] == '1' else 6, f=x['specialties'].split(';')[0].lower() or 'medicine')
     for x in L('open-data/datasets.csv'):
         add(n=x['name'], w=cut(x['people'], 60), u=x['link'], t=2, d=sorted({ACT[k.strip()] for k in x['actions'].split(';') if k.strip() in ACT}), s=cut(x['what_it_holds']), lic=x['access'], v={'start here': 1, 'useful': 2, 'only if needed': 4, '': 6}[x['verdict']], f=x['kind'].lower())
-    out.sort(key=lambda o: o[9]); fields = {o[10] for o in out if o[3] == 0 and o[10]} - {'medicine', 'medicine, 1983'}
+    out.sort(key=lambda o: o[9]); fields = {o[10] for o in out if o[3] == 0 and o[10]} - {'medicine', 'medicine, 1983', 'another industry'}
     open(os.path.join(HERE, 'library.js'), 'w', encoding='utf-8').write('/* made by explore/build.py. Do not edit by hand. */\nconst LIB=' + json.dumps(dict(groups=G, fields=len(fields), rows=out), ensure_ascii=False, separators=(',', ':')) + ';\n')
-    return {k: sum(o[3] == i for o in out) for i, k in enumerate(('research', 'code', 'data'))}, len(fields)
+    return {k: sum(o[3] == i for o in out) for i, k in enumerate(('research', 'code', 'data', 'systems'))}, len(fields)
 if __name__ == '__main__': print(build(), os.path.getsize(os.path.join(HERE, 'library.js')) // 1024, 'KB')

@@ -100,7 +100,7 @@ const card=d=>`<article class="card dc"><span class="tag g${d[2]}">${GATE[d[2]]}
 $('#dk').onclick=e=>{const b=e.target.closest('button');if(b){want=+b.dataset.w;dataview();$(`#dk [data-w="${want}"]`).focus({preventScroll:true})}};$('#dg').onclick=e=>{const b=e.target.closest('[data-x]');if(b){const d=A.data[+b.dataset.x];$('#dn').textContent='The one you tapped';$('#dp').innerHTML=card(d)}};
 
 /* ---------- the library: everything we found, loaded only when opened ---------- */
-const LAYN=['Machine learning base','Explain it (XAI)','Plain language','Screens','People and other fields'],LK=['Research','Code','Data'],Q={q:'',t:-1,l:-1,d:-1,g:-1,n:24};
+const LAYN=['Machine learning base','Explain it (XAI)','Plain language','Screens','People and other fields'],LK=['Research','Code','Data','Existing systems'],Q={q:'',t:-1,l:-1,d:-1,g:-1,n:24};
 function library(){if(typeof LIB==='undefined'){const s=document.createElement('script');s.src='library.js';s.onload=draw;s.onerror=()=>{$('#lr').innerHTML='<p>The list didn’t load. Please reload the page.</p>'};document.body.append(s)}else draw();
   const chip=(k,v,t)=>`<button type="button" data-k="${k}" data-v="${v}" aria-pressed="${Q[k]===v}">${t}</button>`;
   function draw(){const w=Q.q.toLowerCase().split(/\s+/).filter(Boolean),R=LIB.rows.filter(r=>(Q.t<0||r[3]===Q.t)&&(Q.l<0||r[4].includes(Q.l))&&(Q.d<0||r[5].includes(Q.d))&&(Q.g<0||r[11]===Q.g)&&(!w.length||w.every(x=>(r[0]+' '+r[1]+' '+r[6]+' '+r[10]+' '+(r[11]>=0?LIB.groups[r[11]]:'')).toLowerCase().includes(x))));
@@ -113,5 +113,5 @@ function library(){if(typeof LIB==='undefined'){const s=document.createElement('
 /* ---------- three pages in one file ---------- */
 const PAGE=['cdss','library','data','hospitals'];let seen={};
 function route(){const k=location.hash.slice(1),v=PAGE.includes(k)?k:$('#v-data #'+CSS.escape(k||'x'))?'data':'cdss';PAGE.forEach(p=>$('#v-'+p).hidden=p!==v);$$('.nav [data-p]').forEach(a=>a.setAttribute('aria-current',a.dataset.p===v?'page':'false'));if(!seen[v]){seen[v]=1;if(v==='library')library();if(v==='data')dataview();if(v==='hospitals')part();if(v==='cdss'){dispatchEvent(new Event('show'));dots4();$('#hc').textContent=n0(A.trials)}}if(PAGE.includes(k))scrollTo(0,0)}
-addEventListener('hashchange',route);$('#hc2').textContent=n0(A.trials);$('#lib').textContent=n0(A.lib[0]+A.lib[1]+A.lib[2]);$('#lib0').textContent=`${n0(A.lib[0])} papers, ${n0(A.lib[1])} code projects and ${n0(A.lib[2])} datasets, from medicine and ${A.lib[3]} other fields.`;route();
+addEventListener('hashchange',route);$('#hc2').textContent=n0(A.trials);$('#lib').textContent=n0(A.lib[0]+A.lib[1]+A.lib[2]+A.lib[3]);$('#lib0').textContent=`${n0(A.lib[0])} papers, ${n0(A.lib[1])} code projects, ${n0(A.lib[2])} datasets and ${n0(A.lib[3])} existing systems, from medicine and ${A.lib[4]} other fields.`;route();
 {let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;dots4()}})}}

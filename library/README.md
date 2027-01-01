@@ -2,10 +2,20 @@
 
 Papers, open code and people, for each layer of an AI-CDSS. **Search it all on the [Library page](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y#library)** (private for now).
 
-**It isn't everything that exists.** AI collected and sorted it on 31 December 2026, and no clinician has checked it.
+**It isn't everything that exists.** AI collected and sorted it on 31 December 2026 and 1 January 2027, and no clinician has checked it.
+
+### Start here: [what to build with, and why](build-with/README.md)
+
+One short page for each layer and each kind of decision.
 
 | Folder or file | Holds | How well read |
 | --- | --- | --- |
+| [`build-with/`](build-with/README.md) | The answer, in nine short pages | Checked by a second AI |
+| [`systems.csv`](systems.csv) | 353 existing AI-CDSS: in hospitals, for sale, open, and the old ones that stopped. What each decides, its results, and how it could be wrong | Mostly summaries |
+| [`papers.csv`](papers.csv) | 1,674 papers, each with the same facts | Mostly summaries |
+| [`code.csv`](code.csv) | **One list of all code:** 749 new projects described in full, and 1,466 we already had, in less detail | Mostly readmes. Licences read from the files by a script |
+| [`groups.csv`](groups.csv) | 45 research groups worth following | By name |
+| [`inbox/`](inbox/) | The 20 searches as they came in, every re-check and every correction | |
 | [`explanation.csv`](explanation.csv) | 203 works on interpretability and XAI, from medicine and 40 or so other fields: what each gives us, its code and its licence | About half as summaries. The rest by title, with a line from general knowledge |
 | [`van-der-schaar/`](van-der-schaar/README.md) | The whole lab: 467 papers and 74 code projects | Code described one by one. Papers sorted by keyword |
 | [`other_groups.csv`](other_groups.csv) | 638 papers from 12 other people who lead the field | Sorted by keyword, not read |
@@ -18,7 +28,13 @@ Papers, open code and people, for each layer of an AI-CDSS. **Search it all on t
 
 The 1,368 code projects from medical papers are in [`landscape/data/code.csv`](../landscape/data/code.csv).
 
-**Still missing:** a list of existing AI-CDSS systems, and a closer read of the best code. That is [job D](../handoffs/D-library-and-kits.md).
+### How far to trust the new lists
+
+A fresh AI re-opened one row in ten, 291 rows. **181 were right, 68 had small slips, 41 were wrong, and 1 would not open.** Lists with more than one wrong row in ten were gone through again, row by row: 10 of the 20. A second look at three of those found 4 wrong in 30.
+
+So expect roughly one row in ten to still have a mistake. Copied numbers are nearly always right. Mistakes sit in the added words: how strong the evidence is, and how it could be wrong. **Open the source before you quote anything.**
+
+**Still missing:** computer science conferences (arXiv refused us), Chinese-language databases, and running the best code. See [job D](../handoffs/D-library-and-kits.md).
 
 ## What we would build on
 
@@ -46,11 +62,11 @@ This is our reading across different trials, not proof. The clearest exception i
 | --- | --- | --- | --- | --- |
 | **1. Risk** | A simple score tied to an action. It is also the one to beat | COACH above. In [Saudi Arabia](https://doi.org/10.1001/jama.2024.25982) (60,055 patients), a three-sign alert cut deaths by about 15% | Good AI can rank better, mostly when it sees more facts, such as blood tests | Keep, new example |
 | **1. Which treatment** | Baseline risk and the average trial effect, **plus one test: does the effect change with risk?** | Best when the effect really is steady ([648 simulated trials](https://doi.org/10.1186/s12874-023-01889-6)). [PETRUSHKA](https://doi.org/10.1001/jama.2026.1327) partly uses this sum: 17% stopped their antidepressant, against 27% | The evidence we gave before didn't test this. PETRUSHKA's gain could be chance, depending on who went missing | Keep, with a big limit |
-| **1. How much** | Drug-level models: [posologyr](https://github.com/levenc/posologyr) (France) to run, [tdmore](https://doi.org/10.1002/cpt.70090) (Belgium) for trial evidence | 52% of kidney transplant patients reached the target, against 36% | No trial here showed better health, and [one](https://doi.org/10.1007/s00134-022-06921-9) showed no gain at all. AGPL licence: a product built on it must share its code | Keep, with a limit |
+| **1. How much** | Drug-level models: [posologyr](https://github.com/levenc/posologyr) (France) to run, [tdmore](https://doi.org/10.1002/cpt.70090) (Belgium) for trial evidence | 52% of kidney transplant patients reached the target, against 36% | Few trials show better health ([one that did](https://doi.org/10.1001/jama.2021.21316)), and [one](https://doi.org/10.1007/s00134-022-06921-9) showed no gain at all. AGPL licence: a product built on it must share its code | Keep, with a limit |
 | **1. Which test** | One fixed list per complaint, with an agreed "you can stop now" line | [MODIGLIANI](https://doi.org/10.1001/jama.2021.20750) (France, Spain): lung scans fell from 40% to 30% safely. [ELMO](https://doi.org/10.1186/s13012-020-01059-y) (Belgium): fewer, better blood tests | Works as the agreed pathway. As optional advice it [changed nothing](https://doi.org/10.1001/jama.2024.27853) in Germany | New |
 | **1. Images** | [nnU-Net](https://github.com/MIC-DKFZ/nnUNet) (Germany) | Held up against newer methods | Its own makers ran the comparison | Keep, with a limit |
 | **2. Explanation** | A model readable from the start, which clinicians can correct. Refit it when a fact is dropped | In [Germany](https://doi.org/10.3389/fmed.2022.960296), a team of three deleted 18 of 85 curves and lost little accuracy | A weak model (0.68), and never carried unchanged to a second hospital | Keep, with a limit |
-| **3. Language** | Fixed-rule sentences. A language model has to earn its place | Two small trials found no clear gain from a language model over fixed text ([diet](https://aclanthology.org/2025.inlg-main.44/), [mood](https://doi.org/10.2196/67365)) | None tested an explanation written for clinicians | Keep, with a limit |
+| **3. Language** | Fixed-rule sentences. A language model has to earn its place | Two small trials found no clear gain from a language model over fixed text ([diet](https://aclanthology.org/2025.inlg-main.44/), [mood](https://doi.org/10.2196/67365)) | Neither tested an explanation written for clinicians. Two small studies since have, and [neither showed better decisions](build-with/layer-3-language.md) | Keep, with a limit |
 | **Teamwork** | The doctor answers first, then sees the tool. A second doctor settles disagreements | Beat showing AI advice in [all 10 datasets](https://arxiv.org/abs/2603.29866) (Berlin) | Old data, not live care. Did worse when the AI was wrong | New, to try |
 | **Screens** | [CDS Hooks](https://github.com/cds-hooks/docs), a standard doorway into hospital record systems | Open, and tested in a trial | It is plumbing: use rose only from 2.6% to 6.0% of visits | Keep, with a limit |
 | **All together** | [AICare](https://arxiv.org/abs/2602.00726) (Peking) for design ideas. [AMPEL](https://arxiv.org/abs/2611.30990) (Leipzig) to study as a hospital engine | The closest anyone has come | AICare: 16 clinicians, no clear gain in accuracy, no licence. AMPEL: one live kidney rule, no prediction model | Keep, for ideas only |
@@ -91,8 +107,8 @@ This is our reading across different trials, not proof. The clearest exception i
 
 ## What we don't know
 
-- **Which treatment for one person?** No trial we found let a "personal benefit" model choose the treatment. Cancer gene-matching trials were not searched.
-- **Which test next, as results come in?** No machine learning tool for this has been tried on patients, as far as we found.
+- **Which treatment for one person?** We found no finished trial where a learned "personal benefit" model beat giving everyone the best single treatment. Cancer gene-matching trials have now been searched, and [results are mixed](../configurations/which-treatment/build_with.md).
+- **Which test next, as results come in?** Machine learning has prompted one fixed next test in trials. We found none that chose among several, [step by step](build-with/another-test.md).
 - **Explanations in Africa:** no study we could open asked clinicians or patients there to judge the explanation of a prediction. A Sydney thesis on West Africa would not open, so don't claim nobody has done it.
 - **Thin places:** eastern Europe, Portugal, Greece, Türkiye, Latin America in Spanish and Portuguese, Chinese-language papers, and US universities that serve minorities. See [`coverage.csv`](coverage.csv).
 - **Computer science conferences** were searched far less than medical journals.
