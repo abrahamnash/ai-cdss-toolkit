@@ -49,8 +49,8 @@ class Rule:
 
 
 def check_rules(rules, facts):
-    """Returns (rules that stop the plan, questions nobody has answered yet)."""
-    return [r.ask for r in rules if facts.get(r.fact) is not None and facts[r.fact] == r.stops_when], [r.ask for r in rules if facts.get(r.fact) is None]
+    """Returns (rules that stop the plan, questions nobody has answered yet). Only a real True or False is an answer: "yes", 1 or "" would be easy to misread, so they are asked again."""
+    a = {r.fact: bool(facts[r.fact]) for r in rules if isinstance(facts.get(r.fact), (bool, np.bool_))}; return [r.ask for r in rules if r.fact in a and a[r.fact] == r.stops_when], [r.ask for r in rules if r.fact not in a]
 
 
 def guarded(rules, facts, question, answer):

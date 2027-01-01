@@ -1,0 +1,15 @@
+{
+  "_read_me": "What real data must look like before it can replace the invented people. Real data never goes in this repo.",
+  "one_row_per_person": {
+    "X": "the facts, in the order of kit.json, in the units of kit.json, as known BEFORE treatment was chosen. Anything learned later leaks the answer",
+    "arm": "which option they were given: 0 for the first option in kit.json, 1 for the second, and so on",
+    "outcomes": "for the main outcome and each measured harm: the time, and 1 it happened, 0 still fine when last seen, 2 died of something else first",
+    "group": "sex, ethnic group or frailty. Not used to choose. Used to check whether the kit is worse for some people"
+  },
+  "three_sets": {
+    "cohort": "people on the first option only, like the patients you will see. At least 100 of them had the outcome, and more is better",
+    "trial one": "a randomized trial. Records of ordinary care are not enough: sicker people get stronger drugs, and no sum fully undoes that",
+    "trial two": "a different randomized trial, from somewhere else. Without it the kit can't say whether choosing person by person helps"
+  },
+  "also_wanted": "one outcome the drugs can't affect, such as a broken wrist. If the drug seems to change it, something is wrong with the data"
+}

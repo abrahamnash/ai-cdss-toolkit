@@ -1,0 +1,50 @@
+{
+  "_read_me": "Everything about your decision that isn't code. Every name and number here is INVENTED. Change this file first.",
+  "title": "Which medicine after a first event?",
+  "invented": true,
+  "version": "0.1",
+  "outcome": "a serious event",
+  "horizon": 24,
+  "per": "months",
+
+  "facts": [
+    {"name": "age", "unit": "years", "possible": [18, 110], "can_change": false, "code": "example-age"},
+    {"name": "systolic blood pressure", "unit": "mmHg", "possible": [60, 260], "can_change": true, "code": "example-sbp", "other_units": [{"unit": "kPa", "times": 7.50062}]},
+    {"name": "hemoglobin", "unit": "g/dL", "possible": [3, 25], "can_change": true, "code": "example-hb", "other_units": [{"unit": "g/L", "times": 0.1}]},
+    {"name": "a past event", "unit": "yes/no", "possible": [0, 1], "can_change": false, "code": "example-past"},
+    {"name": "marker K", "unit": "units", "possible": [0, 400], "can_change": true, "code": "example-k"}
+  ],
+
+  "options": [
+    {"name": "no new medicine", "harms": {"tiredness from the medicine": 0}},
+    {"name": "medicine A", "harms": {"tiredness from the medicine": [0.05, 0.03, 0.07]}},
+    {"name": "medicine B", "harms": {"tiredness from the medicine": [0.10, 0.07, 0.13]}}
+  ],
+  "_options": "The first option is the one the others are compared with. Put harms you only have published figures for here, as [best guess, low, high] EXTRA chance.",
+
+  "harms_measured_in_trial": ["a major bleed"],
+
+  "minds": {"a serious event": 100, "a major bleed": 70, "tiredness from the medicine": 5},
+  "_minds": "How bad each one is to this person, where the worst is 100. Ask the person. These starting values are invented and must never be used as if someone had been asked.",
+
+  "rules": {
+    "medicine A": [{"ask": "Is the person allergic to medicine A?", "fact": "allergy_a", "stops_when": true}],
+    "medicine B": [{"ask": "Has the person had a bleed in the brain?", "fact": "brain_bleed", "stops_when": true}]
+  },
+
+  "may_differ_by": [
+    {"option": "medicine B", "fact": "marker K", "why": "Medicine B blocks K, so it should do more where K is high. Written down before looking at the trial."}
+  ],
+  "_may_differ_by": "Facts that could change how well a drug works, each with a reason written BEFORE looking at the data. Leave it empty if you have none.",
+
+  "sure_enough": 0.8,
+  "smallest_gain": 0.01,
+  "differs_if_p_below": 0.05,
+  "_choices_to_settle_with_clinicians": "sure_enough: call it close if the winner wins in fewer than this share of the plausible worlds. smallest_gain: call it close if the winner is ahead by less than this (0.01 is one person in 100 spared a serious event, or the same worth of other harms). Neither number comes from a study. Agree them with clinicians and patients.",
+
+  "published_effects": null,
+  "_published_effects": "If you only have a paper, not its data: {\"a serious event\": {\"medicine A\": [0.75, 0.66, 0.85]}, \"a major bleed\": {...}} as hazard ratios with their 95% range. The kit then can't test whether the benefit differs, and says so.",
+
+  "ask_doctor_first": true,
+  "source": {"label": "Invented example. Not for patients", "trial": "Invented trial one (6,000 people)", "last_checked_for_corrections": null}
+}
