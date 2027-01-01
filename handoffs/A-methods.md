@@ -2,7 +2,7 @@
 
 ## Paste this into a new chat, once you approve stage 3
 
-> Read `handoffs/README.md`, `handoffs/A-methods.md` and `library/README.md` in the private repo `abrahamnash/ai-cdss-toolkit`. Stage 2 is finished and I approve stage 3. Do it as written in `library/STAGE3.md`, and report to me after number 4. Be critical and keep it plain.
+> Read `handoffs/README.md`, `handoffs/A-methods.md` and `library/README.md` in the repo `abrahamnash/ai-cdss-toolkit`. Stage 2 is finished and I approve stage 3. Do it as written in `library/STAGE3.md`, and report to me after number 4. Be critical and keep it plain.
 
 ## What we already have
 

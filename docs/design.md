@@ -5,7 +5,7 @@
 
 AI models are mostly explained in a language only engineers read: vectors, scores and heat maps. This toolkit turns those into plain statements a doctor can use, then checks that nothing changed in translation.
 
-It grew from your June 2022 Oxford proposal, which described AI that informs key decisions along a patient’s care. Each product built with it is its own project.
+It grew from Abraham Nash's June 2022 Oxford proposal, which described AI that informs key decisions along a patient’s care. Each product built with it is its own project.
 
 ## The gap
 

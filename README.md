@@ -6,7 +6,7 @@
 
 ### [Open the interactive page](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y)
 
-It is private for now. The same page is in [`explore/`](explore/).
+That link may ask you to sign in, or not open yet. The same page is in [`explore/`](explore/): download the repo and open it in a browser.
 
 | You are | Start here |
 | --- | --- |
@@ -109,7 +109,7 @@ The [full list](https://github.com/abrahamnash/clinical-decision-atlas/blob/main
 
 Each lives in its own repo, with its own evidence.
 
-- [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss): measuring bone disease in Gaucher disease on MRI.
+- [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss) (private for now): measuring bone disease in Gaucher disease on MRI.
 - [iv-to-oral-cdss](https://github.com/abrahamnash/iv-to-oral-cdss): who could switch from antibiotics by drip to tablets today.
 
 The decisions themselves are in the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas).

@@ -2,7 +2,7 @@
 
 ## Paste this into a new chat
 
-> Read `handoffs/README.md` and `handoffs/B-data.md` in the private repo `abrahamnash/ai-cdss-toolkit`, then `library/datasets.csv`. Do stage 2 only: start from Open Health Databases, add the missing columns for its clinical entries and our 28 extra datasets, and show me 20 random rows to check. Wait for my go-ahead before stage 3.
+> Read `handoffs/README.md` and `handoffs/B-data.md` in the repo `abrahamnash/ai-cdss-toolkit`, then `library/datasets.csv`. Do stage 2 only: start from Open Health Databases, add the missing columns for its clinical entries and our 28 extra datasets, and show me 20 random rows to check. Wait for my go-ahead before stage 3.
 
 ## The aim
 

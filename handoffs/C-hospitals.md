@@ -2,7 +2,7 @@
 
 ## Paste this into a new chat
 
-> Read `handoffs/README.md` and `handoffs/C-hospitals.md` in the private repo `abrahamnash/ai-cdss-toolkit`. Do stage 1 only: build the worldwide base list, fill 40 hospitals across every region, and show me 20 random rows to check. Wait for my go-ahead before stage 2.
+> Read `handoffs/README.md` and `handoffs/C-hospitals.md` in the repo `abrahamnash/ai-cdss-toolkit`. Do stage 1 only: build the worldwide base list, fill 40 hospitals across every region, and show me 20 random rows to check. Wait for my go-ahead before stage 2.
 
 **Before you start,** the chat needs to reach a few public sites. In claude.ai, open Settings, then Capabilities, and allow: `healthit.gov`, `chpl.healthit.gov`, `data.cms.gov`, `clinicaltrials.gov`, `api.reporter.nih.gov`, `api.ror.org` and `api.openalex.org`. Or download the files named below and attach them.
 
