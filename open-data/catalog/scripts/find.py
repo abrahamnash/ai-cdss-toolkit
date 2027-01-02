@@ -1,0 +1,14 @@
+import subprocess,json,urllib.parse,time
+Q=["awesome medical dataset","awesome healthcare datasets","medical datasets list","medical imaging datasets","medical data for machine learning","public health datasets list","open health data","clinical datasets list","EHR datasets","electronic health records dataset list","awesome medical imaging","biomedical datasets","ECG datasets list","EEG datasets list","physiological signal datasets","medical question answering datasets","medical NLP datasets","clinical NLP datasets","medical LLM datasets","radiology datasets","pathology datasets histopathology list","digital pathology datasets","dermatology datasets skin","ophthalmology datasets retinal","fundus image datasets","ultrasound datasets","endoscopy datasets","surgical datasets video","surgical data science datasets","dental dataset list","mammography datasets","MRI datasets list","neuroimaging datasets open","CT datasets list","chest x-ray datasets","cancer datasets list","diabetes datasets glucose","CGM datasets","wearable datasets health","sleep datasets","ICU datasets critical care","mental health datasets","speech pathology datasets voice disorder","cough datasets","gait datasets parkinson","medical report generation datasets","multimodal medical datasets","medical vision language datasets","medical segmentation datasets","covid-19 datasets list","epidemiology datasets","genomics clinical datasets list","drug datasets list","drug discovery datasets","pharmacovigilance datasets","synthetic health data","healthcare claims data public","nursing dataset","clinical trials data open","african health datasets","medical datasets chinese","medical dataset survey","awesome biosignal datasets","awesome EHR","awesome digital health","fetal monitoring dataset list","pediatric datasets medical","rehabilitation exercise dataset","nutrition food dataset health","medical instrument dataset","open data registry","awesome public datasets","reinforcement learning healthcare datasets","health equity datasets","medical time series datasets"]
+R={}
+for q in Q:
+    for s in ('stars','best'):
+        u=f"search/repositories?q={urllib.parse.quote_plus(q)}&per_page=40"+("&sort=stars" if s=='stars' else '')
+        o=subprocess.run(['gh','api',u],capture_output=True,text=True)
+        if o.returncode: print('wait',q,o.stderr[:80]); time.sleep(30); o=subprocess.run(['gh','api',u],capture_output=True,text=True)
+        try: I=json.loads(o.stdout)['items']
+        except Exception: continue
+        for r in I:
+            x=R.setdefault(r['full_name'],{'stars':r['stargazers_count'],'d':r['description'] or '','lic':(r['license'] or {}).get('spdx_id'),'br':r['default_branch'],'q':[],'up':(r['pushed_at'] or '')[:10],'topics':r.get('topics',[])}); x['q'].append(q)
+        json.dump(R,open('repos.json','w')); time.sleep(1.2)
+json.dump(R,open('repos.json','w')); print(len(R))

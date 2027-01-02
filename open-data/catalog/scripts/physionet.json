@@ -1,0 +1,1042 @@
+{
+"adfecgdb": [
+"Abdominal and direct fetal ECG",
+"O"
+],
+"perg-ioba-dataset": [
+"Pattern electroretinograms, eye electrical tests",
+"O"
+],
+"aftdb": [
+"Atrial fibrillation ending, challenge set",
+"O"
+],
+"ecg-arrhythmia": [
+"Large 12-lead ECG set for arrhythmia",
+"O"
+],
+"multimodal-gait-dataset": [
+"Walking: brain, muscle and movement signals",
+"O"
+],
+"bidsleep-dataset": [
+"Nights of heart rate and movement with sleep stages",
+"O"
+],
+"argo": [
+"Ventricular tachycardia signals after heart attack (ARGO)",
+"O"
+],
+"apnea-ecg": [
+"Apnea-ECG database",
+"O"
+],
+"pmd": [
+"In-bed posture from pressure maps",
+"O"
+],
+"autonomic-aging-cardiovascular": [
+"Autonomic aging: heart and blood pressure in healthy aging",
+"O"
+],
+"propofol-anesthesia-dynamics": [
+"Body signals during propofol sedation",
+"O"
+],
+"chfdb": [
+"BIDMC congestive heart failure ECG",
+"O"
+],
+"bidmc": [
+"BIDMC finger pulse and breathing",
+"O"
+],
+"big-ideas-glycemic-wearable": [
+"Glucose variability and wearables (BIG IDEAs)",
+"O"
+],
+"bhx-brain-bounding-box": [
+"Brain hemorrhage extended boxes (BHX)",
+"O"
+],
+"but-cgm": [
+"Continuous glucose, ECG, activity and food (BUT CGM)",
+"O"
+],
+"butqdb": [
+"ECG quality (BUT QDB)",
+"O"
+],
+"butppg": [
+"Smartphone pulse recordings (BUT PPG)",
+"O"
+],
+"brugada-huca": [
+"Brugada syndrome 12-lead ECGs",
+"O"
+],
+"capslpdb": [
+"CAP sleep database",
+"O"
+],
+"crisdb": [
+"CAST heart rhythm sub-study",
+"O"
+],
+"cerebral-perfusion-diabetes": [
+"Brain blood flow and thinking decline in type 2 diabetes",
+"O"
+],
+"cerebral-vasoreg-diabetes": [
+"Brain blood vessel control in diabetes",
+"O"
+],
+"cves": [
+"Brain blood vessel control in older people with stroke",
+"O"
+],
+"cded": [
+"Small brain vessel disease in older people with diabetes",
+"O"
+],
+"cgmacros": [
+"Glucose, meals and nutrients (CGMacros)",
+"O"
+],
+"charisdb": [
+"Brain injury pressure signals (CHARIS)",
+"O"
+],
+"chbmit": [
+"CHB-MIT children's seizure EEG",
+"O"
+],
+"chexmask-cxr-segmentation-data": [
+"CheXmask chest X-ray outlines",
+"O"
+],
+"ecgcipa": [
+"Drug effects on ECG (CiPA study)",
+"O"
+],
+"mimic2-iaccd": [
+"MIMIC-II arterial line case study",
+"O"
+],
+"chf2db": [
+"Heart failure beat intervals",
+"O"
+],
+"barcelona-sicu-signals": [
+"Surgical intensive care signals, Barcelona",
+"O"
+],
+"cpap-data-canterbury": [
+"CPAP pressure and flow",
+"O"
+],
+"ctu-uhb-ctgdb": [
+"Labor heart tracing, CTU-CHB cardiotocography",
+"O"
+],
+"cudb": [
+"Ventricular arrhythmia (CU)",
+"O"
+],
+"ecgdmmld": [
+"ECG effects of dofetilide and other heart drugs",
+"O"
+],
+"ecgrdvq": [
+"ECG effects of ranolazine, dofetilide, verapamil and quinidine",
+"O"
+],
+"tremordb": [
+"Deep brain stimulation and Parkinson tremor",
+"O"
+],
+"eicu-crd-demo": [
+"eICU demo",
+"O"
+],
+"ecg-capable-smartwatches": [
+"ECG smartwatches, clinical accuracy",
+"O"
+],
+"ephnogram": [
+"Heart sounds with ECG (EPHNOGRAM)",
+"O"
+],
+"edb": [
+"European ST-T database",
+"O"
+],
+"eye-tracking-ecg": [
+"How clinicians read a 12-lead ECG, eye tracking",
+"O"
+],
+"fantasia": [
+"Fantasia, heart and breathing by age",
+"O"
+],
+"fecgsyndb": [
+"Made-up fetal ECG",
+"O"
+],
+"gaitdb": [
+"Gait in aging and disease",
+"O"
+],
+"gaitndd": [
+"Gait in neurodegenerative disease",
+"O"
+],
+"gaitpdb": [
+"Gait in Parkinson disease",
+"O"
+],
+"hmc-sleep-staging": [
+"Haaglanden sleep staging",
+"O"
+],
+"heartcycle": [
+"Heart pumping by impedance and ultrasound (HeartCycle)",
+"O"
+],
+"hillel-yaffe-glaucoma-dataset": [
+"Hillel Yaffe glaucoma photos",
+"O"
+],
+"hbedb": [
+"Human balance evaluation",
+"O"
+],
+"i-care": [
+"Coma after cardiac arrest, EEG (I-CARE)",
+"O"
+],
+"ehgdb": [
+"Icelandic pregnancy contractions signals",
+"O"
+],
+"icentia11k-continuous-ecg": [
+"Icentia11k continuous ECG, 11,000 patients",
+"O"
+],
+"fetalheartsounddata": [
+"Fetal heart sounds, Indian Institute of Science",
+"O"
+],
+"icehg-ds": [
+"Induced and cesarean birth, contraction signals",
+"O"
+],
+"iafdb": [
+"Atrial fibrillation inside the heart",
+"O"
+],
+"kinecal": [
+"Fall risk from movement (KINECAL)",
+"O"
+],
+"leipzig-heart-center-ecg": [
+"Leipzig ECG: children and congenital heart disease",
+"O"
+],
+"ludb": [
+"Lobachevsky University ECG",
+"O"
+],
+"ltafdb": [
+"Long-term atrial fibrillation",
+"O"
+],
+"ltmm": [
+"Long-term movement monitoring and falls",
+"O"
+],
+"ltstdb": [
+"Long-term ST database",
+"O"
+],
+"mghdb": [
+"MGH/MF waveforms from intensive care",
+"O"
+],
+"mimicdb": [
+"MIMIC, first version",
+"O"
+],
+"mimiciii-demo": [
+"MIMIC-III demo",
+"O"
+],
+"mimic3wdb": [
+"MIMIC-III waveforms",
+"O"
+],
+"mimic3wdb-matched": [
+"MIMIC-III waveforms, matched",
+"O"
+],
+"mimic-iv-demo": [
+"MIMIC-IV demo",
+"O"
+],
+"mimic-iv-fhir-demo": [
+"MIMIC-IV demo in the FHIR exchange format",
+"O"
+],
+"mimic-iv-demo-omop": [
+"MIMIC-IV demo in the OMOP format",
+"O"
+],
+"mimic-iv-ecg": [
+"MIMIC-IV ECGs",
+"O"
+],
+"mimic-iv-ed-demo": [
+"MIMIC-IV emergency demo",
+"O"
+],
+"mimic4wdb": [
+"MIMIC-IV waveforms",
+"O"
+],
+"minute-level-step-count-nhanes": [
+"Step counts from the US NHANES survey",
+"O"
+],
+"mitdb": [
+"MIT-BIH arrhythmia",
+"O"
+],
+"afdb": [
+"MIT-BIH atrial fibrillation",
+"O"
+],
+"vfdb": [
+"MIT-BIH malignant ventricular rhythms",
+"O"
+],
+"nstdb": [
+"MIT-BIH noise stress test",
+"O"
+],
+"nsrdb": [
+"MIT-BIH normal rhythm",
+"O"
+],
+"slpdb": [
+"MIT-BIH sleep apnea recordings",
+"O"
+],
+"svdb": [
+"MIT-BIH supraventricular arrhythmia",
+"O"
+],
+"sleep-accel": [
+"Wrist motion and heart rate with sleep stages",
+"O"
+],
+"mmash": [
+"Activity and sleep in healthy people",
+"O"
+],
+"olst-mocap-forceplate-radar": [
+"One-leg stand test for fall risk",
+"O"
+],
+"music-sudden-cardiac-death": [
+"Sudden cardiac death in heart failure (MUSIC)",
+"O"
+],
+"myocardial-perfusion-spect": [
+"Heart blood flow scans (SPECT)",
+"O"
+],
+"nqmitcsxpd": [
+"Parkinson signs from typing (neuroQWERTY)",
+"O"
+],
+"ninfea": [
+"Fetal ECG with Doppler (NInFEA)",
+"O"
+],
+"nifeadb": [
+"Fetal ECG arrhythmia",
+"O"
+],
+"nifecgdb": [
+"Non-invasive fetal ECG",
+"O"
+],
+"parkinsons-disease-smartwatch": [
+"Parkinson disease smartwatch (PADS)",
+"O"
+],
+"afpdb": [
+"Predicting atrial fibrillation, challenge set",
+"O"
+],
+"patient-level-data-covid-ms": [
+"COVID-19 in people with multiple sclerosis",
+"O"
+],
+"gastric-ultrasound": [
+"Stomach ultrasound before anesthesia",
+"O"
+],
+"szdb": [
+"Heart rate after seizures",
+"O"
+],
+"pressure-flow-circum-cpap": [
+"Breathing under CPAP",
+"O"
+],
+"picsdb": [
+"Preterm babies' heart and breathing",
+"O"
+],
+"ptbdb": [
+"PTB diagnostic ECG",
+"O"
+],
+"ptb-xl": [
+"PTB-XL ECG, 21,000 records",
+"O"
+],
+"ptb-xl-plus": [
+"PTB-XL+ ECG features",
+"O"
+],
+"eda-rest-sedation": [
+"Skin signals at rest and under sedation",
+"O"
+],
+"pulse-transit-time-ppg": [
+"Pulse transit time for blood pressure",
+"O"
+],
+"q-pain": [
+"Questions testing bias in pain treatment (Q-Pain)",
+"O"
+],
+"qde": [
+"Measuring dehydration",
+"O"
+],
+"inipdmsa": [
+"Intranasal insulin in Parkinson disease, trial",
+"O"
+],
+"scg-rhc-wearable-database": [
+"Wearable chest signal with right heart catheter",
+"O"
+],
+"scientisst-move-biosignals": [
+"Everyday wearable signals (ScientISST MOVE)",
+"O"
+],
+"sex-differences-hearing-loss": [
+"Age-related hearing loss by sex",
+"O"
+],
+"shdb-af": [
+"Japanese 24-hour ECG, atrial fibrillation",
+"O"
+],
+"sufhsdb": [
+"Shiraz fetal heart sounds",
+"O"
+],
+"siena-scalp-eeg": [
+"Siena seizure EEG",
+"O"
+],
+"sleep-edfx": [
+"Sleep-EDF expanded",
+"O"
+],
+"shhpsgdb": [
+"Sleep Heart Health Study",
+"O"
+],
+"shareedb": [
+"ECG and risk of heart events in high blood pressure",
+"O"
+],
+"mvtdb": [
+"Implanted defibrillator recordings of dangerous rhythms",
+"O"
+],
+"staffiii": [
+"ECG during coronary artery opening (STAFF III)",
+"O"
+],
+"incartdb": [
+"St Petersburg arrhythmia ECG",
+"O"
+],
+"ucddb": [
+"Dublin sleep apnea",
+"O"
+],
+"sddb": [
+"Sudden cardiac death 24-hour ECG",
+"O"
+],
+"supportive-periodontal-therapy": [
+"Gum disease follow-up examinations",
+"O"
+],
+"tappy": [
+"Parkinson signs from keystrokes (Tappy)",
+"O"
+],
+"tpehgdb": [
+"Term and preterm birth contraction signals",
+"O"
+],
+"tpehgt": [
+"Term and preterm birth signals with tocogram",
+"O"
+],
+"circor-heart-sound": [
+"CirCor children's heart sounds",
+"O"
+],
+"treadmill-exercise-cardioresp": [
+"Maximal treadmill exercise tests",
+"O"
+],
+"maternal-visceral-adipose": [
+"Belly fat measured in pregnancy",
+"O"
+],
+"vitaldb": [
+"VitalDB surgery vital signs",
+"O"
+],
+"vitaldb-anesllm": [
+"Real decisions during anesthesia (VitalDB-AnesLLM)",
+"O"
+],
+"vitaldb-arrhythmia": [
+"Arrhythmia during surgery (VitalDB)",
+"O"
+],
+"voiced": [
+"Voice disorders (VOICED)",
+"O"
+],
+"vtac": [
+"Ventricular tachycardia alarms in intensive care",
+"O"
+],
+"wearable-exercise-frailty": [
+"Exercise signals in frail patients after heart surgery",
+"O"
+],
+"wrist": [
+"Wrist pulse during exercise",
+"O"
+],
+"alott": [
+"Bedside alarms and outcomes (ALOTT)",
+"R"
+],
+"mistie-iii-brain-segmentation": [
+"Brain bleed CT from the MISTIE III trial",
+"R"
+],
+"chexchonet": [
+"Chest X-ray with heart ultrasound labels (CheXchoNet)",
+"R"
+],
+"nacef": [
+"Community-acquired pneumonia study (NACef)",
+"R"
+],
+"ct-ich": [
+"Brain bleed CT (CT-ICH)",
+"R"
+],
+"concern-early-warning": [
+"CONCERN early warning system trial",
+"R"
+],
+"cardiac-implantable-device-cxr": [
+"Implanted heart devices on chest X-ray",
+"R"
+],
+"dreamt": [
+"Sleep stages from wearables (DREAMT)",
+"R"
+],
+"echonext": [
+"Structural heart disease from ECG (EchoNext)",
+"R"
+],
+"endoscapes-2023": [
+"Safe gallbladder surgery video (Endoscapes2023)",
+"R"
+],
+"emer-complaint-gout": [
+"Gout in emergency department notes",
+"R"
+],
+"heart-failure-zigong": [
+"Hospital heart failure records, Zigong",
+"R"
+],
+"hillel-yaffe-fundus-amd": [
+"Macular degeneration photos (HYAMD)",
+"R"
+],
+"hospital-activity-bosch": [
+"Patients' movement in hospital",
+"R"
+],
+"inredd-pan924-ext-boneloss-769": [
+"Dental panoramic X-ray bone loss",
+"R"
+],
+"ki-endolist": [
+"Endometriosis symptom tracking",
+"R"
+],
+"kingston-icu-af": [
+"Atrial fibrillation in intensive care, Kingston",
+"R"
+],
+"kurias-ecg": [
+"KURIAS-ECG, Korea",
+"R"
+],
+"micro-nav": [
+"Ventilator pneumonia, lab and immune tests",
+"R"
+],
+"mimic-iv-ext-apixaban-trial": [
+"Trial eligibility questions, apixaban",
+"R"
+],
+"mimic-iv-ext-direct": [
+"Diagnosis reasoning from notes (DiReCT)",
+"R"
+],
+"multimodal-surgery-anesthesia": [
+"Body signals during surgery under anesthesia",
+"R"
+],
+"openox-repo": [
+"OpenOximetry, skin tone and oxygen readings",
+"R"
+],
+"orchid": [
+"Organ donation decisions and outcomes (ORCHID)",
+"R"
+],
+"cerebral-palsy-timed-stairs": [
+"Cerebral palsy stairs test, with and without braces",
+"R"
+],
+"mimic-cxr-pe-severity": [
+"Lung fluid severity on chest X-ray",
+"R"
+],
+"tame-pain": [
+"Pain from speech (TAME Pain)",
+"R"
+],
+"target-map": [
+"Blood pressure target after brain injury (TARGET-MAP)",
+"R"
+],
+"e2tpehg-db": [
+"Term and preterm birth signals, enhanced",
+"R"
+],
+"tn-mammo-breast-density": [
+"Breast density, Vietnam (TN-Mammo)",
+"R"
+],
+"vindr-mammo": [
+"VinDr-Mammo mammograms",
+"R"
+],
+"vindr-pcxr": [
+"VinDr children's chest X-ray",
+"R"
+],
+"vindr-spinexr": [
+"VinDr spine X-ray",
+"R"
+],
+"mednli": [
+"Medical reasoning from notes (MedNLI)",
+"C"
+],
+"radqa-dataset": [
+"Questions on radiology reports (RadQA)",
+"C"
+],
+"chexstruct-cxreasonbench": [
+"Chest X-ray reasoning (CXReasonBench)",
+"C"
+],
+"radgraph": [
+"Entities in radiology reports (RadGraph)",
+"C"
+],
+"ms-cxr": [
+"Chest X-ray phrases (MS-CXR)",
+"C"
+],
+"reflacx-xray-localization": [
+"Radiologists' eye tracking on chest X-ray (REFLACX)",
+"C"
+],
+"brazilian-ophthalmological": [
+"Brazilian eye photos (BRSET)",
+"C"
+],
+"antimicrobial-resistance-uti": [
+"Antibiotic resistance in urinary infection (AMR-UTI)",
+"C"
+],
+"armd-mgb": [
+"Antibiotic resistance, Mass General Brigham (ARMD-MGB)",
+"C"
+],
+"temporal-respiratory-support": [
+"Breathing support over time in the critically ill",
+"C"
+],
+"blood-gas-oximetry": [
+"Blood gas and oximetry linked (BOLD)",
+"C"
+],
+"brax": [
+"Brazilian chest X-ray (BRAX)",
+"C"
+],
+"b2ai-voice": [
+"Voice and health (Bridge2AI-Voice)",
+"C"
+],
+"b2ai-voice-pediatric": [
+"Children's voice and health (Bridge2AI-Voice)",
+"C"
+],
+"chest-imagenome": [
+"Chest ImaGenome",
+"C"
+],
+"corpus-fungal-infections": [
+"Invasive fungal infection reports (CHIFIR)",
+"C"
+],
+"clinical-trajectory-flow-icu": [
+"Intensive care sepsis, arrest and gut bleeding cohorts",
+"C"
+],
+"mimic-iii-clinical-action": [
+"Follow-up actions in discharge notes (CLIP)",
+"C"
+],
+"cps-dataset-sleep": [
+"Full sleep studies with arousals (CPS)",
+"C"
+],
+"curated-oncology-reports": [
+"Cancer notes marked by experts (CORAL)",
+"C"
+],
+"icu-infection-zigong-fourth": [
+"Intensive care infection, Zigong",
+"C"
+],
+"glucose-management-mimic": [
+"Glucose control in intensive care",
+"C"
+],
+"deidentifiedmedicaltext": [
+"De-identified nursing notes",
+"C"
+],
+"eicu-crd": [
+"eICU, 200 US hospitals",
+"C"
+],
+"encode-skin-color": [
+"Skin color and pulse oximetry (ENCoDE)",
+"C"
+],
+"zhejiang-ehr-critical-care": [
+"Critical care records, Zhejiang",
+"C"
+],
+"fdtooth": [
+"Teeth photos and cone-beam CT (FDTooth)",
+"C"
+],
+"globem": [
+"Multi-year phone and wearable behavior (GLOBEM)",
+"C"
+],
+"gossis-1-eicu": [
+"Severity of illness score set (GOSSIS-1)",
+"C"
+],
+"barcelona-ward-deterioration": [
+"Ward patients getting worse, Barcelona",
+"C"
+],
+"immunosuppressive-annotations": [
+"Immune suppression in admission notes",
+"C"
+],
+"inspire": [
+"INSPIRE, 130,000 operations",
+"C"
+],
+"insulin4rl": [
+"Insulin drip decisions in intensive care (Insulin4RL)",
+"C"
+],
+"maternal-ultrasound-nutrition": [
+"Nutrition and fat ultrasound in pregnancy",
+"C"
+],
+"mbrset": [
+"Brazilian eye photos by phone (mBRSET)",
+"C"
+],
+"mcphases": [
+"Menstrual health, hormones and wearables (mcPHASES)",
+"C"
+],
+"meddec": [
+"Medical decisions marked in discharge summaries (MedDec)",
+"C"
+],
+"mimic-cxr": [
+"MIMIC chest X-rays with reports",
+"C"
+],
+"mimic-cxr-jpg": [
+"MIMIC chest X-rays, labelled",
+"C"
+],
+"mimicel-ed": [
+"Emergency department event log (MIMICEL)",
+"C"
+],
+"mimic-ext-drug-detection": [
+"Drug use in clinical notes",
+"C"
+],
+"mimic-ii": [
+"MIMIC-II",
+"C"
+],
+"mimiciii": [
+"MIMIC-III",
+"C"
+],
+"mimic3-carevue": [
+"MIMIC-III, CareVue part",
+"C"
+],
+"mimic-iii-ext-ca": [
+"Cardiac arrests in pulse signals",
+"C"
+],
+"mimic-iii-ext-sbdh": [
+"Social and behavioral health in notes",
+"C"
+],
+"mimiciv": [
+"MIMIC-IV",
+"C"
+],
+"mimic-iv-echo": [
+"MIMIC-IV heart ultrasound",
+"C"
+],
+"mimic-iv-ed": [
+"MIMIC-IV emergency department",
+"C"
+],
+"mimic-iv-ext-cardiac-disease": [
+"MIMIC-IV heart disease",
+"C"
+],
+"mimic-iv-ext-clif": [
+"MIMIC-IV in the shared intensive care format (CLIF)",
+"C"
+],
+"mimic-iv-ext-cdm": [
+"Belly pain diagnosis and treatment steps",
+"C"
+],
+"mimic-iv-ext-cds": [
+"Referral, triage and diagnosis support set",
+"C"
+],
+"mimic-iv-ext-ecg-glucose": [
+"ECG with blood glucose",
+"C"
+],
+"multimodal-emergency-benchmark": [
+"Emergency diagnosis and decline benchmark (MDS-ED)",
+"C"
+],
+"mimic-iv-ext-pe": [
+"Lung clot labels from CT reports",
+"C"
+],
+"mimic-iv-ext-pneumonia": [
+"Pneumonia getting worse, benchmark",
+"C"
+],
+"mietic": [
+"Emergency triage instructions (MIETIC)",
+"C"
+],
+"mimic-iv-note": [
+"MIMIC-IV notes",
+"C"
+],
+"mimic-iv-fhir": [
+"MIMIC-IV in the FHIR exchange format",
+"C"
+],
+"mc-med": [
+"MC-MED emergency monitoring",
+"C"
+],
+"stroke-scale-mimic-iii": [
+"Stroke severity scores in notes",
+"C"
+],
+"nch-sleep": [
+"Children's sleep studies, Nationwide (NCH)",
+"C"
+],
+"neurocritical-pediatric": [
+"Children's brain injury monitoring",
+"C"
+],
+"nwicu-northwestern-icu": [
+"Northwestern intensive care (NWICU)",
+"C"
+],
+"nosocomialriskdata": [
+"Hospital-acquired harm risk sets",
+"C"
+],
+"nlp-opioid-behavior-detection": [
+"Opioid misuse signs in notes (ODD)",
+"C"
+],
+"picdb": [
+"Children's intensive care, Zhejiang (PIC)",
+"C"
+],
+"pifir": [
+"Fungal infection PET-CT reports (PIFIR)",
+"C"
+],
+"hospital-onset-infection": [
+"Who gets infected in hospital, matched cohort",
+"C"
+],
+"script-carpediem-dataset": [
+"Severe pneumonia day by day (SCRIPT CarpeDiem)",
+"C"
+],
+"script-x2b8-dataset": [
+"Ready to come off the ventilator? (SCRIPT X2B8)",
+"C"
+],
+"symile-mimic": [
+"X-ray, ECG and blood tests together (Symile)",
+"C"
+],
+"synthetic-mimic-iii-health-gym": [
+"Made-up sepsis and low blood pressure patients (Health Gym)",
+"C"
+],
+"task-1-3-soap-note-tag": [
+"Progress notes and problem lists",
+"C"
+],
+"therlid": [
+"Thermometer readings compared (TherLid)",
+"C"
+],
+"vindr-cxr": [
+"VinDr chest X-ray",
+"C"
+],
+"multimodal-dental-dataset": [
+"Dental records and scans",
+"C"
+],
+"bidmc-metabolomic-masld": [
+"Fatty liver disease with biopsy, BIDMC",
+"C"
+],
+"brateca": [
+"Brazilian hospital records (BRATECA)",
+"C"
+],
+"carmen-i": [
+"Spanish and Catalan hospital notes (CARMEN-I)",
+"C"
+],
+"chest-ct-sepsis-er": [
+"Chest CT in emergency sepsis",
+"C"
+],
+"covid-data-shared-learning": [
+"COVID hospital records, HM Hospitales",
+"C"
+],
+"elder-icu-db": [
+"Older people in intensive care (ELDER-ICU)",
+"C"
+],
+"eeg-gaba-anesthesia": [
+"Brain signals under anesthesia",
+"C"
+],
+"er-reason": [
+"Emergency reasoning benchmark (ER-REASON)",
+"C"
+],
+"hirid": [
+"HiRID intensive care, Bern",
+"C"
+],
+"inredd-dataset-pan924": [
+"Dental panoramic X-rays",
+"C"
+],
+"mimic-br": [
+"Brazilian hospital and intensive care records (MIMIC-BR)",
+"C"
+],
+"sicdb": [
+"Salzburg intensive care (SICdb)",
+"C"
+],
+"scai-sci-gait": [
+"Walking after spinal cord injury",
+"C"
+]
+}

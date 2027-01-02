@@ -49,7 +49,7 @@ This is a reading of the licence name, not legal advice. Open the source before 
 | [`catalog.csv`](catalog.csv) | Every dataset |
 | [`doors.csv`](doors.csv) | The big sites, and how far we looked |
 | [`lists.csv`](lists.csv) | Every list we used, how many datasets it gave, and its licence |
-| [`build/`](build) | The scripts. Find the lists, read them, merge them, tag them |
+| [`scripts/`](scripts) | The scripts. Find the lists, read them, merge them, tag them |
 
 ## Credit
 
