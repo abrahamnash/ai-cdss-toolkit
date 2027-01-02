@@ -25,6 +25,7 @@ header{padding:clamp(28px,4vw,56px) 0 clamp(32px,4vw,56px)}header p{margin-top:1
 </style>
 <header><div class="in"><h1><span id="n">Thousands of</span> medical datasets, in one place</h1>
 <p>We merged over a hundred public lists, added our own searches and removed the repeats. Each dot is one dataset. Blue means the recorded licence lets you build a product, as long as you give credit.</p>
+<p style="font-size:17px;margin-top:10px"><a href="#next">See what to get next, and what each would improve</a></p>
 <div class="key"><span><i class="dot y"></i>Any use with credit</span><span><i class="dot"></i>Check the terms</span><span><i class="dot n"></i>Research only</span></div>
 <div class="pic" id="pic" role="group" aria-label="Datasets by kind. Press one to filter the list."><p class="soft" id="wait">Loading the catalog</p></div></div></header>
 <style>
@@ -41,6 +42,11 @@ header{padding:clamp(28px,4vw,56px) 0 clamp(32px,4vw,56px)}header p{margin-top:1
 .trust{background:var(--panel)}.trust ul{margin:20px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}.trust li b{display:block;font:500 25px/1.15 Newsreader,Georgia,serif;margin-bottom:8px}
 @media(max-width:860px){.doors,.trust ul{grid-template-columns:minmax(0,1fr)}}
 </style>
+<style>
+.nx{list-style:none;margin:26px 0 0;padding:0}.nx li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,4fr);gap:6px 32px;padding:18px 0;border-top:1px solid var(--line)}.nx a{font-weight:600}.nx b{display:block;font-weight:600}.nx small{display:block;font-size:15px;color:var(--soft)}.nx p{margin:0;font-size:16px}
+@media(max-width:860px){.nx li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="next" style="padding-bottom:0"><div class="in"><h2>What to get next</h2><p class="soft">We haven’t opened these yet, because each needs a download, a login or an approval. Easiest first.</p><ul class="nx" id="nx"></ul></div></section>
 <section class="sec"><div class="in"><h2>The sites that hold the most</h2><p class="soft">Each of these holds many datasets. We read five of them in full. The rest hold more than this catalog shows.</p><div class="seg" id="seg" role="group" aria-label="How far we looked"></div><div class="doors" id="doors"></div></div></section>
 <section class="sec trust"><div class="in"><h2>Before you use one</h2><ul>
 <li><b>Open the source first</b>Most rows come from someone else’s list, or from what a paper says about its data. We looked up <span id="lk"></span> at the source. The rest, licences included, are as the list recorded them.</li>
@@ -71,10 +77,11 @@ function draw(){const s=getComputedStyle(document.body),C=n=>{const e=el('i','',
 function doors(L){const G=[['','All '+L.length],['whole list read','Read in full'],['only what other lists name','Partly covered'],['not searched yet','Not searched yet']];
  const show=k=>{$('doors').textContent='';for(const r of L)if(!k||r.how_far_we_looked===k){const a=el('a');a.href=r.link;a.append(el('b',r.name),el('small',r.what_it_holds));$('doors').append(a)}for(const b of $('seg').children)b.setAttribute('aria-pressed',b.dataset.k===k)};
  for(const[k,t]of G){const b=el('button',t);b.dataset.k=k;b.onclick=()=>show(k);$('seg').append(b)}show('')}
-Promise.all(['catalog.csv','doors.csv'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.text()}))).then(([a,b])=>{D=csv(a);for(const r of D)r.t=(r.name+' '+r.about+' '+r.kind+' '+r.specialties.replace(/-/g,' ')+' '+r.licence).toLowerCase();
+function next(L){for(const r of L){const li=el('li'),d=el('div'),a=el('a',r.what),m=el('p',r.would_improve),t=el('div');if(/^https?:/.test(r.link))a.href=r.link;d.append(a,el('small','Product use: '+r.product_use.charAt(0).toLowerCase()+r.product_use.slice(1)));t.append(el('b',r.status),el('small',r.what_it_takes));li.append(d,m,t);$('nx').append(li)}}
+Promise.all(['catalog.csv','doors.csv','next.csv'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.text()}))).then(([a,b,c])=>{D=csv(a);for(const r of D)r.t=(r.name+' '+r.about+' '+r.kind+' '+r.specialties.replace(/-/g,' ')+' '+r.licence).toLowerCase();
  $('n').textContent=fmt(D.length);$('lk').textContent=fmt(D.filter(r=>r.looked_up==='yes').length);opt($('sp'),count('specialties',1).sort((x,y)=>x[0]<y[0]?-1:1));const K=count('kind');opt($('kd'),K);opt($('ac'),count('access'));$('wait').remove();
  for(const[k,n]of K){const b=el('button'),c=el('canvas'),t=el('b',k+' ');c.N=[0,0,0];for(const r of D)if(r.kind===k)c.N[{'any use with credit':0,'check the terms':1,'research only':2}[r.commercial_use]]++;t.append(el('i',fmt(n)));b.append(t,c);b.dataset.k=k;b.setAttribute('aria-label',`${k}: ${n} datasets, ${c.N[0]} any use, ${c.N[1]} check the terms, ${c.N[2]} research only`);b.onclick=()=>{$('kd').value=$('kd').value===k?'':k;run();$('find').scrollIntoView()};$('pic').append(b)}
- run();draw();const ro=new ResizeObserver(draw);ro.observe($('pic'));matchMedia('(prefers-color-scheme:dark)').addEventListener('change',draw);const mo=new MutationObserver(draw);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});doors(csv(b))}).catch(()=>{$('wait').textContent='The catalog didn’t load. Open this page from a web server, or read catalog.csv directly.'});
+ run();draw();const ro=new ResizeObserver(draw);ro.observe($('pic'));matchMedia('(prefers-color-scheme:dark)').addEventListener('change',draw);const mo=new MutationObserver(draw);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});doors(csv(b));next(csv(c))}).catch(()=>{$('wait').textContent='The catalog didn’t load. Open this page from a web server, or read catalog.csv directly.'});
 let T;$('q').addEventListener('input',()=>{clearTimeout(T);T=setTimeout(run,120)});for(const i of F.slice(1))$(i).addEventListener('change',run);$('more').onclick=add;$('clr').onclick=()=>{for(const i of F)$(i).value='';run()};
 }
 </script>

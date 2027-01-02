@@ -34,6 +34,21 @@ A trial picks each patient's treatment by chance, so it can show which treatment
 - **576 randomized trials with files on a public site.** We searched Europe PMC, a free index of medical papers, for trials whose data statement links to Dryad, Zenodo, OSF, Figshare, Dataverse, Mendeley Data or the London School of Hygiene. 77 of them are on [Dryad](https://datadryad.org/), which releases all its data under CC0, meaning free for any use. Where a file was built from another database, such as MIMIC, we marked it "check the terms", because the first owner's rules may still apply. After setting our filter we read a fresh random sample of 14 data statements, from trials and other patient studies. All 14 said the data was shared and gave a link. We didn't open the data files. Many of these trials are small, and some are about behavior, not medicine.
 - **233 trials in [BioLINCC](https://biolincc.nhlbi.nih.gov/studies/)**, the US library of heart, lung and blood studies, plus 63 long follow-up studies and registries. Its studies page counted 289 of 316 studies with no limit on commercial use of the data. Each study's own page says which. You need an institution's email address, ethics board approval and a signed agreement. The agreement lasts 12 months, then you renew it or destroy the data. We wrote the short descriptions ourselves, so check the study page.
 
+## What to get next
+
+We haven't opened these yet, because each needs a download, a login or an approval. Easiest first. The same list is in [`next.csv`](next.csv).
+
+| What | What it would improve | What it takes | Product use |
+| --- | --- | --- | --- |
+| [eICU demo: 2,500+ intensive care stays, 20 US hospitals](https://physionet.org/content/eicu-crd-demo/) | Drip to tablet. Its real-patient test used 50 people from one hospital. This has many more people, and its drug orders say drip or tablet with start and stop times | Free download, no account. 130 MB | Yes |
+| [Antibiotic resistance records, Stanford](https://datadryad.org/dataset/doi:10.5061/dryad.jq2bvq8kp) | Choosing the first antibiotic, and checking whether a tablet would work on this germ. It can't show when to switch | Free Dryad account. About 4 GB if you skip the 20 GB illness file | Yes |
+| [Antibiotic resistance records, UT Southwestern](https://datadryad.org/dataset/doi:10.5061/dryad.0rxwdbsd5) | Testing the Stanford model at a second hospital | Free Dryad account. 4.5 GB | Yes |
+| [Antibiotic resistance records, East Carolina](https://datadryad.org/dataset/doi:10.5061/dryad.7sqv9s55x) | Testing it again in a rural health system | Free Dryad account. About 4 GB | Yes |
+| [The 576 trials with shared files](https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/open-data/catalog#treatment-trials) | Choosing a treatment, the biggest gap. We need to see which files name each patient's treatment | Open each file. Most need no account | Depends on the file |
+| [MIMIC-IV, full version](https://physionet.org/content/mimiciv/) | Retraining the drip to tablet forecast, which hasn't earned its place yet | Free training course and a signed agreement, in your own name | Research only |
+| [BioLINCC trials, such as SPRINT](https://biolincc.nhlbi.nih.gov/studies/sprint) | Heart, lung and blood treatment choices, such as how low to push blood pressure | Work or university email, ethics board approval and a signed agreement | Most studies. Each page says |
+| [Vivli and YODA company trials](https://vivli.org/resources/requestdata/) | Drug choices that open trials don't cover | A research proposal, a statistician on the team and a signed agreement | Not checked |
+
 ## Can I build on it?
 
 | `commercial_use` | Means |
@@ -60,6 +75,7 @@ This is a reading of the licence name, not legal advice. Open the source before 
 | File | Holds |
 | --- | --- |
 | [`catalog.csv`](catalog.csv) | Every dataset |
+| [`next.csv`](next.csv) | What to get next, and what it would improve |
 | [`doors.csv`](doors.csv) | The big sites, and how far we looked |
 | [`lists.csv`](lists.csv) | Every list we used, how many datasets it gave, and its licence |
 | [`scripts/`](scripts) | The scripts. Find the lists, read them, merge them, tag them |
