@@ -4,7 +4,7 @@
 
 **For this decision, what data could I use, how do I get it, and what is wrong with it?**
 
-This page is the short list: 244 datasets, 77 of them looked up at the source. **For everything we could find, open [the full catalog](catalog/README.md): 5,814 datasets merged from 127 public lists, tagged by specialty and by whether you can build on them.**
+This page is the short list: 244 datasets, 77 of them looked up at the source. **For everything we could find, open [the full catalog](catalog/README.md): 7,323 datasets from 127 public lists and two searches of our own, tagged by specialty and by whether you can build on them.**
 
 Both hold links, not patient data. An AI filled them in, and no clinician has checked them.
 
@@ -39,6 +39,8 @@ Both hold links, not patient data. An AI filled them in, and no clinician has ch
 ## The biggest gap
 
 Choosing a treatment is about 47% of the decisions in the Atlas. We looked up 31 datasets that could help with it. **Only one, the International Stroke Trial, has all three things needed:** treatment picked by chance, the treatment written in the file, and open today.
+
+**Update, 2 January 2027:** a wider search found 576 more randomized trials whose papers say the files are public, and 233 trials you can apply for. They are in [the full catalog](catalog/README.md#treatment-trials). Nobody has opened the files yet, so we can't say how many name each patient's treatment.
 
 Why "picked by chance" matters: in ordinary records, sicker people get stronger treatment, so the treatment can look harmful when it isn't.
 

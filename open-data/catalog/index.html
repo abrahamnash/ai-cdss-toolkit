@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Open medical data</title>
-<meta name="claude:search" content="A searchable catalog of medical datasets, merged from more than a hundred public lists. Every dataset is a dot, grouped by kind and coloured by whether its licence lets you build a product. Filter by specialty, kind, licence and how to get it, then follow the link. Below is a table of the big data sites. Dataset directory, data finder for medical AI.">
+<meta name="claude:search" content="A searchable catalog of medical datasets, merged from more than a hundred public lists and searches of medical papers. Every dataset is a dot, grouped by kind and coloured by whether its licence lets you build a product. Filter by specialty, kind, licence and how to get it, then follow the link. Below is a table of the big data sites. Dataset directory, data finder for medical AI.">
 <meta name="description" content="Medical datasets from over a hundred public lists, merged, with duplicates removed and licences tagged.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;600&display=swap">
@@ -24,7 +24,7 @@ header{padding:clamp(28px,4vw,56px) 0 clamp(32px,4vw,56px)}header p{margin-top:1
 @media(max-width:700px){.pic button{grid-template-columns:minmax(0,1fr)}.pic canvas{padding-left:10px}}
 </style>
 <header><div class="in"><h1><span id="n">Thousands of</span> medical datasets, in one place</h1>
-<p>We merged over a hundred public lists and removed the repeats. Each dot is one dataset. Blue means the recorded licence lets you build a product, as long as you give credit.</p>
+<p>We merged over a hundred public lists, added our own searches and removed the repeats. Each dot is one dataset. Blue means the recorded licence lets you build a product, as long as you give credit.</p>
 <div class="key"><span><i class="dot y"></i>Any use with credit</span><span><i class="dot"></i>Check the terms</span><span><i class="dot n"></i>Research only</span></div>
 <div class="pic" id="pic" role="group" aria-label="Datasets by kind. Press one to filter the list."><p class="soft" id="wait">Loading the catalog</p></div></div></header>
 <style>
@@ -41,10 +41,10 @@ header{padding:clamp(28px,4vw,56px) 0 clamp(32px,4vw,56px)}header p{margin-top:1
 .trust{background:var(--panel)}.trust ul{margin:20px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}.trust li b{display:block;font:500 25px/1.15 Newsreader,Georgia,serif;margin-bottom:8px}
 @media(max-width:860px){.doors,.trust ul{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="sec"><div class="in"><h2>The sites that hold the most</h2><p class="soft">Each of these holds many datasets. We read four of them in full. The rest hold more than this catalog shows.</p><div class="seg" id="seg" role="group" aria-label="How far we looked"></div><div class="doors" id="doors"></div></div></section>
+<section class="sec"><div class="in"><h2>The sites that hold the most</h2><p class="soft">Each of these holds many datasets. We read five of them in full. The rest hold more than this catalog shows.</p><div class="seg" id="seg" role="group" aria-label="How far we looked"></div><div class="doors" id="doors"></div></div></section>
 <section class="sec trust"><div class="in"><h2>Before you use one</h2><ul>
-<li><b>Open the source first</b>Most rows come from someone else’s list. We looked up <span id="lk"></span> at the source. The rest, licences included, are as the list recorded them.</li>
-<li><b>“Research only” is common</b>Most free hospital records, such as MIMIC, may be used for research and nothing else. They are good for a prototype. A product needs other data or permission.</li>
+<li><b>Open the source first</b>Most rows come from someone else’s list, or from what a paper says about its data. We looked up <span id="lk"></span> at the source. The rest, licences included, are as the list recorded them.</li>
+<li><b>“Research only” is common</b>Most free hospital records, such as MIMIC, may be used for research and nothing else. They are good for a prototype. A product needs other data or permission. Look at treatment trials too: choose that kind above, then “any use with credit”.</li>
 <li><b>No patient data is here</b>These are links only. An AI sorted them by kind and specialty from their names, so expect some in the wrong place. No clinician has checked them.</li></ul>
 <p style="margin-top:28px"><a href="https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/open-data/catalog">The table, and credit to every list we used, on GitHub</a></p></div></section>
 <script>

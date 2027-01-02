@@ -39,6 +39,7 @@ for k,v in D.items():
     v['about']=', '.join(x for x in (v.get('about') or '').split(', ') if x not in('aws-pds','life sciences','health','medicine','biology'))
     h=k.split(':')[0]; o=own.get(v.get('mine') or ''); n=v['name'].strip(' "').replace('FIXME_ICON|','').replace('OK_ICON|','').strip()
     n=re.sub(r'^\(?\d{1,3}[.)]\s+','',n); n=re.sub(r'\s*@ [0-9a-f]{6,}$','',n).strip(' .[')
+    n=re.sub(r'\s*\(first ask:.*\)$','',n)
     if re.search(r'^(article address|other|ssrn|single-modality|opportunity|model|code|license|citation|dataset|uta4.*|10\.\d{4}/.*|[\da-z]{10}-\d|oopi|basic eda.*|5g network.*|.*readme.*|.*\.(csv|zip|py|ipynb)|appointment|contact|home|docs?|leaderboard)$',n,re.I) or len(n)<3: continue
     if re.fullmatch(r'[A-Z][\w\'-]+,( and)? [A-Z]\..*',n): n='Muscle signals, '+n
     t=' '.join((n,v.get('about') or '',v.get('ctx') or '',' '.join(v['src'])if h!='physionet' else '',k)).lower()
@@ -65,6 +66,13 @@ for k,v in D.items():
     m=re.match(r'the list says: (\w+)',acc); acc={'open':'Open now','registration':'Free account','application':'Ask the owner','credentialed':'Training and an agreement'}.get(m[1],'') if m else acc
     src=[s for s in v['src'] if s not in('our own table','our paper search')]
     out.append(dict(name=n[:160],kind=kind,about=(o['what_it_holds'] if o else v.get('about') or v.get('ctx') or '')[:160],specialties=';'.join(sp),commercial_use=com,licence=lic[:120],access=acc,link=('https://physionet.org/content/%s/'%k.split(':')[1] if h=='physionet' and k.split(':')[1] in PN else v['url'].rstrip('/').replace(' ','%20') if h!='hand' else v['url']),other_links=' '.join(dict.fromkeys(v.get('also',[])))[:400],named_in=max(1,len(v['src'])),found_in=';'.join(v['src']),looked_up='yes' if o and o['status']=='checked' or o and o['verdict'] else 'no',row_in_datasets_csv=v.get('mine') or ''))
+# papers whose data statement links to a public data site, and the BioLINCC library
+import sys as _s; HERE=os.path.dirname(os.path.abspath(__file__)); _s.path.insert(0,HERE); import biolincc
+for p in json.load(open(os.path.join(HERE,'papers.json'))):
+    t2=(p['title']+' '+p['mesh']).lower(); dry=p['site']=='Dryad'
+    out.append(dict(name=p['title'][:200],kind='Treatment trials' if p['trial'] else 'Patient data from studies',about=('Randomized trial' if p['trial'] else 'Patient study')+f", {p['year']}. Files on {p['site']}; the paper's data statement has the link",specialties=';'.join(a for a,b in SP if re.search(b,t2)),commercial_use='any use with credit' if dry else 'check the terms',licence="CC0, Dryad's rule for all its data" if dry else '',access='Open now',link='https://doi.org/'+p['doi'] if p['doi'] else 'https://pmc.ncbi.nlm.nih.gov/articles/'+p['pmcid'],other_links='',named_in=1,found_in='Europe PMC search',looked_up='no',row_in_datasets_csv=''))
+for a,n,tr in biolincc.S:
+    out.append(dict(name=n,kind='Treatment trials' if tr else 'Long follow-up of the same people',about='BioLINCC library, US heart, lung and blood institute. Free to request',specialties=';'.join(x for x,b in SP if re.search(b,n.lower())),commercial_use='check the terms',licence='BioLINCC agreement. The study page says if commercial use is allowed',access='Sign an agreement',link='https://biolincc.nhlbi.nih.gov/studies/'+a,other_links='',named_in=1,found_in='BioLINCC',looked_up='no',row_in_datasets_csv=''))
 # two entries may share one link
 seen={}; final=[]
 for r in sorted(out,key=lambda r:(-int(r['looked_up']=='yes'),-r['named_in'],r['name'].lower())):
