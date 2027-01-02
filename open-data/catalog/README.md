@@ -1,6 +1,6 @@
 # The full catalog
 
-**7,324 medical datasets in one table, with the repeats removed.** They come from 127 public lists and two searches of our own. It holds links, not patient data.
+**7,325 medical datasets in one table, with the repeats removed.** They come from 127 public lists and two searches of our own. It holds links, not patient data.
 
 Open [`catalog.csv`](catalog.csv), or run `python -m http.server` in this folder and open `index.html` to search it by specialty, kind and licence.
 
@@ -13,16 +13,19 @@ Open [`catalog.csv`](catalog.csv), or run `python -m http.server` in this folder
 | Treatment trials | 827 | 78 |
 | Patient data from single studies, often small | 637 | 103 |
 | UK records, by request | 603 | 0 |
-| Body signals, such as heart tracings | 535 | 161 |
+| Body signals, such as heart tracings | 534 | 161 |
 | Notes, reports and questions | 157 | 1 |
 | Other health research | 155 | 0 |
 | Surveys, claims and registries | 141 | 6 |
 | Long follow-up of the same people, and registries | 89 | 0 |
-| Hospital records | 86 | 8 |
+| Hospital records | 88 | 10 |
 | Genes, cells and lab | 70 | 9 |
 | Everything else | 42 | 3 |
 
-**If you want to build a product:** data you may freely build on is mostly scans and body signals. Of the 86 sets of hospital records, 8 are marked for any use, and 3 of those are small samples of one hospital's records. The best two are antibiotic resistance records from [Stanford](https://datadryad.org/dataset/doi:10.5061/dryad.jq2bvq8kp) and [UT Southwestern](https://datadryad.org/dataset/doi:10.5061/dryad.0rxwdbsd5).
+**If you want to build a product:** data you may freely build on is mostly scans and body signals. Of the 88 sets of hospital records, 10 are marked for any use. The most useful are:
+
+- **Antibiotic resistance records** from [Stanford](https://datadryad.org/dataset/doi:10.5061/dryad.jq2bvq8kp), [UT Southwestern](https://datadryad.org/dataset/doi:10.5061/dryad.0rxwdbsd5) and [East Carolina](https://datadryad.org/dataset/doi:10.5061/dryad.7sqv9s55x). Good for choosing the first antibiotic. Stanford's column list has no drip or tablet, no dose and no stop date, so it can't show when to switch.
+- **[eICU demo](https://physionet.org/content/eicu-crd-demo/)**, over 2,500 intensive care stays in 20 hospitals. Drug orders say drip or tablet, with start and stop times. An order doesn't prove the drug was given.
 
 ## Treatment trials
 
@@ -43,7 +46,7 @@ This is a reading of the licence name, not legal advice. Open the source before 
 
 ## How far to trust it
 
-- **77 rows were looked up at the source**, and [`datasets.csv`](../datasets.csv) has their details. The other 7,247 say what a list or a paper said.
+- **77 rows were looked up at the source**, and [`datasets.csv`](../datasets.csv) has their details. The other 7,248 say what a list or a paper said.
 - **A test of what it misses.** We wrote down 106 well-known datasets and searched for each. 90 were there. The 16 missing were mostly US registries, and we added them by hand.
 - Kind and specialty were set by matching words in the name and description, so some are wrong or blank. No clinician has checked them.
 - Links were not all opened. Some will be dead. The UK rows come from a public copy of the gateway's list, which may be out of date, and link to the gateway's front page.

@@ -98,7 +98,7 @@ The studies behind them are in [`library/`](library/README.md).
 | [`explore/`](explore/) | The interactive pages, and the rules that sort all 9,945 decisions |
 | [`configurations/`](configurations/README.md) | Full starting kits. The first, "Which treatment?", runs with one command |
 | [`library/`](library/README.md) | Papers, open code, existing systems and people for each layer, from medicine and far beyond. Start with [what to build with, and why](library/build-with/README.md) |
-| [`open-data/`](open-data/README.md) | 7,324 medical datasets in [one catalog](open-data/catalog/README.md), and a short list of 244 to start with |
+| [`open-data/`](open-data/README.md) | 7,325 medical datasets in [one catalog](open-data/catalog/README.md), and a short list of 244 to start with |
 | [`cdss/`](cdss/README.md) | Working code: five decisions, seven ingredients, seven XAI methods, the checks on them, and the starter command |
 | [`hospitals/`](hospitals/README.md) | Who already works this way |
 | [`landscape/`](landscape/README.md) | The wide search behind it all |

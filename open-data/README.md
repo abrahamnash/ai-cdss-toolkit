@@ -4,7 +4,7 @@
 
 **For this decision, what data could I use, how do I get it, and what is wrong with it?**
 
-This page is the short list: 244 datasets, 77 of them looked up at the source. **For everything we could find, open [the full catalog](catalog/README.md): 7,324 datasets from 127 public lists and two searches of our own, tagged by specialty and by whether you can build on them.**
+This page is the short list: 244 datasets, 77 of them looked up at the source. **For everything we could find, open [the full catalog](catalog/README.md): 7,325 datasets from 127 public lists and two searches of our own, tagged by specialty and by whether you can build on them.**
 
 Both hold links, not patient data. An AI filled them in, and no clinician has checked them.
 
