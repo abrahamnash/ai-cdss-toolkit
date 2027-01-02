@@ -4,7 +4,9 @@
 
 **For this decision, what data could I use, how do I get it, and what is wrong with it?**
 
-This is a list of medical datasets with links. It holds no patient data. An AI filled it in on 31 December 2026, and no clinician has checked it.
+This page is the short list: 244 datasets, 77 of them looked up at the source. **For everything we could find, open [the full catalog](catalog/README.md): 5,886 datasets merged from 127 public lists, tagged by specialty and by whether you can build on them.**
+
+Both hold links, not patient data. An AI filled it in on 31 December 2026, and no clinician has checked it.
 
 ![Bars showing that pictures are the most common kind of data and treatment choice is the biggest gap](where-data-is.svg)
 

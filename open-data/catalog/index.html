@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Open medical data</title>
+<meta name="claude:search" content="A searchable catalog of medical datasets, merged from more than a hundred public lists. Every dataset is a dot, grouped by kind and coloured by whether its licence lets you build a product. Filter by specialty, kind, licence and how to get it, then follow the link. Below is a table of the big data sites. Dataset directory, data finder for medical AI.">
+<meta name="description" content="Medical datasets from over a hundred public lists, merged, with duplicates removed and licences tagged.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#12151a);--ink:light-dark(#1b1a18,#efece5);--soft:light-dark(#5c5850,#aeb0b3);--line:light-dark(#d9d4c8,#343a43);--panel:light-dark(#f1ede4,#1b2027);--yes:light-dark(#2a78d6,#5b9ff0);--ask:light-dark(#b9b2a3,#59616c);--no:light-dark(#c2392b,#e25577)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.06;margin:0;text-wrap:balance;letter-spacing:-.012em}h1{font-size:clamp(36px,5vw,60px)}h2{font-size:clamp(30px,3.6vw,44px)}
+p{margin:0;max-width:64ch}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}button,select,input{font:inherit;color:inherit}button{cursor:pointer}
+.in{max-width:1240px;margin:auto;padding:0 max(16px,4vw)}.soft{color:var(--soft)}:focus-visible{outline:3px solid var(--yes);outline-offset:3px}[hidden]{display:none!important}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--ask);flex:none}.dot.y{background:var(--yes)}.dot.n{background:none;border:3px solid var(--no)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{padding:clamp(28px,4vw,56px) 0 clamp(32px,4vw,56px)}header p{margin-top:16px;font-size:19px}
+.key{display:flex;flex-wrap:wrap;gap:8px 28px;margin:26px 0 14px;font-size:15px}.key span{display:inline-flex;gap:9px;align-items:center}
+.pic button{display:grid;grid-template-columns:230px minmax(0,1fr);gap:4px 20px;width:100%;align-items:center;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:9px 0;min-height:44px}.pic button:hover{background:var(--panel)}.pic button[aria-pressed=true]{background:var(--panel);box-shadow:inset 0 0 0 2px var(--ink)}
+.pic b{font-weight:600;font-size:15px;padding-left:10px}.pic i{font-style:normal;color:var(--soft);font-weight:400;font-variant-numeric:tabular-nums}.pic canvas{display:block;width:100%}
+@media(max-width:700px){.pic button{grid-template-columns:minmax(0,1fr)}.pic canvas{padding-left:10px}}
+</style>
+<header><div class="in"><h1><span id="n">Thousands of</span> medical datasets, in one place</h1>
+<p>We merged over a hundred public lists and removed the repeats. Each dot is one dataset. Blue means the recorded licence lets you build a product, as long as you give credit.</p>
+<div class="key"><span><i class="dot y"></i>Any use with credit</span><span><i class="dot"></i>Check the terms</span><span><i class="dot n"></i>Research only</span></div>
+<div class="pic" id="pic" role="group" aria-label="Datasets by kind. Press one to filter the list."><p class="soft" id="wait">Loading the catalog</p></div></div></header>
+<style>
+.find{background:var(--panel);padding:clamp(40px,5vw,72px) 0}.bar{display:grid;grid-template-columns:2fr repeat(4,minmax(0,1fr));gap:12px;margin:24px 0 14px}.bar label{font-size:14px;color:var(--soft)}.bar input,.bar select{display:block;width:100%;height:48px;margin-top:4px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px;color:var(--ink)}
+.cnt{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;font-weight:600}.cnt button,#more{background:none;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 18px;font-weight:400}
+#list{list-style:none;margin:16px 0 0;padding:0}#list li{display:grid;grid-template-columns:minmax(0,1fr) 210px 190px;gap:4px 28px;padding:16px 0;border-top:1px solid var(--line)}#list a{font-weight:600;overflow-wrap:anywhere}#list small{display:block;font-size:15px;color:var(--soft);margin-top:2px;overflow-wrap:anywhere}#list span{font-size:15px;display:flex;gap:9px;align-items:baseline}#list span .dot{transform:translateY(1px)}#more{margin-top:20px;width:100%;min-height:52px}
+@media(max-width:900px){.bar{grid-template-columns:repeat(2,minmax(0,1fr))}.bar label:first-child{grid-column:1/-1}#list li{grid-template-columns:repeat(2,minmax(0,1fr))}#list li>div{grid-column:1/-1}}
+</style>
+<section class="find" id="find"><div class="in"><h2>Find a dataset</h2>
+<div class="bar"><label for="q">Search<input id="q" type="search" placeholder="sepsis, knee MRI, ECG" autocomplete="off"></label><label for="sp">Specialty<select id="sp"><option value="">All</option></select></label><label for="kd">Kind<select id="kd"><option value="">All</option></select></label><label for="us">Can I build on it?<select id="us"><option value="">All</option><option>any use with credit</option><option>check the terms</option><option>research only</option></select></label><label for="ac">How to get it<select id="ac"><option value="">All</option></select></label></div>
+<div class="cnt"><span id="cnt" aria-live="polite"></span><button id="clr" hidden>Clear filters</button></div><ul id="list"></ul><button id="more" hidden>Show 40 more</button></div></section>
+<style>
+.sec{padding:clamp(44px,5vw,80px) 0}.sec p{margin-top:14px}.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin-top:26px}.doors a{display:block;padding:14px 0;border-top:1px solid var(--line);text-decoration:none}.doors a:hover b{text-decoration:underline}.doors b{font-weight:600}.doors small{display:block;font-size:15px;color:var(--soft)}.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.seg button{background:none;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 18px}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.trust{background:var(--panel)}.trust ul{margin:20px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}.trust li b{display:block;font:500 25px/1.15 Newsreader,Georgia,serif;margin-bottom:8px}
+@media(max-width:860px){.doors,.trust ul{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec"><div class="in"><h2>The sites that hold the most</h2><p class="soft">Each of these holds many datasets. We read four of them in full. The rest hold more than this catalog shows.</p><div class="seg" id="seg" role="group" aria-label="How far we looked"></div><div class="doors" id="doors"></div></div></section>
+<section class="sec trust"><div class="in"><h2>Before you use one</h2><ul>
+<li><b>Open the source first</b>Most rows come from someone else’s list. We looked up <span id="lk"></span> at the source. The rest, licences included, are as the list recorded them.</li>
+<li><b>“Research only” is common</b>Most free hospital records, such as MIMIC, may be used for research and nothing else. They are good for a prototype. A product needs other data or permission.</li>
+<li><b>No patient data is here</b>These are links only. An AI sorted them by kind and specialty from their names, so expect some in the wrong place. No clinician has checked them.</li></ul>
+<p style="margin-top:28px"><a href="https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/open-data/catalog">The table, and credit to every list we used, on GitHub</a></p></div></section>
+<script>
+{
+const $=i=>document.getElementById(i),fmt=n=>n.toLocaleString('en-US');
+function csv(t){const R=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===','){r.push(f);f=''}else if(c==='\n'){r.push(f);R.push(r);r=[];f=''}else f+=c}const h=R.shift();return R.map(a=>Object.fromEntries(h.map((k,i)=>[k,a[i]||''])))}
+const nice=s=>{s=s.replace(/-/g,' ');return s[0].toUpperCase()+s.slice(1)};
+const cls={'any use with credit':'y','research only':'n','check the terms':''};const el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e};
+let D=[],hit=[],shown=0;const F=['q','sp','kd','us','ac'];
+const opt=(s,a)=>a.forEach(([v,n])=>{const o=el('option',`${s.id==='sp'?nice(v):v} (${fmt(n)})`);o.value=v;s.append(o)});
+const count=(k,split)=>{const m=new Map();for(const r of D)for(const v of split?r[k].split(';'):[r[k]])if(v)m.set(v,(m.get(v)||0)+1);return[...m].sort((a,b)=>b[1]-a[1])};
+function add(){for(const r of hit.slice(shown,shown+40)){const li=el('li'),d=el('div'),a=el('a',r.name);if(/^https?:/.test(r.link))a.href=r.link;a.rel='noopener';d.append(a);
+ const bits=[r.kind,r.about].filter(Boolean).join('. ');d.append(el('small',bits));if(r.looked_up==='yes')d.append(el('small','Looked up at the source'));else if(+r.named_in>2)d.append(el('small',`Named in ${r.named_in} lists`));
+ const u=el('span');u.append(el('i','', 'dot '+cls[r.commercial_use]),el('span',r.commercial_use[0].toUpperCase()+r.commercial_use.slice(1)));li.append(d,u,el('span',r.access||'Not recorded'));$('list').append(li)}
+ shown=Math.min(shown+40,hit.length);$('more').hidden=shown>=hit.length}
+function run(){const v=Object.fromEntries(F.map(i=>[i,$(i).value])),w=v.q.toLowerCase().split(/\s+/).filter(Boolean);
+ hit=D.filter(r=>(!v.sp||r.specialties.split(';').includes(v.sp))&&(!v.kd||r.kind===v.kd)&&(!v.us||r.commercial_use===v.us)&&(!v.ac||r.access===v.ac)&&w.every(x=>r.t.includes(x)));
+ $('cnt').textContent=hit.length?`${fmt(hit.length)} ${hit.length===1?'dataset':'datasets'}`:'None match. Try fewer words or clear a filter.';$('clr').hidden=!F.some(i=>v[i]);$('list').textContent='';shown=0;add();
+ for(const b of $('pic').querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.k===v.kd)}
+function draw(){const s=getComputedStyle(document.body),C=n=>{const e=el('i','','dot '+n);document.body.append(e);const c=getComputedStyle(e);const o=n==='n'?c.borderTopColor:c.backgroundColor;e.remove();return o},col=[C('y'),C(''),C('n')];
+ const cv=[...$('pic').querySelectorAll('canvas')];if(!cv.length)return;const W=cv[0].clientWidth-(innerWidth<=700?10:0),max=Math.max(...cv.map(c=>c.N[0]+c.N[1]+c.N[2])),rows=W<500?14:9,p=Math.min(6,W/Math.ceil(max/rows)),dpr=devicePixelRatio||1;
+ for(const c of cv){const n=c.N[0]+c.N[1]+c.N[2],rr=Math.min(rows,Math.max(1,Math.ceil(n/12))),h=Math.ceil(rr*p)+2;c.height=h*dpr;c.width=c.clientWidth*dpr;c.style.height=h+'px';const g=c.getContext('2d');g.scale(dpr,dpr);const R=p*.4;
+  for(let i=0;i<n;i++){const k=i<c.N[0]?0:i<c.N[0]+c.N[1]?1:2;g.fillStyle=col[k];g.beginPath();g.arc((Math.floor(i/rr)+.5)*p,(i%rr+.5)*p+1,R,0,7);g.fill()}}}
+function doors(L){const G=[['','All '+L.length],['whole list read','Read in full'],['only what other lists name','Partly covered'],['not searched yet','Not searched yet']];
+ const show=k=>{$('doors').textContent='';for(const r of L)if(!k||r.how_far_we_looked===k){const a=el('a');a.href=r.link;a.append(el('b',r.name),el('small',r.what_it_holds));$('doors').append(a)}for(const b of $('seg').children)b.setAttribute('aria-pressed',b.dataset.k===k)};
+ for(const[k,t]of G){const b=el('button',t);b.dataset.k=k;b.onclick=()=>show(k);$('seg').append(b)}show('')}
+Promise.all(['catalog.csv','doors.csv'].map(u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.text()}))).then(([a,b])=>{D=csv(a);for(const r of D)r.t=(r.name+' '+r.about+' '+r.kind+' '+r.specialties.replace(/-/g,' ')+' '+r.licence).toLowerCase();
+ $('n').textContent=fmt(D.length);$('lk').textContent=fmt(D.filter(r=>r.looked_up==='yes').length);opt($('sp'),count('specialties',1).sort((x,y)=>x[0]<y[0]?-1:1));const K=count('kind');opt($('kd'),K);opt($('ac'),count('access'));$('wait').remove();
+ for(const[k,n]of K){const b=el('button'),c=el('canvas'),t=el('b',k+' ');c.N=[0,0,0];for(const r of D)if(r.kind===k)c.N[{'any use with credit':0,'check the terms':1,'research only':2}[r.commercial_use]]++;t.append(el('i',fmt(n)));b.append(t,c);b.dataset.k=k;b.setAttribute('aria-label',`${k}: ${n} datasets, ${c.N[0]} any use, ${c.N[1]} check the terms, ${c.N[2]} research only`);b.onclick=()=>{$('kd').value=$('kd').value===k?'':k;run();$('find').scrollIntoView()};$('pic').append(b)}
+ run();draw();const ro=new ResizeObserver(draw);ro.observe($('pic'));matchMedia('(prefers-color-scheme:dark)').addEventListener('change',draw);const mo=new MutationObserver(draw);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});doors(csv(b))}).catch(()=>{$('wait').textContent='The catalog didn’t load. Open this page from a web server, or read catalog.csv directly.'});
+let T;$('q').addEventListener('input',()=>{clearTimeout(T);T=setTimeout(run,120)});for(const i of F.slice(1))$(i).addEventListener('change',run);$('more').onclick=add;$('clr').onclick=()=>{for(const i of F)$(i).value='';run()};
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),F=['q'];h?.snapshot(()=>({q:$('q').value}));h?.ready(d=>{if(d?.q){$('q').value=d.q;$('q').dispatchEvent(new Event('input'))}})</script>
+</body></html>

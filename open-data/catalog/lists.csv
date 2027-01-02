@@ -1,0 +1,128 @@
+list,link,datasets_here,found_only_there,licence
+uni-medical/Project-Imaging-X,https://github.com/uni-medical/Project-Imaging-X,809,312,MIT
+JungOhLee/radiology-dataset-hub,https://github.com/JungOhLee/radiology-dataset-hub,774,355,"own terms, see the page"
+HDRUK/datasets,https://github.com/HDRUK/datasets,603,603,none stated
+awslabs/open-data-registry,https://github.com/awslabs/open-data-registry,374,247,Apache-2.0
+m-aryayi/Medical-Imaging-Datasets,https://github.com/m-aryayi/Medical-Imaging-Datasets,371,41,MIT
+openmedlab/Awesome-Medical-Dataset,https://github.com/openmedlab/Awesome-Medical-Dataset,226,14,none stated
+halleewong/biomedical-imaging-datasets,https://github.com/halleewong/biomedical-imaging-datasets,115,23,none stated
+TIanCat/open-medical-ultrasound-datasets,https://github.com/TIanCat/open-medical-ultrasound-datasets,103,71,MIT
+prasathlab/PathAIData,https://github.com/prasathlab/PathAIData,96,46,none stated
+adnanmasood/awesome-healthcare-data,https://github.com/adnanmasood/awesome-healthcare-data,89,74,MIT
+ziyangwang007/Awesome-Medical-Image-Segmentation-Dataset,https://github.com/ziyangwang007/Awesome-Medical-Image-Segmentation-Dataset,75,13,MIT
+Joker-ZXR/Awesome-Generative-AI-in-Medical-Imaging,https://github.com/Joker-ZXR/Awesome-Generative-AI-in-Medical-Imaging,74,13,"own terms, see the page"
+aaekay/radiology-datasets,https://github.com/aaekay/radiology-datasets,71,14,none stated
+Emotiv/emotiv-eeg-datasets,https://github.com/Emotiv/emotiv-eeg-datasets,58,52,none stated
+neuropoly/awesome-spine-mri,https://github.com/neuropoly/awesome-spine-mri,56,23,CC0-1.0
+linhandev/dataset,https://github.com/linhandev/dataset,55,6,none stated
+roshan-egra/public-data,https://github.com/roshan-egra/public-data,55,18,none stated
+QQQHY/Medical-Datasets-for-Machine-Learning,https://github.com/QQQHY/Medical-Datasets-for-Machine-Learning,53,10,"own terms, see the page"
+zhiruiluo/awesome-medical-vlm-data,https://github.com/zhiruiluo/awesome-medical-vlm-data,51,4,MIT
+dasmehdix/awesome-cardiac-ct,https://github.com/dasmehdix/awesome-cardiac-ct,50,29,CC0-1.0
+cloneiq/Awesome-GI-Endoscopy-Datasets,https://github.com/cloneiq/Awesome-GI-Endoscopy-Datasets,48,32,MIT
+geniusrise/awesome-healthcare-datasets,https://github.com/geniusrise/awesome-healthcare-datasets,44,17,CC0-1.0
+zhaoziheng/SAT-DS,https://github.com/zhaoziheng/SAT-DS,43,1,none stated
+Core-Creates/awesome-eeg-software,https://github.com/Core-Creates/awesome-eeg-software,43,14,CC0-1.0
+x-labs-xyz/awesome-emg-data,https://github.com/x-labs-xyz/awesome-emg-data,40,40,none stated
+CVLife/Awesome-medical-segmentation-datasets,https://github.com/CVLife/Awesome-medical-segmentation-datasets,31,1,MIT
+openlists/ElectrophysiologyData,https://github.com/openlists/ElectrophysiologyData,28,2,none stated
+ahammadmejbah/Awesome-Datasets-Hub,https://github.com/ahammadmejbah/Awesome-Datasets-Hub,26,14,none stated
+mk-runner/Awesome-Radiology-Report-Generation,https://github.com/mk-runner/Awesome-Radiology-Report-Generation,26,10,MIT
+hugofigueiras/Breast-Cancer-Imaging-Datasets,https://github.com/hugofigueiras/Breast-Cancer-Imaging-Datasets,25,8,none stated
+mhson-kyle/awesome-ai-in-dentistry,https://github.com/mhson-kyle/awesome-ai-in-dentistry,24,24,none stated
+sarshardorosti/EEG_DataSet,https://github.com/sarshardorosti/EEG_DataSet,21,0,none stated
+giocoal/awesome-ML-in-biology-and-medical-imaging-datasets,https://github.com/giocoal/awesome-ML-in-biology-and-medical-imaging-datasets,21,13,MIT
+meagmohit/EEG-Datasets,https://github.com/meagmohit/EEG-Datasets,21,9,none stated
+tujy859/Wearable-Physiological-Foundation-Models,https://github.com/tujy859/Wearable-Physiological-Foundation-Models,20,0,MIT
+monk1337/Open-source-radiology-datasets,https://github.com/monk1337/Open-source-radiology-datasets,19,2,none stated
+vafaei-ar/medical-datasets,https://github.com/vafaei-ar/medical-datasets,19,1,MIT
+Frankgu3528/bioelectricity-Datasets,https://github.com/Frankgu3528/bioelectricity-Datasets,18,0,none stated
+FreedomIntelligence/Awesome-AI4Med,https://github.com/FreedomIntelligence/Awesome-AI4Med,18,8,none stated
+adalca/medical-datasets,https://github.com/adalca/medical-datasets,17,2,none stated
+Alison-brie/Awesome-Medical-Image-Registration,https://github.com/Alison-brie/Awesome-Medical-Image-Registration,17,4,Apache-2.0
+NanxuGong/Awesome-Ophthalmology-Dataset,https://github.com/NanxuGong/Awesome-Ophthalmology-Dataset,17,3,none stated
+bucuram/multilingual-mental-health-datasets-nlp,https://github.com/bucuram/multilingual-mental-health-datasets-nlp,17,17,GPL-3.0
+BIDS-Xu-Lab/Biomedical-NLP-Benchmarks,https://github.com/BIDS-Xu-Lab/Biomedical-NLP-Benchmarks,17,17,Apache-2.0
+awesomedata/awesome-public-datasets,https://github.com/awesomedata/awesome-public-datasets,16,11,MIT
+fabianofilho/awesome-health-datasets,https://github.com/fabianofilho/awesome-health-datasets,15,5,none stated
+ayoubncbae/awesome-medical-world-models,https://github.com/ayoubncbae/awesome-medical-world-models,14,6,MIT
+noureddinekhiati/Awesome-Lung-CT-Datasets,https://github.com/noureddinekhiati/Awesome-Lung-CT-Datasets,14,2,MIT
+DH82/awesome-mammography,https://github.com/DH82/awesome-mammography,14,2,CC0-1.0
+isyangshu/Awesome-Surgical-Video-Understanding,https://github.com/isyangshu/Awesome-Surgical-Video-Understanding,14,9,none stated
+kharrigian/mental-health-datasets,https://github.com/kharrigian/mental-health-datasets,14,14,none stated
+CancerDAO/awesome-cancer-ai,https://github.com/CancerDAO/awesome-cancer-ai,13,12,none stated
+richard-peng-xia/awesome-multimodal-in-medical-imaging,https://github.com/richard-peng-xia/awesome-multimodal-in-medical-imaging,13,1,MIT
+TheBeastCoding/standardized-multichannel-dataset-glaucoma,https://github.com/TheBeastCoding/standardized-multichannel-dataset-glaucoma,13,3,none stated
+laputak/awesome-medical-datasets,https://github.com/laputak/awesome-medical-datasets,12,0,none stated
+TankTechnology/toward-cure-kidney-cancer,https://github.com/TankTechnology/toward-cure-kidney-cancer,12,2,CC0-1.0
+NKI-MedTech-AI/breast-ultrasound-openhub,https://github.com/NKI-MedTech-AI/breast-ultrasound-openhub,12,1,none stated
+vbookshelf/List-of-TB-and-Pneumonia-Datasets,https://github.com/vbookshelf/List-of-TB-and-Pneumonia-Datasets,11,2,none stated
+FDU-VTS/Awesome-Diabetic-Retinopathy-Detection,https://github.com/FDU-VTS/Awesome-Diabetic-Retinopathy-Detection,11,5,none stated
+onejune2018/Awesome-Medical-Healthcare-Dataset-For-LLM,https://github.com/onejune2018/Awesome-Medical-Healthcare-Dataset-For-LLM,10,4,MIT
+fccoelho/epidemiological-datasets,https://github.com/fccoelho/epidemiological-datasets,9,7,MIT
+turab45/awesome-healthcare-agents,https://github.com/turab45/awesome-healthcare-agents,8,1,MIT
+guxiao0822/Awesome-Biosignal-Foundation-Model,https://github.com/guxiao0822/Awesome-Biosignal-Foundation-Model,8,0,none stated
+RahulArora0603/100-Real-World-Datasets-,https://github.com/RahulArora0603/100-Real-World-Datasets-,8,7,none stated
+lab-rasool/Awesome-Medical-VLMs-and-Datasets,https://github.com/lab-rasool/Awesome-Medical-VLMs-and-Datasets,8,0,none stated
+Visper22/Sleep-Disorders-Datasets,https://github.com/Visper22/Sleep-Disorders-Datasets,8,2,none stated
+andrew-pengyu/Awsome_MedSeg,https://github.com/andrew-pengyu/Awsome_MedSeg,8,4,none stated
+MadhumitaSushil/clinical_datasets,https://github.com/MadhumitaSushil/clinical_datasets,7,0,GPL-3.0
+Norrisont/awesome-ai-healthcare,https://github.com/Norrisont/awesome-ai-healthcare,7,2,none stated
+RoxanneWAAANG/MMedAgent-Bench,https://github.com/RoxanneWAAANG/MMedAgent-Bench,7,1,Apache-2.0
+mohmedelsharkawy/BraestCancer_AI_Review,https://github.com/mohmedelsharkawy/BraestCancer_AI_Review,7,0,none stated
+instabaines/Novel-Corona,https://github.com/instabaines/Novel-Corona,7,5,none stated
+rvandewater/YAIB,https://github.com/rvandewater/YAIB,6,0,MIT
+uni-medical/STU-Net,https://github.com/uni-medical/STU-Net,6,0,Apache-2.0
+tuttelikz/farabio,https://github.com/tuttelikz/farabio,6,0,Apache-2.0
+lillazollei/pediatric-medical-images,https://github.com/lillazollei/pediatric-medical-images,6,1,none stated
+aryan-jadon/Synthetic-Data-Generation-in-Healthcare-Using-Generative-AI,https://github.com/aryan-jadon/Synthetic-Data-Generation-in-Healthcare-Using-Generative-AI,6,6,MIT
+yhzhu99/ehr-datasets,https://github.com/yhzhu99/ehr-datasets,5,0,none stated
+open-dicom/awesome-dicom,https://github.com/open-dicom/awesome-dicom,5,0,CC0-1.0
+zhaozh10/Awesome-CLIP-in-Medical-Imaging,https://github.com/zhaozh10/Awesome-CLIP-in-Medical-Imaging,5,0,MIT
+Gaurav2543/Mammo-Bench,https://github.com/Gaurav2543/Mammo-Bench,5,0,"own terms, see the page"
+Jonghwan-dev/Awesome-Segmentation-in-Medical,https://github.com/Jonghwan-dev/Awesome-Segmentation-in-Medical,5,1,MIT
+ruchi-sandilya/EEG-public-datasets,https://github.com/ruchi-sandilya/EEG-public-datasets,5,0,none stated
+stefanches7/OpenBIDSifier,https://github.com/stefanches7/OpenBIDSifier,5,1,Apache-2.0
+baeseongsu/ehrxqa,https://github.com/baeseongsu/ehrxqa,4,0,MIT
+baeseongsu/mimic-cxr-vqa,https://github.com/baeseongsu/mimic-cxr-vqa,4,0,MIT
+chengwang96/Awesome-World-Models-for-Healthcare,https://github.com/chengwang96/Awesome-World-Models-for-Healthcare,4,1,MIT
+abachaa/Existing-Medical-QA-Datasets,https://github.com/abachaa/Existing-Medical-QA-Datasets,4,1,none stated
+IRMVLab/IRMV-Medical-Datasets,https://github.com/IRMVLab/IRMV-Medical-Datasets,4,0,none stated
+raphaelfh/awesome-multimodal-medical-ai,https://github.com/raphaelfh/awesome-multimodal-medical-ai,4,1,MIT
+lkorczowski/COVID19-datasets,https://github.com/lkorczowski/COVID19-datasets,4,1,MIT
+amrhZ77/Awesome-MedKG-RAG,https://github.com/amrhZ77/Awesome-MedKG-RAG,4,4,none stated
+infonality/awesome-llm-biomedicine,https://github.com/infonality/awesome-llm-biomedicine,3,1,CC0-1.0
+Vbhumika06/Parkinson-multimodal-fusion,https://github.com/Vbhumika06/Parkinson-multimodal-fusion,3,1,none stated
+nighttimecf/awesome-sleep-tracking,https://github.com/nighttimecf/awesome-sleep-tracking,3,0,CC0-1.0
+openmedlab/STU-Net,https://github.com/openmedlab/STU-Net,3,0,Apache-2.0
+dipam7/RSNA_Intracranial-hemorrhage,https://github.com/dipam7/RSNA_Intracranial-hemorrhage,3,1,none stated
+mv-lab/RSNA-AI-Challenge2019,https://github.com/mv-lab/RSNA-AI-Challenge2019,3,1,none stated
+TianCuteQY/EndoOmni,https://github.com/TianCuteQY/EndoOmni,3,0,none stated
+prashanthjaganathan/pretaining-language-models-for-medical-text,https://github.com/prashanthjaganathan/pretaining-language-models-for-medical-text,3,2,none stated
+Kevin11Kaikai/AI-in-Mental-Health-Datasets-Collection,https://github.com/Kevin11Kaikai/AI-in-Mental-Health-Datasets-Collection,3,3,none stated
+dustn1259/EHRCon,https://github.com/dustn1259/EHRCon,2,1,none stated
+Nanboy-Ronan/awesome-medical-imaging-agents,https://github.com/Nanboy-Ronan/awesome-medical-imaging-agents,2,0,CC0-1.0
+XuZikang/Awesome-MedIA-Fairness,https://github.com/XuZikang/Awesome-MedIA-Fairness,2,1,MIT
+zerong7777-boop/awesome-frequency-domain-medical-imaging,https://github.com/zerong7777-boop/awesome-frequency-domain-medical-imaging,2,0,CC0-1.0
+monajemi-arman/breast_cancer_detection,https://github.com/monajemi-arman/breast_cancer_detection,2,0,MIT
+drqiaojin/biomedical-qa-datasets,https://github.com/drqiaojin/biomedical-qa-datasets,2,1,MIT
+iheallab/icureact,https://github.com/iheallab/icureact,2,1,GPL-3.0
+ImagingDataCommons/IDC-Tutorials,https://github.com/ImagingDataCommons/IDC-Tutorials,2,2,none stated
+Hamed-Ahmadinia/Applied-Data-Science-MiniProjects,https://github.com/Hamed-Ahmadinia/Applied-Data-Science-MiniProjects,2,2,none stated
+Ralpberry-Labs/awesome-ai-datasets,https://github.com/Ralpberry-Labs/awesome-ai-datasets,1,0,CC-BY-4.0
+zhehengluoK/Biomedical-Text-Summarization-Survey,https://github.com/zhehengluoK/Biomedical-Text-Summarization-Survey,1,0,Apache-2.0
+OsamehCode/awesome-medical-ai,https://github.com/OsamehCode/awesome-medical-ai,1,0,MIT
+ederleziroma/medical-imaging-datasets,https://github.com/ederleziroma/medical-imaging-datasets,1,0,none stated
+sfikas/medical-imaging-datasets,https://github.com/sfikas/medical-imaging-datasets,1,0,none stated
+itsabdulrahman/AI-In-Osteoporosis-Diagnosis,https://github.com/itsabdulrahman/AI-In-Osteoporosis-Diagnosis,1,0,MIT
+ImagingDataCommons/wg26-2026-connectathon-idc,https://github.com/ImagingDataCommons/wg26-2026-connectathon-idc,1,0,Apache-2.0
+MedMNIST/MedMNIST,https://github.com/MedMNIST/MedMNIST,1,0,Apache-2.0
+FreedomIntelligence/Apollo,https://github.com/FreedomIntelligence/Apollo,1,0,Apache-2.0
+OpenNeuroOrg/openneuro,https://github.com/OpenNeuroOrg/openneuro,1,0,MIT
+ishandutta2007/Awesome-Clinical-Trial-Patient-Recruitment-Sorters,https://github.com/ishandutta2007/Awesome-Clinical-Trial-Patient-Recruitment-Sorters,1,1,MIT
+seokkim/Awesome-Medical-Imaging,https://github.com/seokkim/Awesome-Medical-Imaging,1,1,none stated
+shimaamohyi/Lexora-Medical-Question-Answering-Bot,https://github.com/shimaamohyi/Lexora-Medical-Question-Answering-Bot,1,1,none stated
+connu/awesome-datasets,https://github.com/connu/awesome-datasets,1,1,CC0-1.0
+raxtik-org/raxtik-etl,https://github.com/raxtik-org/raxtik-etl,1,1,AGPL-3.0
+immunomind/covid19,https://github.com/immunomind/covid19,1,1,MIT
+simonpierreboucher02/awesome-llm-medecine,https://github.com/simonpierreboucher02/awesome-llm-medecine,1,1,none stated
