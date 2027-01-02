@@ -9,7 +9,7 @@ description = "Parts for building AI clinical decision support in three layers. 
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
-dependencies = ["numpy", "scikit-learn", "scipy", "joblib"]
+dependencies = ["numpy", "scikit-learn<1.14", "scipy", "joblib"]
 
 [project.optional-dependencies]
 test = ["pytest"]

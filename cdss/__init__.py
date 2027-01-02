@@ -9,6 +9,9 @@
     starter/        turns any decision into a running kit: python -m cdss new <id>
     model.py        the smallest complete example: one readable model, start to finish
 """
+import warnings
+import sklearn
+warnings.filterwarnings("ignore", message="'C' was deprecated")   # scikit-learn 1.10 renames a setting we use. It works until 1.14, which pyproject.toml keeps out
 from . import decisions, ingredients, translate, trust, xai
 from .check import check_note
 from .decisions import AnotherTest, Answer, HowMuchWhen, Rule, WhatIsWrong, WhereHowFast, WhichTreatment, guarded
