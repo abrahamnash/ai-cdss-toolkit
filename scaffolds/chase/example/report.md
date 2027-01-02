@@ -6,14 +6,14 @@ Learned from 3,600 rows. Tested on 1,200 it had never seen. 2027-01-02.
 
 | Measure | This tool | Compared with | |
 | :--- | ---: | ---: | :--- |
-| **Days until a lost one is chased**: worst harms count most | 25.18 | 27.5 | one rule for all: chase after 27.5 days |
-| **Chased for nothing**: share of those that were only slow | 0.09 |  |  |
+| **Days until a lost one is chased**. When something is lost, someone starts looking after about 23 days. Worst harms count most. | 23 days | 22 days | One rule for all, chase after 22.5 days |
+| **Chased for nothing**. Of every 100 results that were only slow, 13 would be chased for nothing. | 13 in 100 |  |  |
 
-| Gate | | Found |
+| Test it must pass | | Found |
 | :--- | :---: | :--- |
 | At least 30 lost ones to test on? | ✅ | 80 |
-| Finds lost ones sooner than one rule for all? | ✅ | 2.3 days sooner, for the same number of needless calls (95% range 0.1 to 4.7) |
-| Few needless calls? | ✅ | 9 in 100 |
-| Does everything have an owner? | ✅ | 0 have none |
+| Finds lost ones sooner than one rule for all? | ❌ | -0.5 days sooner, for the same number of needless calls (95% range -2.3 to 1.4) |
+| Few needless calls? | ❌ | 13 in 100 |
+| Does everything have an owner? | ✅ | All do |
 
-> First day to chase: blood test 4.5, biopsy 13, referral 31.
+> First day to chase: blood test 3, biopsy 13, referral 28.

@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/critical-care.md)
 
-**240 decisions in the Atlas · 19 studies running · 19 open code projects (11 with a licence) · 16 open datasets**
+**305 decisions in the Atlas · 19 studies running · 19 open code projects (11 with a licence) · 16 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

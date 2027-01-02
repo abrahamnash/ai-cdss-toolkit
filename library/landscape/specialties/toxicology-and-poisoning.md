@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/toxicology-and-poisoning.md)
 
-**249 decisions in the Atlas · 3 studies running · 2 open code projects (1 with a licence) · 1 open datasets**
+**316 decisions in the Atlas · 3 studies running · 2 open code projects (1 with a licence) · 1 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

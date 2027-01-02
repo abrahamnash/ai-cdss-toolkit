@@ -2,10 +2,10 @@
 
 **{kind}** Atlas id: `{id}`
 
-> A starting point, not a tool. It runs, and **every number in it is invented**. Research only, never for a real patient.
+> A starting point, not a tool. It runs, and **every number in it is made up**. Research only, never for a real patient.
 
 ```
-python run.py            # all three layers, for one invented person
+python run.py            # all three layers, for one made-up person
 python run.py --page     # the same, as a page you can open
 python -m pytest         # is it still honest?
 ```

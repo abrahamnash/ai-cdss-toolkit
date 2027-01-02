@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/public-health-travel-and-occupational-medicine.md)
 
-**251 decisions in the Atlas · 2 studies running · 0 open code projects (0 with a licence) · 3 open datasets**
+**316 decisions in the Atlas · 2 studies running · 0 open code projects (0 with a licence) · 3 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

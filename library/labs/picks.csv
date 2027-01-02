@@ -26,7 +26,7 @@ test,douglasrizzo/catsim,,Adaptive exams: the next question depends on the last 
 read,Project-MONAI/MONAI,Project MONAI,The standard toolkit for medical images,Apache-2.0,"Any use, with credit",2026-12-20,8945,https://github.com/Project-MONAI/MONAI
 read,MIC-DKFZ/nnUNet,"Medical Image Computing, DKFZ","Outlines almost anything in a scan, and tunes itself",Apache-2.0,"Any use, with credit",2026-12-28,9213,https://github.com/MIC-DKFZ/nnUNet
 read,mlmed/torchxrayvision,Mila health,Ready-trained chest X-ray models,NOASSERTION,Read the licence,2026-12-09,1232,https://github.com/mlmed/torchxrayvision
-read,mahmoodlab/UNI,Mahmood lab,Reads tissue slides. Check its licence before any product,NOASSERTION,Read the licence,2025-03-26,803,https://github.com/mahmoodlab/UNI
+read,mahmoodlab/UNI,Mahmood lab,Reads tissue slides,CC BY-NC-ND 4.0,Research only,2025-03-26,803,https://github.com/mahmoodlab/UNI
 read,pyc-team/pytorch_concepts,Liò group and alumni,From Liò's circle: reasons through ideas a doctor can name and correct,Apache-2.0,"Any use, with credit",2026-12-31,353,https://github.com/pyc-team/pytorch_concepts
 read,mateoespinosa/cem,Liò group and alumni,"From Cambridge: change a concept, and the answer follows",MIT,"Any use, with credit",2026-11-27,86,https://github.com/mateoespinosa/cem
 allocate,google/or-tools,,The solver airlines and delivery firms use,Apache-2.0,"Any use, with credit",2027-01-01,17111,https://github.com/google/or-tools
@@ -38,7 +38,7 @@ check,cqframework/clinical_quality_language,Decision support standards,The healt
 check,Z3Prover/z3,,Proves that two rules never contradict,NOASSERTION,Read the licence,2027-01-02,13249,https://github.com/Z3Prover/z3
 check,CatalaLang/catala,,Law written so that a judge and a computer read the same text,Apache-2.0,"Any use, with credit",2026-12-23,2524,https://github.com/CatalaLang/catala
 check,som-shahlab/clinical_trial_patient_matching,Shah lab,Checks trial rules against a patient's notes,,No licence: ask first,2025-03-01,20,https://github.com/som-shahlab/clinical_trial_patient_matching
-watch,VectorInstitute/cyclops,Vector Institute health AI,Watches a clinical model after launch,NOASSERTION,Read the licence,2026-10-20,97,https://github.com/VectorInstitute/cyclops
+watch,VectorInstitute/cyclops,Vector Institute health AI,Watches a clinical model after launch,Commons Clause: can't be sold,Research only,2026-10-20,97,https://github.com/VectorInstitute/cyclops
 watch,evidentlyai/evidently,,Warns when today's patients look different,Apache-2.0,"Any use, with credit",2026-09-29,8194,https://github.com/evidentlyai/evidently
 watch,MIT-LCP/mimic-code,Laboratory for Computational Physiology,"Ready-made definitions for intensive care, such as sepsis",MIT,"Any use, with credit",2026-12-22,3466,https://github.com/MIT-LCP/mimic-code
 watch,yzhao062/pyod,,Flags what doesn't fit the pattern,BSD-2-Clause,"Any use, with credit",2027-01-02,10147,https://github.com/yzhao062/pyod

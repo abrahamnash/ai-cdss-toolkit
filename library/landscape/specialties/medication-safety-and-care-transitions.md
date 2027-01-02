@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/medication-safety-and-care-transitions.md)
 
-**239 decisions in the Atlas · 19 studies running · 29 open code projects (10 with a licence) · 5 open datasets**
+**292 decisions in the Atlas · 19 studies running · 29 open code projects (10 with a licence) · 5 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

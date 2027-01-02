@@ -8,6 +8,6 @@ def test_every_decision_has_one_action():
     assert len(rows) == len({r.split(",")[0] for r in rows}) == 12810
 
 def test_page_is_general():
-    """Each tool lives in its own repo, so the general page names no single disease tool."""
+    """Each tool lives in its own repo, so the general page names no single disease tool. The shared footer may: it links to every tool."""
     for f in ("index.html", "page.js"):
-        assert not re.search("gaucher", (ROOT / "explore" / f).read_text(), re.I)
+        assert not re.search("gaucher", re.sub(r"<!--foot-->.*?<!--/foot-->", "", (ROOT / "explore" / f).read_text(), flags=re.S), re.I)

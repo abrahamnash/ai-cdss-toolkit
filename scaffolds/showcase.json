@@ -1,13 +1,199 @@
 {
- "estimate": {"id": "pulmon-251", "outcome": "coming back to hospital within 30 days", "act_above": 0.25, "if_high": "Arrange home support before discharge", "if_low": "A usual clinic visit is enough", "facts": [{"name": "admissions in the past year", "unit": "", "usual": [0, 6], "possible": [0, 40]}, {"name": "walking distance", "unit": "meters", "usual": [50, 550], "possible": [0, 1000]}, {"name": "carbon dioxide", "unit": "mmHg", "usual": [32, 62], "possible": [15, 130]}, {"name": "help at home", "unit": "hours a week", "usual": [0, 30], "possible": [0, 168]}, {"name": "age", "unit": "years", "usual": [45, 92], "possible": [18, 110]}]},
- "choose": {"id": "cardio-176", "outcome": "stroke, heart failure or death within five years", "options": ["Restore the rhythm", "Slow the rate"], "facts": [{"name": "years since it began", "unit": "years", "usual": [0, 8], "possible": [0, 60]}, {"name": "stroke risk score", "unit": "points", "usual": [0, 8], "possible": [0, 9]}, {"name": "left atrial size", "unit": "mm", "usual": [32, 58], "possible": [15, 110]}, {"name": "age", "unit": "years", "usual": [45, 90], "possible": [18, 110]}]},
- "time": {"id": "infect-027", "outcome": "the infection coming back, or a line problem", "act": "Switch to tablets today", "wait": "Stay on the drip", "facts": [{"name": "highest temperature in 24 hours", "unit": "°C", "usual": [36.2, 39.6], "possible": [30, 43]}, {"name": "heart rate", "unit": "a minute", "usual": [58, 128], "possible": [20, 250]}, {"name": "white cell count", "unit": "x10⁹/L", "usual": [4, 20], "possible": [0, 200]}, {"name": "breathing rate", "unit": "a minute", "usual": [12, 30], "possible": [4, 70]}]},
- "dose": {"id": "endocr-283", "reading": "fasting glucose", "reading_unit": "mmol/L", "target": [4.4, 7.2], "danger_below": 3.9, "settings": [0, 1, 2, 3, 4, 5, 6], "biggest_step": 1, "facts": [{"name": "weight", "unit": "kg", "usual": [52, 128], "possible": [25, 350]}, {"name": "kidney function (eGFR)", "unit": "mL/min", "usual": [30, 110], "possible": [0, 200]}, {"name": "years with diabetes", "unit": "years", "usual": [1, 30], "possible": [0, 90]}]},
- "test": {"id": "emerge-092", "outcome": "a lung clot", "tests": {"D-dimer": 0.01, "leg ultrasound": 0.04, "CT angiogram": 0.1}, "good_of_treating": 1, "harm_of_treating_for_nothing": 0.35, "facts": [{"name": "clot score", "unit": "points", "usual": [0, 10], "possible": [0, 13]}, {"name": "heart rate", "unit": "a minute", "usual": [58, 135], "possible": [20, 250]}, {"name": "oxygen level", "unit": "%", "usual": [86, 99], "possible": [50, 100]}, {"name": "age", "unit": "years", "usual": [20, 90], "possible": [18, 110]}]},
- "read": {"id": "radiol-044", "outcome": "a suspicious spot", "facts": [{"name": "picture", "unit": "", "possible": null}]},
- "allocate": {"id": "", "question": "Who goes to the operating room next?", "places": {"Room 1": 480, "Room 2": 480}, "thing": "operation", "facts": [{"name": "harm from waiting", "unit": "", "possible": [0, 1]}]},
- "check": {"id": "cardio-413", "go": "Clear to go ahead", "stop": "Don't shock yet", "ask": "Ask the heart team first", "facts": [{"name": "missed doses in the last three weeks", "unit": "", "usual": [0, 6], "possible": [0, 42]}, {"name": "hours since the last dose", "unit": "hours", "usual": [0, 40], "possible": [0, 2000]}, {"name": "kidney function (eGFR)", "unit": "mL/min", "usual": [15, 110], "possible": [0, 200]}, {"name": "stroke risk score", "unit": "points", "usual": [0, 8], "possible": [0, 9]}], "rules": [{"name": "Missed doses", "if": "missed doses in the last three weeks >= 4", "then": "stop", "because": "A clot could have formed (made-up limit)", "source": null}, {"name": "Long gap", "if": "hours since the last dose > 36", "then": "stop", "because": "The blood thinner may have worn off (made-up limit)", "source": null}, {"name": "Any miss, higher risk", "if": "missed doses in the last three weeks >= 1 and stroke risk score >= 6", "then": "ask", "because": "Less room for error (made-up limit)", "source": null}, {"name": "Weak kidneys", "if": "kidney function (eGFR) < 25", "then": "ask", "because": "Drug levels are harder to predict (made-up limit)", "source": null}]},
- "watch": {"id": "medica-056", "outcome": "cardiac arrest or intensive care", "facts": [{"name": "breathing rate", "unit": "a minute", "usual": [8, 36], "possible": [2, 80]}, {"name": "blood pressure", "unit": "mmHg", "usual": [70, 180], "possible": [20, 300]}, {"name": "heart rate", "unit": "a minute", "usual": [45, 145], "possible": [20, 260]}, {"name": "oxygen level", "unit": "%", "usual": [86, 100], "possible": [40, 100]}]},
- "chase": {"id": "medica-053", "thing": "result", "facts": [{"name": "harm if lost", "unit": "", "possible": [0, 1]}]},
- "agree": {"id": "nephro-054", "options": ["Dialysis at a center", "Dialysis at home by night"], "matters": {"staff close by": 1, "days free of treatment": 1, "being able to travel": 1, "less equipment at home": 1}, "option_brings": {"Dialysis at a center": {"staff close by": 0.9, "days free of treatment": 0.4, "being able to travel": 0.2, "less equipment at home": 0.9}, "Dialysis at home by night": {"staff close by": 0.2, "days free of treatment": 0.8, "being able to travel": 0.7, "less equipment at home": 0.15}}}
+ "estimate": {
+  "id": "pulmon-251",
+  "moment": {"where": "Lung ward", "when": "The day before discharge, 2:30 pm", "who": "The discharge nurse and the resident", "open": "The discharge checklist is open in the record."},
+  "only_for": "Adults about to go home after a COPD flare-up.",
+  "outcome": "coming back to hospital within 30 days", "act_above": 0.25,
+  "if_high": "Arrange home support before discharge", "if_low": "Usual follow-up visit. This score alone doesn't call for extra support",
+  "check_first": ["Check inhaler technique and who is at home, whatever the score says."],
+  "facts": [
+   {"name": "number of admissions in the past year", "unit": "", "usual": [0, 6], "bend": 1.5, "step": 1, "normal": [0, 0], "possible": [0, 40]},
+   {"name": "walking distance", "unit": "meters", "usual": [50, 550], "step": 10, "normal": [400, 700], "possible": [0, 1000]},
+   {"name": "carbon dioxide", "unit": "mmHg", "usual": [30, 62], "step": 1, "normal": [35, 45], "possible": [15, 130]},
+   {"name": "help at home", "unit": "hours a week", "usual": [0, 30], "step": 1, "possible": [0, 168]},
+   {"name": "age", "unit": "years", "usual": [45, 92], "step": 1, "possible": [18, 110]}],
+  "never_if": [{"if": "carbon dioxide >= 60", "never": "anything", "instead": "Not ready for a discharge score. Ask a senior first", "because": "Carbon dioxide this high can mean the lungs are failing (made-up limit)", "source": null}],
+  "made_up": {"base": -1.3, "pushes": {"number of admissions in the past year": 0.35, "walking distance": -0.16, "carbon dioxide": 0.13, "help at home": -0.16, "age": 0.1}},
+  "record": [
+   {"name": "Rosa Delgado", "place": "Lung ward, bed 4", "problems": ["COPD flare-up, day 5", "High blood pressure"], "orders": ["Inhalers", "Steroid tablets, last day", "Oxygen stopped yesterday"], "case": {"number of admissions in the past year": 3, "walking distance": 170, "carbon dioxide": 48, "help at home": 4, "age": 71}},
+   {"name": "Walter Nkemelu", "place": "Lung ward, bed 9", "problems": ["COPD flare-up, day 3"], "orders": ["Inhalers", "Steroid tablets, two days left"], "case": {"number of admissions in the past year": 0, "walking distance": 430, "carbon dioxide": 39, "help at home": 20, "age": 62}},
+   {"name": "Irene Kowalczyk", "place": "Lung ward, bed 12", "problems": ["COPD flare-up, day 4", "Heart failure"], "orders": ["Inhalers", "Oxygen by nose"], "case": {"number of admissions in the past year": 1, "walking distance": 320, "carbon dioxide": 61, "help at home": 14, "age": 78}}]
+ },
+ "test": {
+  "id": "emerge-092",
+  "moment": {"where": "Emergency department", "when": "9:40 pm", "who": "The emergency doctor", "open": "The order screen for blood tests and scans is open."},
+  "only_for": "Adults with a stable blood pressure. Not for pregnancy.",
+  "outcome": "a lung clot", "tests": {"D-dimer": 0.01, "leg ultrasound": 0.03, "CT angiogram": 0.05}, "good_of_treating": 1, "harm_of_treating_for_nothing": 0.35, "steps_ahead": 2,
+  "if_high": "A clot is likely. Treat, and get senior advice", "if_low": "A clot is unlikely. Look for another cause",
+  "facts": [
+   {"name": "Wells score", "unit": "points", "usual": [0, 10], "step": 0.5, "normal": [0, 4], "possible": [0, 12.5]},
+   {"name": "blood pressure (top number)", "unit": "mmHg", "usual": [84, 164], "step": 2, "normal": [100, 140], "possible": [20, 300]},
+   {"name": "oxygen level", "unit": "%", "usual": [86, 100], "step": 1, "normal": [94, 100], "possible": [40, 100]},
+   {"name": "age", "unit": "years", "usual": [20, 90], "step": 1, "possible": [18, 110]}],
+  "never_if": [
+   {"if": "blood pressure (top number) < 90", "never": "anything", "instead": "Get senior help now. This can't wait for a score", "because": "Low blood pressure with a possible lung clot is an emergency (made-up limit)", "source": null},
+   {"if": "oxygen level < 90", "never": "anything", "instead": "Get senior help now. This can't wait for a score", "because": "Oxygen this low needs treating first (made-up limit)", "source": null},
+   {"if": "Wells score > 4", "never": ["D-dimer", "leg ultrasound", "stop"], "until": "CT angiogram", "because": "At this score a clot is too likely for a normal D-dimer to rule it out (made-up limit)", "do": "If the scan will be delayed, ask about starting treatment while you wait.", "source": null},
+   {"if": "Wells score <= 4", "never": ["leg ultrasound", "CT angiogram", "stop"], "until": "D-dimer", "because": "At this score a blood test comes first. A normal one rules a clot out without a scan (made-up limit)", "do": "If your hospital has a rule for skipping even the blood test, check that first.", "source": null},
+   {"if": "D-dimer = yes", "never": ["leg ultrasound", "stop"], "until": "CT angiogram", "because": "A positive D-dimer needs a scan to explain it", "source": null}],
+  "check_first": ["Before a CT, check kidneys, contrast allergy and pregnancy. If it isn't safe, ask radiology for another scan."],
+  "made_up": {"base": -1.1, "pushes": {"Wells score": 0.5, "blood pressure (top number)": -0.03, "oxygen level": -0.05}, "tests": {"D-dimer": {"finds": 0.97, "clears": 0.45}, "leg ultrasound": {"finds": 0.45, "clears": 0.97}, "CT angiogram": {"finds": 0.95, "clears": 0.97}}},
+  "record": [
+   {"name": "Maya Lindqvist", "place": "Emergency, room 6", "problems": ["Chest pain when breathing in, since this morning"], "orders": ["ECG done", "Chest X-ray: clear"], "case": {"Wells score": 3, "blood pressure (top number)": 128, "oxygen level": 96, "age": 44}},
+   {"name": "Joseph Adeyemi", "place": "Emergency, room 2", "problems": ["Sudden breathlessness", "Knee surgery two weeks ago"], "orders": ["ECG done", "Oxygen by nose"], "case": {"Wells score": 7.5, "blood pressure (top number)": 112, "oxygen level": 93, "age": 66}},
+   {"name": "Ana Petrova", "place": "Emergency, room 11", "problems": ["Breathless on stairs for three days"], "orders": ["ECG done", "Chest X-ray: clear"], "case": {"Wells score": 2.5, "blood pressure (top number)": 134, "oxygen level": 97, "age": 58, "D-dimer": 1}}]
+ },
+ "read": {
+  "id": "radiol-044",
+  "moment": {"where": "Radiology reading room", "when": "7:15 am, 23 chest X-rays waiting", "who": "The radiologist on duty", "open": "The reading list is open."},
+  "only_for": "Showing how picture reading works. The pictures are made up. They are not X-rays.",
+  "outcome": "the spot we added", "picture_note": "A made-up picture, not an X-ray. It is computer noise, and some have a soft spot added for the tool to find.",
+  "facts": [{"name": "picture", "unit": "", "possible": null}],
+  "record": [
+   {"name": "Daniel Osei", "age": 54, "place": "Emergency, room 3", "problems": ["Cough and breathlessness"], "orders": ["Chest X-ray: waiting to be read"]},
+   {"name": "Helen Marchetti", "age": 37, "place": "Surgical ward, bed 7", "problems": ["Before an operation"], "orders": ["Chest X-ray: waiting to be read"]},
+   {"name": "Tomas Rivera", "age": 69, "place": "Medical ward, bed 15", "problems": ["New central line today"], "orders": ["Chest X-ray: waiting to be read"]}]
+ },
+ "choose": {
+  "id": "cardio-176",
+  "moment": {"where": "Heart clinic", "when": "Tuesday, 10:20 am", "who": "The cardiologist, with the patient in the room", "open": "The visit note and the ECG are open."},
+  "only_for": "Adults whose atrial fibrillation began within the past year, with few symptoms and a stable blood pressure.",
+  "outcome": "stroke, heart failure or death within five years", "options": ["Restore the rhythm", "Slow the rate"],
+  "check_first": ["Settle stroke prevention first. It matters with either choice."],
+  "facts": [
+   {"name": "months since it began", "unit": "months", "usual": [0, 12], "step": 1, "possible": [0, 720]},
+   {"name": "number of stroke risk factors besides age", "unit": "", "usual": [0, 5], "step": 1, "possible": [0, 7]},
+   {"name": "left atrial size", "unit": "mm", "usual": [30, 58], "step": 1, "normal": [27, 40], "possible": [15, 110]},
+   {"name": "weeks on a blood thinner without a gap", "unit": "weeks", "usual": [0, 12], "step": 1, "possible": [0, 2000]},
+   {"name": "age", "unit": "years", "usual": [45, 90], "step": 1, "possible": [18, 110]}],
+  "never_if": [{"if": "weeks on a blood thinner without a gap < 3", "never": "Restore the rhythm", "instead": "Slow the rate for now. Sort out the blood thinner first", "because": "Restoring the rhythm too early can send a clot to the brain (made-up limit)", "do": "Ask the heart team when it will be safe to look at restoring the rhythm.", "source": null}],
+  "made_up": {"people": 30000, "base": -1.25, "pushes": {"number of stroke risk factors besides age": 0.2, "age": 0.15}, "edge": {"Restore the rhythm": -0.1}, "tilts": {"Restore the rhythm": {"months since it began": 0.18, "left atrial size": 0.14, "weeks on a blood thinner without a gap": -0.08}, "Slow the rate": {}}},
+  "record": [
+   {"name": "Grace Whitfield", "place": "Heart clinic, room 2", "problems": ["Atrial fibrillation, new this year"], "orders": ["Blood thinner", "Heart ultrasound: done"], "case": {"months since it began": 2, "number of stroke risk factors besides age": 1, "left atrial size": 38, "weeks on a blood thinner without a gap": 5, "age": 61}},
+   {"name": "Samuel Brandt", "place": "Heart clinic, room 5", "problems": ["Atrial fibrillation", "High blood pressure", "Diabetes"], "orders": ["Blood thinner", "Heart ultrasound: done"], "case": {"months since it began": 11, "number of stroke risk factors besides age": 2, "left atrial size": 54, "weeks on a blood thinner without a gap": 11, "age": 79}},
+   {"name": "Linda Chukwu", "place": "Heart clinic, room 1", "problems": ["Atrial fibrillation, found last month", "High blood pressure"], "orders": ["Blood thinner, started last week"], "case": {"months since it began": 1, "number of stroke risk factors besides age": 1, "left atrial size": 37, "weeks on a blood thinner without a gap": 1, "age": 64}}]
+ },
+ "time": {
+  "id": "infect-027",
+  "moment": {"where": "Medical ward", "when": "Ward round, 8:10 am", "who": "The resident, with the pharmacist", "open": "The medication list is open. IV antibiotics, day 3."},
+  "only_for": "Adults on IV antibiotics for at least a day. Not for infections that always need IV treatment, such as a heart valve.",
+  "outcome": "the infection coming back, or a line problem", "act": "Switch to tablets today", "wait": "Stay on IV antibiotics today", "longest_wait": 1,
+  "check_first": ["Check that the site of infection suits tablets, and that the lab has found a tablet that works."],
+  "facts": [
+   {"name": "highest temperature in 24 hours", "unit": "°C", "usual": [36.2, 39.6], "step": 0.1, "normal": [36, 37.8], "possible": [30, 43]},
+   {"name": "heart rate", "unit": "a minute", "usual": [56, 130], "step": 1, "normal": [60, 100], "possible": [20, 250]},
+   {"name": "breathing rate", "unit": "a minute", "usual": [12, 32], "step": 1, "normal": [12, 20], "possible": [4, 70]},
+   {"name": "blood pressure (top number)", "unit": "mmHg", "usual": [84, 164], "step": 2, "normal": [100, 140], "possible": [20, 300]},
+   {"name": "able to take tablets", "unit": "yes/no", "often": 0.85}],
+  "never_if": [
+   {"if": "highest temperature in 24 hours >= 38", "never": "Switch to tablets today", "because": "There was a fever in the last 24 hours (made-up limit)", "source": null},
+   {"if": "highest temperature in 24 hours < 36", "never": "Switch to tablets today", "because": "A low temperature can also mean a serious infection (made-up limit)", "do": "See this person now.", "source": null},
+   {"if": "heart rate > 100", "never": "Switch to tablets today", "because": "A fast heart rate means the infection may not be settled (made-up limit)", "source": null},
+   {"if": "breathing rate > 20", "never": "Switch to tablets today", "because": "Fast breathing means the infection may not be settled (made-up limit)", "source": null},
+   {"if": "breathing rate >= 30", "never": "anything", "instead": "See this person now. Don't change the antibiotic by this score", "because": "Breathing this fast is a danger sign (made-up limit)", "source": null},
+   {"if": "blood pressure (top number) < 90", "never": "anything", "instead": "See this person now. Don't change the antibiotic by this score", "because": "Blood pressure this low is a danger sign (made-up limit)", "source": null},
+   {"if": "blood pressure (top number) < 100", "never": "Switch to tablets today", "because": "Low blood pressure can mean the infection is getting worse (made-up limit)", "do": "See this person now.", "source": null},
+   {"if": "able to take tablets = no", "never": "Switch to tablets today", "because": "Tablets only work if they can be swallowed and absorbed", "source": null}],
+  "made_up": {"pushes": {"highest temperature in 24 hours": 1, "heart rate": 0.7, "breathing rate": 0.7, "blood pressure (top number)": -0.3}},
+  "record": [
+   {"name": "Peter Lindgren", "age": 58, "place": "Medical ward, bed 3", "problems": ["Pneumonia, day 3"], "orders": ["IV antibiotic, day 3", "Blood cultures: no growth"], "case": {"highest temperature in 24 hours": 36.9, "heart rate": 82, "breathing rate": 16, "blood pressure (top number)": 124, "able to take tablets": 1}},
+   {"name": "Fatima Rahmani", "age": 67, "place": "Medical ward, bed 8", "problems": ["Kidney infection, day 3", "Diabetes"], "orders": ["IV antibiotic, day 3", "Urine culture: done"], "case": {"highest temperature in 24 hours": 36.8, "heart rate": 110, "breathing rate": 22, "blood pressure (top number)": 118, "able to take tablets": 1}},
+   {"name": "George Tanaka", "age": 81, "place": "Medical ward, bed 14", "problems": ["Skin infection, day 4", "Trouble swallowing"], "orders": ["IV antibiotic, day 4", "Nothing by mouth"], "case": {"highest temperature in 24 hours": 37.1, "heart rate": 86, "breathing rate": 18, "blood pressure (top number)": 132, "able to take tablets": 0}}]
+ },
+ "dose": {
+  "id": "endocr-283",
+  "moment": {"where": "Diabetes clinic, by phone", "when": "Friday, 11:00 am", "who": "The diabetes nurse, with the clinic doctor", "open": "This week's home readings are open beside the insulin plan."},
+  "only_for": "Adults with type 2 diabetes on long-acting insulin. A step is one move on a plan the clinic wrote. No doses are shown here.",
+  "reading": "fasting glucose", "reading_unit": "mg/dL", "target": [80, 130], "danger_below": 70, "settings": [0, 1, 2, 3, 4, 5, 6], "biggest_step": 1,
+  "check_first": ["Ask about missed doses, meals and any lows at night before you change a step."],
+  "facts": [
+   {"name": "kidney function (eGFR)", "unit": "mL/min", "usual": [20, 110], "step": 1, "normal": [60, 120], "possible": [0, 200]},
+   {"name": "weight", "unit": "kg", "usual": [52, 128], "step": 1, "possible": [25, 350]},
+   {"name": "years with diabetes", "unit": "years", "usual": [1, 30], "step": 1, "possible": [0, 90]}],
+  "never_if": [
+   {"if": "latest reading > 300", "never": "anything", "instead": "Too high for a one-step change. Call this person now", "because": "A reading this high can be an emergency (made-up limit)", "source": null},
+   {"if": "kidney function (eGFR) < 30", "never": "up", "because": "Insulin lasts longer when the kidneys are weak (made-up limit)", "do": "Ask the diabetes doctor before any change.", "source": null}],
+  "made_up": {"reading_scale": 18},
+  "record": [
+   {"name": "Carol Jimenez", "age": 59, "place": "Diabetes clinic", "problems": ["Type 2 diabetes"], "orders": ["Long-acting insulin, step 3"], "case": {"kidney function (eGFR)": 78, "weight": 82, "years with diabetes": 11, "setting": 3, "past": [{"setting": 1, "reading": 158}, {"setting": 2, "reading": 139}, {"setting": 3, "reading": 118}, {"setting": 3, "reading": 112}]}},
+   {"name": "Ibrahim Saleh", "age": 66, "place": "Diabetes clinic", "problems": ["Type 2 diabetes", "High blood pressure"], "orders": ["Long-acting insulin, step 4"], "case": {"kidney function (eGFR)": 64, "weight": 97, "years with diabetes": 16, "setting": 4, "past": [{"setting": 2, "reading": 169}, {"setting": 3, "reading": 158}, {"setting": 3, "reading": 153}, {"setting": 4, "reading": 141}]}},
+   {"name": "Ruth Castellano", "age": 74, "place": "Diabetes clinic", "problems": ["Type 2 diabetes", "Weak kidneys"], "orders": ["Long-acting insulin, step 4"], "case": {"kidney function (eGFR)": 41, "weight": 68, "years with diabetes": 22, "setting": 4, "past": [{"setting": 3, "reading": 124}, {"setting": 4, "reading": 103}, {"setting": 4, "reading": 92}, {"setting": 4, "reading": 64}]}}]
+ },
+ "check": {
+  "id": "cardio-413",
+  "moment": {"where": "Heart procedure room", "when": "7:30 am, two hours before the procedure", "who": "The nurse doing the checklist", "open": "The procedure checklist is open beside the medication history."},
+  "only_for": "Planned procedures in stable people. If someone is collapsing, call for emergency help and don't wait for this.",
+  "go": "No rule stops it", "stop": "Don't go ahead yet", "ask": "Ask the heart team first",
+  "facts": [
+   {"name": "number of missed doses in the last three weeks", "unit": "", "usual": [0, 5], "bend": 4, "step": 1, "normal": [0, 0], "possible": [0, 42]},
+   {"name": "hours since the last dose", "unit": "hours", "usual": [1, 40], "bend": 2.5, "step": 1, "normal": [0, 12], "possible": [0, 2000]},
+   {"name": "weeks on the blood thinner", "unit": "weeks", "usual": [0, 20], "step": 1, "normal": [3, 2000], "possible": [0, 2000]},
+   {"name": "kidney function (eGFR)", "unit": "mL/min", "usual": [15, 110], "step": 1, "normal": [60, 120], "possible": [0, 200]},
+   {"name": "number of stroke risk factors", "unit": "", "usual": [0, 7], "step": 1, "possible": [0, 9]}],
+  "rules": [
+   {"name": "Not long enough", "if": "weeks on the blood thinner < 3", "then": "stop", "because": "A clot in the heart may not have cleared yet (made-up limit)", "source": null},
+   {"name": "Missed doses", "if": "number of missed doses in the last three weeks >= 2", "then": "stop", "because": "A clot could have formed (made-up limit)", "source": null},
+   {"name": "A miss, and a higher risk of stroke", "if": "number of missed doses in the last three weeks >= 1 and number of stroke risk factors >= 2", "then": "stop", "because": "One gap matters more in this person (made-up limit)", "source": null},
+   {"name": "Late dose", "if": "hours since the last dose > 24", "then": "stop", "because": "The blood thinner may have worn off (made-up limit)", "source": null},
+   {"name": "One missed dose", "if": "number of missed doses in the last three weeks >= 1", "then": "ask", "because": "Any gap needs a decision, such as an ultrasound through the food pipe to look for a clot (made-up limit)", "source": null},
+   {"name": "Maybe a late dose", "if": "hours since the last dose > 13", "then": "ask", "because": "This is late if the drug is taken twice a day (made-up limit)", "source": null},
+   {"name": "Weak kidneys", "if": "kidney function (eGFR) < 30", "then": "ask", "because": "Drug levels are harder to predict (made-up limit)", "source": null}],
+  "record": [
+   {"name": "Martin Oyelaran", "age": 63, "place": "Heart day unit, bay 1", "problems": ["Atrial fibrillation", "High blood pressure", "Diabetes"], "orders": ["Blood thinner", "Planned shock to the heart, 9:30 am"], "case": {"number of missed doses in the last three weeks": 2, "hours since the last dose": 9, "weeks on the blood thinner": 6, "kidney function (eGFR)": 71, "number of stroke risk factors": 2}},
+   {"name": "Elena Novak", "age": 57, "place": "Heart day unit, bay 2", "problems": ["Atrial fibrillation"], "orders": ["Blood thinner", "Planned shock to the heart, 10:15 am"], "case": {"number of missed doses in the last three weeks": 0, "hours since the last dose": 3, "weeks on the blood thinner": 5, "kidney function (eGFR)": 84, "number of stroke risk factors": 1}},
+   {"name": "Raymond Foster", "age": 68, "place": "Heart day unit, bay 4", "problems": ["Atrial fibrillation", "High blood pressure"], "orders": ["Blood thinner", "Planned shock to the heart, 11:00 am"], "case": {"number of missed doses in the last three weeks": null, "hours since the last dose": 4, "weeks on the blood thinner": 8, "kidney function (eGFR)": 66, "number of stroke risk factors": 2}}]
+ },
+ "agree": {
+  "id": "nephro-054",
+  "moment": {"where": "Kidney clinic", "when": "Thursday, 3:00 pm, a long visit", "who": "The patient, a relative and the kidney nurse", "open": "The care plan is open. The screen is turned so the patient can see it."},
+  "only_for": "People who are likely to need dialysis soon and can choose between these two.",
+  "options": ["Dialysis at a center", "Dialysis at home by night"],
+  "check_first": ["Check that both are possible for this person, and that a transplant and care without dialysis have been talked about too."],
+  "matters": {"staff close by": 1, "days free of treatment": 1, "being able to travel": 1, "less equipment at home": 1},
+  "option_brings": {"Dialysis at a center": {"staff close by": 0.9, "days free of treatment": 0.4, "being able to travel": 0.2, "less equipment at home": 0.9}, "Dialysis at home by night": {"staff close by": 0.2, "days free of treatment": 0.8, "being able to travel": 0.7, "less equipment at home": 0.15}},
+  "record": [
+   {"name": "Nora Hansen", "age": 64, "place": "Kidney clinic", "problems": ["Kidney failure", "High blood pressure"], "orders": ["Kidney education visit: done"]},
+   {"name": "Victor Almeida", "age": 52, "place": "Kidney clinic", "problems": ["Kidney failure", "Diabetes"], "orders": ["Kidney education visit: done"]},
+   {"name": "Beatrice Okoro", "age": 77, "place": "Kidney clinic", "problems": ["Kidney failure", "Memory trouble"], "orders": ["Kidney education visit: booked"]}]
+ },
+ "allocate": {
+  "id": "", "question": "Who goes to the operating room next?",
+  "moment": {"where": "Operating room office", "when": "6:45 am", "who": "The surgeon and the head nurse of the day", "open": "Today's operating list is open."},
+  "only_for": "Planned operations. An emergency goes first and is never put on this list.",
+  "places": {"Room 1": 450, "Room 2": 450}, "thing": "operation", "must_go": 0.8,
+  "facts": [{"name": "harm from waiting", "unit": "", "possible": [0, 1]}],
+  "list_names": ["Abbott", "Bianchi", "Chowdhury", "Dube", "Eriksen", "Farouk", "Garza", "Hoang", "Ivanov", "Jansen", "Kimura", "Lopez", "Mensah", "Nilsen", "Obi", "Park", "Quinn", "Rossi", "Sato", "Turner", "Ueda", "Vargas", "Wagner", "Xu", "Yilmaz", "Zhou"]
+ },
+ "watch": {
+  "id": "medica-056",
+  "moment": {"where": "Surgical ward", "when": "3:20 am", "who": "The night nurse", "open": "The observations chart is open. A new set has just been saved."},
+  "only_for": "Adults on a ward who are for full treatment. Follow any treatment limits already agreed.",
+  "outcome": "cardiac arrest or intensive care", "quiet": 2, "urgent_above": 0.4,
+  "check_first": ["Repeat a full set of observations now, by hand."],
+  "urgent_if": [
+   {"if": "blood pressure (top number) <= 90", "because": "Blood pressure this low is an emergency by itself (made-up limit)", "source": null},
+   {"if": "breathing rate >= 30", "because": "Breathing this fast is an emergency by itself (made-up limit)", "source": null},
+   {"if": "breathing rate <= 8", "because": "Breathing this slow is an emergency by itself (made-up limit)", "source": null},
+   {"if": "oxygen level < 88", "because": "Oxygen this low is an emergency by itself (made-up limit)", "source": null},
+   {"if": "heart rate >= 140", "because": "A heart rate this fast is an emergency by itself (made-up limit)", "source": null},
+   {"if": "heart rate <= 40", "because": "A heart rate this slow is an emergency by itself (made-up limit)", "source": null}],
+  "facts": [
+   {"name": "breathing rate", "unit": "a minute", "usual": [4, 32], "step": 1, "normal": [12, 20], "possible": [2, 80]},
+   {"name": "blood pressure (top number)", "unit": "mmHg", "usual": [64, 176], "step": 2, "normal": [100, 140], "possible": [20, 300]},
+   {"name": "heart rate", "unit": "a minute", "usual": [30, 130], "step": 1, "normal": [60, 100], "possible": [20, 260]},
+   {"name": "oxygen level", "unit": "%", "usual": [91, 101], "step": 1, "normal": [94, 100], "possible": [40, 101]}],
+  "made_up": {"pushes": {"breathing rate": 0.3, "blood pressure (top number)": -0.25, "heart rate": 0.25, "oxygen level": -0.25}},
+  "record": [
+   {"name": "Arthur Bello", "age": 61, "place": "Surgical ward, bed 10", "problems": ["Bowel surgery, day 2"], "orders": ["Observations every 4 hours", "IV fluids"], "trend": {"breathing rate": [17, 17, 17, 18, 18, 19, 21, 22], "blood pressure (top number)": [126, 126, 124, 124, 122, 120, 120, 118], "heart rate": [78, 80, 80, 82, 84, 86, 90, 94], "oxygen level": [97, 97, 97, 96, 96, 96, 95, 95]}},
+   {"name": "Susan Marek", "age": 49, "place": "Surgical ward, bed 2", "problems": ["Gallbladder surgery, day 1"], "orders": ["Observations every 4 hours"], "trend": {"breathing rate": [16, 15, 16, 16, 17, 16, 15, 16], "blood pressure (top number)": [122, 124, 120, 122, 126, 122, 124, 122], "heart rate": [76, 74, 78, 75, 76, 74, 77, 75], "oxygen level": [97, 97, 98, 97, 97, 96, 97, 97]}},
+   {"name": "Edwin Castro", "age": 72, "place": "Surgical ward, bed 6", "problems": ["Hip surgery, day 3", "Heart failure"], "orders": ["Observations every 4 hours", "Oxygen by nose"], "trend": {"breathing rate": [20, 21, 23, 24, 26, 28, 30, 31], "blood pressure (top number)": [116, 112, 108, 104, 98, 92, 86, 82], "heart rate": [92, 96, 100, 106, 110, 116, 120, 124], "oxygen level": [95, 94, 94, 93, 92, 91, 90, 89]}}]
+ },
+ "chase": {
+  "id": "medica-053",
+  "moment": {"where": "Medical ward office", "when": "Monday, 4:45 pm", "who": "The ward doctor and the ward clerk", "open": "The list of results still waiting for people who went home is open."},
+  "only_for": "Results and referrals still waiting after someone has gone home. An urgent result is phoned through, and never waits for this.",
+  "thing": "result", "latest_day": {"blood test": 3, "biopsy": 14, "referral": 28},
+  "facts": [{"name": "harm if lost", "unit": "", "possible": [0, 1]}],
+  "list_names": ["Abbott", "Aoki", "Bianchi", "Brown", "Chowdhury", "Cruz", "Dube", "Duran", "Eriksen", "Evans", "Farouk", "Flores", "Garza", "Gupta", "Hoang", "Hughes", "Ivanov", "Iqbal", "Jansen", "Jones", "Kimura", "Khan", "Lopez", "Lund", "Mensah", "Moreau", "Nilsen", "Novak", "Obi", "Olsen", "Park", "Perez", "Quinn", "Reyes", "Rossi", "Silva", "Sato", "Smith", "Turner", "Tran", "Ueda", "Usman", "Vargas", "Vega", "Wagner", "Wong", "Xu", "Yang", "Yilmaz", "Young", "Zhou", "Zahra"]
+ }
 }

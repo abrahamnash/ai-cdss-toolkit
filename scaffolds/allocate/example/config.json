@@ -10,6 +10,13 @@
   "invented": true,
   "reviewed_by_clinician": null,
   "trained_on": null,
+  "moment": {
+    "where": "Operating room office",
+    "when": "6:45 am",
+    "who": "The surgeon and the head nurse of the day",
+    "open": "Today's operating list is open."
+  },
+  "only_for": "Planned operations. An emergency goes first and is never put on this list.",
   "facts": [
     {
       "name": "harm from waiting",
@@ -25,12 +32,41 @@
     "Option B"
   ],
   "places": {
-    "Room 1": 480,
-    "Room 2": 480
+    "Room 1": 450,
+    "Room 2": 450
   },
   "plan_for": 0.6,
   "longest_wait_days": 14,
   "thing": "operation",
   "place": "room",
-  "example": "Real units, made-up limits and made-up people."
+  "must_go": 0.8,
+  "example": "Real units, made-up limits and made-up people.",
+  "list_names": [
+    "Abbott",
+    "Bianchi",
+    "Chowdhury",
+    "Dube",
+    "Eriksen",
+    "Farouk",
+    "Garza",
+    "Hoang",
+    "Ivanov",
+    "Jansen",
+    "Kimura",
+    "Lopez",
+    "Mensah",
+    "Nilsen",
+    "Obi",
+    "Park",
+    "Quinn",
+    "Rossi",
+    "Sato",
+    "Turner",
+    "Ueda",
+    "Vargas",
+    "Wagner",
+    "Xu",
+    "Yilmaz",
+    "Zhou"
+  ]
 }

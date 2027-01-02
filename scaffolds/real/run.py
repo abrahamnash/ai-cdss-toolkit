@@ -45,7 +45,7 @@ def heart():
 def liver():
     F = [("bilirubin", "mg/dL", [.1, 60]), ("albumin", "g/dL", [1, 6]), ("clotting time", "seconds", [8, 40]), ("platelets", "", [10, 900]), ("age", "years", [18, 100])]; R, seen = [], {}
     for r in get("survival/pbcseq"): R.append({"id": r["id"], "when": num(r["day"]), **{f[0]: num(r[k]) for f, k in zip(F, ("bili", "albumin", "protime", "platelet", "age"))}, "event": 0}); seen[r["id"]] = (num(r["futime"]), r["status"] != "0")
-    R += [{"id": i, "when": t + .5, **{f[0]: None for f in F}, "event": 1} for i, (t, e) in seen.items() if e]; a, b, c = split(R, when="none"); return conf("watch", "Is it time to refer this person with liver disease for a transplant?", F, outcome="death or transplant", ahead=730, quiet=730, unit="day", day=365, day_name="year", false_alarms_per_person_day=.1, ladder_unit="day", ladder=[["the liver clinic", 7], ["the transplant center", 0]]), a, b, c, "312 people over up to 14 years", "Murtaugh and colleagues 1994", "survival/pbcseq"
+    R += [{"id": i, "when": t + .5, **{f[0]: None for f in F}, "event": 1} for i, (t, e) in seen.items() if e]; a, b, c = split(R, when="none"); return conf("watch", "Is it time to refer this person with liver disease for a transplant?", F, outcome="death or transplant", ahead=730, quiet=730, unit="day", day=365, day_name="year", false_alarms_per_person_day=.1, ladder_unit="day", ladder=[["the liver clinic", 7], ["the transplant center", 0]], urgent_above=None), a, b, c, "312 people over up to 14 years", "Murtaugh and colleagues 1994", "survival/pbcseq"
 
 
 def newborn():

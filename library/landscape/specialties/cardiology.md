@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/cardiology.md)
 
-**375 decisions in the Atlas · 198 studies running · 75 open code projects (27 with a licence) · 44 open datasets**
+**440 decisions in the Atlas · 198 studies running · 75 open code projects (27 with a licence) · 44 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

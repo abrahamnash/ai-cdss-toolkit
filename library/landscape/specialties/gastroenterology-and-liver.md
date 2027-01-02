@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/gastroenterology-and-liver.md)
 
-**307 decisions in the Atlas · 141 studies running · 65 open code projects (19 with a licence) · 32 open datasets**
+**362 decisions in the Atlas · 141 studies running · 65 open code projects (19 with a licence) · 32 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

@@ -10,6 +10,13 @@
   "invented": true,
   "reviewed_by_clinician": null,
   "trained_on": null,
+  "moment": {
+    "where": "Radiology reading room",
+    "when": "7:15 am, 23 chest X-rays waiting",
+    "who": "The radiologist on duty",
+    "open": "The reading list is open."
+  },
+  "only_for": "Showing how picture reading works. The pictures are made up. They are not X-rays.",
   "facts": [
     {
       "name": "picture",
@@ -22,8 +29,44 @@
     "Ask the bedside team to check the patient first",
     "Keep queue order"
   ],
-  "outcome": "a suspicious spot",
+  "outcome": "the spot we added",
   "most_missed": 0.1,
   "certain_enough": 0.9,
-  "example": "Real units, made-up limits and made-up people."
+  "example": "Real units, made-up limits and made-up people.",
+  "picture_note": "A made-up picture, not an X-ray. It is computer noise, and some have a soft spot added for the tool to find.",
+  "record": [
+    {
+      "name": "Daniel Osei",
+      "age": 54,
+      "place": "Emergency, room 3",
+      "problems": [
+        "Cough and breathlessness"
+      ],
+      "orders": [
+        "Chest X-ray: waiting to be read"
+      ]
+    },
+    {
+      "name": "Helen Marchetti",
+      "age": 37,
+      "place": "Surgical ward, bed 7",
+      "problems": [
+        "Before an operation"
+      ],
+      "orders": [
+        "Chest X-ray: waiting to be read"
+      ]
+    },
+    {
+      "name": "Tomas Rivera",
+      "age": 69,
+      "place": "Medical ward, bed 15",
+      "problems": [
+        "New central line today"
+      ],
+      "orders": [
+        "Chest X-ray: waiting to be read"
+      ]
+    }
+  ]
 }

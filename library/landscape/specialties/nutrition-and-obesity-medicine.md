@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/nutrition-and-obesity-medicine.md)
 
-**250 decisions in the Atlas · 17 studies running · 2 open code projects (1 with a licence) · 0 open datasets**
+**306 decisions in the Atlas · 17 studies running · 2 open code projects (1 with a licence) · 0 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

@@ -1,20 +1,24 @@
 # First antibiotic
 
+[← Our tools](../README.md)
+
 **Which antibiotic should this patient start on, before the lab knows which one works?** And later, would a tablet work on this germ?
 
-> **Plan only. Nothing is built yet.** Research only, never for patient care. No clinician has checked this page.
+> **Plan only. Nothing is built yet.** Research only. No clinician has reviewed it. Never use it for patient care.
 
 A germ test takes a day or more to say which drugs work, so the first choice is a guess from the patient's history and local patterns. Too narrow and the infection spreads. Too broad and resistance grows.
 
 ## The decisions
 
-| Decision | Choices | What it turns on | AI’s role |
-| --- | --- | --- | --- |
-| **Which first antibiotic for kidney infection or urinary infection with fever?** `infect-061` | narrow IV or oral agent; broader agent for resistance risk; carbapenem or newer agent for shock with resistance risk | sepsis or shock, resistance on prior urine cultures, recent antibiotic exposure, local resistance rates, allergy, kidney function | AI recommends, the physician decides |
-| **Cover an old resistant urine organism in the first antibiotic dose?** `emerge-282` | Carbapenem now; Other drug matched to the old culture; Usual first choice with early culture review | sepsis signs, months since that culture, organism and sensitivities, recent antibiotics, allergy, local resistance | AI informs, the physician decides |
-| **Which first antibiotics for hospital-acquired pneumonia in a patient not on a ventilator?** `infect-158` | one drug active against Pseudomonas; add resistant staph cover; two gram-negative drugs plus staph cover; narrower drug when early and low risk | IV antibiotics in past 90 days, shock or need for breathing support, prior resistant germs, unit resistance rates, days in hospital, allergy | AI informs, the physician decides |
-| **Which oral drug to finish treatment of a gram-negative bloodstream infection?** `infect-127` | fluoroquinolone; trimethoprim-sulfamethoxazole; high-dose oral beta-lactam; stay intravenous | susceptibility report, absorption, infection source and control, long QT or tendon risk, kidney function and potassium, drug interactions | AI recommends, the physician decides |
-| **Which tablet for a woman's bladder infection resistant to the usual drugs?** `infect-286` | nitrofurantoin or fosfomycin; pivmecillinam; gepotidacin; sulopenem with probenecid | susceptibility report, fever or flank pain, pregnancy, kidney function, long QT and interacting drugs, gout or uric acid stones | AI recommends, the physician decides |
+Each link opens its choices and the facts that settle it.
+
+| Decision | How far AI should go |
+| --- | --- |
+| [Which first antibiotic for kidney infection or urinary infection with fever?](https://abrahamnash.github.io/clinical-decision-atlas/map/#infect-061) | ● AI recommends, the clinician decides |
+| [Cover an old resistant urine organism in the first antibiotic dose?](https://abrahamnash.github.io/clinical-decision-atlas/map/#emerge-282) | ▲ AI informs, the clinician decides |
+| [Which first antibiotics for hospital-acquired pneumonia in a patient not on a ventilator?](https://abrahamnash.github.io/clinical-decision-atlas/map/#infect-158) | ▲ AI informs, the clinician decides |
+| [Which oral drug to finish treatment of a gram-negative bloodstream infection?](https://abrahamnash.github.io/clinical-decision-atlas/map/#infect-127) | ● AI recommends, the clinician decides |
+| [Which tablet for a woman's bladder infection resistant to the usual drugs?](https://abrahamnash.github.io/clinical-decision-atlas/map/#infect-286) | ● AI recommends, the clinician decides |
 
 They come from the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas), where AI wrote them from public guidance.
 
@@ -30,7 +34,7 @@ The data is open, large and free for any use. Three US health systems share reco
 
 Stanford lists past germs, past antibiotics, past resistance, blood tests, vital signs and other illnesses, all before the germ test. It lists which of 55 drugs would work. Its paper is [here](https://doi.org/10.1038/s41597-025-05649-7).
 
-**What it can't show:** whether the patient got better, which drug was given after the test, its dose, or whether it was a drip or a tablet. So it can say which drugs would kill the germ in the lab. It can't prove the patient did better.
+**What it can't show:** whether the patient got better, which drug was given after the test, its dose, or whether it was given by IV or as a tablet. So it can say which drugs would kill the germ in the lab. It can't prove the patient did better.
 
 ## Who has tried
 
@@ -51,4 +55,4 @@ More are in [`library/systems.csv`](../../library/systems.csv).
 4. **Test on the other two systems** before changing anything.
 5. **Ask an infection doctor and a pharmacist** whether the suggestion would change what they do.
 
-Patient records never go in this repo, only totals. To start the code: `python -m cdss new infect-061 --folder first-antibiotic-kit`.
+Patient records never go in this repo, only totals. To start the code: `python -m cdss new infect-061 --folder ../first-antibiotic`.

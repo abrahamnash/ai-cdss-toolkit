@@ -1,15 +1,17 @@
-# Kit: Which treatment?
+# Teaching example: which treatment?
+
+[← Teaching example](../README.md)
 
 **It helps choose between two or more treatments for one person.** It shows what each would do for 100 people like them, rules out unsafe ones, and says plainly when choosing person by person is no better than giving everyone the same.
 
-**Every person, medicine and number here is invented.** It shows that the parts fit together. It says nothing about real patients.
+**Every person, medicine and number here is made up.** It shows that the parts fit together. It says nothing about real patients.
 
 ```
 pip install -r requirements.txt
 python examples/teaching-kit/which-treatment/run.py
 ```
 
-That takes about 30 seconds, prints six example answers, and writes the doctor's card to `out/card.html`. Add `--same` to see an invented world where the treatments work equally for everyone. Add `--serve` to start a local server that a hospital record system could call.
+That takes about 30 seconds, prints six example answers, and writes the clinician's card to `out/card.html`. Add `--same` to see a made-up world where the treatments work equally for everyone. Add `--serve` to start a local server that a hospital record system could call.
 
 Tests: `python -m pytest examples/teaching-kit/which-treatment`
 
@@ -47,21 +49,11 @@ Tests: `python -m pytest examples/teaching-kit/which-treatment`
 
 It is built on [`cdss/`](../../../cdss/README.md), and doesn't copy it.
 
-## Three real decisions it would fit
-
-From the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas). None has been built.
-
-1. **`neurol-046`: close a small hole in the heart after a stroke? Start here.** It needs few facts, and [six pooled trials](https://doi.org/10.1001/jama.2021.20956) publish gain and harm by group. Closing helped two groups and not the third. Limit: no figures for its "anticoagulant alone" option.
-2. **`cardio-053`: stent, bypass or drugs for narrowed heart arteries?** A published score covers stent and bypass only.
-3. **`psychi-029`: which antidepressant first?** Side effects and wishes matter most. [PETRUSHKA](https://doi.org/10.1001/jama.2026.1327) is the trial to match.
-
-**A warning case:** `neurol-152`, the first epilepsy drug. A model that predicted who would do well on each drug was little better than a coin toss in clinics it hadn't seen ([0.52 to 0.60](https://doi.org/10.1001/jamaneurol.2022.2514), where 0.5 is a coin toss). There, the average is the honest answer.
-
 ## What it can't do yet
 
 - **It has never seen real data**, a real language model, a real record system or a clinician.
 - Two settings are our guesses: when to call it close, and the smallest gain that matters. Agree them with clinicians and patients.
-- If you only have a paper, it can't test whether the benefit differs, and it says so. Every option needs a figure: for `neurol-046` that means leaving out "anticoagulant alone".
+- If you only have a paper, it can't test whether the benefit differs, and it says so.
 - It tests whether the **benefit** differs between people. It doesn't test whether the harm does.
 - A wrong unit that still gives a possible number gets through.
 - Even when nothing differs, about 5 to 7 in 100 trials will look as if something does. Get a second trial.

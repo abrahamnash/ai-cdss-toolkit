@@ -10,64 +10,83 @@
   "invented": true,
   "reviewed_by_clinician": null,
   "trained_on": null,
+  "moment": {
+    "where": "Kidney clinic",
+    "when": "Thursday, 3:00 pm, a long visit",
+    "who": "The patient, a relative and the kidney nurse",
+    "open": "The care plan is open. The screen is turned so the patient can see it."
+  },
+  "only_for": "People who are likely to need dialysis soon and can choose between these two.",
   "facts": [
     {
       "name": "patient goals",
       "unit": "",
+      "scale": "made up, 0 to 10",
       "possible": [
         0,
         10
       ],
+      "normal": null,
       "fhir": null,
       "source": null
     },
     {
       "name": "home setting and support",
       "unit": "",
+      "scale": "made up, 0 to 10",
       "possible": [
         0,
         10
       ],
+      "normal": null,
       "fhir": null,
       "source": null
     },
     {
       "name": "prior abdominal surgery",
       "unit": "",
+      "scale": "made up, 0 to 10",
       "possible": [
         0,
         10
       ],
+      "normal": null,
       "fhir": null,
       "source": null
     },
     {
       "name": "residual kidney function",
       "unit": "",
+      "scale": "made up, 0 to 10",
       "possible": [
         0,
         10
       ],
+      "normal": null,
       "fhir": null,
       "source": null
     },
     {
       "name": "work and travel",
       "unit": "",
+      "scale": "made up, 0 to 10",
       "possible": [
         0,
         10
       ],
+      "normal": null,
       "fhir": null,
       "source": null
     },
     {
       "name": "vision and dexterity",
       "unit": "",
+      "scale": "made up, 0 to 10",
       "possible": [
         0,
         10
       ],
+      "normal": null,
       "fhir": null,
       "source": null
     }
@@ -97,5 +116,46 @@
     }
   },
   "most_questions": 8,
-  "example": "Real units, made-up limits and made-up people."
+  "example": "Real units, made-up limits and made-up people.",
+  "check_first": [
+    "Check that both are possible for this person, and that a transplant and care without dialysis have been talked about too."
+  ],
+  "record": [
+    {
+      "name": "Nora Hansen",
+      "age": 64,
+      "place": "Kidney clinic",
+      "problems": [
+        "Kidney failure",
+        "High blood pressure"
+      ],
+      "orders": [
+        "Kidney education visit: done"
+      ]
+    },
+    {
+      "name": "Victor Almeida",
+      "age": 52,
+      "place": "Kidney clinic",
+      "problems": [
+        "Kidney failure",
+        "Diabetes"
+      ],
+      "orders": [
+        "Kidney education visit: done"
+      ]
+    },
+    {
+      "name": "Beatrice Okoro",
+      "age": 77,
+      "place": "Kidney clinic",
+      "problems": [
+        "Kidney failure",
+        "Memory trouble"
+      ],
+      "orders": [
+        "Kidney education visit: booked"
+      ]
+    }
+  ]
 }

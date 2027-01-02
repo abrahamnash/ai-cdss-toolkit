@@ -7,10 +7,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -r requirements.txt && pip install -e .
-      - run: python -m pytest -q
+      - run: pip install -e ".[test]"
+      - run: python -m pytest -q -m "slow or not slow"
       - run: python -m cdss find sepsis && python -m cdss kit infect-027 --folder kit && cd kit && python run.py && python -m pytest -q
-      - run: python -m cdss new hospit-017 --folder tool && cd tool && python -m pytest -q
+      - run: python -m cdss new hospit-017 && cd ../my-tools/hospit-017 && python -m pytest -q
+      - run: python -m cdss new cardio-176 && cd ../my-tools/cardio-176 && python -m pytest -q
       - run: python examples/made_up_patients.py
       - run: python examples/engineer_to_doctor.py
       - run: python library/landscape/scripts/build.py && git diff --exit-code

@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/genetics-and-rare-disease.md)
 
-**327 decisions in the Atlas · 13 studies running · 125 open code projects (61 with a licence) · 9 open datasets**
+**392 decisions in the Atlas · 13 studies running · 125 open code projects (61 with a licence) · 9 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

@@ -1,0 +1,1067 @@
+{
+ "behind": [
+  {
+   "name": "Intelligent Protocols: Human-AI Collaboration in the Next Era of Clinical Decision Support, Abraham Nash (draft)",
+   "link": "https://github.com/abrahamnash/sovereign-health/blob/main/papers/Intelligent-Protocols.pdf",
+   "use": "Read",
+   "says": "Care is a scaffold of protocols with decision points. AI does some tasks by itself and works beside people on others. Explanation, language and design sit on top."
+  },
+  {
+   "name": "Artificial intelligence framework for simulating clinical decision-making, Bennett and Hauser 2013",
+   "link": "https://doi.org/10.1016/j.artmed.2012.12.003",
+   "use": "Read",
+   "says": "One general method plans, and plans again as new facts arrive in the health record. Its gains came from a simulation, so nobody has shown them in care."
+  },
+  {
+   "name": "Integrated multimodal artificial intelligence framework for healthcare applications, Soenksen 2022",
+   "link": "https://doi.org/10.1038/s41746-022-00689-4",
+   "use": "Worth adding",
+   "says": "Tables, signals, text and pictures from one record, joined for 12 tasks. Using them together beat using one kind alone. We found it while writing this page, and [its code](https://github.com/lrsoenksen/HAIM) is open (Apache-2.0)."
+  }
+ ],
+ "estimate": {
+  "line": "How likely is it, and is that high enough to act on?",
+  "moments": [
+   [
+    "pulmon-251",
+    "Respiratory ward, 11 am. The resident is writing the discharge summary after a COPD flare-up. Open on the screen: past admissions, this week's blood gases, and the social history."
+   ],
+   [
+    "medica-246",
+    "Medical admissions, 7 pm. The nurse and the admitting doctor have the new patient's problem list and home medicines open. Age 84, hearing aids, possible infection."
+   ],
+   [
+    "orthop-249",
+    "Trauma meeting, 8 am. The orthopedic team has the X-ray, the hemoglobin and last month's memory clinic letter open."
+   ]
+  ],
+  "short": "Discharge after a COPD flare-up: who needs extra help at home?",
+  "goes_in": "Facts already in the record: age, past admissions, results with their units.",
+  "comes_out": "A chance, the line for acting, the three facts that moved it most, and what would change the answer.",
+  "record": [
+   "WARD 5B   74 y   F   made-up patient",
+   "",
+   "Problems    COPD, admitted day 4",
+   "Past year   4 admissions",
+   "",
+   "Results     pCO2        50 mmHg   (35-45)  H",
+   "            Walk test  300 m",
+   "Support     10 hours a week at home",
+   "",
+   "Orders      [ Discharge today ]"
+  ],
+  "card": [
+   "Back in hospital within 30 days",
+   "",
+   "15 in 100",
+   "Line for acting: 25 in 100",
+   "",
+   "+ 4 admissions in the past year",
+   "- 10 hours of help a week",
+   "",
+   "A usual clinic visit is enough.",
+   "Ask again if a fact changes."
+  ],
+  "own": {
+   "3": "Our own fixed sentences",
+   "screen": "A card in the record"
+  },
+  "decision": "Extra support at home, or a usual visit?",
+  "must_hold": "One row per person: the facts as they were on the day of the decision, and whether the event happened. A date, so the newest people can be kept back for the test. At least 100 people who had the event.",
+  "nobody": "A recent, open table for COPD discharge that holds help at home and walking distance. We didn't find one.",
+  "gap": "Chances that stay true at a second hospital",
+  "jobs": [
+   {
+    "job": "Show \"not sure\" on the card",
+    "size": "About a day",
+    "look_in": "`RiskNow.still_possible` in cdss/ingredients.py. The limits are already worked out when the tool learns",
+    "search_for": "`conformal prediction binary classifier`",
+    "good_looks_like": "When both answers are still possible, `decide` says so, and a test covers it",
+    "how_to_add": "Change scaffolds/estimate/scaffold.py, then move the conformal prediction row to `Used`"
+   },
+   {
+    "job": "Fix the chances at the new hospital",
+    "size": "About a day",
+    "look_in": "The German breast cancer table in scaffolds/real/run.py, where the tool was 5.7 points off",
+    "search_for": "`logistic recalibration external validation`",
+    "good_looks_like": "The gap falls under 5 points, on people not used for the fix",
+    "how_to_add": "A small `refit` step, with its paper as a new `Used` row"
+   },
+   {
+    "job": "Race TabICL against our readable model",
+    "size": "About a day",
+    "look_in": "The same breast cancer tables",
+    "search_for": "`TabICL predict_proba example`",
+    "good_looks_like": "A line in the results that says which one won, and by how much. Losing is a good answer too",
+    "how_to_add": "Change the row's `use` to `Used` only if it stays in the code"
+   },
+   {
+    "job": "Find an open table for coming back to hospital",
+    "size": "About an hour",
+    "look_in": "Zenodo, Dryad, Figshare and the paper's own data statement",
+    "search_for": "`COPD readmission dataset CC BY`",
+    "good_looks_like": "Past admissions, blood gases and return within 30 days, one row per stay",
+    "how_to_add": "Add a row to sources.csv with type `data`, and use `Worth adding`."
+   }
+  ],
+  "feeds": [
+   "Notes",
+   "Blood results",
+   "Past admissions"
+  ],
+  "reads": [
+   "Facts with units",
+   "and dates"
+  ]
+ },
+ "test": {
+  "line": "Would one more test change the plan?",
+  "moments": [
+   [
+    "emerge-092",
+    "Emergency department, 2 pm. The doctor has the triage note, the oxygen level and the heart tracing open. Sharp chest pain since this morning."
+   ],
+   [
+    "infect-322",
+    "Surgical ward, 3 am. A nurse calls about a fever. The night doctor opens the observation chart, the line record and last week's cultures."
+   ],
+   [
+    "critic-147",
+    "Intensive care round, 9 am. The team has the next day's standing blood tests and chest X-ray open. The patient has been stable for three days."
+   ]
+  ],
+  "short": "A possible lung clot in the emergency department: which test first, if any?",
+  "goes_in": "The facts, any results already back, and what each test costs the person.",
+  "comes_out": "The next test worth doing, what its result could change, or \"no more tests\".",
+  "record": [
+   "EMERGENCY   73 y   M   made-up patient",
+   "",
+   "Complaint   Chest pain, 6 hours",
+   "Vitals      Pulse    74 /min",
+   "            Oxygen   96 %",
+   "Clot score  5.4 points",
+   "",
+   "Orders      [ ] D-dimer",
+   "            [ ] Leg ultrasound",
+   "            [ ] CT angiogram"
+  ],
+  "card": [
+   "Chance of a lung clot now: 16%",
+   "Line for treating: 26%",
+   "",
+   "Next: leg ultrasound",
+   "It would change the plan in",
+   "20 of 100 people like this.",
+   "",
+   "After it: under 1%, or up to 57%",
+   "One test at a time."
+  ],
+  "own": {
+   "2": "Shows what each result would do to the chance",
+   "3": "Our own fixed sentences",
+   "screen": "A card beside the order list"
+  },
+  "decision": "Which test next, or none?",
+  "must_hold": "One row per person: the facts before testing, every test result, and what it turned out to be. People who skipped a test should be in there too, with the blank left blank.",
+  "nobody": "Open records where the tests were done in a known order, with a reason for each. MIMIC's belly pain set comes closest, and it needs an agreement.",
+  "gap": "Real cases with every test and its order",
+  "jobs": [
+   {
+    "job": "Race SEFA or ACTMED against our test picker",
+    "size": "A week or more",
+    "look_in": "Both projects are in the table above. Start with the chest pain data in scaffolds/real/run.py",
+    "search_for": "`active feature acquisition benchmark`",
+    "good_looks_like": "The same four gates, run on both. Fewer tests with no more missed cases",
+    "how_to_add": "A new function in scaffolds/test/scaffold.py, and the row's `use` becomes `Used`"
+   },
+   {
+    "job": "Use a stronger model for each step",
+    "size": "About an hour",
+    "look_in": "scaffolds/test/scaffold.py brings in boosted trees at the top and never uses them",
+    "search_for": "`HistGradientBoostingClassifier calibrated`",
+    "good_looks_like": "Better chances in the report, or the unused line is removed",
+    "how_to_add": "One small change, with a test"
+   },
+   {
+    "job": "Write the real harms and costs of three tests",
+    "size": "About a day",
+    "look_in": "Trials and reviews of lung clot testing",
+    "search_for": "`CT pulmonary angiography harm radiation kidney systematic review`",
+    "good_looks_like": "A number, its range and its source for each test, checked by a clinician",
+    "how_to_add": "config.json in the example, with each `source` filled in"
+   },
+   {
+    "job": "Find a second open set with several tests per person",
+    "size": "About an hour",
+    "look_in": "PhysioNet, Dryad, UCI",
+    "search_for": "`emergency department laboratory results outcome CC0`",
+    "good_looks_like": "Three or more tests each, with blanks left blank",
+    "how_to_add": "Add a row to sources.csv with type `data`, and use `Worth adding`."
+   }
+  ],
+  "feeds": [
+   "Triage note",
+   "Vital signs",
+   "Results so far"
+  ],
+  "reads": [
+   "The chance now,",
+   "and tests to choose from"
+  ]
+ },
+ "read": {
+  "line": "What does this scan, trace or note show?",
+  "moments": [
+   [
+    "radiol-044",
+    "Radiology reading room, 4 pm. The list holds 60 films. The radiologist has the worklist, the request text and one flagged film open."
+   ],
+   [
+    "cardio-005",
+    "Clinic, 10 am. A tracing has just been done. The doctor has the computer's reading, the tracing and last year's tracing side by side."
+   ],
+   [
+    "critic-011",
+    "Intensive care, 1 am. A breathing tube was placed ten minutes ago. The resident has the new chest film and the oxygen trend open."
+   ]
+  ],
+  "short": "A full reading list: which chest X-ray should be looked at first?",
+  "goes_in": "One picture or trace.",
+  "comes_out": "Finding there, not there, or \"can't tell\", with the spot that mattered most.",
+  "record": [
+   "READING LIST   4 pm   60 waiting",
+   "",
+   "> Chest film   58 y   short of breath",
+   "  Chest film   71 y   follow-up",
+   "  Hand film    34 y   fall",
+   "",
+   "     +----------------+",
+   "     |      [X]       |",
+   "     |                |",
+   "     |                |",
+   "     +----------------+"
+  ],
+  "card": [
+   "Suspicious spot: over 99%",
+   "Where: top center",
+   "",
+   "It learned to miss no more",
+   "than 10 in 100.",
+   "",
+   "Look at the marked place",
+   "yourself, then confirm.",
+   "",
+   "This tool looks for one thing."
+  ],
+  "own": {
+   "3": "Our own fixed sentences",
+   "screen": "A mark on the picture"
+  },
+  "decision": "Read now, or keep the order?",
+  "must_hold": "One row per picture: the file, whether the finding is there, and a box around it drawn by a person. Patient number, date and scanner, so the test is fair.",
+  "nobody": "An open set of chest films with collapsed lungs boxed, the time each waited, and what happened next.",
+  "gap": "It has only seen made-up pictures",
+  "jobs": [
+   {
+    "job": "Give it a real eye",
+    "size": "About a day",
+    "look_in": "`Tool.eye` in scaffolds/read/scaffold.py. Any function that turns a picture into numbers fits",
+    "search_for": "`torchxrayvision features example`",
+    "good_looks_like": "The tool runs on real chest films and keeps all its gates. Report the gates that fail",
+    "how_to_add": "Set `eye`, add the package as an optional extra, and change the row to `Used`"
+   },
+   {
+    "job": "Run it on films with boxes",
+    "size": "About a day",
+    "look_in": "The RSNA pneumonia set, which has boxes drawn by radiologists",
+    "search_for": "`RSNA pneumonia detection bounding boxes`",
+    "good_looks_like": "\"Does it look in the right place?\" answered on real people",
+    "how_to_add": "A new function in scaffolds/real/run.py. Totals only, never the pictures"
+   },
+   {
+    "job": "Open hospital image files",
+    "size": "About an hour",
+    "look_in": "`Tool.open` reads PNG, JPG and NumPy. Hospitals use DICOM",
+    "search_for": "`pydicom read pixel array`",
+    "good_looks_like": "A DICOM file opens, and nothing that names the patient is kept",
+    "how_to_add": "A few lines in `Tool.open`, with a made-up file as the test"
+   },
+   {
+    "job": "Find boxed films of collapsed lungs",
+    "size": "About an hour",
+    "look_in": "Zenodo, PhysioNet, The Cancer Imaging Archive",
+    "search_for": "`pneumothorax chest x-ray segmentation dataset license`",
+    "good_looks_like": "Outlines by people, a clear licence, more than one hospital",
+    "how_to_add": "Add a row to sources.csv with type `data`, and use `Worth adding`."
+   }
+  ],
+  "feeds": [
+   "X-ray",
+   "Scan",
+   "Heart tracing"
+  ],
+  "reads": [
+   "One picture,",
+   "and why it was asked for"
+  ]
+ },
+ "choose": {
+  "line": "This or that, for this person?",
+  "moments": [
+   [
+    "cardio-176",
+    "Cardiology clinic, 11 am. The doctor has the tracing, the heart scan report and the medication list open. Atrial fibrillation was found six weeks ago."
+   ],
+   [
+    "pulmon-041",
+    "Emergency department, 9 pm. A three-year-old with a cough. The doctor has the oxygen level, the chest film and the vaccine record open."
+   ],
+   [
+    "emerge-314",
+    "Emergency department, midnight. The CT report has just confirmed a lung clot. Kidney function and the blood thinner order screen are open."
+   ]
+  ],
+  "short": "New atrial fibrillation in clinic: restore the rhythm, or slow the rate?",
+  "goes_in": "The facts, and what happened to past people on each option.",
+  "comes_out": "The chance of a bad outcome with each option, how sure that is, and the fact that would tip it. Or \"best for everyone\", if people don't clearly differ.",
+  "record": [
+   "CARDIOLOGY CLINIC   73 y   F   made-up",
+   "",
+   "Problems   Atrial fibrillation, 3.5 y",
+   "           High blood pressure",
+   "Scan       Left atrium 44 mm (under 40) H",
+   "Score      Stroke risk 3",
+   "Meds       Blood thinner",
+   "",
+   "Orders     [ ] Rhythm plan",
+   "           [ ] Rate plan"
+  ],
+  "card": [
+   "Stroke, heart failure or death",
+   "within five years:",
+   "",
+   "Restore the rhythm   21 in 100",
+   "Slow the rate        30 in 100",
+   "",
+   "Gap 9, likely 6 to 11",
+   "Tips at 4.4 years since it began",
+   "",
+   "Ask what she minds most."
+  ],
+  "own": {
+   "3": "Our own fixed sentences",
+   "screen": "Both options on one card"
+  },
+  "decision": "Which option for this person?",
+  "must_hold": "One row per person: the facts before treatment, which option they got, and what followed. Best of all, chance picked the option.",
+  "nobody": "A recent open trial of rhythm against rate control, person by person. For most pairs of treatments, the files exist and can't be opened.",
+  "gap": "Open trials that name each person's treatment",
+  "jobs": [
+   {
+    "job": "Race a causal forest inside `fit`",
+    "size": "About a day",
+    "look_in": "The colon cancer trial in scaffolds/real/run.py. Use grf in R, or EconML in Python",
+    "search_for": "`EconML CausalForestDML binary outcome`",
+    "good_looks_like": "Does choosing person by person beat one option for all? Say so either way",
+    "how_to_add": "A second engine in scaffolds/effects.py with the same `fit`, `held` and `value`"
+   },
+   {
+    "job": "Run it on the International Stroke Trial",
+    "size": "About a day",
+    "look_in": "Edinburgh DataShare. 19,435 people, open today",
+    "search_for": "`International Stroke Trial aspirin 14 days death`",
+    "good_looks_like": "The tool finds the small gain from aspirin that the trial found, with an honest range",
+    "how_to_add": "A new function in scaffolds/real/run.py"
+   },
+   {
+    "job": "Say how strong a hidden reason would have to be",
+    "size": "About an hour",
+    "look_in": "The E-value paper in the table above. It is one line of arithmetic",
+    "search_for": "`E-value risk ratio formula`",
+    "good_looks_like": "One plain sentence in the report when chance didn't pick the option",
+    "how_to_add": "`Tool.test` in scaffolds/choose/scaffold.py"
+   },
+   {
+    "job": "Open ten trials that say \"data available\"",
+    "size": "A week or more",
+    "look_in": "The 576 open trials in open-data/catalog",
+    "search_for": "`randomized trial data availability Dryad treatment arm`",
+    "good_looks_like": "For each: is the treatment column there, yes or no?",
+    "how_to_add": "Add a row to sources.csv with type `data`, and use `Worth adding`."
+   }
+  ],
+  "feeds": [
+   "Notes",
+   "Scans",
+   "Past treatments"
+  ],
+  "reads": [
+   "Facts before",
+   "the treatment"
+  ]
+ },
+ "time": {
+  "line": "Start, wait, stop, or look again when?",
+  "moments": [
+   [
+    "infect-027",
+    "Ward round, 8 am. The resident has the medication list and the temperature chart open. Day three of IV antibiotics."
+   ],
+   [
+    "critic-015",
+    "Intensive care round, 9:30 am. The nurse reads out the lines still in place. The line record and the drug chart are open."
+   ],
+   [
+    "anesth-191",
+    "Preoperative clinic, 2 pm. The anesthesiologist has the home medicines and a month of blood pressures open. Surgery is on Thursday."
+   ]
+  ],
+  "short": "Day three of IV antibiotics on a ward round: switch to tablets today?",
+  "goes_in": "One row per person per day: that day's facts, and whether the team acted.",
+  "comes_out": "Act today, wait, or too close to call, and when to look again.",
+  "record": [
+   "WARD 7A   66 y   M   made-up   Day 3",
+   "",
+   "Problems     Pneumonia",
+   "Meds         IV antibiotic   day 3",
+   "",
+   "             Mon    Tue    Wed",
+   "Temp (C)     38.9   38.6   38.3  H",
+   "Pulse        118    114    110   H",
+   "White cells  14.2   12.0   10.1",
+   "",
+   "Orders       [ Switch to tablets ]"
+  ],
+  "card": [
+   "If you switch today:    32 in 100",
+   "If you wait:            11 in 100",
+   "(infection back, or line trouble)",
+   "",
+   "Keep the IV today.",
+   "The answer would change at a",
+   "temperature of 37.5.",
+   "",
+   "Look again in 3 days."
+  ],
+  "own": {
+   "3": "Our own fixed sentences",
+   "screen": "A line under the drug chart"
+  },
+  "decision": "Today, or wait?",
+  "must_hold": "One row per person per day, while the choice is still open. The facts that day, whether the team acted, and what followed. Rows stop once someone has acted.",
+  "nobody": "Open hospital records from ordinary wards, day by day, with the day of the switch and any relapse after going home.",
+  "gap": "No real patients yet, and no open ward data",
+  "jobs": [
+   {
+    "job": "Build the daily table from the eICU demo",
+    "size": "A week or more",
+    "look_in": "PhysioNet, open today. Drug orders carry a route, a start and a stop",
+    "search_for": "`eICU medication routeadmin drugstartoffset`",
+    "good_looks_like": "One row per person per day on IV antibiotics, made by a script anyone can run",
+    "how_to_add": "scaffolds/real/run.py. The script goes in the repo and the rows never do"
+   },
+   {
+    "job": "Compare whole plans, and not only today against tomorrow",
+    "size": "A week or more",
+    "look_in": "CloneCensorWeight and TrialEmulation in the table above",
+    "search_for": "`clone censor weight grace period`",
+    "good_looks_like": "On made-up people with a known answer, it finds the right day",
+    "how_to_add": "A second engine beside `Tool.fit`, with its paper as `Used`"
+   },
+   {
+    "job": "Race the Counterfactual Recurrent Network",
+    "size": "A week or more",
+    "look_in": "The project above, on our made-up people first",
+    "search_for": "`counterfactual recurrent network example`",
+    "good_looks_like": "Closer to the truth than our simple engine, or a clear note that it isn't",
+    "how_to_add": "Change the row to `Used` only if it stays"
+   },
+   {
+    "job": "Find a trial of \"now or later\"",
+    "size": "About an hour",
+    "look_in": "Dryad, Zenodo, BioLINCC",
+    "search_for": "`randomized early versus delayed treatment individual patient data`",
+    "good_looks_like": "The date of each start, daily facts, and an outcome",
+    "how_to_add": "Add a row to sources.csv with type `data`, and use `Worth adding`."
+   }
+  ],
+  "feeds": [
+   "Observation chart",
+   "Drug chart",
+   "Daily bloods"
+  ],
+  "reads": [
+   "One row",
+   "for each day"
+  ]
+ },
+ "dose": {
+  "line": "How much, and when to adjust?",
+  "moments": [
+   [
+    "endocr-283",
+    "Diabetes clinic by phone, 10 am. The nurse has a week of home sugar readings, the insulin record and the kidney result open."
+   ],
+   [
+    "hemato-006",
+    "Anticoagulation clinic, 3 pm. The pharmacist has one INR slightly out of range, the last ten results and a new medicine on the list."
+   ],
+   [
+    "medica-031",
+    "Ward, 5 pm. The first drug level is back. The pharmacist has the level, the kidney trend and the infusion times open."
+   ]
+  ],
+  "short": "A week of home sugar readings: raise, hold or lower the insulin?",
+  "goes_in": "What the person was on, what followed each time, and the steps a clinician allows.",
+  "comes_out": "Keep, go up one step or go down one step, with the chance of being in range or too low. It can only pick from the clinician's list.",
+  "record": [
+   "DIABETES CLINIC   69 kg   M   made-up",
+   "",
+   "Problems   Type 2 diabetes, 18 years",
+   "Kidney     eGFR 77 mL/min",
+   "",
+   "Fasting glucose, mmol/L   (4.4-7.2)",
+   "           8.9  8.4  7.9  7.6  H",
+   "Insulin    Step 5 of the agreed plan",
+   "",
+   "Orders     [ Keep ]  [ Next step ]"
+  ],
+  "card": [
+   "Go up one step, from 5 to 6",
+   "",
+   "Next reading about 6.2",
+   "most likely 5.2 to 7.2",
+   "",
+   "In range:  95 in 100",
+   "Too low:   under 1 in 100",
+   "",
+   "A reading far from 6.2 means he",
+   "responds in his own way."
+  ],
+  "own": {
+   "2": "Shows the expected reading and its range at each step",
+   "3": "Our own fixed sentences",
+   "screen": "One step at a time, from the agreed plan"
+  },
+  "decision": "Up a step, down a step, or hold?",
+  "must_hold": "One row per reading: who, when, what they were on, and the reading that followed. Three or more readings each, from at least 50 people.",
+  "nobody": "Large open sets with every dose, its exact time and the level that followed. Most hospital data hold the order and miss the time it was given.",
+  "gap": "Many people with repeated doses and levels",
+  "jobs": [
+   {
+    "job": "Run it on the Hai Phong vancomycin sets",
+    "size": "About a day",
+    "look_in": "Zenodo, open today, free to use with credit",
+    "search_for": "`vancomycin trough dose dataset Hai Phong`",
+    "good_looks_like": "Its guess of the next level beats \"nothing changes\", and nine in ten fall in its range",
+    "how_to_add": "A new function in scaffolds/real/run.py"
+   },
+   {
+    "job": "Put a true drug-level curve inside",
+    "size": "A week or more",
+    "look_in": "posologyr or mapbayr, both in R. Ours draws a straight line",
+    "search_for": "`one compartment model Bayesian forecasting`",
+    "good_looks_like": "On made-up people with a known curve, it beats the straight line",
+    "how_to_add": "A second engine with the same `person` and `ahead`"
+   },
+   {
+    "job": "Let it read the current step from the record",
+    "size": "About a day",
+    "look_in": "`from_fhir` in scaffolds/project.py reads results only. Ask this tool through the hospital doorway and it stops: it never receives the current step",
+    "search_for": "`FHIR MedicationRequest dosageInstruction`",
+    "good_looks_like": "The same card comes back from a record as from a table",
+    "how_to_add": "scaffolds/project.py, with a test that fails today"
+   },
+   {
+    "job": "Write one agreed set of steps with a pharmacist",
+    "size": "About a day",
+    "look_in": "A hospital policy you have the right to share",
+    "search_for": "`insulin titration protocol adults`",
+    "good_looks_like": "Steps, limits and sources, signed off by a person",
+    "how_to_add": "`settings` and `biggest_step` in config.json"
+   }
+  ],
+  "feeds": [
+   "Home readings",
+   "Drug levels",
+   "Drug chart"
+  ],
+  "reads": [
+   "What was given,",
+   "and what followed"
+  ]
+ },
+ "check": {
+  "line": "Is it safe to go ahead, and do they qualify?",
+  "moments": [
+   [
+    "cardio-413",
+    "Procedure room, 8:15 am. The patient is on the table for a planned shock to the heart. The nurse has the medication record open and two doses are blank."
+   ],
+   [
+    "hemato-309",
+    "Day unit, 11 am. A marrow biopsy is booked for noon. The doctor has the last blood thinner dose, the platelets and the kidney result open."
+   ],
+   [
+    "rheuma-286",
+    "Clinic, Friday 4 pm. A refill request for methotrexate. The safety blood tests are seven weeks old."
+   ]
+  ],
+  "short": "Two missed blood thinner doses before a planned heart shock: go ahead?",
+  "goes_in": "Facts and a short list of rules a clinician can read, each with its source.",
+  "comes_out": "Stop, ask or go, with the rule that fired. If a blank fact could change the answer, it asks for that fact and nothing else.",
+  "record": [
+   "DAY PROCEDURES   70 y   M   made-up",
+   "",
+   "Procedure   Cardioversion, 8:30 am",
+   "Meds        Blood thinner, twice a day",
+   "Last dose   38 hours ago            H",
+   "Missed      (blank)",
+   "Kidney      eGFR 101 mL/min",
+   "",
+   "Checklist   [x] Consent",
+   "            [x] Fasting",
+   "            [ ] Blood thinner taken"
+  ],
+  "card": [
+   "Stop. Don't shock yet.",
+   "",
+   "Rule: long gap since last dose",
+   "Why:  the blood thinner may",
+   "      have worn off",
+   "Limit: 36 hours (made up)",
+   "",
+   "If you disagree, ask a senior",
+   "and write down why."
+  ],
+  "own": {
+   "2": "The rule that fired is the reason",
+   "3": "The rule's own words",
+   "screen": "A line on the checklist"
+  },
+  "decision": "Stop, ask, or go ahead?",
+  "must_hold": "The facts at the time, and whether a reviewer would have stopped it. At least 30 unsafe cases, or nobody can say how many it misses.",
+  "nobody": "Open records of near misses: cases stopped in time, with the reason. Hospitals hold them and rarely share them.",
+  "gap": "Real near misses, and rules a clinician has signed",
+  "jobs": [
+   {
+    "job": "Read drugs, allergies and problems from the record",
+    "size": "About a day",
+    "look_in": "`from_fhir` in scaffolds/project.py reads results only",
+    "search_for": "`FHIR MedicationRequest AllergyIntolerance Condition`",
+    "good_looks_like": "A rule such as \"on a blood thinner\" fills itself in from a made-up Synthea patient",
+    "how_to_add": "scaffolds/project.py, with a made-up record as the test"
+   },
+   {
+    "job": "Run the rules on the MIMIC-IV demo in FHIR",
+    "size": "About a day",
+    "look_in": "PhysioNet, 100 real anonymous people, open today",
+    "search_for": "`MIMIC-IV on FHIR MedicationRequest`",
+    "good_looks_like": "How often each rule fires, and how often it has to ask",
+    "how_to_add": "A script in scaffolds/real. Totals only"
+   },
+   {
+    "job": "Import one shared rule written in CQL",
+    "size": "A week or more",
+    "look_in": "CDS Connect and the CQL tools above",
+    "search_for": "`CQL library example anticoagulant`",
+    "good_looks_like": "The same answer from their engine and ours on 1,000 made-up people",
+    "how_to_add": "A reader that turns a small part of CQL into our plain lines"
+   },
+   {
+    "job": "Write the real rules for one procedure",
+    "size": "A week or more",
+    "look_in": "A guideline you may quote, and a clinician to check it",
+    "search_for": "`periprocedural anticoagulation guideline`",
+    "good_looks_like": "Every rule has a source and a named reviewer. None is made up",
+    "how_to_add": "`rules` in config.json"
+   }
+  ],
+  "feeds": [
+   "Drug chart",
+   "Blood results",
+   "Checklist"
+  ],
+  "reads": [
+   "Facts,",
+   "with the blanks marked"
+  ]
+ },
+ "agree": {
+  "line": "What does this person want?",
+  "moments": [
+   [
+    "nephro-054",
+    "Kidney clinic, 2:30 pm. A long visit. The nurse has the kidney trend, a note about work and travel, and the two options open, turned towards the patient."
+   ],
+   [
+    "geriat-259",
+    "Orthopedic ward, 7 pm. Surgery is tomorrow. The doctor has the frailty score, the memory clinic letter and an empty treatment limits form open."
+   ],
+   [
+    "cardio-164",
+    "Heart team meeting, 1 pm. The scan of the valve is open. Nobody has written down what the patient hopes for."
+   ]
+  ],
+  "short": "Starting dialysis: at home or at a center?",
+  "goes_in": "A few \"would you rather\" answers from the person, and what each option brings, from trials.",
+  "comes_out": "What matters most to them, which option fits it, and how sure that is. Their own words always win.",
+  "record": [
+   "KIDNEY CLINIC   61 y   F   made-up",
+   "",
+   "Problems   Kidney failure, stage 5",
+   "Trend      eGFR  14 > 11 > 9 mL/min",
+   "Social     Works part-time, travels",
+   "Capacity   Can decide          [x]",
+   "",
+   "Question 3 of up to 8",
+   "  A lot more free days, or a bit",
+   "  less equipment at home?",
+   "  ( free days )   ( less equipment )"
+  ],
+  "card": [
+   "What matters most to her:",
+   "1  being able to travel",
+   "2  staff close by",
+   "",
+   "Fits best:",
+   "Home by night    66 of 100",
+   "At a center      34 of 100",
+   "",
+   "Both could fit. Talk it through."
+  ],
+  "own": {
+   "3": "Our own fixed questions and sentences",
+   "screen": "Turned towards the patient"
+  },
+  "decision": "What fits this person?",
+  "must_hold": "Past choices: who, which two options they saw, and which one they took. Then what each real option brings, from trials.",
+  "nobody": "Open choice data from people facing dialysis. Studies exist, such as Walker 2018, and we found no open file.",
+  "gap": "Real choices by people facing the decision",
+  "jobs": [
+   {
+    "job": "Run it on real choices by older adults",
+    "size": "About a day",
+    "look_in": "The Groningen set above. Open today, free to use with credit",
+    "search_for": "`discrete choice experiment older adults treatment decision DataverseNL`",
+    "good_looks_like": "Asking beats assuming: it guesses a person's last two choices better than the average would",
+    "how_to_add": "A new function in scaffolds/real/run.py"
+   },
+   {
+    "job": "Do the same with the Cambridge bowel screening set",
+    "size": "About a day",
+    "look_in": "Cambridge's repository. 1,196 people, two options per question",
+    "search_for": "`STRAT-BCS discrete choice experiment`",
+    "good_looks_like": "The same gate, on a second group of people",
+    "how_to_add": "The same function, with a second table"
+   },
+   {
+    "job": "Fill in what each dialysis option truly brings",
+    "size": "A week or more",
+    "look_in": "Trials, kidney registries and patient groups",
+    "search_for": "`home versus in-center hemodialysis survival quality of life review`",
+    "good_looks_like": "A number, a range and a source for each thing that matters",
+    "how_to_add": "`option_brings` and `brings_source` in config.json"
+   },
+   {
+    "job": "Test the questions with five patients",
+    "size": "A week or more",
+    "look_in": "A patient group, with ethics advice first",
+    "search_for": "`think-aloud interview decision aid`",
+    "good_looks_like": "Did the questions make sense? Did the result feel like them?",
+    "how_to_add": "Notes with no names, in docs/plans"
+   }
+  ],
+  "feeds": [
+   "The person",
+   "Family",
+   "Earlier wishes"
+  ],
+  "reads": [
+   "Their answers,",
+   "in their words"
+  ]
+ },
+ "allocate": {
+  "line": "Who goes next, and who gets the bed?",
+  "moments": [
+   [
+    "hospit-051",
+    "Operating room desk, 7:40 am. A patient has a fever and the slot is free. The coordinator has the waiting list, the room times and the ward list open."
+   ],
+   [
+    "hospit-017",
+    "Intensive care, 2 am. One bed and three referrals. The doctor has each patient's vital signs, lactate and ward note open."
+   ],
+   [
+    "hospit-001",
+    "Bed meeting, 1 pm. The flow manager has the bed board open: four people need the next clean bed."
+   ]
+  ],
+  "short": "A free operating slot at 7:40 am: who can take it?",
+  "goes_in": "The people waiting, how much waiting hurts each one, how long each case takes, and the hours there are.",
+  "comes_out": "A plan for the day, who still waits, and the one person to watch.",
+  "record": [
+   "OPERATING LIST   Tuesday   made-up",
+   "",
+   "ID     Kind     Waited   Harm of waiting",
+   "c18    medium   9 days   high",
+   "c22    medium   4 days   medium",
+   "c19    long     1 day    high",
+   "c28    long     5 days   medium",
+   "...    12 more",
+   "",
+   "Rooms  Room 1  480 min",
+   "       Room 2  480 min"
+  ],
+  "card": [
+   "Start with c18. 9 of 16 fit.",
+   "",
+   "Room 1   c19 c27 c21 c24",
+   "         432 of 480 min",
+   "Room 2   c18 c26 c22 c30 c20",
+   "         480 of 480 min",
+   "",
+   "7 wait. Watch c28: 5 days so far.",
+   "",
+   "Move anyone you disagree with."
+  ],
+  "own": {
+   "2": "Shows who waits, and what would let them in",
+   "3": "Our own fixed sentences",
+   "screen": "A plan you can move by hand"
+  },
+  "decision": "Who goes next?",
+  "must_hold": "Past days: each case, its kind, how long it took, how long the person had waited, and a harm score that clinicians agreed.",
+  "nobody": "An open waiting list with single people, the date each was listed, and the harm that came from waiting.",
+  "gap": "A real list, with agreed harm scores",
+  "jobs": [
+   {
+    "job": "Use real German operation times",
+    "size": "About a day",
+    "look_in": "Zenodo, open today: how long operations take, from 2 million of them",
+    "search_for": "`surgical case mix duration distributions Germany`",
+    "good_looks_like": "Made-up days built from real times. Its guesses of how long cases take stay honest",
+    "how_to_add": "`Tool.demo` or a file in scaffolds/real"
+   },
+   {
+    "job": "Try the plan on a pretend hospital",
+    "size": "A week or more",
+    "look_in": "Ciw, or AllSim from the van der Schaar lab",
+    "search_for": "`discrete event simulation operating room emergency arrivals`",
+    "good_looks_like": "Six months of made-up days. Does anyone wait for ever? Is any group passed over?",
+    "how_to_add": "A script in scaffolds/real, with the picture in its report"
+   },
+   {
+    "job": "Plan beds over nights, and not only one day",
+    "size": "A week or more",
+    "look_in": "OR-Tools and patientflow above",
+    "search_for": "`bed assignment integer programming length of stay`",
+    "good_looks_like": "A bed is used for as many nights as the person needs it",
+    "how_to_add": "A second `plan` in scaffolds/allocate/scaffold.py"
+   },
+   {
+    "job": "Write a harm score with five clinicians",
+    "size": "A week or more",
+    "look_in": "Published scores for one specialty",
+    "search_for": "`elective surgery prioritisation score validation`",
+    "good_looks_like": "Five people score the same 20 cases, and we report how often they agree",
+    "how_to_add": "`harm_per_day` in the example, with the source"
+   }
+  ],
+  "feeds": [
+   "Waiting list",
+   "Room times",
+   "Bed board"
+  ],
+  "reads": [
+   "Who waits,",
+   "and for how long"
+  ]
+ },
+ "watch": {
+  "line": "Is it time to call for help?",
+  "moments": [
+   [
+    "medica-056",
+    "Medical ward, 4:20 am. The nurse has the observation chart open. Breathing has gone from 22 to 31 in seven hours and the next round is at 8."
+   ],
+   [
+    "geriat-295",
+    "Care home, 9 pm. One nurse for 30 residents. She has today's notes open: he ate nothing and won't get up."
+   ],
+   [
+    "pediat-223",
+    "Newborn intensive care, 11 pm. The platelets are falling. The doctor has the X-rays from noon and from now side by side."
+   ]
+  ],
+  "short": "4 am, breathing rate climbing: call the team now?",
+  "goes_in": "The last hours of vital signs, and how many false alarms the staff can bear.",
+  "comes_out": "Call or don't, the two signs behind it, who owns the alarm, and when it moves up.",
+  "record": [
+   "WARD 3C   68 y   M   made-up   4:20 am",
+   "",
+   "           22:00  00:00  02:00  04:00",
+   "Breathing    22     25     27     31  H",
+   "Systolic BP 108    103     93     82  L",
+   "Pulse       102    102    100     99",
+   "Oxygen %     93     94     93     94",
+   "",
+   "Problems   Pneumonia, day 2",
+   "Limits     Full treatment"
+  ],
+  "card": [
+   "Look at this person now.",
+   "Call the rapid response team now.",
+   "",
+   "Cardiac arrest or intensive care",
+   "in the next 6 hours: 98%",
+   "",
+   "Breathing 31, rising",
+   "Blood pressure 82, falling",
+   "",
+   "A very high chance goes straight",
+   "to the top, and never goes quiet."
+  ],
+  "own": {
+   "3": "Our own fixed sentences",
+   "screen": "One alarm, one owner, one deadline. Danger goes straight to the top"
+  },
+  "decision": "Call for help now?",
+  "must_hold": "One row per person per hour: the vital signs, and the hour the bad event happened. At least 30 events.",
+  "nobody": "Open data from ordinary wards, where most of these calls are made. Nearly everything open comes from intensive care.",
+  "gap": "Hourly data from ordinary wards",
+  "jobs": [
+   {
+    "job": "Run it on 40,336 people from PhysioNet 2019",
+    "size": "About a day",
+    "look_in": "PhysioNet, open today. Hour by hour, with the hour sepsis began",
+    "search_for": "`PhysioNet Challenge 2019 sepsis training set`",
+    "good_looks_like": "Does it catch more than one simple limit, for the same false alarms?",
+    "how_to_add": "A new function in scaffolds/real/run.py"
+   },
+   {
+    "job": "Let it read hours of readings from the record",
+    "size": "About a day",
+    "look_in": "`from_fhir` in scaffolds/project.py keeps only the newest value, and this tool needs the last eight hours",
+    "search_for": "`FHIR Observation search date sort`",
+    "good_looks_like": "The same alarm from a record as from a table",
+    "how_to_add": "scaffolds/project.py, with a test that fails today"
+   },
+   {
+    "job": "Find ward vital signs",
+    "size": "About an hour",
+    "look_in": "Dryad and Zenodo. Start from the Mestrom 2023 row above",
+    "search_for": "`general ward vital signs deterioration dataset`",
+    "good_looks_like": "Every few hours or better, outside intensive care, with calls or transfers marked",
+    "how_to_add": "Add a row to sources.csv with type `data`, and use `Worth adding`."
+   }
+  ],
+  "feeds": [
+   "Monitors",
+   "Observation chart",
+   "Blood results"
+  ],
+  "reads": [
+   "The last hours,",
+   "in order"
+  ]
+ },
+ "chase": {
+  "line": "Who follows this up, and has it been lost?",
+  "moments": [
+   [
+    "medica-053",
+    "Discharge desk, 3 pm. The resident has the discharge summary open. Two tests are still marked \"pending\", and the patient is putting on her coat."
+   ],
+   [
+    "dermat-294",
+    "Skin clinic, Monday 9 am. The nurse has the list of biopsies sent in the last month open. One has no result after three weeks."
+   ],
+   [
+    "infect-451",
+    "Outpatient IV antibiotics, 10 am. The pharmacist has the weekly safety tests open. One person's blood test never arrived."
+   ]
+  ],
+  "short": "Results still pending at discharge: who will look at them?",
+  "goes_in": "Everything that was sent: what, when, who by, and whether it came back.",
+  "comes_out": "The few that are probably lost, worst first, each with one named owner.",
+  "record": [
+   "SENT AND WAITING   25 open   made-up",
+   "",
+   "ID      What        Sent     Owner",
+   "r5644   Biopsy      21 days  Dr B",
+   "r5888   Referral    28 days  Dr A",
+   "r5544   Referral    18 days  Dr A",
+   "r5671   Biopsy       1 day   Dr B",
+   "r5565   Blood test   today   Dr A",
+   "...     20 more",
+   "",
+   "Filter  [ Overdue ]  [ Mine ]"
+  ],
+  "card": [
+   "Chase 1 of 25. Start with r5644.",
+   "",
+   "A biopsy, open for 21 days.",
+   "Chance it is lost: 94%",
+   "",
+   "Now with: the head of service,",
+   "because it has waited too long.",
+   "",
+   "Close it only when someone has",
+   "read it and acted."
+  ],
+  "own": {
+   "2": "Shows how long it has been, against the usual wait",
+   "screen": "A short list, worst first",
+   "3": "Our own fixed sentences"
+  },
+  "decision": "Who chases what, today?",
+  "must_hold": "One row per thing sent: its kind, the day it was sent, the day it was closed, or blank if it never was. Old enough that \"blank\" truly means lost.",
+  "nobody": "An open table with the time each referral was sent and closed that keeps the ones never booked. The US veterans' file left those out.",
+  "gap": "Open data on what was sent and never closed",
+  "jobs": [
+   {
+    "job": "Find a dataset with the time each referral was sent and closed",
+    "size": "About an hour",
+    "look_in": "Zenodo, Dryad, national health data sites, hospital audit papers",
+    "search_for": "`referral completion timestamps dataset`, `specimen turnaround time dataset`",
+    "good_looks_like": "Date sent, date closed, kind, and the lost ones left in",
+    "how_to_add": "Add a row to sources.csv with type `data`, and use `Worth adding`."
+   },
+   {
+    "job": "Stop counting recent items as lost",
+    "size": "About a day",
+    "look_in": "`Tool.fit` in scaffolds/chase/scaffold.py treats every blank as lost, even one sent yesterday. lifelines has a model that handles this",
+    "search_for": "`mixture cure model right censoring lifelines`",
+    "good_looks_like": "On made-up items with a known loss rate, it finds that rate even when many are still open",
+    "how_to_add": "`Tool.fit`, with a test that fails today. The lifelines row becomes `Used`"
+   },
+   {
+    "job": "Read open orders from the record",
+    "size": "A week or more",
+    "look_in": "FHIR `Task` and `ServiceRequest`",
+    "search_for": "`FHIR ServiceRequest status active Task owner`",
+    "good_looks_like": "A list of what was sent and by whom, from a made-up record",
+    "how_to_add": "scaffolds/project.py"
+   },
+   {
+    "job": "Test it on the emergency department event log",
+    "size": "About a day",
+    "look_in": "PhysioNet, after training and an agreement",
+    "search_for": "`MIMICEL event log emergency department`",
+    "good_looks_like": "The usual wait for each step, and the steps that never ended",
+    "how_to_add": "scaffolds/real. Totals only"
+   }
+  ],
+  "feeds": [
+   "Lab",
+   "Scans",
+   "Referrals"
+  ],
+  "reads": [
+   "What was sent,",
+   "and what came back"
+  ]
+ }
+}

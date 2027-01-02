@@ -10,7 +10,31 @@
   "invented": true,
   "reviewed_by_clinician": null,
   "trained_on": null,
+  "moment": {
+    "where": "Diabetes clinic, by phone",
+    "when": "Friday, 11:00 am",
+    "who": "The diabetes nurse, with the clinic doctor",
+    "open": "This week's home readings are open beside the insulin plan."
+  },
+  "only_for": "Adults with type 2 diabetes on long-acting insulin. A step is one move on a plan the clinic wrote. No doses are shown here.",
   "facts": [
+    {
+      "name": "kidney function (eGFR)",
+      "unit": "mL/min",
+      "usual": [
+        20,
+        110
+      ],
+      "step": 1,
+      "normal": [
+        60,
+        120
+      ],
+      "possible": [
+        0,
+        200
+      ]
+    },
     {
       "name": "weight",
       "unit": "kg",
@@ -18,21 +42,10 @@
         52,
         128
       ],
+      "step": 1,
       "possible": [
         25,
         350
-      ]
-    },
-    {
-      "name": "kidney function (eGFR)",
-      "unit": "mL/min",
-      "usual": [
-        30,
-        110
-      ],
-      "possible": [
-        0,
-        200
       ]
     },
     {
@@ -42,6 +55,7 @@
         1,
         30
       ],
+      "step": 1,
       "possible": [
         0,
         90
@@ -55,12 +69,12 @@
     "Check technique and missed doses first"
   ],
   "reading": "fasting glucose",
-  "reading_unit": "mmol/L",
+  "reading_unit": "mg/dL",
   "target": [
-    4.4,
-    7.2
+    80,
+    130
   ],
-  "danger_below": 3.9,
+  "danger_below": 70,
   "settings": [
     0,
     1,
@@ -72,5 +86,138 @@
   ],
   "biggest_step": 1,
   "most_risk": 0.05,
-  "example": "Real units, made-up limits and made-up people."
+  "reading_fhir": null,
+  "setting_fhir": null,
+  "never_if": [
+    {
+      "if": "latest reading > 300",
+      "never": "anything",
+      "instead": "Too high for a one-step change. Call this person now",
+      "because": "A reading this high can be an emergency (made-up limit)",
+      "source": null
+    },
+    {
+      "if": "kidney function (eGFR) < 30",
+      "never": "up",
+      "because": "Insulin lasts longer when the kidneys are weak (made-up limit)",
+      "do": "Ask the diabetes doctor before any change.",
+      "source": null
+    }
+  ],
+  "example": "Real units, made-up limits and made-up people.",
+  "check_first": [
+    "Ask about missed doses, meals and any lows at night before you change a step."
+  ],
+  "made_up": {
+    "reading_scale": 18
+  },
+  "record": [
+    {
+      "name": "Carol Jimenez",
+      "age": 59,
+      "place": "Diabetes clinic",
+      "problems": [
+        "Type 2 diabetes"
+      ],
+      "orders": [
+        "Long-acting insulin, step 3"
+      ],
+      "case": {
+        "kidney function (eGFR)": 78,
+        "weight": 82,
+        "years with diabetes": 11,
+        "setting": 3,
+        "past": [
+          {
+            "setting": 1,
+            "reading": 158
+          },
+          {
+            "setting": 2,
+            "reading": 139
+          },
+          {
+            "setting": 3,
+            "reading": 118
+          },
+          {
+            "setting": 3,
+            "reading": 112
+          }
+        ]
+      }
+    },
+    {
+      "name": "Ibrahim Saleh",
+      "age": 66,
+      "place": "Diabetes clinic",
+      "problems": [
+        "Type 2 diabetes",
+        "High blood pressure"
+      ],
+      "orders": [
+        "Long-acting insulin, step 4"
+      ],
+      "case": {
+        "kidney function (eGFR)": 64,
+        "weight": 97,
+        "years with diabetes": 16,
+        "setting": 4,
+        "past": [
+          {
+            "setting": 2,
+            "reading": 169
+          },
+          {
+            "setting": 3,
+            "reading": 158
+          },
+          {
+            "setting": 3,
+            "reading": 153
+          },
+          {
+            "setting": 4,
+            "reading": 141
+          }
+        ]
+      }
+    },
+    {
+      "name": "Ruth Castellano",
+      "age": 74,
+      "place": "Diabetes clinic",
+      "problems": [
+        "Type 2 diabetes",
+        "Weak kidneys"
+      ],
+      "orders": [
+        "Long-acting insulin, step 4"
+      ],
+      "case": {
+        "kidney function (eGFR)": 41,
+        "weight": 68,
+        "years with diabetes": 22,
+        "setting": 4,
+        "past": [
+          {
+            "setting": 3,
+            "reading": 124
+          },
+          {
+            "setting": 4,
+            "reading": 103
+          },
+          {
+            "setting": 4,
+            "reading": 92
+          },
+          {
+            "setting": 4,
+            "reading": 64
+          }
+        ]
+      }
+    }
+  ]
 }

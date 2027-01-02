@@ -10,29 +10,46 @@
   "invented": true,
   "reviewed_by_clinician": null,
   "trained_on": null,
+  "moment": {
+    "where": "Emergency department",
+    "when": "9:40 pm",
+    "who": "The emergency doctor",
+    "open": "The order screen for blood tests and scans is open."
+  },
+  "only_for": "Adults with a stable blood pressure. Not for pregnancy.",
   "facts": [
     {
-      "name": "clot score",
+      "name": "Wells score",
       "unit": "points",
       "usual": [
         0,
         10
       ],
+      "step": 0.5,
+      "normal": [
+        0,
+        4
+      ],
       "possible": [
         0,
-        13
+        12.5
       ]
     },
     {
-      "name": "heart rate",
-      "unit": "a minute",
+      "name": "blood pressure (top number)",
+      "unit": "mmHg",
       "usual": [
-        58,
-        135
+        84,
+        164
+      ],
+      "step": 2,
+      "normal": [
+        100,
+        140
       ],
       "possible": [
         20,
-        250
+        300
       ]
     },
     {
@@ -40,10 +57,15 @@
       "unit": "%",
       "usual": [
         86,
-        99
+        100
+      ],
+      "step": 1,
+      "normal": [
+        94,
+        100
       ],
       "possible": [
-        50,
+        40,
         100
       ]
     },
@@ -54,6 +76,7 @@
         20,
         90
       ],
+      "step": 1,
       "possible": [
         18,
         110
@@ -68,10 +91,144 @@
   "outcome": "a lung clot",
   "tests": {
     "D-dimer": 0.01,
-    "leg ultrasound": 0.04,
-    "CT angiogram": 0.1
+    "leg ultrasound": 0.03,
+    "CT angiogram": 0.05
   },
   "good_of_treating": 1,
   "harm_of_treating_for_nothing": 0.35,
-  "example": "Real units, made-up limits and made-up people."
+  "steps_ahead": 2,
+  "yes_no_tests": [],
+  "never_if": [
+    {
+      "if": "blood pressure (top number) < 90",
+      "never": "anything",
+      "instead": "Get senior help now. This can't wait for a score",
+      "because": "Low blood pressure with a possible lung clot is an emergency (made-up limit)",
+      "source": null
+    },
+    {
+      "if": "oxygen level < 90",
+      "never": "anything",
+      "instead": "Get senior help now. This can't wait for a score",
+      "because": "Oxygen this low needs treating first (made-up limit)",
+      "source": null
+    },
+    {
+      "if": "Wells score > 4",
+      "never": [
+        "D-dimer",
+        "leg ultrasound",
+        "stop"
+      ],
+      "until": "CT angiogram",
+      "because": "At this score a clot is too likely for a normal D-dimer to rule it out (made-up limit)",
+      "do": "If the scan will be delayed, ask about starting treatment while you wait.",
+      "source": null
+    },
+    {
+      "if": "Wells score <= 4",
+      "never": [
+        "leg ultrasound",
+        "CT angiogram",
+        "stop"
+      ],
+      "until": "D-dimer",
+      "because": "At this score a blood test comes first. A normal one rules a clot out without a scan (made-up limit)",
+      "do": "If your hospital has a rule for skipping even the blood test, check that first.",
+      "source": null
+    },
+    {
+      "if": "D-dimer = yes",
+      "never": [
+        "leg ultrasound",
+        "stop"
+      ],
+      "until": "CT angiogram",
+      "because": "A positive D-dimer needs a scan to explain it",
+      "source": null
+    }
+  ],
+  "example": "Real units, made-up limits and made-up people.",
+  "if_high": "A clot is likely. Treat, and get senior advice",
+  "if_low": "A clot is unlikely. Look for another cause",
+  "check_first": [
+    "Before a CT, check kidneys, contrast allergy and pregnancy. If it isn't safe, ask radiology for another scan."
+  ],
+  "made_up": {
+    "base": -1.1,
+    "pushes": {
+      "Wells score": 0.5,
+      "blood pressure (top number)": -0.03,
+      "oxygen level": -0.05
+    },
+    "tests": {
+      "D-dimer": {
+        "finds": 0.97,
+        "clears": 0.45
+      },
+      "leg ultrasound": {
+        "finds": 0.45,
+        "clears": 0.97
+      },
+      "CT angiogram": {
+        "finds": 0.95,
+        "clears": 0.97
+      }
+    }
+  },
+  "record": [
+    {
+      "name": "Maya Lindqvist",
+      "place": "Emergency, room 6",
+      "problems": [
+        "Chest pain when breathing in, since this morning"
+      ],
+      "orders": [
+        "ECG done",
+        "Chest X-ray: clear"
+      ],
+      "case": {
+        "Wells score": 3,
+        "blood pressure (top number)": 128,
+        "oxygen level": 96,
+        "age": 44
+      }
+    },
+    {
+      "name": "Joseph Adeyemi",
+      "place": "Emergency, room 2",
+      "problems": [
+        "Sudden breathlessness",
+        "Knee surgery two weeks ago"
+      ],
+      "orders": [
+        "ECG done",
+        "Oxygen by nose"
+      ],
+      "case": {
+        "Wells score": 7.5,
+        "blood pressure (top number)": 112,
+        "oxygen level": 93,
+        "age": 66
+      }
+    },
+    {
+      "name": "Ana Petrova",
+      "place": "Emergency, room 11",
+      "problems": [
+        "Breathless on stairs for three days"
+      ],
+      "orders": [
+        "ECG done",
+        "Chest X-ray: clear"
+      ],
+      "case": {
+        "Wells score": 2.5,
+        "blood pressure (top number)": 134,
+        "oxygen level": 97,
+        "age": 58,
+        "D-dimer": 1
+      }
+    }
+  ]
 }

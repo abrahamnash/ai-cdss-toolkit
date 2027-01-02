@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/ear-nose-and-throat.md)
 
-**251 decisions in the Atlas · 12 studies running · 6 open code projects (4 with a licence) · 4 open datasets**
+**310 decisions in the Atlas · 12 studies running · 6 open code projects (4 with a licence) · 4 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

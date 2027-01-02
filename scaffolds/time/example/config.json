@@ -10,6 +10,13 @@
   "invented": true,
   "reviewed_by_clinician": null,
   "trained_on": null,
+  "moment": {
+    "where": "Medical ward",
+    "when": "Ward round, 8:10 am",
+    "who": "The resident, with the pharmacist",
+    "open": "The medication list is open. IV antibiotics, day 3."
+  },
+  "only_for": "Adults on IV antibiotics for at least a day. Not for infections that always need IV treatment, such as a heart valve.",
   "facts": [
     {
       "name": "highest temperature in 24 hours",
@@ -17,6 +24,11 @@
       "usual": [
         36.2,
         39.6
+      ],
+      "step": 0.1,
+      "normal": [
+        36,
+        37.8
       ],
       "possible": [
         30,
@@ -27,8 +39,13 @@
       "name": "heart rate",
       "unit": "a minute",
       "usual": [
-        58,
-        128
+        56,
+        130
+      ],
+      "step": 1,
+      "normal": [
+        60,
+        100
       ],
       "possible": [
         20,
@@ -36,39 +53,180 @@
       ]
     },
     {
-      "name": "white cell count",
-      "unit": "x10⁹/L",
-      "usual": [
-        4,
-        20
-      ],
-      "possible": [
-        0,
-        200
-      ]
-    },
-    {
       "name": "breathing rate",
       "unit": "a minute",
       "usual": [
         12,
-        30
+        32
+      ],
+      "step": 1,
+      "normal": [
+        12,
+        20
       ],
       "possible": [
         4,
         70
       ]
+    },
+    {
+      "name": "blood pressure (top number)",
+      "unit": "mmHg",
+      "usual": [
+        84,
+        164
+      ],
+      "step": 2,
+      "normal": [
+        100,
+        140
+      ],
+      "possible": [
+        20,
+        300
+      ]
+    },
+    {
+      "name": "able to take tablets",
+      "unit": "yes/no",
+      "often": 0.85
     }
   ],
   "options": [
-    "switch today",
-    "stay intravenous",
-    "switch after source control"
+    "Switch today",
+    "Stay intravenous",
+    "Switch after source control"
   ],
   "outcome": "the infection coming back, or a line problem",
   "act": "Switch to tablets today",
-  "wait": "Stay on the drip",
+  "wait": "Stay on IV antibiotics today",
   "per": "day",
-  "longest_wait": 3,
-  "example": "Real units, made-up limits and made-up people."
+  "longest_wait": 1,
+  "never_if": [
+    {
+      "if": "highest temperature in 24 hours >= 38",
+      "never": "Switch to tablets today",
+      "because": "There was a fever in the last 24 hours (made-up limit)",
+      "source": null
+    },
+    {
+      "if": "highest temperature in 24 hours < 36",
+      "never": "Switch to tablets today",
+      "because": "A low temperature can also mean a serious infection (made-up limit)",
+      "do": "See this person now.",
+      "source": null
+    },
+    {
+      "if": "heart rate > 100",
+      "never": "Switch to tablets today",
+      "because": "A fast heart rate means the infection may not be settled (made-up limit)",
+      "source": null
+    },
+    {
+      "if": "breathing rate > 20",
+      "never": "Switch to tablets today",
+      "because": "Fast breathing means the infection may not be settled (made-up limit)",
+      "source": null
+    },
+    {
+      "if": "breathing rate >= 30",
+      "never": "anything",
+      "instead": "See this person now. Don't change the antibiotic by this score",
+      "because": "Breathing this fast is a danger sign (made-up limit)",
+      "source": null
+    },
+    {
+      "if": "blood pressure (top number) < 90",
+      "never": "anything",
+      "instead": "See this person now. Don't change the antibiotic by this score",
+      "because": "Blood pressure this low is a danger sign (made-up limit)",
+      "source": null
+    },
+    {
+      "if": "blood pressure (top number) < 100",
+      "never": "Switch to tablets today",
+      "because": "Low blood pressure can mean the infection is getting worse (made-up limit)",
+      "do": "See this person now.",
+      "source": null
+    },
+    {
+      "if": "able to take tablets = no",
+      "never": "Switch to tablets today",
+      "because": "Tablets only work if they can be swallowed and absorbed",
+      "source": null
+    }
+  ],
+  "example": "Real units, made-up limits and made-up people.",
+  "check_first": [
+    "Check that the site of infection suits tablets, and that the lab has found a tablet that works."
+  ],
+  "made_up": {
+    "pushes": {
+      "highest temperature in 24 hours": 1,
+      "heart rate": 0.7,
+      "breathing rate": 0.7,
+      "blood pressure (top number)": -0.3
+    }
+  },
+  "record": [
+    {
+      "name": "Peter Lindgren",
+      "age": 58,
+      "place": "Medical ward, bed 3",
+      "problems": [
+        "Pneumonia, day 3"
+      ],
+      "orders": [
+        "IV antibiotic, day 3",
+        "Blood cultures: no growth"
+      ],
+      "case": {
+        "highest temperature in 24 hours": 36.9,
+        "heart rate": 82,
+        "breathing rate": 16,
+        "blood pressure (top number)": 124,
+        "able to take tablets": 1
+      }
+    },
+    {
+      "name": "Fatima Rahmani",
+      "age": 67,
+      "place": "Medical ward, bed 8",
+      "problems": [
+        "Kidney infection, day 3",
+        "Diabetes"
+      ],
+      "orders": [
+        "IV antibiotic, day 3",
+        "Urine culture: done"
+      ],
+      "case": {
+        "highest temperature in 24 hours": 36.8,
+        "heart rate": 110,
+        "breathing rate": 22,
+        "blood pressure (top number)": 118,
+        "able to take tablets": 1
+      }
+    },
+    {
+      "name": "George Tanaka",
+      "age": 81,
+      "place": "Medical ward, bed 14",
+      "problems": [
+        "Skin infection, day 4",
+        "Trouble swallowing"
+      ],
+      "orders": [
+        "IV antibiotic, day 4",
+        "Nothing by mouth"
+      ],
+      "case": {
+        "highest temperature in 24 hours": 37.1,
+        "heart rate": 86,
+        "breathing rate": 18,
+        "blood pressure (top number)": 132,
+        "able to take tablets": 0
+      }
+    }
+  ]
 }

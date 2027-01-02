@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/heart-chest-and-vascular-surgery.md)
 
-**251 decisions in the Atlas · 8 studies running · 1 open code projects (0 with a licence) · 1 open datasets**
+**314 decisions in the Atlas · 8 studies running · 1 open code projects (0 with a licence) · 1 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

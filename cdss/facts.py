@@ -14,7 +14,7 @@ def check_facts(spec, x, seen=None):
     bad = []; x = list(x)
     if len(x) != len(spec): raise ValueError(f"Expected {len(spec)} facts ({', '.join(f['name'] for f in spec)}), and got {len(x)}.")
     for f, v in zip(spec, x):
-        n, u = f["name"], f.get("unit", ""); lo, hi = f.get("possible") or (-np.inf, np.inf); say = lambda k, t: bad.append({"kind": k, "fact": n, "text": t})
+        n, u = f["name"], f.get("unit", ""); lo, hi = f.get("possible") or (-np.inf, np.inf); say = lambda k, t: bad.append({"kind": k, "fact": n, "text": t.replace(" %", "%")})
         try: v = float("nan") if v is None or v == "" else float(v)
         except (TypeError, ValueError): say("impossible", f"The {n} is not a number: {v!r}."); continue
         if np.isnan(v): say("missing", f"What is the {n}?" if u != "yes/no" else f"Has this person had {n}?"); continue
@@ -27,7 +27,7 @@ def check_facts(spec, x, seen=None):
     if not bad and seen is not None:
         S = np.asarray(seen, float); z = np.asarray(x, float); lo, hi = np.percentile(S, .5, axis=0), np.percentile(S, 99.5, axis=0)
         odd = [(f, v) for f, v, a, b in zip(spec, z, lo, hi) if f.get("unit") != "yes/no" and not a <= v <= b]
-        for f, v in odd: bad.append({"kind": "unlike", "fact": f["name"], "text": f"The {f['name']} of {v:g}{' ' + f['unit'] if f.get('unit') else ''} is outside almost everyone it learned from."})
+        for f, v in odd: bad.append({"kind": "unlike", "fact": f["name"], "text": f"The {f['name']} of {v:g}{' ' + f['unit'] if f.get('unit') else ''} is outside almost everyone it learned from.".replace(" %", "%")})
         if not odd and len(spec) > 1:            # each fact can be ordinary while the mix is not
             C = np.linalg.pinv(np.cov(S.T)); m = S.mean(0); d = lambda Z: np.einsum("ij,jk,ik->i", Z - m, C, Z - m)
             if d(z[None])[0] > np.percentile(d(S), 99.9): bad.append({"kind": "unlike", "fact": "", "text": "Each fact is ordinary, but this mix of facts is very rare among the people it learned from."})

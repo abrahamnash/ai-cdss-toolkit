@@ -17,13 +17,17 @@ def atlas():
     """Every decision, as a list of dicts. A copy made on 31 December 2026: no clinician has reviewed it."""
     return list(csv.DictReader(io.StringIO(gzip.decompress((HERE / "atlas.csv.gz").read_bytes()).decode())))
 
+def finished():
+    """Ids of the decisions with finished settings: real units, safety rules and made-up patients. They make the best first tool."""
+    f = HERE.parents[1] / "scaffolds/showcase.json"; return {s["id"] for s in json.loads(f.read_text(encoding="utf-8")).values() if s.get("id")} if f.exists() else set()
+
 def find(words, most=12):
-    """Decisions that match the words best. A match in the question counts most, then in the problem."""
-    w = [x[:-1] if len(x) > 4 and x.endswith("s") else x for x in re.findall(r"[a-z0-9]+", words.lower())]; S = []
+    """Decisions that match the words best. A match in the question counts most, then in the problem. Long words also match their family: cardioversion finds cardiovert."""
+    w = [(x, x[:max(6, len(x) - 4)]) for x in (x[:-1] if len(x) > 4 and x.endswith("s") else x for x in re.findall(r"[a-z0-9]+", words.lower()) if x not in ("the", "a", "an", "of", "in", "for", "and", "or", "to", "on"))]; S = []; done = finished()
     for r in atlas():
-        q, p, o = r["question"].lower(), f"{r['problem']} {r['id']}".lower(), f"{r['specialty']} {r['facts']} {r['options']}".lower(); v = [5 if x in q else 3 if x in p else 1 if x in o else 0 for x in w]
-        if v and any(v): S.append((sum(x > 0 for x in v), sum(v), r))
-    return [r for _, _, r in sorted(S, key=lambda s: (-s[0], -s[1]))[:most]]
+        q, p, o = r["question"].lower(), f"{r['problem']} {r['id']}".lower(), f"{r['specialty']} {r['facts']} {r['options']}".lower(); v = [5 if x in q else 4.5 if stem in q else 3 if x in p else 2 if stem in p else 1 if x in o else .9 if stem in o else 0 for x, stem in w]
+        if v and any(v): S.append((sum(x > 0 for x in v), sum(v), r["id"] in done, r))
+    return [r for *_, r in sorted(S, key=lambda s: (-s[0], -(s[1] + 4 * s[2]), not s[2]))[:most]]
 
 split = lambda s, by, most: [x.strip().rstrip(".") for x in s.split(by) if x.strip()][:most]
 

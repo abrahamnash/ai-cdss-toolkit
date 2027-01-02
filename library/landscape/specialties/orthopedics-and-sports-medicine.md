@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/orthopedics-and-sports-medicine.md)
 
-**248 decisions in the Atlas · 28 studies running · 16 open code projects (4 with a licence) · 17 open datasets**
+**310 decisions in the Atlas · 28 studies running · 16 open code projects (4 with a licence) · 17 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

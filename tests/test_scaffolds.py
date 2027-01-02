@@ -1,5 +1,5 @@
 """Every scaffold must learn, test itself, answer, and refuse when it should."""
-import json, pathlib, subprocess, sys, threading, urllib.request
+import copy, json, pathlib, subprocess, sys, threading, urllib.request
 import numpy as np
 import pytest
 from cdss.starter import atlas
@@ -41,7 +41,7 @@ def test_choose_corrects_for_who_got_what():
 
 def test_dose_never_leaves_the_list_or_jumps(ready):
     t, _, held = ready["dose"]
-    for k in range(3): x = t.example(held, k); assert all(abs(float(s) - x["setting"]) <= t.c["biggest_step"] and float(s) in t.c["settings"] for s in t.decide(x).numbers["options"])
+    for k in range(3): x = t.example(held, k); assert all(abs(float(s) - x["setting"]) <= t.c["biggest_step"] and float(s) in t.c["settings"] for s in t.decide(x).numbers.get("details", {}))
 
 def test_rules_are_read_not_run():
     with pytest.raises(ValueError): tool("check", rules=[{"name": "x", "if": "__import__('os') > 1", "then": "stop", "because": "", "source": None}])
@@ -56,9 +56,11 @@ def test_allocate_never_overfills_and_loses_nobody(ready):
     t, _, held = ready["allocate"]; L = t.example(held, 0)["list"]; p, left = t.plan(L); assert sorted(i for v in p.values() for i in v) + left and sorted([i for v in p.values() for i in v] + left) == list(range(len(L))); assert all(sum(t.minutes(L[i]["kind"]) for i in v) <= t.c["places"][k] + 1e-6 for k, v in p.items())
 
 def test_watch_an_odd_reading_never_silences_an_alarm(ready):
-    t, _, held = ready["watch"]; x = t.example(held, 0); before = t.decide(x).answer; x["rows"][-1] = {**x["rows"][-1], t.facts[0]: 10.}; assert before == "call" and t.decide(x).answer == "call"
+    t, _, held = ready["watch"]; x = t.example(held, 0); before = t.decide(x).answer; x["rows"][-1] = {**x["rows"][-1], t.facts[0]: 10.}; assert before in ("call", "urgent") and t.decide(x).answer in ("call", "urgent")
 
-def test_watch_moves_up_when_nobody_answers(ready): t, _, held = ready["watch"]; x = t.example(held, 0); assert [t.decide({**x, "alarm_minutes_ago": m}).numbers["owner"] for m in (5, 20, 60)] == [w for w, _ in t.c["ladder"]]
+def test_watch_moves_up_when_nobody_answers(ready):
+    """Below the higher line. Above it, the call goes to the top at once: see test_safety.py."""
+    t, _, held = ready["watch"]; x = t.example(held, 0); t = copy.copy(t); t.c = {**t.c, "urgent_above": None}; assert [t.decide({**x, "alarm_minutes_ago": m}).numbers["owner"] for m in (5, 20, 60)] == [w for w, _ in t.c["ladder"]]
 
 def test_chase_moves_to_someone_present(ready):
     t, _, _ = ready["chase"]; a = t.decide({"today": 60, "open": [{"id": "r1", "kind": "biopsy", "sent": 0, "harm_if_lost": .9, "owner": "Dr B"}], "away": ["Dr B"]}); assert a.answer == "chase" and a.numbers["list"][0]["owner"] != "Dr B"

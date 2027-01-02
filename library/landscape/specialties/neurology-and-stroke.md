@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/neurology-and-stroke.md)
 
-**307 decisions in the Atlas · 71 studies running · 93 open code projects (31 with a licence) · 73 open datasets**
+**368 decisions in the Atlas · 71 studies running · 93 open code projects (31 with a licence) · 73 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

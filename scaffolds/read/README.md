@@ -1,15 +1,17 @@
 # Diagnosis
 
-The `read` scaffold
-
-[← All scaffolds](../README.md)
+[All eleven](../README.md) · **The code: `read`** · [What it is built from](../../library/by-task/read.md)
 
 **What does this scan, trace or note show?** It fits 675 of the 12,810 decisions in the [Atlas](https://abrahamnash.github.io/clinical-decision-atlas/map/#read).
 
-[**Try it: Read this adult chest X-ray ahead of the queue for a possible collapsed lung or free air?**](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/read/example/) Made-up people.
+## In the clinic
+
+Radiology reading room. 7:15 am, 23 chest X-rays waiting. The radiologist on duty. The reading list is open. Read this adult chest X-ray ahead of the queue for a possible collapsed lung or free air?
+
+[**Try it**](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/read/example/). Made-up people, never for patient care. Or make your own copy:
 
 ```bash
-python -m cdss new --scaffold read --question "Read this adult chest X-ray ahead of the queue for a possible collapsed lung or free air?" --facts "first fact; second fact; third fact" --options "first option / second option" --folder my-tool
+python -m cdss new radiol-044
 ```
 
 ## How it works
@@ -21,17 +23,18 @@ turns a picture into numbers, such as a MONAI, DINOv2 or UNI model. Everything a
 
 **It has to beat:** the brightest point alone.
 
-Code: [`scaffold.py`](scaffold.py), about 73 lines. Example: [`example/config.json`](example/config.json), [report](example/report.md).
+Code: [`scaffold.py`](scaffold.py), about 73 lines. Example: [settings](example/config.json), [report](example/report.md).
 
-## Stronger engines to put inside
+## The code, research and data behind it
 
-| Project | What it adds | Licence |
+[**Everything for this task**](../../library/by-task/read.md): what runs in our code today, what shaped it, open data to train on, and what is missing.
+
+**Worth adding.** We found these and haven't run them. Each could go inside this tool:
+
+| Project | What it adds | Can I build on it? |
 | :--- | :--- | :--- |
 | [MONAI](https://github.com/Project-MONAI/MONAI) | The standard toolkit for medical images | Any use, with credit |
 | [nnUNet](https://github.com/MIC-DKFZ/nnUNet) | Outlines almost anything in a scan, and tunes itself | Any use, with credit |
 | [torchxrayvision](https://github.com/mlmed/torchxrayvision) | Ready-trained chest X-ray models | Read the licence |
-| [UNI](https://github.com/mahmoodlab/UNI) | Reads tissue slides. Check its licence before any product | Read the licence |
-| [pytorch_concepts](https://github.com/pyc-team/pytorch_concepts) | From Liò's circle: reasons through ideas a doctor can name and correct | Any use, with credit |
-| [cem](https://github.com/mateoespinosa/cem) | From Cambridge: change a concept, and the answer follows | Any use, with credit |
 
-We haven't run these. Keep the same `fit`, `test` and `decide`, and the screen and report follow.
+Keep the same `fit`, `test` and `decide`, and the screen and report follow.

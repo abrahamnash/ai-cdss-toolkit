@@ -1,15 +1,17 @@
 # Consent and goals of care
 
-The `agree` scaffold
-
-[← All scaffolds](../README.md)
+[All eleven](../README.md) · **The code: `agree`** · [What it is built from](../../library/by-task/agree.md)
 
 **What does this person want?** It fits 591 of the 12,810 decisions in the [Atlas](https://abrahamnash.github.io/clinical-decision-atlas/map/#agree).
 
-[**Try it: Choose home dialysis or in-center hemodialysis for a patient starting dialysis?**](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/agree/example/) Made-up people.
+## In the clinic
+
+Kidney clinic. Thursday, 3:00 pm, a long visit. The patient, a relative and the kidney nurse. The care plan is open. The screen is turned so the patient can see it. Choose home dialysis or in-center hemodialysis for a patient starting dialysis?
+
+[**Try it**](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/agree/example/). Made-up people, never for patient care. Or make your own copy:
 
 ```bash
-python -m cdss new --scaffold agree --question "Choose home dialysis or in-center hemodialysis for a patient starting dialysis?" --facts "first fact; second fact; third fact" --options "first option / second option" --folder my-tool
+python -m cdss new nephro-054
 ```
 
 ## How it works
@@ -21,14 +23,18 @@ and `chose_a` (1 or 0). `options` in config.json say what each option brings, fr
 
 **It has to beat:** assuming they are like most people.
 
-Code: [`scaffold.py`](scaffold.py), about 71 lines. Example: [`example/config.json`](example/config.json), [report](example/report.md).
+Code: [`scaffold.py`](scaffold.py), about 75 lines. Example: [settings](example/config.json), [report](example/report.md).
 
-## Stronger engines to put inside
+## The code, research and data behind it
 
-| Project | What it adds | Licence |
+[**Everything for this task**](../../library/by-task/agree.md): what runs in our code today, what shaped it, open data to train on, and what is missing.
+
+**Worth adding.** We found these and haven't run them. Each could go inside this tool:
+
+| Project | What it adds | Can I build on it? |
 | :--- | :--- | :--- |
 | [biogeme](https://github.com/michelbierlaire/biogeme) | Measures what people would trade for what | Any use, with credit |
 | [spa](https://github.com/ustunb/spa) | Combines preferences without hiding disagreement | Any use, with credit |
 | [preliz](https://github.com/arviz-devs/preliz) | Turns what an expert believes into numbers | Any use, with credit |
 
-We haven't run these. Keep the same `fit`, `test` and `decide`, and the screen and report follow.
+Keep the same `fit`, `test` and `decide`, and the screen and report follow.

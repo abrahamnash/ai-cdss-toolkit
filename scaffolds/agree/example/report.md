@@ -6,9 +6,9 @@ Learned from 5,400 rows. Tested on 180 it had never seen. 2027-01-02.
 
 | Measure | This tool | Compared with | |
 | :--- | ---: | ---: | :--- |
-| **Knows the person**: guesses their next two choices right | 0.67 | 0.55 | assuming they are like most people |
+| **Knows the person**. After a few questions, it guesses the person's next choice right 67 times in 100. | 67 in 100 | 55 in 100 | Assuming they are like most people |
 
-| Gate | | Found |
+| Test it must pass | | Found |
 | :--- | :---: | :--- |
 | At least 50 people? | ✅ | 180 |
 | Is asking better than assuming? | ✅ | 12 more right per 100 choices (95% range 6 to 18) |

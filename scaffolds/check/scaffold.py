@@ -5,24 +5,12 @@ No machine learning. Rules a clinician can read, one per line in config.json:
 `then` is stop, ask or go. Before any patient, the rules themselves are checked: does any pair contradict, can each one ever fire, and is there
 a person they say nothing about? A blank fact is never read as "no". Table, to test on: the facts, and `unsafe` (1 a reviewer would have stopped it).
 """
-import itertools, operator, re
+import itertools
 import numpy as np
 from ..core import Report, Scaffold, bootstrap, say
+from ..rules import OPS, aloud, parse
 
-OPS = {"<=": operator.le, ">=": operator.ge, "!=": operator.ne, "<": operator.lt, ">": operator.gt, "=": operator.eq}
 RANK = {"go": 0, "ask": 1, "stop": 2}
-
-
-def parse(text, facts):
-    """'age >= 65 and platelets < 50' as a list of (fact, sign, number). Plain reading: nothing in the file is ever run as code."""
-    out = []
-    for part in re.split(r"\s+and\s+(?=.+?[<>=!])", text.strip()):
-        m = re.fullmatch(r"(.+?)\s*(<=|>=|!=|<|>|=)\s*(-?\d+(?:\.\d+)?|yes|no)", part.strip())
-        if not m: raise ValueError(f"Can't read this rule: {part!r}. Write it as: fact < number.")
-        f = m[1].strip()
-        if f not in facts: raise ValueError(f"The rule uses '{f}', which isn't in the list of facts.")
-        out.append((f, m[2], {"yes": 1., "no": 0.}.get(m[3]) if m[3] in ("yes", "no") else float(m[3])))
-    return out
 
 
 class Tool(Scaffold):
@@ -68,13 +56,15 @@ class Tool(Scaffold):
         return {"people_tried": len(C), "every_case": whole, "never_fires": never, "contradict": clash, "no_source": [r["name"] for r in self.R if not r.get("source")]}
 
     def test(self, rows):
-        y = np.array([int(r["unsafe"]) for r in rows]); v = np.array([RANK[self.run(r)[0]] for r in rows]); caught = v[y == 1] > 0; a = self.audit_; R = Report(self.name, len(rows)); R.score("Caught", "Share of unsafe cases it stopped or asked about", caught.mean()); R.score("Bothered", "Share of safe cases it stopped or asked about", (v[y == 0] > 0).mean(), None, better="lower"); lo = bootstrap(caught.astype(float))[1]
+        y = np.array([int(r["unsafe"]) for r in rows]); v = np.array([RANK[self.run(r)[0]] for r in rows]); caught = v[y == 1] > 0; a = self.audit_; R = Report(self.name, len(rows)); R.score("Unsafe cases caught", "Share of unsafe cases it stopped or asked about", caught.mean(), show="in 100", means="Of every 100 people who shouldn't go ahead, it stops or questions {tool}."); R.score("Safe cases held up", "Share of safe cases it stopped or asked about", (v[y == 0] > 0).mean(), None, better="lower", show="in 100", means="Of every 100 people who were fine, it stops or questions {tool} anyway."); lo = bootstrap(caught.astype(float))[1]
         R.gate("Do any two rules contradict each other?", not a["contradict"], "; ".join(f"{x} and {z}" for x, z in a["contradict"]) or f"None do, across {a['people_tried']:,} made-up people" + (" covering every case" if a["every_case"] else "")); R.gate("Can every rule fire?", not a["never_fires"], ", ".join(a["never_fires"]) + " never can" if a["never_fires"] else "Each one can"); R.gate("Does every rule say where it came from?", not a["no_source"], f"{len(a['no_source'])} of {len(self.R)} don't" if a["no_source"] else "All do"); R.gate("At least 30 unsafe cases to test on?", y.sum() >= 30, f"{int(y.sum())}"); R.gate("Catches at least 95 in 100 unsafe cases?", caught.mean() >= .95, f"{100 * caught.mean():.0f} in 100 (at least {100 * lo:.0f} with 95% confidence)"); return R
 
     def decide(self, case):
         v, fired, need = self.run(case); why = [say("rule", f"{r['name']}: {r['because']}." + (f" Source: {r['source']}." if r.get("source") else ""), [r["name"].lower()]) for r in fired]; n = {"fired": [r["name"] for r in fired], "missing": need}
-        if v != "stop" and need: return self.answer("need_facts", "Can't say yet.", why, "", [f"What is the {f}?" for f in need], ["Only these could change the answer. Nothing else is missing."], **n)
-        flip = "if any of these weren't true: " + "; ".join(r["if"] for r in fired) + "." if fired else ""; step = {"stop": ["Don't go ahead until this is settled.", "If you disagree, ask a senior and write down why."], "ask": ["Check with the person named in your policy."], "go": ["Go ahead. Check again if anything changes."]}[v]
+        if v != "stop" and need: return self.answer("need_facts", "Can't say yet.", why, "", [f"What is the {f}?" for f in need], ["Find this out first. It could change the answer."], **n)
+        flip = "if none of these were true: " + "; or ".join(aloud(r["if"], self.facts) for r in fired) + "." if fired else ""; step = {"stop": ["Don't go ahead until this is settled.", "If you disagree, ask a senior and write down why."], "ask": ["Check with the person named in your policy."], "go": ["Finish the usual checks before you go ahead. A rule can only catch what it was written for."]}[v]
         return self.answer(v, self.c[v] + ".", why or [say("rule", f"None of the {len(self.R)} rules applies.", ["rules"])], flip, next_steps=step, **n)
 
-    def example(self, rows, k): r = rows[[1, 7, 3][k]]; c = {f: r[f] for f in self.facts}; (k == 2) and c.pop(self.facts[0]); return c
+    def example(self, rows, k):
+        """One it stops, one it lets go ahead, and one with a blank that matters."""
+        r = next((r for r in rows if self.run(r)[0] == ("stop" if k == 0 else "go")), rows[k]); c = {f: r[f] for f in self.facts}; k == 2 and c.pop(self.R[0]["test"][0][0]); return c

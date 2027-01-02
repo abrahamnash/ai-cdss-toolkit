@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/radiology.md)
 
-**237 decisions in the Atlas · 65 studies running · 359 open code projects (131 with a licence) · 119 open datasets**
+**296 decisions in the Atlas · 65 studies running · 359 open code projects (131 with a licence) · 119 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 

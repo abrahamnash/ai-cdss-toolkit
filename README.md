@@ -1,118 +1,124 @@
-<div align="center">
-
 <!--repos-->
-[1. The decisions](https://github.com/abrahamnash/clinical-decision-atlas) &nbsp;→&nbsp; **2. The code** &nbsp;→&nbsp; tools: [Drip to tablet](https://github.com/abrahamnash/iv-to-oral-cdss), [Gaucher bone](https://github.com/abrahamnash/gaucher-cdss)
+[Atlas](https://github.com/abrahamnash/clinical-decision-atlas) &nbsp;·&nbsp; **Toolkit** &nbsp;·&nbsp; [IV to Oral](https://github.com/abrahamnash/iv-to-oral-cdss)
 <!--/repos-->
 
-<a href="https://abrahamnash.github.io/ai-cdss-toolkit/"><img src="assets/hero.svg" alt="AI-CDSS toolkit. From one medical decision to a tool that helps make it." width="100%"></a>
+# AI-CDSS Toolkit
 
-**Open code that turns a medical decision into a tested, explained tool. The doctor decides.**
+<a href="https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/"><img src="assets/hero.svg" alt="One decision, one tool. Eleven clinical tasks on one line, and the line runs on to an example tool: restore the heart rhythm or slow the rate, who goes to the operating room next, is this patient getting worse, what does this picture show." width="100%"></a>
 
-[![Checks](https://github.com/abrahamnash/ai-cdss-toolkit/actions/workflows/check.yml/badge.svg)](https://github.com/abrahamnash/ai-cdss-toolkit/actions/workflows/check.yml)
-[![Licence: MIT](https://img.shields.io/badge/licence-MIT-1f6fb8)](LICENSE)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-1f6fb8)](pyproject.toml)
+**Clinical AI for the decisions physicians make. Open code that turns one decision into one tested tool. The clinician decides.**
 
-[**See it move**](https://abrahamnash.github.io/ai-cdss-toolkit/) &nbsp;·&nbsp; [Scaffolds](scaffolds/README.md) &nbsp;·&nbsp; [The one prompt](prompts/BUILD.md) &nbsp;·&nbsp; [Labs](library/labs/README.md) &nbsp;·&nbsp; [Open data](open-data/README.md) &nbsp;·&nbsp; [Contribute](CONTRIBUTING.md)
+> **Research only. No clinician has reviewed it. Never use it for patient care.**
 
-| **11** | **12,810** | **1,104** | **7,325** |
-| :---: | :---: | :---: | :---: |
-| ready-made tools to start from | decisions they fit | open projects from 66 labs | medical datasets |
+*AI-CDSS* means AI clinical decision support system: software that helps with a decision. This is the code behind the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas).
 
-</div>
+## How it works
 
-> [!NOTE]
-> **Research only, never for patient care.** No clinician has reviewed it yet. *AI-CDSS* means AI clinical decision support system: software that helps with one medical decision.
+Notes, results, scans, tracings, orders and devices all feed the health record. A tool runs over it in three layers, with a screen on top:
 
-## Build one
+1. **Works it out.** Statistics and machine learning. Simple models first, and a complex one has to win its place.
+2. **Shows why.** The facts that moved the answer, and what would change it.
+3. **Puts it in words.** Fixed sentences today. A language model may reword them where it helps, and every number is checked.
 
-```bash
-pip install -e .
-python -m cdss find "cardioversion"      # search 12,810 decisions
-python -m cdss new cardio-003            # make a working tool for one
-```
+<details>
+<summary><b>Follow one tool, from the clinic to the gap</b></summary>
 
-You get a folder with a screen, an honest test report, a study plan and a page for the hospital. It runs on made-up people until you give it your own table.
+Here is one tool, `cardio-176`, from the clinic to the gap.
 
-**Want an AI to do the whole job?** Paste [**the one prompt**](prompts/BUILD.md) into a coding assistant and name a decision. It finds the evidence, builds the tool, tests it, and tells you if it isn't good enough.
-
-## One for each clinical task
-
-Eleven **scaffolds**: ready-made code for diagnosis, investigation, treatment, dose and the rest. Each **learns from your table, tests itself against a simple rival, gives its reasons, and refuses when it should.**
-
-<a href="https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/"><img src="assets/scaffolds.webp" alt="Screens from six tools: restoring heart rhythm or slowing the rate, reading a chest X-ray, filling operating rooms, a patient getting worse on a ward, adjusting insulin, and lost results. All people are made up." width="100%"></a>
-
-| Clinical task | It answers | Scaffold |
-| :--- | :--- | :--- |
-| **Risk and prognosis** | How likely is it? | [`estimate`](scaffolds/estimate/README.md) |
-| **Investigation** | Would one more test change the plan? | [`test`](scaffolds/test/README.md) |
-| **Diagnosis** | What does this scan, trace or note show? | [`read`](scaffolds/read/README.md) |
-| **Treatment** | Which medicine, operation or place of care? | [`choose`](scaffolds/choose/README.md) |
-| **Start, stop or wait** | Today, later, or not at all? | [`time`](scaffolds/time/README.md) |
-| **Dose** | How much, and when to adjust? | [`dose`](scaffolds/dose/README.md) |
-| **Safety and eligibility** | Is it safe to go ahead? Do they qualify? | [`check`](scaffolds/check/README.md) |
-| **Consent and goals of care** | What does this person want? | [`agree`](scaffolds/agree/README.md) |
-| **Beds and waiting lists** | Who goes next? | [`allocate`](scaffolds/allocate/README.md) |
-| **Getting worse** | Is it time to call for help? | [`watch`](scaffolds/watch/README.md) |
-| **Follow-up** | Has this result or referral been lost? | [`chase`](scaffolds/chase/README.md) |
-
-[**Try all eleven**](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/)
-
-<img src="assets/actions.webp" alt="Dots, each a medical decision, flow from 42 fields of medicine into clinical tasks: risk, investigation, diagnosis, medicine, surgery, timing, dose, safety, consent, discharge, beds, getting worse and follow-up" width="100%">
-
-### Do they work?
-
-On real patients, in public data: **one of five passed every gate. The other four turned themselves down.** That is the point of the gates. [See the numbers](scaffolds/README.md#what-happened-on-real-people). The other six have only met made-up people.
-
-## How a tool is built
-
-![One layer on screen: tap a fact to take it away and watch the answer change](assets/layers.webp)
-
-| Layer | Its job |
+| The chain | One example |
 | :--- | :--- |
-| **1. Work it out** | Statistics and machine learning. Simple first. A black box has to win its place |
-| **2. Show why** | Explainable AI (XAI): the reasons, what would change the answer, and a test of whether the reasons are true |
-| **3. Say it plainly** | Fixed sentences, or a language model whose every number is checked |
-| **4. Fit the ward** | One screen, and a standard link into hospital records (CDS Hooks) |
+| **The moment** | Heart clinic. A patient has a new irregular heartbeat, called atrial fibrillation, with few symptoms |
+| **The decision** | [Restore the rhythm early, or only slow the rate?](https://abrahamnash.github.io/clinical-decision-atlas/map/#cardio-176) |
+| **The tool** | [Try it](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/choose/example/), with made-up people |
+| **The code inside** | [`scaffolds/choose/`](scaffolds/choose/README.md). It compares the two treatments in people like this one |
+| **Research and open projects** | **Used:** [doubly robust estimation](https://doi.org/10.1080/01621459.1994.10476818), [scikit-learn](https://github.com/scikit-learn/scikit-learn). **Read:** [PETRUSHKA](https://doi.org/10.1001/jama.2026.1327). **Worth adding:** [EconML](https://github.com/py-why/EconML). [See them all](library/by-task/choose.md) |
+| **The data** | [AFFIRM](https://biolincc.nhlbi.nih.gov/studies/affirm), a US trial of these two treatments. Free to request |
+| **What's missing** | We haven't requested that trial's data yet, and no heart specialist has checked the tool |
 
-```mermaid
-flowchart LR
-    A["<b>Decision</b><br/>from the Atlas"] --> B["<b>Scaffold</b><br/>the right kind<br/>of code"]
-    B --> C["<b>Your data</b><br/>stays on your<br/>computer"]
-    C --> D{"<b>Gates</b><br/>better than<br/>today?"}
-    D -->|yes| E["<b>Silent test</b><br/>then a<br/>fair trial"]
-    D -->|no| F["<b>Not ready</b><br/>and it says why"]
-    style A fill:#0b4a94,color:#fff,stroke:#0b4a94
-    style B fill:#1f6fb8,color:#fff,stroke:#1f6fb8
-    style C fill:#1f6fb8,color:#fff,stroke:#1f6fb8
-    style D fill:#1f6fb8,color:#fff,stroke:#1f6fb8
-    style E fill:#157a55,color:#fff,stroke:#157a55
-    style F fill:#a45b00,color:#fff,stroke:#a45b00
+</details>
+
+## A few of the tools
+
+Four of many. Each opens on its own page.
+
+| <a href="https://abrahamnash.github.io/iv-to-oral-cdss/app/"><img src="https://abrahamnash.github.io/clinical-decision-atlas/assets/tools/iv.webp" alt="Switch to tablets today?" width="200"></a> | <a href="https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/test/example/"><img src="https://abrahamnash.github.io/clinical-decision-atlas/assets/tools/test.webp" alt="Which test first, if any?" width="200"></a> | <a href="https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/estimate/example/"><img src="https://abrahamnash.github.io/clinical-decision-atlas/assets/tools/estimate.webp" alt="Who needs help after going home?" width="200"></a> | <a href="https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/watch/example/"><img src="https://abrahamnash.github.io/clinical-decision-atlas/assets/tools/watch.webp" alt="Call the team now?" width="200"></a> |
+| :--- | :--- | :--- | :--- |
+| **[Switch to tablets today?](https://abrahamnash.github.io/iv-to-oral-cdss/app/)**<br>Prototype | **[Which test first, if any?](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/test/example/)**<br>Example | **[Who needs help after going home?](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/estimate/example/)**<br>Example | **[Call the team now?](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/watch/example/)**<br>Example |
+
+**[See all the tools](https://abrahamnash.github.io/clinical-decision-atlas/tools/#all)**
+
+## Try it
+
+**[Try the tools](https://abrahamnash.github.io/clinical-decision-atlas/tools/#all)** in your browser. Or make one. You need Python 3.10 or later.
+
+<!--start-->
+```bash
+git clone https://github.com/abrahamnash/ai-cdss-toolkit
+cd ai-cdss-toolkit
+python3 -m venv .venv && source .venv/bin/activate   # on Windows: .venv\Scripts\activate
+pip install -e ".[test]"
+python -m cdss find "atrial fibrillation"            # search 12,810 decisions
+python -m cdss new cardio-176                        # make a tool for one
 ```
+<!--/start-->
 
-## Tools built this way
+It lands in `../my-tools/cardio-176/`: a screen, a test report and a study plan. It starts with made-up people and learns from your data. Or paste [the one prompt](prompts/BUILD.md) into an AI coding assistant, and it does the whole job.
 
-| Tool | The decision | Stage |
+## What it's built from
+
+Pick a moment you know. Each link opens the papers, open code and data behind that task, marked **Used** (it runs in ours), **Read** (it shaped a choice) or **Worth adding** (found, not run by us).
+
+| Clinical task | A moment in the clinic | Tool |
 | :--- | :--- | :--- |
-| [**Drip to tablet**](https://github.com/abrahamnash/iv-to-oral-cdss) | Who could switch from antibiotics by drip to tablets today? | [Working prototype](https://abrahamnash.github.io/iv-to-oral-cdss/) |
-| [**Gaucher bone**](https://github.com/abrahamnash/gaucher-cdss) | Is this bone getting worse on MRI, and what could come next? | [Working prototype](https://abrahamnash.github.io/gaucher-cdss/) |
-| [First antibiotic](projects/first-antibiotic/README.md) | Which antibiotic to start with, before the lab knows? | Plan, with open data ready |
-| [Surgery scheduling](projects/surgery-scheduling/README.md) | Who goes to the operating room next? | Plan |
+| [**Diagnosis**](library/by-task/read.md) | A full reading list. Which chest X-ray should be looked at first? | [Try](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/read/example/) |
+| [**Treatment**](library/by-task/choose.md) | Heart clinic. Restore the rhythm, or slow the rate? | [Try](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/choose/example/) |
+| [**Start, stop or wait**](library/by-task/time.md) | Ward round, 8 am. Day three of IV antibiotics: switch to tablets today? | [Try](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/time/example/) |
+| [**Getting worse**](library/by-task/watch.md) | Ward, 4 am. Breathing rate climbing: call the team now? | [Try](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/watch/example/) |
+
+<details>
+<summary><b>See the other seven</b></summary>
+
+| Clinical task | A moment in the clinic | Tool |
+| :--- | :--- | :--- |
+| [**Risk and prognosis**](library/by-task/estimate.md) | Discharge after a lung flare-up. Who needs extra help at home? | [Try](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/estimate/example/) |
+| [**Investigation**](library/by-task/test.md) | Emergency department. A possible lung clot: which test first, if any? | [Try](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/test/example/) |
+| [**Dose**](library/by-task/dose.md) | A week of home sugar readings. Raise, hold or lower the insulin? | [Try](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/dose/example/) |
+| [**Safety and eligibility**](library/by-task/check.md) | Two missed blood thinner doses before a planned heart shock. Go ahead? | [Try](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/check/example/) |
+| [**Consent and goals of care**](library/by-task/agree.md) | Starting dialysis. At home, or at a center? | [Try](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/agree/example/) |
+| [**Beds and waiting lists**](library/by-task/allocate.md) | A free operating slot at 7:40 am. Who can take it? | [Try](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/allocate/example/) |
+| [**Follow-up**](library/by-task/chase.md) | Results still pending at discharge. Who will look at them? | [Try](https://abrahamnash.github.io/ai-cdss-toolkit/scaffolds/chase/example/) |
+
+</details>
+
+## Does it work?
+
+Five tools were run on old public patient data. **One passed all its tests. Four were turned down by their own tests.** The other six have only met made-up people.
+
+| Tool | Run on | What happened |
+| :--- | :--- | :--- |
+| **Investigation** | 918 people, five older datasets | **Passed.** It asked for about one test for every three people. Testing everyone takes two each |
+| Risk and prognosis | 2,982 women in Rotterdam, then 686 in Germany | **Turned down.** Its percentages were off by 5.7 points |
+| Treatment | 915 people in a cancer trial | **Turned down.** It picked the trial's winner, but the gain could be chance |
+| Getting worse | 312 people with liver disease | **Turned down.** It caught 82% of deaths and transplants. One blood test alone caught 79% |
+| Dose | 59 newborns | **Turned down.** Too few babies |
+
+## Add what's missing
+
+1. **Add a paper, open project or dataset.** One row in [`sources.csv`](library/by-task/sources.csv). Each task page says what to look for.
+2. **Correct a decision** in your own specialty, in the [Atlas](https://github.com/abrahamnash/clinical-decision-atlas/issues/new?template=correct-a-decision.yml). No code.
+3. **Run a stronger engine** inside a tool, and see whether it wins. [How](CONTRIBUTING.md).
 
 ## Find your way
 
-| I want to | Go to |
-| :--- | :--- |
-| **See it, without code** | [The web pages](https://abrahamnash.github.io/ai-cdss-toolkit/) |
-| **Start a tool** | [`scaffolds/`](scaffolds/README.md), or let an AI do it with [the one prompt](prompts/BUILD.md) |
-| **Find data** | [`open-data/`](open-data/README.md): 7,325 datasets |
-| **Find papers, code and labs** | [`library/`](library/README.md): with [66 labs](library/labs/README.md), [hospitals](library/hospitals/README.md) and [who is working on what](library/landscape/README.md) |
-| **See what already exists** for a problem | [`matches/`](matches/README.md) |
-| **See finished tools** | [`projects/`](projects/README.md) |
-| **Change the engine** | [`cdss/`](cdss/README.md), with [worked examples](examples/) |
-| **Pick up the work** | [`HANDOFF.md`](HANDOFF.md) |
+- [By clinical task](library/by-task/README.md): the research, code and data in one place
+- [The library](library/README.md): about 3,200 papers and 353 existing tools
+- [The labs](library/labs/README.md): 1,104 open projects from 66 labs
+- [Datasets](open-data/README.md): 7,325, and which to start with
+- [Our tools](projects/README.md): two prototypes and two plans
+- [The code](scaffolds/README.md): settings, tests and how to extend it
 
-The decisions live in the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas).
+## Help and licence
 
----
+Stuck, or found a fault? [Open an issue](https://github.com/abrahamnash/ai-cdss-toolkit/issues). For a private word, [write to Abraham Nash](https://www.linkedin.com/in/abraham-nash-866502270/), a medical doctor and computer scientist. Never post patient information.
 
-<sub>No patient data here. AI found, wrote and checked almost everything in this repo. MIT licence.</sub>
+Everything here is under the [MIT licence](LICENSE). It holds no patient data. AI found, wrote and checked almost all of it.

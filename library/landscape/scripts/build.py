@@ -29,9 +29,13 @@ rc = [c for c in C if any(set(h[1]) & rs for h in c[4])]
 nat = len({c[3] for c in rc}); nosite = len(rs) - len({x for c in rc for h in c[4] for x in h[1] if x in rs})
 choose, total = sum(int(a["choose"]) for a in A), sum(int(a["decisions"]) for a in A)
 rank = sorted(names, key=lambda n: cnt[n][1]/cnt[n][0])
-data = dict(nosite=nosite, t=[[t["nct_id"], t["title"], int(t["status"] in RUN), int(t["randomized"]), [ix[x] for x in sp(t)], t["start"], t["enrollment"]] for t in T], c=C, s=[[n]+cnt[n] for n in names], land=json.load(open(ROOT/"data/land.json")),
- lead=f"{len(running):,} registered studies of clinical AI or decision support are running now, in {nat} countries. Tap a dot to see which hospitals, and what they are testing.",
- gap=f"The fewest studies for their number of decisions are in {rank[0].lower()}, {rank[1].lower()} and {rank[2].lower()}. A low number can mean an opening, or a hard problem.",
+# the map counts decisions in the newest Atlas, through matches/matches.csv. A specialty the studies were never sorted into is left out of the table
+now = collections.Counter()
+for m in csv.DictReader(open(ROOT.parent.parent/"matches/matches.csv", encoding="utf-8")): now[m["specialty"]] += int(m["decisions"])
+ncnt = {n: [now[n] or cnt[n][0]] + cnt[n][1:] for n in names}; few = sorted(names, key=lambda n: ncnt[n][1]/ncnt[n][0]); late = sorted(set(now) - set(names))
+data = dict(nosite=nosite, t=[[t["nct_id"], t["title"], int(t["status"] in RUN), int(t["randomized"]), [ix[x] for x in sp(t)], t["start"], t["enrollment"]] for t in T], c=C, s=[[n]+ncnt[n] for n in names], land=json.load(open(ROOT/"data/land.json")),
+ lead=f"Registered studies of clinical AI, all run by other people. {len(running):,} are running now. The map shows the {len(running)-nosite:,} that give a place.",
+ gap=f"The fewest studies for their number of decisions are in {few[0].lower()}; {few[1].lower()}; and {few[2].lower()}. A low number can mean an opening, or a hard problem." + (f" The {len(late)} newest specialties aren't in this table yet." if late else ""),
  src=["Studies and sites: ClinicalTrials.gov, downloaded 31 December 2026. Search words were matched in study titles and treatments.", "Decisions: the Clinical Decision Atlas.", "Open code: GitHub projects linked in the summary of a paper in Europe PMC. Open datasets: papers in the journal Scientific Data.", "A computer sorted everything into specialties by keyword. In a sample of 50 studies, about 9 in 10 were sorted sensibly, and about 1 in 15 weren't really AI. Some fit two specialties and count in both.", "Land outline: Natural Earth, public domain."])
 tpl = (ROOT/"map_template.html").read_text(encoding="utf-8")
 (ROOT/"map.html").write_text(tpl.replace("/*DATA*/null", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")), encoding="utf-8")
@@ -42,7 +46,7 @@ for s in S: site[s["nct_id"]].append((fac(s["facility"]), s["city"], s["country"
 out = ROOT/"specialties"; out.mkdir(exist_ok=True)
 for f in out.glob("*.md"): f.unlink()
 for n in names:
-    c = cnt[n]; tr = [t for t in running if n in sp(t)]; kk = [k for k in P if n in sp(k)]; dd = [d for d in D if n in sp(d)]
+    c = ncnt[n]; tr = [t for t in running if n in sp(t)]; kk = [k for k in P if n in sp(k)]; dd = [d for d in D if n in sp(d)]
     L = [f"# {n}: who is working on it", "", f"[← All specialties](../README.md#by-specialty) · [The decisions]({ATLAS}{slug(n)}.md)", "", f"**{c[0]} decisions in the Atlas · {c[1]} studies running · {c[2]} open code projects ({c[3]} with a licence) · {c[4]} open datasets**", "", "> Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.", ""]
     h = sorted(collections.Counter(x for t in tr for x in set(site[t["nct_id"]]) if x[0] != "Unnamed site").items(), key=lambda z: (-z[1], z[0]))[:12]
     if h: L += ["## Hospitals with running studies", "", "| Hospital | Where | Studies |", "| :--- | :--- | ---: |"] + [f"| {esc(a)} | {esc(b)}, {esc(d)} | {m} |" for (a, b, d), m in h] + [""]
@@ -60,19 +64,9 @@ for n in names:
 # ---- README blocks
 lay = lambda k, s: all(x in k["layers"] for x in s)
 n3 = sum(lay(k, "123") for k in P); lic = sum(k["licence"] == "None found" for k in P); ppl = [int(d["people"]) for d in D if d["people"]]
-B = {"numbers": f"| **{len(running):,}** | **{len(P):,}** | **{len(D)}** | **{nat}** |\n| :---: | :---: | :---: | :---: |\n| studies running now | open code projects | open datasets | countries |",
- "gaps": "| Specialty | Decisions | Studies running | Open code | With a licence | Open datasets |\n| :--- | ---: | ---: | ---: | ---: | ---: |\n" + "\n".join(f"| [{n}](specialties/{slug(n)}.md) | " + " | ".join(map(str, cnt[n])) + " |" for n in sorted(names, key=lambda n: -cnt[n][1])),
- "layers": "| What the paper's summary mentions | Code projects | Share |\n| :--- | ---: | ---: |\n" + "\n".join(f"| {a} | {m:,} | {100*m/len(P):.0f}% |" for a, m in [("Layer 1, a prediction or detection", sum(lay(k, "1") for k in P)), ("Layers 1 and 2, plus an explanation", sum(lay(k, "12") for k in P)), ("Layers 1 and 3, plus language", sum(lay(k, "13") for k in P)), ("**All three**", n3)]),
- "three": "| Work | Decision area | How it joins the layers | Tested on | Open code? | Watch for |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n" + "\n".join(f"| [{t['name']}]({t['link']}) | {t['topic']} | {t['layers']} | {t['tested']} | {t['code']} | {t['note']} |" for t in THREE)}
-g = []
-for x, title in (("1", "Layer 1: predict or detect"), ("2", "Layer 2: explain"), ("3", "Layer 3: put it into words"), ("", "Joining it to a hospital: guidelines and records as computer logic")):
-    q = [k for k in K if k["kind"] == ("foundation" if x else "guideline") and k["layers"] == x]
-    g += ["<details>", f"<summary><b>{title}</b> ({len(q)})</summary>", "", "| Code | What it does | Licence |", "| :--- | :--- | :--- |"] + [f"| [{k['repo']}](https://github.com/{k['repo']}) | {esc(k['what'])} | {k['licence']} |" for k in q] + ["", "</details>", ""]
-B["foundation"] = "\n".join(g).strip()
-g = []
-for grp in dict.fromkeys(d["group"] for d in CORE):
-    g += ["<details>", f"<summary><b>{grp}</b></summary>", "", "| Dataset | Size | Where from | Access | Good for | Limit |", "| :--- | :--- | :--- | :--- | :--- | :--- |"] + [f"| [{d['name']}]({d['link']}) | {d['size']} | {d['where']} | {d['access']} | {d['good_for']} | {d['limit']} |" for d in CORE if d["group"] == grp] + ["", "</details>", ""]
-B["data"] = "\n".join(g).strip()
+B = {"numbers": f"**{len(running):,} studies running now. {len(P):,} open projects, each from a published paper. {len(D)} open datasets. {nat} countries.**",
+ "gaps": "| Specialty | Studies running | Open projects | Open datasets |\n| :--- | ---: | ---: | ---: |\n" + "\n".join(f"| [{n}](specialties/{slug(n)}.md) | {cnt[n][1]} | {cnt[n][2]} | {cnt[n][4]} |" for n in sorted(names, key=lambda n: -cnt[n][1])),
+ "layers": f"Of the {len(P):,} projects, {100*sum(lay(k, '12') for k in P)/len(P):.0f}% mention a prediction and the reasons for it. Only **{n3}** ({100*n3/len(P):.0f}%) also put the answer into words. And **{lic}** ({100*lic/len(P):.0f}%) have no licence we could find, so nobody may build on them without asking."}
 R = (ROOT/"README.md").read_text(encoding="utf-8")
 for k, v in B.items():
     a, b = f"<!-- auto:{k} -->", f"<!-- /auto:{k} -->"

@@ -2,13 +2,11 @@
 
 [← The library](README.md)
 
-## What we would build on
+AI reviewed the evidence twice, mostly from summaries. No code was run, and no clinician has checked it. About nine in ten works come from outside Cambridge, Oxford, Stanford, MIT and Harvard.
 
-Reviewed twice by AI. Most works were read as summaries only, and no code was run.
+**One word used throughout:** a *score* from 0.5 to 1 says how well a tool ranks people from low to high risk. 0.5 is guessing and 1 is perfect. It doesn't say whether the percentages are true.
 
-**The big list is for looking things up. The picks below are the answer.** About nine in ten works come from outside Cambridge, Oxford, Stanford, MIT and Harvard.
-
-**One term used throughout.** A "score" of 0.5 to 1 says how well a tool ranks people from low to high risk: 0.5 is guessing and 1 is perfect. It doesn't say whether the percentages are true.
+For one task at a time, start with [the library by clinical task](by-task/README.md).
 
 ## The most important finding
 
@@ -50,16 +48,16 @@ This is our reading across different trials, not proof. The clearest exception i
 5. **A finding must change what happens next, and that next step must be known to work.** *Likely.* Sorting chest X-rays by AI [didn't shorten](https://doi.org/10.1038/s41591-026-04253-5) the 53-day wait for a scan. A [kidney warning](https://doi.org/10.1001/jamanetworkopen.2026.22554) did bring a specialist sooner, and nothing improved.
 6. **Check at every new hospital, and keep checking. Adjust only if the check says so, by the smallest change that works.** *Sure about checking.* Intensive care models lose [0.04 on average](https://doi.org/10.1186/s12911-024-02830-7). Our old figure of 0.20 was the worst case. Count events, not patients: aim for at least 100 people who had the outcome.
 
-## The threads Abraham named
+## Ideas we checked
 
-| Thread | What we found | Verdict |
+| Idea | What we found | Verdict |
 | --- | --- | --- |
-| **Swarm intelligence** (doctors nudge a shared answer together) | [84% right](https://doi.org/10.1038/s41746-019-0189-7), against 80% for a plain average of the same doctors: two more X-rays in 50. Four authors work for the seller. An [outside test](https://doi.org/10.1007/s10278-022-00662-3) was too small to settle it | Avoid the product. Use separate votes |
-| **DJINN** (a neural network shaped by decision trees) | Open licence, but its authors call it a black box, and it has no weight per factor. No patient study found | Avoid for a personal, weighted system |
-| **PECLIDES** (rules pulled from a forest of trees) | It re-ranks old rules and never refits. No repeat or follow-up found | Keep the idea, not the code |
-| **CME and MEME** (pulling readable ideas out of a trained model) | CME was tested on shapes and birds. MEME copied an intensive care model, and dropped from 86% to 80% | Watch |
-| **Adding or dropping a factor honestly** | Medical statistics does it better: [Utrecht](https://doi.org/10.1093/eurjpc/zwad187) adds a factor by simple arithmetic. [Vanderbilt](https://doi.org/10.1093/biostatistics/kxy040) drops one by refitting | **Start here** |
-| **van der Schaar and the Cambridge centre** | Many open libraries, almost no outside test on patients. In a [Dutch test](https://doi.org/10.1016/j.jcrc.2025.155247), plain regression won. Cambridge tools in real use, such as CanRisk and PREDICT, came from other groups | Use as research code |
+| **Swarm intelligence:** doctors nudge a shared answer together | [84% right](https://doi.org/10.1038/s41746-019-0189-7), against 80% for a plain average of the same doctors. Four authors work for the seller | Use separate votes |
+| **DJINN:** a neural network shaped by decision trees | Its authors call it a black box. No patient study found | Avoid |
+| **PECLIDES:** rules pulled from many decision trees | It re-ranks old rules and never refits. No follow-up found | Keep the idea |
+| **CME and MEME:** readable ideas pulled out of a trained model | MEME copied an intensive care model, and dropped from 86% to 80% | Watch |
+| **Adding or dropping a fact honestly** | Medical statistics does it better: [Utrecht](https://doi.org/10.1093/eurjpc/zwad187) adds one by simple arithmetic, and [Vanderbilt](https://doi.org/10.1093/biostatistics/kxy040) drops one by refitting | **Start here** |
+| **The van der Schaar lab** | Many open libraries, almost no outside test on patients. In a [Dutch test](https://doi.org/10.1016/j.jcrc.2025.155247), plain regression won | Use as research code |
 
 ## Ideas from other fields worth trying
 

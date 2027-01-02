@@ -10,13 +10,26 @@
   "invented": true,
   "reviewed_by_clinician": null,
   "trained_on": null,
+  "moment": {
+    "where": "Heart procedure room",
+    "when": "7:30 am, two hours before the procedure",
+    "who": "The nurse doing the checklist",
+    "open": "The procedure checklist is open beside the medication history."
+  },
+  "only_for": "Planned procedures in stable people. If someone is collapsing, call for emergency help and don't wait for this.",
   "facts": [
     {
-      "name": "missed doses in the last three weeks",
+      "name": "number of missed doses in the last three weeks",
       "unit": "",
       "usual": [
         0,
-        6
+        5
+      ],
+      "bend": 4,
+      "step": 1,
+      "normal": [
+        0,
+        0
       ],
       "possible": [
         0,
@@ -27,8 +40,31 @@
       "name": "hours since the last dose",
       "unit": "hours",
       "usual": [
-        0,
+        1,
         40
+      ],
+      "bend": 2.5,
+      "step": 1,
+      "normal": [
+        0,
+        12
+      ],
+      "possible": [
+        0,
+        2000
+      ]
+    },
+    {
+      "name": "weeks on the blood thinner",
+      "unit": "weeks",
+      "usual": [
+        0,
+        20
+      ],
+      "step": 1,
+      "normal": [
+        3,
+        2000
       ],
       "possible": [
         0,
@@ -42,18 +78,24 @@
         15,
         110
       ],
+      "step": 1,
+      "normal": [
+        60,
+        120
+      ],
       "possible": [
         0,
         200
       ]
     },
     {
-      "name": "stroke risk score",
-      "unit": "points",
+      "name": "number of stroke risk factors",
+      "unit": "",
       "usual": [
         0,
-        8
+        7
       ],
+      "step": 1,
       "possible": [
         0,
         9
@@ -65,38 +107,121 @@
     "Postpone and complete a fresh run of treatment",
     "Go ahead once a pharmacist confirms cover was adequate"
   ],
-  "go": "Clear to go ahead",
-  "stop": "Don't shock yet",
+  "go": "No rule stops it",
+  "stop": "Don't go ahead yet",
   "ask": "Ask the heart team first",
   "rules": [
     {
+      "name": "Not long enough",
+      "if": "weeks on the blood thinner < 3",
+      "then": "stop",
+      "because": "A clot in the heart may not have cleared yet (made-up limit)",
+      "source": null
+    },
+    {
       "name": "Missed doses",
-      "if": "missed doses in the last three weeks >= 4",
+      "if": "number of missed doses in the last three weeks >= 2",
       "then": "stop",
       "because": "A clot could have formed (made-up limit)",
       "source": null
     },
     {
-      "name": "Long gap",
-      "if": "hours since the last dose > 36",
+      "name": "A miss, and a higher risk of stroke",
+      "if": "number of missed doses in the last three weeks >= 1 and number of stroke risk factors >= 2",
+      "then": "stop",
+      "because": "One gap matters more in this person (made-up limit)",
+      "source": null
+    },
+    {
+      "name": "Late dose",
+      "if": "hours since the last dose > 24",
       "then": "stop",
       "because": "The blood thinner may have worn off (made-up limit)",
       "source": null
     },
     {
-      "name": "Any miss, higher risk",
-      "if": "missed doses in the last three weeks >= 1 and stroke risk score >= 6",
+      "name": "One missed dose",
+      "if": "number of missed doses in the last three weeks >= 1",
       "then": "ask",
-      "because": "Less room for error (made-up limit)",
+      "because": "Any gap needs a decision, such as an ultrasound through the food pipe to look for a clot (made-up limit)",
+      "source": null
+    },
+    {
+      "name": "Maybe a late dose",
+      "if": "hours since the last dose > 13",
+      "then": "ask",
+      "because": "This is late if the drug is taken twice a day (made-up limit)",
       "source": null
     },
     {
       "name": "Weak kidneys",
-      "if": "kidney function (eGFR) < 25",
+      "if": "kidney function (eGFR) < 30",
       "then": "ask",
       "because": "Drug levels are harder to predict (made-up limit)",
       "source": null
     }
   ],
-  "example": "Real units, made-up limits and made-up people."
+  "example": "Real units, made-up limits and made-up people.",
+  "record": [
+    {
+      "name": "Martin Oyelaran",
+      "age": 63,
+      "place": "Heart day unit, bay 1",
+      "problems": [
+        "Atrial fibrillation",
+        "High blood pressure",
+        "Diabetes"
+      ],
+      "orders": [
+        "Blood thinner",
+        "Planned shock to the heart, 9:30 am"
+      ],
+      "case": {
+        "number of missed doses in the last three weeks": 2,
+        "hours since the last dose": 9,
+        "weeks on the blood thinner": 6,
+        "kidney function (eGFR)": 71,
+        "number of stroke risk factors": 2
+      }
+    },
+    {
+      "name": "Elena Novak",
+      "age": 57,
+      "place": "Heart day unit, bay 2",
+      "problems": [
+        "Atrial fibrillation"
+      ],
+      "orders": [
+        "Blood thinner",
+        "Planned shock to the heart, 10:15 am"
+      ],
+      "case": {
+        "number of missed doses in the last three weeks": 0,
+        "hours since the last dose": 3,
+        "weeks on the blood thinner": 5,
+        "kidney function (eGFR)": 84,
+        "number of stroke risk factors": 1
+      }
+    },
+    {
+      "name": "Raymond Foster",
+      "age": 68,
+      "place": "Heart day unit, bay 4",
+      "problems": [
+        "Atrial fibrillation",
+        "High blood pressure"
+      ],
+      "orders": [
+        "Blood thinner",
+        "Planned shock to the heart, 11:00 am"
+      ],
+      "case": {
+        "number of missed doses in the last three weeks": null,
+        "hours since the last dose": 4,
+        "weeks on the blood thinner": 8,
+        "kidney function (eGFR)": 66,
+        "number of stroke risk factors": 2
+      }
+    }
+  ]
 }

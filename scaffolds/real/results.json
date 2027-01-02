@@ -9,28 +9,34 @@
   "passed": false,
   "scores": [
    {
-    "name": "Ranking",
+    "name": "Telling people apart",
     "plain": "Ranks a person who had it above one who didn't",
     "tool": 0.7144,
     "rival": 0.6986,
-    "rival_name": "the best single fact (nodes with cancer)",
-    "better": "higher"
+    "rival_name": "The best single fact (nodes with cancer)",
+    "better": "higher",
+    "show": "in 100",
+    "means": "Take two people, one who had it and one who didn't. It gives the higher chance to the right one 71 times in 100. A coin toss gets 50."
    },
    {
     "name": "Honest chances",
     "plain": "Gap between the chance it gives and what happened",
-    "tool": 0.0565,
+    "tool": 5.6502,
     "rival": null,
     "rival_name": "",
-    "better": "lower"
+    "better": "lower",
+    "show": "points",
+    "means": "When it says 20 in 100, the truth is usually within 5.7 points of that."
    },
    {
     "name": "Worth using",
     "plain": "True finds per 100 people, after false alarms",
     "tool": 17.8636,
     "rival": 14.8005,
-    "rival_name": "acting on everyone, or no one",
-    "better": "higher"
+    "rival_name": "Acting on everyone, or no one",
+    "better": "higher",
+    "show": "per 100",
+    "means": "For every 100 people, using it is worth 18 people rightly helped, once needless action is taken off."
    }
   ],
   "gates": [
@@ -56,7 +62,8 @@
    }
   ],
   "notes": [
-   "It uses the readable model. The black box gains between -0.058 and 0.041. That isn't clearly more than 0.02, so keep the model people can read."
+   "It uses the readable model. The black box gains between -0.058 and 0.041. That isn't clearly more than 0.02, so keep the model people can read.",
+   "No safety rules are written yet. Write them with a clinician, in config.json under never_if. They outrank the model."
   ]
  },
  "choose": {
@@ -69,12 +76,14 @@
   "passed": false,
   "scores": [
    {
-    "name": "If everyone got it",
+    "name": "If everyone got the best one",
     "plain": "Chance of cancer returning or death within five years if everyone got the best one: levamisole with fluorouracil",
     "tool": 0.4245,
     "rival": 0.5498,
-    "rival_name": "levamisole, the next best",
-    "better": "lower"
+    "rival_name": "If everyone got the next best, levamisole",
+    "better": "lower",
+    "show": "in 100",
+    "means": "If 100 people all got this option (levamisole with fluorouracil), about 42 would have cancer returning or death within five years."
    },
    {
     "name": "Choosing person by person",
@@ -82,7 +91,9 @@
     "tool": -0.9141,
     "rival": null,
     "rival_name": "",
-    "better": "higher"
+    "better": "higher",
+    "show": "per 100",
+    "means": "Choosing for each person, in place of the same for all, adds about 0.9 cases of cancer returning or death within five years for every 100 people."
    }
   ],
   "gates": [
@@ -104,7 +115,8 @@
   ],
   "notes": [
    "Choosing person by person didn't clearly help, so everyone gets the same advice. That is a finding, not a failure.",
-   "A trial picked who got what, so the options compare fairly."
+   "A trial picked who got what, so the options compare fairly.",
+   "No safety rules are written yet. Write them with a clinician, in config.json under never_if. They outrank the model."
   ]
  },
  "test": {
@@ -121,16 +133,20 @@
     "plain": "How many it asks for",
     "tool": 0.3515,
     "rival": 2.0,
-    "rival_name": "every test for everyone",
-    "better": "lower"
+    "rival_name": "Every test for everyone",
+    "better": "lower",
+    "show": "tests",
+    "means": "It asks for about 0.4 tests for each person."
    },
    {
     "name": "Good done",
     "plain": "Right treatment, minus harm and the cost of testing, per 100 people",
     "tool": 37.8011,
     "rival": 35.5736,
-    "rival_name": "every test for everyone",
-    "better": "higher"
+    "rival_name": "Every test for everyone",
+    "better": "higher",
+    "show": "per 100",
+    "means": "For every 100 people, it does as much good as treating 38 sick people correctly, after taking away the harm of needless treatment and testing."
    }
   ],
   "gates": [
@@ -156,7 +172,8 @@
    }
   ],
   "notes": [
-   "The costs and harms in config.json decide this. Agree them with clinicians and patients first."
+   "The costs and harms in config.json decide this. Agree them with clinicians and patients first.",
+   "No safety rules are written yet. Write them with a clinician, in config.json under never_if. They outrank the model."
   ]
  },
  "watch": {
@@ -173,8 +190,10 @@
     "plain": "Share of events with an alarm in the 730 days before",
     "tool": 0.8182,
     "rival": 0.7879,
-    "rival_name": "one limit on bilirubin, with as many false alarms",
-    "better": "higher"
+    "rival_name": "One limit on bilirubin, with as many false alarms",
+    "better": "higher",
+    "show": "in 100",
+    "means": "Of every 100 people who had death or transplant, it warned about 82 in the 730 days before."
    },
    {
     "name": "Warning",
@@ -182,7 +201,9 @@
     "tool": 179.5,
     "rival": null,
     "rival_name": "",
-    "better": "higher"
+    "better": "higher",
+    "show": "days",
+    "means": "When it does warn, staff usually have about 180 days to act."
    },
    {
     "name": "False alarms",
@@ -190,7 +211,9 @@
     "tool": 0.0916,
     "rival": null,
     "rival_name": "",
-    "better": "lower"
+    "better": "lower",
+    "show": "a year",
+    "means": "That is about 9 false alarms a year for every 100 people watched."
    }
   ],
   "gates": [
@@ -221,7 +244,8 @@
    }
   ],
   "notes": [
-   "Of every 10 alarms, about 5 are real. Tell the staff that."
+   "Of every 10 alarms, about 5 are real. Tell the staff that.",
+   "The people it was tested on look like those it learned from."
   ]
  },
  "dose": {
@@ -238,16 +262,20 @@
     "plain": "How far off it is",
     "tool": 9.1198,
     "rival": 10.165,
-    "rival_name": "assuming nothing changes",
-    "better": "lower"
+    "rival_name": "Assuming nothing changes",
+    "better": "lower",
+    "show": "mg/L",
+    "means": "Its guess at the next phenobarbital level is usually within 9.1 mg/L of the real one."
    },
    {
     "name": "Learning the person",
     "plain": "The same, when it ignores the person's own readings",
     "tool": 9.1198,
     "rival": 9.7904,
-    "rival_name": "what is typical",
-    "better": "lower"
+    "rival_name": "Using only what is typical",
+    "better": "lower",
+    "show": "mg/L",
+    "means": "It learns from each person's own readings. This shows what that adds over treating everyone as typical."
    }
   ],
   "gates": [
@@ -268,7 +296,8 @@
    }
   ],
   "notes": [
-   "Check every step in config.json with a pharmacist before anyone sees this."
+   "Check every step in config.json with a pharmacist before anyone sees this.",
+   "No safety rules are written yet. Write them with a clinician, in config.json under never_if. They outrank the model."
   ]
  }
 }

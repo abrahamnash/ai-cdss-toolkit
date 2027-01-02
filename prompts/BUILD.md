@@ -1,11 +1,13 @@
 # The one prompt
 
-Copy everything in the box into an AI coding assistant, such as Claude Code. Fill in the first three lines. It builds one decision support tool, in its own folder, and tells you honestly whether it works.
+[← Toolkit](../README.md)
 
-Use it again for the next decision. Nothing in it is about one disease.
+Copy everything in the box into an AI coding assistant, such as Claude Code. Fill in the first three lines. It builds one tool for one decision, in its own folder, and tells you whether it works.
+
+Nothing in it is about one disease, so use it again for the next decision.
 
 ````text
-DECISION: <an ID from the Clinical Decision Atlas, such as colore-012, or a question in plain words>
+DECISION: <an ID from the Clinical Decision Atlas, such as cardio-176, or a question in plain words>
 DATA: <a path to a table on this computer, or "find open data", or "none yet">
 PLACE: <a new folder. Keep your data elsewhere until stage 4 has made it>
 
@@ -37,10 +39,11 @@ RULES THAT NEVER BEND
    If none fits, build the smallest thing that does, with the same five moves (made_up, fit, test, decide, example), and say so: it may be a new scaffold.
 
 3. LOOK BEFORE YOU BUILD
-   a. Evidence: trials and guidelines on this exact question. Name and link them. Never copy guideline text.
+   a. Start with library/by-task/<task>.md: the papers, open projects and data already listed for this task, and what is missing.
+      Evidence: trials and guidelines on this exact question. Name and link them. Never copy guideline text.
    b. What exists: matches/matches.csv (by problem, not by decision) and library/systems.csv. If a tool for this exact decision has been tested at
       another hospital and is open to use, tell me and stop. Otherwise say in one line what yours adds.
-   c. Open code: library/labs/picks.csv first, then projects.csv and other_fields.csv. Check each licence. No licence means don't use the code.
+   c. Open code: library/by-task/sources.csv and library/labs/picks.csv first, then projects.csv and other_fields.csv. Check each licence. No licence means don't use the code.
    d. Data: open-data/catalog/catalog.csv. Check who is in it, what is missing, and whether its licence allows this use.
    Write docs/EVIDENCE.md: one table, one line each, with links.
    GATE: you can name the study or dataset behind every number you will use.
@@ -69,7 +72,7 @@ RULES THAT NEVER BEND
    than hiding random ones, and a small nudge must not change them. If the scaffold has no such test, write one. For pictures, check that it looks in the right place.
    GATE: the explanation passes its own tests. If not, don't show it.
 
-7. SAY IT PLAINLY (language)
+7. PUT IT IN WORDS (language)
    Fixed sentences first, each tied to a number. A language model may reorder or join them, answer "why?", and read notes into facts with the
    exact words quoted. Check every number it writes against the source. If the check fails, show the fixed sentences.
    It never adds a fact, a reason or advice.
@@ -88,7 +91,7 @@ RULES THAT NEVER BEND
    python -m cdss serve . opens the real screen, where facts can be typed in.
    Try to break it: blanks, wrong units, extremes, a rare person, a small group, last year against this year.
    Report men, women, the old and the young apart, and say where there are too few to tell.
-   Fill in README.md (one page, with a picture of the screen and the results table), docs/MODEL_CARD.md, docs/STUDY.md (silent test, then a fair trial,
+   Fill in README.md (one page, with a picture of the screen and the results table), docs/MODEL_CARD.md, docs/STUDY.md (silent run, then a fair trial,
    and the outline of a paper following TRIPOD+AI and DECIDE-AI), and docs/HOSPITAL.md (their data, their building, CDS Hooks, who signs off).
    Delete anything nobody needs. Commit with a short message. Push only if I said so.
 
@@ -105,14 +108,10 @@ would improve it most.
 ## Did it work?
 
 <!-- test -->
-**It said no, and it was right to.** We gave the box to a fresh AI session with one decision, [which treatment after colon cancer surgery](https://abrahamnash.github.io/clinical-decision-atlas/map/#oncolo-154), and a public table from a 1980s trial. It worked through all nine stages in about ten minutes.
+**It said no, and it was right to.** A fresh AI session got the box, [one cancer treatment decision](https://abrahamnash.github.io/clinical-decision-atlas/map/#oncolo-154) and a public table from a 1980s trial. In about ten minutes it built a screen, a report, tests and a study plan.
 
-| | |
-| :--- | :--- |
-| **What it built** | A folder with a screen, a report, seven passing tests, a study plan and a hospital page |
-| **What it found** | Fluorouracil with levamisole did best: 13 fewer recurrences or deaths per 100 than no chemotherapy. But with 127 people held back, the range ran from 4 more to 31 fewer |
-| **Its verdict** | **Not ready.** The result wasn't certain, and the drugs used today weren't in the trial |
-| **What it broke** | It found more than a dozen faults in this toolkit. The worst: a real table could put three real people on the page. **We fixed that one and the main ones behind it, and [tests](../tests/test_scaffolds.py) now guard them** |
+- **Its verdict: not ready.** The best treatment led by 13 per 100 people, but with few people held back the range ran from 4 worse to 31 better. Today's drugs weren't in the trial either.
+- **It found more than a dozen faults in this toolkit.** The worst could have put three real people on a page. We fixed it, and [tests](../tests/test_scaffolds.py) now guard it.
 
-One run, by an AI, on a small old table this toolkit had already met. It shows that the steps work and that the tool can turn itself down. It isn't proof that the next one will be good.
+One run, by an AI, on a table this toolkit had already met. It doesn't show that the next tool will be good.
 <!-- /test -->

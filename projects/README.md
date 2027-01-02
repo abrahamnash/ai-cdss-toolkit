@@ -1,12 +1,16 @@
 # Our tools
 
-Each tool helps with one decision and has its own space. When a plan here becomes working code, it moves to its own repo.
+[← Toolkit](../README.md)
 
-| Tool | The decision | Stage | Where it stands | Open |
-| --- | --- | --- | --- | --- |
-| **Drip to tablet** | Who could switch from antibiotics by drip to tablets today? | Working prototype | Tested on 50 real, anonymous people | [Try it](https://abrahamnash.github.io/iv-to-oral-cdss/), [code](https://github.com/abrahamnash/iv-to-oral-cdss) |
-| **Gaucher bone** | Is this bone getting worse, and what could come next? | Working prototype | Runs on four example patients | [Try it](https://abrahamnash.github.io/gaucher-cdss/), [code](https://github.com/abrahamnash/gaucher-cdss) |
-| **First antibiotic** | Which antibiotic to start with, before the lab knows? | Plan | Three large open datasets are ready | [Plan](first-antibiotic/README.md) |
-| **Surgery scheduling** | Who goes to the operating room next? | Plan | Starts with a made-up hospital | [Plan](surgery-scheduling/README.md) |
+Each tool helps with one decision. When a plan becomes working code, it gets its own repo.
 
-All are for research only, never for patient care, and no clinician has checked them. To start your own, use [a scaffold](../scaffolds/README.md) or [the one prompt](../prompts/BUILD.md).
+| Tool | The moment | The decision | Stage |
+| --- | --- | --- | --- |
+| [**IV to Oral**](https://github.com/abrahamnash/iv-to-oral-cdss) | Morning ward round | Who could switch from IV antibiotics to tablets today? | [Prototype](https://abrahamnash.github.io/iv-to-oral-cdss/app/). Run on old records of 50 real, anonymous people |
+| [**Gaucher Bone**](https://github.com/abrahamnash/gaucher-cdss) | Clinic, beside the MRI | Start treatment now, or keep watching? | [Prototype](https://abrahamnash.github.io/gaucher-cdss/tool/). Never tried on anyone with the disease |
+| [First antibiotic](first-antibiotic/README.md) | Admission, before the lab knows | Which antibiotic to start with? | Plan. Three large open datasets fit |
+| [Surgery scheduling](surgery-scheduling/README.md) | Operating room desk | Who goes to the operating room next? | Plan. No open data found |
+
+> **Research only. No clinician has reviewed it. Never use it for patient care.**
+
+To start your own, [make a tool](../README.md#try-it) or use [the one prompt](../prompts/BUILD.md).

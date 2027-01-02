@@ -3,7 +3,7 @@
 Every scaffold has the same five moves, so learning one teaches you all of them:
 
     s = load("choose")(config)        config.json says which columns hold what
-    rows = s.demo(600)                invented people, to see it run
+    rows = s.demo(600)                made-up people, to see it run
     s.fit(train)                      learn from a table of your own
     s.test(held_back)                 score it on people it has never seen, against a simple rival
     s.decide(case)                    one answer, with its reasons and what would change it
@@ -14,6 +14,7 @@ import numpy as np
 from cdss.decisions import Answer, pc
 from cdss.facts import check_facts
 from cdss.translate import _s
+from .rules import Never
 
 low = lambda s: s if len(s) > 1 and s[1].isupper() else s[0].lower() + s[1:]   # an option's name inside a sentence
 say = _s                                             # one checked sentence: (kind, words, words that must survive rewriting)
@@ -33,6 +34,9 @@ def write_table(rows, path):
     short = lambda v: "" if v is None else f"{v:.4g}" if isinstance(v, (float, np.floating)) else v
     with open(path, "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f, lineterminator="\n"); w.writerow(rows[0]); w.writerows([short(v) for v in r.values()] for r in rows)
+
+
+def tidy(v, step): return round(round(float(v) / step) * step, 3)   # to the steps this fact is measured in, so nobody has 3.7 missed doses
 
 
 def columns(rows, names):
@@ -56,9 +60,16 @@ def split(rows, who="id", when="when", parts=(.6, .2, .2)):
     return out
 
 
+def reads(v, show=""):
+    """A score as people say it. 0.12 with "in 100" is "12 in 100"."""
+    if v is None or v != v: return "not known"
+    if show == "in 100": return f"{100 * v:.0f}"
+    return f"{v:,.0f}" if abs(v) >= 10 else f"{v:.1f}"
+
+
 @dataclass
 class Gate:
-    """One thing that must be true before the tool meets a patient."""
+    """One test the tool must pass before it meets a patient."""
     asks: str
     passed: bool
     found: str                                       # what was measured, in words
@@ -72,8 +83,9 @@ class Report:
     gates: list = field(default_factory=list)
     notes: list = field(default_factory=list)
 
-    def score(self, name, plain, tool, rival=None, rival_name="", better="higher"):
-        f = lambda v: None if v is None else round(float(v), 4); self.scores.append({"name": name, "plain": plain, "tool": f(tool), "rival": f(rival), "rival_name": rival_name, "better": better})
+    def score(self, name, plain, tool, rival=None, rival_name="", better="higher", show="", means=""):
+        """`means` says the number in words a clinician reads, with {tool} where the number goes. `show` says how to write it: "in 100" for a share, or a unit."""
+        f = lambda v: None if v is None else round(float(v), 4); self.scores.append({"name": name, "plain": plain, "tool": f(tool), "rival": f(rival), "rival_name": rival_name, "better": better, "show": show, "means": means.replace("{tool}", reads(tool, show)) if tool is not None else means})
     def gate(self, asks, passed, found): self.gates.append(Gate(asks, bool(passed), found))
 
     @property
@@ -89,7 +101,13 @@ class Scaffold:
     extra = {}                                       # settings this kind needs, added to a new config
     bars = ("", "none", "none")                      # how the screen draws numbers["options"]: title, percent or number, which end is better
 
-    def __init__(self, config): self.c = config; self.facts = [f["name"] for f in config["facts"]]; self.options = [o["name"] if isinstance(o, dict) else o for o in config.get("options", [])]; self.X_ = None
+    def __init__(self, config):
+        self.c = config; self.facts = [f["name"] for f in config["facts"]]; self.options = [o["name"] if isinstance(o, dict) else o for o in config.get("options", [])]; self.X_ = None
+        self.units = {f["name"]: f.get("unit", "") for f in config["facts"]}; self.never = Never(config.get("never_if"), self.facts + self.also(), self.choices(), {**self.units, **self.also_units()})
+
+    def choices(self): return self.options           # what a safety rule may rule out
+    def also(self): return []                        # anything beyond the facts that a safety rule may use
+    def also_units(self): return {}
 
     def X(self, rows): return columns(rows, self.facts)
 
@@ -109,23 +127,49 @@ class Scaffold:
 
     def answer(self, code, headline, why=(), changes_it="", unknown=(), next_steps=(), **numbers): return Answer(self.c["decision"]["question"], code, headline, list(why), changes_it, list(unknown), list(next_steps), numbers)
 
+    def ruled(self, case):
+        """What the safety rules say about this person: (choices ruled out, reasons, an answer that stops everything or None, the rules)."""
+        H = self.never.hits(case); why = [say("rule", self.never.reason(r, case), ["safety rule"]) for r in H]; all_ = [r for r in H if "anything" in r["out"]]
+        halt = self.answer("held", (all_[0].get("instead") or "Stop. This tool must not be used for this person").rstrip(".") + ".", [w for r, w in zip(H, why) if r in all_], "", next_steps=[*(r["do"] for r in all_ if r.get("do")), "Ask someone senior now."][:2], rule=True) if all_ else None
+        return {o for r in H for o in r["out"]}, why, halt, H
+
+    def near(self, f, v): return tidy(v, f.get("step") or .1)
+
+    def has_it_drifted(self, rows):
+        """Compare new people with those it learned from, fact by fact. Above 0.2 means look again (population stability index). `python -m cdss drift` calls it."""
+        X = self.fill(self.X(rows)); out = {}; share = lambda v, e: np.bincount(np.searchsorted(e, v), minlength=len(e) + 1) / len(v) + 1e-3
+        for j, f in enumerate(self.facts): e = np.unique(np.quantile(self.X_[:, j], np.linspace(0, 1, 11)[1:-1])); a, b = share(self.X_[:, j], e), share(X[:, j], e); out[f] = float(((b - a) * np.log(b / a)).sum())
+        return out
+
+    def first_steps(self, *more): return [*(self.c.get("check_first") or ["Check there is no reason it is unsafe here."]), *more]
+
+    def rule_notes(self, R):
+        """Say how the safety rules stand, in the report."""
+        if "never_if" not in self.extra: return
+        n = self.never.no_source(); R.notes.append("No safety rules are written yet. Write them with a clinician, in config.json under never_if. They outrank the model." if not self.never else f"{len(self.never.rules)} safety rule{'s outrank' if len(self.never.rules) != 1 else ' outranks'} the model." + (f" Still without a source: {len(n)}." if n else ""))
+
     def guard(self, answer, odd):
         """Someone unlike the people it learned from gets a warning. No option, reason or number is shown, so nothing looks like advice."""
         if odd: answer.unknown = list(odd) + answer.unknown; answer.headline = "Not sure. This person is unlike the people it learned from."; answer.answer = "outside_experience"; answer.next_steps = ["Don't rely on this. Ask someone senior."]; answer.why, answer.changes_it, answer.numbers = [], "", {}
         return answer
 
     def people(self, n, rng, spread=2.2):
-        """Invented people: each fact on a made-up scale from 0 to 10."""
+        """Made-up people: each fact on a made-up scale from 0 to 10."""
         return np.clip(rng.normal(5, spread, (n, len(self.facts))), 0, 10)
 
+    def world(self, key, default=None): return (self.c.get("made_up") or {}).get(key, default)
+    def pushes(self, default):
+        """How hard each fact pushes in the made-up world. `made_up` in config.json sets it, so the example people behave as a clinician expects."""
+        p = self.world("pushes"); return np.asarray(default, float) if p is None else np.array([float(p.get(f, 0)) for f in self.facts])
 
     def dress(self, rows):
-        """Put the 0 to 10 scale onto each fact's own range, where config.json gives one under `usual`. Only for made-up people."""
+        """Put the 0 to 10 scale onto each fact's own range, where config.json gives one under `usual`. `bend` above 1 makes high values rare. Only for made-up people."""
         for f in self.c["facts"]:
-            if not f.get("usual"): continue
-            lo, hi = f["usual"]; yes = f.get("unit") == "yes/no"; d = 0 if hi - lo >= 20 else 1 if hi - lo > 2 else 2
+            yes = f.get("unit") == "yes/no"
+            if not f.get("usual") and not yes: continue
+            lo, hi = f.get("usual") or (0, 1); step = f.get("step") or (1 if hi - lo >= 20 else .1 if hi - lo > 2 else .01)
             for r in rows:
-                if r.get(f["name"]) is not None: v = lo + r[f["name"]] / 10 * (hi - lo); r[f["name"]] = float(r[f["name"]] > 5) if yes else round(v, d)
+                if r.get(f["name"]) is not None: v = 10 * (r[f["name"]] / 10) ** f.get("bend", 1); r[f["name"]] = float(v > 10 * (1 - f.get("often", .5))) if yes else tidy(lo + v / 10 * (hi - lo), step)
         return rows
 
     def made_up(self, **k): return self.dress(self.demo(**k))
@@ -133,6 +177,14 @@ class Scaffold:
     def example(self, rows, k):
         """A few cases for the screen and the tests."""
         return {f: rows[[5, 40, 77][k] % len(rows)][f] for f in self.facts}
+
+    def levers(self, case): return {}                # anything beyond the facts that the screen lets you drag
+
+    def shown(self, rows, k):
+        """The case on the screen: one that someone wrote under `record` in config.json, or else one of the made-up people."""
+        r = (self.c.get("record") or [{}] * 3)[k]; case = self.example(rows, k) if not r.get("case") else {**({f: None for f in self.facts} if self.facts else {}), **r["case"]}
+        if r.get("trend"): n = len(next(iter(r["trend"].values()))); case = {"rows": [{"id": "shown", "when": t, **{f: v[t] for f, v in r["trend"].items()}} for t in range(n)]}
+        return case
 
 
 def bootstrap(values, groups=None, draws=400, seed=0, stat=np.mean):

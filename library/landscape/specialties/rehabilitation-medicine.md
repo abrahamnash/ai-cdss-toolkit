@@ -2,7 +2,7 @@
 
 [← All specialties](../README.md#by-specialty) · [The decisions](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/specialties/rehabilitation-medicine.md)
 
-**246 decisions in the Atlas · 31 studies running · 6 open code projects (2 with a licence) · 23 open datasets**
+**304 decisions in the Atlas · 31 studies running · 6 open code projects (2 with a licence) · 23 open datasets**
 
 > Sorted by keyword, so expect a few strays. Being listed doesn't mean a tool works.
 
