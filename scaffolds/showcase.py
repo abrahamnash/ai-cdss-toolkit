@@ -15,7 +15,7 @@ def build(name):
     with tempfile.TemporaryDirectory() as t:
         to = project.make(d, pathlib.Path(t) / "x", name, {"example": "Real units, made-up limits and made-up people.", **s}); r = project.run(to); out = HERE / name / "example"; shutil.rmtree(out, ignore_errors=True); out.mkdir()
         for a in ("config.json", "results/report.md", "results/screen.html"): shutil.copy(to / a, out / pathlib.Path(a).name.replace("screen", "index"))
-    return r
+    sys.path.insert(0, str(HERE.parent / "scripts")); import nav; p = out / "index.html"; p.write_text(nav.put(p.read_text(encoding="utf-8"), "Clinical tasks"), encoding="utf-8"); return r
 
 
 if __name__ == "__main__":

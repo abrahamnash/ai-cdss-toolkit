@@ -53,7 +53,7 @@ These are the closest works we found, with and without code:
 
 **Our verdict: right direction, but not enough on its own.** These works point to two more parts:
 
-- **A checker.** SurvXAI's authors show their language model inventing a reason. TRIAGE and CardioTrust both added a checking step. This toolkit already has one, in [`cdss/check.py`](../cdss/check.py).
+- **A checker.** SurvXAI's authors show their language model inventing a reason. TRIAGE and CardioTrust both added a checking step. This toolkit already has one, in [`cdss/check.py`](../../cdss/check.py).
 - **Evidence about what happens after each choice.** Predicting risk doesn't tell you which treatment is better. ALEX is the only one here that starts from treatment trials.
 
 A clear explanation can also make a bad model look good, as the Ethiopian study may show. None of these works proves that patients do better.
@@ -383,4 +383,4 @@ A study can count in two specialties. A zero means our search found none.
 
 ## Next
 
-The plan is in [`PLAN.md`](PLAN.md). The raw lists are in [`data/`](data/). To rebuild the pages, run `python landscape/scripts/build.py`.
+The plan is in [`PLAN.md`](PLAN.md). The raw lists are in [`data/`](data/). To rebuild the pages, run `python library/landscape/scripts/build.py`.

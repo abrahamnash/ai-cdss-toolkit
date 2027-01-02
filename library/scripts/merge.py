@@ -35,8 +35,8 @@ def old_code():
         yield {**base, 'name': r['project'], 'kind': 'code', 'who': 'van der Schaar lab', 'country': 'United Kingdom', 'link': r['link'], 'code': r['link'], 'licence': r['licence'], 'last_change': r['last_change'], 'layer': '; '.join(c for c in '123' if c in r['layer']), 'ingredient': r['ingredient'], 'decision': r['decision'].lower().replace('?', '').replace(',', ''), 'what_it_does': r['what_it_does'], 'how_we_would_use_it': r['how_we_would_use_it'], 'read_level': 'summary', 'found_by': 'van-der-schaar/code.csv'}
     for r in L(os.path.join(LIB, 'explanation.csv')):
         if r['code'].startswith('http'): yield {**base, 'name': r['name'], 'kind': 'code', 'year': r['year'], 'who': r['who'], 'link': r['code'], 'code': r['code'], 'licence': r['licence'], 'layer': '2', 'ingredient': 'explain', 'what_it_does': r['what_it_gives_us'], 'read_level': r['read_level'], 'found_by': 'explanation.csv'}
-    for r in L(os.path.join(known.ROOT, 'landscape/data/code.csv')):
-        u = 'https://github.com/' + r['repo']; yield {**base, 'name': r['repo'], 'kind': 'code', 'year': r['year'], 'link': u, 'code': u, 'licence': r['licence'], 'layer': '; '.join(r['layers']), 'what_it_does': r['what'] or r['paper_title'], 'status': 'tested outside' if r['says_outside_test'] == '1' else '', 'read_level': 'title', 'found_by': 'landscape/data/code.csv'}
+    for r in L(os.path.join(known.ROOT, 'library/landscape/data/code.csv')):
+        u = 'https://github.com/' + r['repo']; yield {**base, 'name': r['repo'], 'kind': 'code', 'year': r['year'], 'link': u, 'code': u, 'licence': r['licence'], 'layer': '; '.join(r['layers']), 'what_it_does': r['what'] or r['paper_title'], 'status': 'tested outside' if r['says_outside_test'] == '1' else '', 'read_level': 'title', 'found_by': 'library/landscape/data/code.csv'}
 if __name__ == '__main__':
     R, rep, fixes = rows(); n = {}
     for kind, f in OUT.items():

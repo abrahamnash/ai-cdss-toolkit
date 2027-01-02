@@ -6,8 +6,8 @@ csv.field_size_limit(10**8); rd=lambda f:list(csv.DictReader(open(K+f,encoding='
 dec=json.load(open(os.path.join(AT,'data/decision_points.json'),encoding='utf-8')); P=C.OrderedDict()
 for d in dec: P.setdefault((d['specialty'],d['problem']),[]).append(d)
 W={(r['specialty'],r['problem']):r['search_words'] for r in csv.DictReader(open(os.path.join(H,'words.csv'),encoding='utf-8'))}
-T=rd('landscape/data/trials.csv'); S=rd('library/systems.csv'); Z=rd('open-data/catalog/catalog.csv'); X=rd('landscape/data/code.csv'); F=C.defaultdict(list)
-for s in rd('landscape/data/sites.csv'): F[s['nct_id']].append(s)
+T=rd('library/landscape/data/trials.csv'); S=rd('library/systems.csv'); Z=rd('open-data/catalog/catalog.csv'); X=rd('library/landscape/data/code.csv'); F=C.defaultdict(list)
+for s in rd('library/landscape/data/sites.csv'): F[s['nct_id']].append(s)
 L=dict(T=[low(t['title'],t['conditions']) for t in T],S=[low(s['name'],s['what_it_does']) for s in S],Z=[low(z['name'],z['about']) if z['kind']!='UK records by request' else '' for z in Z],X=[low(x['paper_title'],x['what']) for x in X])
 STOP={'screening','treatment','surgery','pain','cancer','infection','monitoring','diagnosis','discharge','referral','bleeding','fever','test','tumor'}
 ARMD=[j for j,z in enumerate(Z) if z['name'].startswith('ARMD')]; GERM=re.compile(r'antibiotic|antimicrob|resistant gram|urinary (?:tract )?infection|bacter(?!icid)|bloodstream|sepsis|septic|stewardship|ICU infection|intravenous to oral|neutropeni',re.I)

@@ -33,7 +33,7 @@
 - **Models simple enough to read:** Rudin at Duke, and Caruana at Microsoft.
 - **Which treatment for whom:** Susan Athey and Stefan Wager at Stanford, and Uri Shalit at the Technion.
 - **Do doctors use it well?** Suchi Saria at Johns Hopkins, Marzyeh Ghassemi at MIT, and studies of doctors following wrong advice.
-- **Putting explanations into words:** start with the closest works in `landscape/README.md`, then search for language models paired with explanation methods, and for checkers that catch invented reasons.
+- **Putting explanations into words:** start with the closest works in `library/landscape/README.md`, then search for language models paired with explanation methods, and for checkers that catch invented reasons.
 - **Screens:** CDS Hooks and SMART on FHIR, studies of alert fatigue (staff ignoring warnings because there are too many), listening assistants in clinics, and design studies on phones, wearables and glasses.
 - **Judging prediction models:** Richard Riley, Gary Collins, Ewout Steyerberg and Ben Van Calster. Use their checklists, TRIPOD+AI and PROBAST+AI.
 

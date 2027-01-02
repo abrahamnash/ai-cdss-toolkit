@@ -5,7 +5,7 @@
 """
 import importlib, importlib.util, pathlib, sys
 HERE = pathlib.Path(__file__).resolve().parent
-if str(HERE.parent) not in sys.path: sys.path.insert(0, str(HERE.parent))      # so that `cdss` is found
+if str(HERE.parents[1]) not in sys.path: sys.path.insert(0, str(HERE.parents[1]))      # so that `cdss` is found
 
 def load(folder):
     name = "kit_" + folder.replace("-", "_")

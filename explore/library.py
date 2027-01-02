@@ -32,7 +32,7 @@ def build():
     for x in L('library/other_fields.csv'):
         if x['link'].lower() in links: continue
         add(n=x['name'], w=f"{x['who']}, {x['year']}", u=x['link'], t=0, l=[4], s=cut(x['does']), c=x['code'] if x['code'].startswith('http') else '', lic=x['licence'], v=2, f=x['field'])
-    for x in L('landscape/data/code.csv'):
+    for x in L('library/landscape/data/code.csv'):
         if 'https://github.com/' + x['repo'].lower() in links: continue
         t = x['what'] or x['paper_title']; add(n=x['repo'], w=x['year'], u='https://github.com/' + x['repo'], t=1, l=[int(c) - 1 for c in x['layers']] or ([3] if x['kind'] == 'guideline' else []), d=kinds(t), s=cut(t), lic=x['licence'], v=3 if x['kind'] != 'paper' else 5 if x['says_outside_test'] == '1' else 6, f=x['specialties'].split(';')[0].lower() or 'medicine')
     for x in L('open-data/datasets.csv'):

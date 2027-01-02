@@ -1,4 +1,4 @@
-"""Turn the sorted JSON into the CSV files in landscape/data/."""
+"""Turn the sorted JSON into the CSV files in library/landscape/data/."""
 import csv, html, json, pathlib
 OUT = pathlib.Path(__file__).resolve().parents[2]/"data"
 T, K, D = (json.load(open(f)) for f in ("trials.json", "code.json", "datasets_auto.json"))

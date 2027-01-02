@@ -1,5 +1,9 @@
 <div align="center">
 
+<!--repos-->
+[1. The decisions](https://github.com/abrahamnash/clinical-decision-atlas) &nbsp;→&nbsp; **2. The code** &nbsp;→&nbsp; tools: [Drip to tablet](https://github.com/abrahamnash/iv-to-oral-cdss), [Gaucher bone](https://github.com/abrahamnash/gaucher-cdss)
+<!--/repos-->
+
 <a href="https://abrahamnash.github.io/ai-cdss-toolkit/"><img src="assets/hero.svg" alt="AI-CDSS toolkit. From one medical decision to a tool that helps make it." width="100%"></a>
 
 **Open code that turns a medical decision into a tested, explained tool. The doctor decides.**
@@ -96,18 +100,16 @@ flowchart LR
 
 ## Find your way
 
-| Folder | What you get |
+| I want to | Go to |
 | :--- | :--- |
-| [`scaffolds/`](scaffolds/README.md) | The eleven scaffolds, each with its code, an example and its test on real people |
-| [`prompts/`](prompts/BUILD.md) | The one prompt, and what happened when we tested it |
-| [`library/`](library/README.md) | Papers, open code and [world-class labs](library/labs/README.md), sorted by what they help with |
-| [`open-data/`](open-data/README.md) | 7,325 medical datasets in one catalog |
-| [`matches/`](matches/README.md) | What already exists for each of 2,785 clinical problems |
-| [`hospitals/`](hospitals/README.md) | Who already works this way |
-| [`cdss/`](cdss/README.md) | The engine: models, explanations, and the checks on them |
-| [`projects/`](projects/README.md) | One space for each tool |
-
-Also here: a [teaching kit](configurations/README.md), the [wide search](landscape/README.md) behind it all, and [`HANDOFF.md`](HANDOFF.md) to pick up the work.
+| **See it, without code** | [The web pages](https://abrahamnash.github.io/ai-cdss-toolkit/) |
+| **Start a tool** | [`scaffolds/`](scaffolds/README.md), or let an AI do it with [the one prompt](prompts/BUILD.md) |
+| **Find data** | [`open-data/`](open-data/README.md): 7,325 datasets |
+| **Find papers, code and labs** | [`library/`](library/README.md): with [66 labs](library/labs/README.md), [hospitals](library/hospitals/README.md) and [who is working on what](library/landscape/README.md) |
+| **See what already exists** for a problem | [`matches/`](matches/README.md) |
+| **See finished tools** | [`projects/`](projects/README.md) |
+| **Change the engine** | [`cdss/`](cdss/README.md), with [worked examples](examples/) |
+| **Pick up the work** | [`HANDOFF.md`](HANDOFF.md) |
 
 The decisions live in the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas).
 

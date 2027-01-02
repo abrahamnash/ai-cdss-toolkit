@@ -49,7 +49,7 @@ Ingredients were almost never the question itself. "Has it changed?" and "read t
 - **Think two or three steps ahead.** Every tool should end with "if we do this, then what, and what if it fails?"
 - **Choosing between treatments is the biggest action and the one with the weakest methods and data.** That is where to work hardest.
 
-The Atlas writes its decisions as choices, which may push up the first number. The sorted sample is in [`landscape/data/shapes_sample.csv`](../../landscape/data/shapes_sample.csv).
+The Atlas writes its decisions as choices, which may push up the first number. The sorted sample is in [`library/landscape/data/shapes_sample.csv`](../../library/landscape/data/shapes_sample.csv).
 
 ## The layers
 

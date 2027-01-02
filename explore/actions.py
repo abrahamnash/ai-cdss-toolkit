@@ -1,10 +1,10 @@
 """Sorts every Atlas decision by what the clinician must do: find what is wrong, choose a treatment, how much and when,
 order a test, where and how fast, or something else. Rules only, so anyone can read why a decision landed where it did.
-The rules were written looking at one half of landscape/data/shapes_sample.csv and scored on the other half.
+The rules were written looking at one half of library/landscape/data/shapes_sample.csv and scored on the other half.
     python explore/actions.py <atlas folder>     prints the score and the counts"""
 import csv, collections, hashlib, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
-SAMPLE = os.path.join(HERE, '../landscape/data/shapes_sample.csv')
+SAMPLE = os.path.join(HERE, '../library/landscape/data/shapes_sample.csv')
 CODE = {'4': 'treat', '5': 'dose', '6': 'test', '11': 'where', '1': 'name', '7': 'name'}
 NAMES = {'name': 'What is wrong?', 'treat': 'Which treatment?', 'dose': 'How much, when, how long?', 'test': 'Is another test worth it?', 'where': 'Where, and how fast?', 'other': 'Something else'}
 has = lambda p, t: re.search(p, t) is not None

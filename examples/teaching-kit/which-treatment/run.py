@@ -1,4 +1,4 @@
-"""One command: python configurations/which-treatment/run.py
+"""One command: python examples/teaching-kit/which-treatment/run.py
 
 Makes invented people, learns from two sets, checks the kit on a third, prints six example answers, and writes the card to out/card.html.
     --same     an invented world where the medicines work equally well for everyone. Watch the kit say so

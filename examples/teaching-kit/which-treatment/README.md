@@ -6,12 +6,12 @@
 
 ```
 pip install -r requirements.txt
-python configurations/which-treatment/run.py
+python examples/teaching-kit/which-treatment/run.py
 ```
 
 That takes about 30 seconds, prints six example answers, and writes the doctor's card to `out/card.html`. Add `--same` to see an invented world where the treatments work equally for everyone. Add `--serve` to start a local server that a hospital record system could call.
 
-Tests: `python -m pytest configurations/which-treatment`
+Tests: `python -m pytest examples/teaching-kit/which-treatment`
 
 ## Use it when
 
@@ -45,7 +45,7 @@ Tests: `python -m pytest configurations/which-treatment`
 | `screen/` | The card, and the connection to a hospital record by FHIR (the shared format for records) and CDS Hooks (how a record system asks an outside tool for advice) |
 | [`build_with.md`](build_with.md) | The best papers, code and data for each part, and what is missing |
 
-It is built on [`cdss/`](../../cdss/README.md), and doesn't copy it.
+It is built on [`cdss/`](../../../cdss/README.md), and doesn't copy it.
 
 ## Three real decisions it would fit
 

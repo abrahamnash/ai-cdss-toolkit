@@ -1,6 +1,6 @@
 """Build the base hospital list from public study-register sites.
 
-Inputs : landscape/data/sites.csv (already in the repo) and a folder of ClinicalTrials.gov
+Inputs : library/landscape/data/sites.csv (already in the repo) and a folder of ClinicalTrials.gov
          search results saved by the connector (people's names are never read or written).
 Outputs: data/base_hospitals.csv, data/excluded_summary.csv
 City coordinates come from GeoNames (CC BY 4.0) through the geonamescache package.
@@ -12,7 +12,7 @@ from rapidfuzz import fuzz
 import country_converter as coco
 
 repo, regdir, regmap = sys.argv[1:4]
-out = os.path.join(repo, 'hospitals/data')
+out = os.path.join(repo, 'library/hospitals/data')
 
 def fold(s):
     s = unicodedata.normalize('NFKD', s or '')
@@ -93,7 +93,7 @@ def find_city(country, text):
     return None
 
 rows, drop = [], collections.Counter()
-for r in csv.DictReader(open(os.path.join(repo, 'landscape/data/sites.csv'), encoding='utf-8')):
+for r in csv.DictReader(open(os.path.join(repo, 'library/landscape/data/sites.csv'), encoding='utf-8')):
     rows.append((r['facility'], r['city'], r['country'], r['lat'], r['lon'], r['nct_id'], 'repo sites.csv'))
 for line in open(regmap):
     tid, country = line.strip().split(' ', 1)

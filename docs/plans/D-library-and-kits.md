@@ -6,7 +6,7 @@
 | --- | --- |
 | **1. Collect** | **Done.** 20 searches, 2,821 new entries, each with its evidence and weakness. One in ten re-checked. Ten searches failed that check and were gone through again. Pages: [`library/build-with/`](../../library/build-with/README.md) |
 | **2. Run the best code** | **Not started.** The three to run for each ingredient are below |
-| **3. Kits** | **One of five.** [`configurations/which-treatment/`](../../configurations/which-treatment/README.md) works. 120 tests |
+| **3. Kits** | **One of five.** [`examples/teaching-kit/which-treatment/`](../../examples/teaching-kit/which-treatment/README.md) works. 120 tests |
 
 ### Pick up here, in this order
 
@@ -26,7 +26,7 @@
 Still open: no clinician has read these rules, and a fresh reviewer should try to break them again.
 
 **2. Run the best code** | **Not started.** The three to run for each ingredient are below |
-| **3. Kits** | **One of five.** [`configurations/which-treatment/`](../../configurations/which-treatment/README.md) works. 120 tests |
+| **3. Kits** | **One of five.** [`examples/teaching-kit/which-treatment/`](../../examples/teaching-kit/which-treatment/README.md) works. 120 tests |
 
 ### Pick up here, in this order
 
@@ -92,7 +92,7 @@ Still open: no clinician has read these rules, and a fresh reviewer should try t
 | The van der Schaar lab: 467 papers, 74 code projects | `library/van-der-schaar/` |
 | 638 papers from 12 other leading people, sorted but not read | `library/other_groups.csv` |
 | 344 works with results and verdicts | `library/works.csv` |
-| 1,368 code projects from medical papers | `landscape/data/code.csv` |
+| 1,368 code projects from medical papers | `library/landscape/data/code.csv` |
 | 244 datasets | `open-data/datasets.csv` |
 | Working code for five decisions, seven ingredients, seven XAI methods and tests of them | `cdss/`, with 75 tests |
 
@@ -143,7 +143,7 @@ Pick the best three projects for each ingredient. For each one, clone it, instal
 One folder per kind of decision:
 
 ```
-configurations/what-is-wrong/
+examples/teaching-kit/what-is-wrong/
   README.md        the question, when to use this kit, and three real decisions from the Atlas it fits
   kit.json         names, units, limits, options and safety rules. Change this first
   layer1_base.py   the readable model, then the black box it has to beat

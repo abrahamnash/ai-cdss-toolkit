@@ -12,7 +12,7 @@ It holds descriptions and links, never the data itself.
 
 ## What we already have
 
-`landscape/data/datasets.csv` lists 484 open datasets from published papers, and `datasets_core.csv` lists the main ones. Of the 239 that state a number of people, half have about 150 or fewer.
+`library/landscape/data/datasets.csv` lists 484 open datasets from published papers, and `datasets_core.csv` lists the main ones. Of the 239 that state a number of people, half have about 150 or fewer.
 
 ## Stage 1 is done: build on one that exists
 

@@ -11,7 +11,7 @@ Last updated 2 January 2027.
 | [`matches/`](matches/README.md) | Every problem in the Atlas | Search words for the 679 new problems |
 | [`open-data/`](open-data/README.md) | 7,325 datasets listed, 77 of the best 244 checked | Check the rest |
 | [`explore/`](explore/) | The moving page, now on the eleven kinds | |
-| [`configurations/`](configurations/README.md) | One teaching kit | Leave it. Scaffolds replaced it |
+| [`configurations/`](examples/teaching-kit/README.md) | One teaching kit | Leave it. Scaffolds replaced it |
 
 ## After you change something
 
@@ -20,6 +20,7 @@ Last updated 2 January 2027.
 | The Atlas | `python scripts/update_starter.py ../clinical-decision-atlas`, then `explore/build.py` and `matches/build.py` with the same path |
 | A scaffold | `python -m scaffolds.showcase`, `python -m scaffolds.real.run`, `python -m scaffolds.docs` |
 | The labs | `python library/labs/build.py` |
+| The menu on every page | `python scripts/nav.py ../clinical-decision-atlas`, then rebuild the pages made from templates |
 | Anything | `python -m pytest` |
 
 ## Waiting for a person

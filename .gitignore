@@ -1,7 +1,7 @@
 
 .pytest_cache/
 __pycache__/
-configurations/*/out/
+examples/*/*/out/
 *.egg-info/
 build/
 /kit/

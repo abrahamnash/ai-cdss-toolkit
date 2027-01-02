@@ -6,7 +6,7 @@ def norm(u):
     u = re.sub(r'^https?://(www\.|dx\.)?', '', u.strip().lower()).split('#')[0].rstrip('/'); u = re.sub(r'\.git$', '', u)
     m = re.search(r'arxiv\.org/(?:abs|pdf|html)/(\d{4}\.\d{4,5})', u); return 'arxiv.org/abs/' + m[1] if m else u
 letters = lambda t: re.sub(r'[^a-z0-9]', '', t.lower())
-FILES = ['library/explanation.csv', 'library/works.csv', 'library/other_groups.csv', 'library/other_fields.csv', 'library/van-der-schaar/code.csv', 'library/van-der-schaar/papers.csv', 'landscape/data/code.csv', 'library/systems.csv', 'library/code.csv', 'library/papers.csv']
+FILES = ['library/explanation.csv', 'library/works.csv', 'library/other_groups.csv', 'library/other_fields.csv', 'library/van-der-schaar/code.csv', 'library/van-der-schaar/papers.csv', 'library/landscape/data/code.csv', 'library/systems.csv', 'library/code.csv', 'library/papers.csv']
 def load(files=FILES, inbox=True):
     links, titles = {}, {}
     for f in files + (sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, 'library/inbox/*.csv'))) if inbox else []):

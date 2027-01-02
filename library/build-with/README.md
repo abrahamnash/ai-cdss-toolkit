@@ -4,7 +4,7 @@ One short page for each layer and each kind of decision. **AI wrote these on 1 J
 
 | Layer | | Kind of decision | |
 | --- | --- | --- | --- |
-| 1. Machine learning base | [Open](layer-1-base.md) | Which treatment? | [Open](../../configurations/which-treatment/build_with.md), and [the kit](../../configurations/which-treatment/README.md) |
+| 1. Machine learning base | [Open](layer-1-base.md) | Which treatment? | [Open](../../examples/teaching-kit/which-treatment/build_with.md), and [the kit](../../examples/teaching-kit/which-treatment/README.md) |
 | 2. Interpretability and XAI | [Open](layer-2-xai.md) | What is wrong? | [Open](what-is-wrong.md) |
 | 3. Language | [Open](layer-3-language.md) | How much, when, how long? | [Open](how-much-when.md) |
 | 4. Screen and connection | [Open](screen.md) | Is another test worth it? | [Open](another-test.md) |

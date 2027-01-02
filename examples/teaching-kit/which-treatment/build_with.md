@@ -1,6 +1,6 @@
 # What to build it with
 
-AI picked these from about 2,800 entries on 1 January 2027. Most were read as summaries. **No clinician has checked them.** The evidence for each is in [`library/papers.csv`](../../library/papers.csv) and [`library/code.csv`](../../library/code.csv).
+AI picked these from about 2,800 entries on 1 January 2027. Most were read as summaries. **No clinician has checked them.** The evidence for each is in [`library/papers.csv`](../../../library/papers.csv) and [`library/code.csv`](../../../library/code.csv).
 
 ## The short answer
 
@@ -45,13 +45,13 @@ AI picked these from about 2,800 entries on 1 January 2027. Most were read as su
 | Open page to study | [Predict Prostate](https://github.com/WintonCentre/predict-prostate), tested in a trial | EPL in its readme, no licence file | Ask before copying |
 | Page parts | [NHS.UK React components](https://github.com/NHSDigital/nhsuk-react-components) | MIT | No charts |
 
-More in [the screen page](../../library/build-with/screen.md).
+More in [the screen page](../../../library/build-with/screen.md).
 
 ## Data to test it
 
 | Data | Access | Good for |
 | --- | --- | --- |
-| International Stroke Trial: 19,435 people given aspirin, heparin, both or neither | Open now. Listed in [`library/datasets.csv`](../../library/datasets.csv) | **The first real test.** Randomized, large and free |
+| International Stroke Trial: 19,435 people given aspirin, heparin, both or neither | Open now. Listed in [`library/datasets.csv`](../../../library/datasets.csv) | **The first real test.** Randomized, large and free |
 | SPRINT and ACCORD, blood pressure trials | On request. Your **university** has to sign, and may need ethics approval | Two trials, so one can check the other |
 | The heart-hole trials | Published numbers only | Trying the kit from a paper alone |
 

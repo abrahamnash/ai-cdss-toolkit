@@ -12,7 +12,7 @@
 | One hard stop for the worst errors, quiet for the rest | Where the system blocked the order, the worst drug clashes were stopped [100% of the time, against 34%](https://doi.org/10.1197/jamia.M2808) where it only warned | Fairly. Not randomized |
 | The doctor answers first | Studies disagree | **Unsure** |
 
-The [first kit's card](../../configurations/which-treatment/screen/card.py) follows these, except the hard stop.
+The [first kit's card](../../examples/teaching-kit/which-treatment/screen/card.py) follows these, except the hard stop.
 
 ## The connection
 

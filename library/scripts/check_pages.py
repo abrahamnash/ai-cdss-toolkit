@@ -1,7 +1,7 @@
 """Is every outside link in the guide pages also in our lists, so a reader can find its evidence? And does every inside link lead somewhere? python3 library/scripts/check_pages.py"""
 import glob, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import known
-PAGES = ['configurations/README.md', 'library/README.md'] + [os.path.relpath(p, known.ROOT) for g in ('library/build-with/*.md', 'configurations/*/*.md') for p in sorted(glob.glob(os.path.join(known.ROOT, g)))]
+PAGES = ['examples/teaching-kit/README.md', 'library/README.md'] + [os.path.relpath(p, known.ROOT) for g in ('library/build-with/*.md', 'examples/teaching-kit/*/*.md') for p in sorted(glob.glob(os.path.join(known.ROOT, g)))]
 def check():
     links, _ = known.load(inbox=True); bad = []
     for p in PAGES:

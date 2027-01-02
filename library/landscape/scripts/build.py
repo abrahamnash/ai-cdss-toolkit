@@ -1,4 +1,4 @@
-"""Build the hospital map, the specialty pages and the tables in landscape/README.md from data/*.csv."""
+"""Build the hospital map, the specialty pages and the tables in library/landscape/README.md from data/*.csv."""
 import collections, csv, json, pathlib, re, statistics, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 rd = lambda n: list(csv.DictReader(open(ROOT/"data"/n, encoding="utf-8")))

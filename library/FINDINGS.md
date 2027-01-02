@@ -73,7 +73,7 @@ This is our reading across different trials, not proof. The clearest exception i
 
 ## What we don't know
 
-- **Which treatment for one person?** We found no finished trial where a learned "personal benefit" model beat giving everyone the best single treatment. Cancer gene-matching trials have now been searched, and [results are mixed](../configurations/which-treatment/build_with.md).
+- **Which treatment for one person?** We found no finished trial where a learned "personal benefit" model beat giving everyone the best single treatment. Cancer gene-matching trials have now been searched, and [results are mixed](../examples/teaching-kit/which-treatment/build_with.md).
 - **Which test next, as results come in?** Machine learning has prompted one fixed next test in trials. We found none that chose among several, [step by step](build-with/another-test.md).
 - **Explanations in Africa:** no study we could open asked clinicians or patients there to judge the explanation of a prediction. A Sydney thesis on West Africa would not open, so don't claim nobody has done it.
 - **Thin places:** eastern Europe, Portugal, Greece, Türkiye, Latin America in Spanish and Portuguese, Chinese-language papers, and US universities that serve minorities. See [`coverage.csv`](coverage.csv).

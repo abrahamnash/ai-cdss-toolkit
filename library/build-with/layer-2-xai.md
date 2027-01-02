@@ -11,7 +11,7 @@
 | Build a small readable tree | [pystreed](https://github.com/AlgTUDelft/pystreed) | MIT | You must first split each number, such as "over 65", and that limits what it can find |
 | Build a readable model for time to event | [DNAMite](https://github.com/udellgroup/dnamite) | Apache-2.0 | Curves can wiggle where few people are |
 | See if equally good trees agree | [PRAXIS](https://github.com/zakk-h/PRAXIS) | MIT | Every fact must be yes or no first |
-| Explain a treatment effect | See [Which treatment?](../../configurations/which-treatment/build_with.md) | | |
+| Explain a treatment effect | See [Which treatment?](../../examples/teaching-kit/which-treatment/build_with.md) | | |
 | Give engineers a page of charts | [explainerdashboard](https://github.com/oegedijk/explainerdashboard) | MIT | No test of whether the reasons hold |
 
 ## What people do with explanations
@@ -23,4 +23,4 @@
 
 **For programmers:** the package named `interpretability` on Python's public store isn't the Cambridge one. A stranger owns that name.
 
-**Still missing:** a tool that tests whether a benefit differs, explains it with a range, checks the reasons, and says it in words. We found nobody who has built one. The [first kit](../../configurations/which-treatment/README.md) is a small try, on invented people.
+**Still missing:** a tool that tests whether a benefit differs, explains it with a range, checks the reasons, and says it in words. We found nobody who has built one. The [first kit](../../examples/teaching-kit/which-treatment/README.md) is a small try, on invented people.

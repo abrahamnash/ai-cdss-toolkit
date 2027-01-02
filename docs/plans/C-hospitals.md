@@ -14,7 +14,7 @@ Someone should be able to open the map, pick a decision, and see **who could use
 
 ## What we already have
 
-`landscape/data/sites.csv` has 7,494 study sites in 103 countries, from 4,317 studies. It shows who is *running a study*. Most hospitals run none, so most are missing. That is the gap.
+`library/landscape/data/sites.csv` has 7,494 study sites in 103 countries, from 4,317 studies. It shows who is *running a study*. Most hospitals run none, so most are missing. That is the gap.
 
 ## One row per hospital
 
