@@ -1,0 +1,502 @@
+{
+ "name": "Nothing Lost",
+ "level": "recommends",
+ "atlas": "primar-028",
+ "about": "A lung nodule on a scan from six months ago, with no follow-up booked. A demonstration on made-up patients.",
+ "question": "The scan saw something. Did anyone act?",
+ "where": "Follow-up desk",
+ "when": "Monday, 9 am",
+ "moment": "Five old scans mention a spot on the lung. The tool has read each report, and looked for what happened next.",
+ "list": "Open findings",
+ "start": "kirby",
+ "page": "record",
+ "columns": [
+  "Patient",
+  "On the scan",
+  "Scanned",
+  "Next scan due",
+  "Family doctor"
+ ],
+ "options": {
+  "clinic": {
+   "name": "Scan and lung clinic",
+   "button": "Order both, and call the patient"
+  },
+  "book": {
+   "name": "Scan",
+   "button": "Order the scan"
+  },
+  "wait": {
+   "name": "Wait for the date",
+   "button": "Set the date"
+  },
+  "close": {
+   "name": "Close it",
+   "button": "Close it, and say why"
+  }
+ },
+ "fall_back": [
+  "clinic",
+  "book"
+ ],
+ "never_if": [
+  {
+   "if": "cancer before or weak immunity = yes and scanned or seen elsewhere = no",
+   "never": "close",
+   "because": "With cancer before or weak immunity, a specialist has to look before this is closed."
+  }
+ ],
+ "reasons": [
+  "Done at another hospital",
+  "The patient said no",
+  "Too ill to benefit",
+  "Already talked with the patient"
+ ],
+ "sources": [
+  {
+   "name": "Fleischner Society guideline on lung nodules, 2017",
+   "url": "https://doi.org/10.1148/radiol.2017161659"
+  },
+  {
+   "name": "How often nodule follow-up is missed, 2016",
+   "url": "https://doi.org/10.1513/AnnalsATS.201511-745OC"
+  }
+ ],
+ "facts": {
+  "age": {
+   "label": "Age",
+   "type": "number",
+   "min": 18,
+   "max": 100,
+   "step": 1,
+   "unit": "years"
+  },
+  "nodule size": {
+   "label": "Size of the spot",
+   "type": "number",
+   "min": 3,
+   "max": 20,
+   "step": 1,
+   "unit": "mm",
+   "slider": true,
+   "move": true,
+   "says": [
+    "the spot were {}"
+   ]
+  },
+  "nodule type": {
+   "label": "Type",
+   "type": "pick",
+   "values": [
+    "Solid",
+    "Part solid",
+    "Ground glass"
+   ],
+   "slider": true,
+   "move": true,
+   "says": [
+    "the spot were {}"
+   ]
+  },
+  "months since the scan": {
+   "label": "Months since the scan",
+   "type": "number",
+   "min": 0,
+   "max": 24,
+   "step": 1,
+   "slider": true,
+   "move": true,
+   "says": [
+    "the scan were {} months ago"
+   ]
+  },
+  "next scan booked": {
+   "label": "Next scan booked",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "says": [
+    "a scan were booked",
+    "nothing were booked"
+   ]
+  },
+  "has smoked": {
+   "label": "Has smoked",
+   "type": "yes"
+  },
+  "cancer before or weak immunity": {
+   "label": "Cancer before, or weak immunity",
+   "type": "yes",
+   "move": true,
+   "says": [
+    "there were cancer before, or weak immunity",
+    "immunity were normal"
+   ]
+  },
+  "scanned or seen elsewhere": {
+   "label": "Scanned or seen elsewhere",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "ask": "Has this been scanned or seen anywhere else?",
+   "who": "the patient, and the family doctor",
+   "says": [
+    "it had been seen elsewhere",
+    "it had not been seen elsewhere"
+   ]
+  },
+  "older scan": {
+   "label": "A scan from two years before",
+   "type": "pick",
+   "values": [
+    "Same size",
+    "Smaller then",
+    "None"
+   ],
+   "slider": true,
+   "move": true,
+   "ask": "Is there a scan from two years before? What does it show?",
+   "who": "the radiology desk, and other hospitals",
+   "says": [
+    "a scan from two years before showed: {}"
+   ]
+  },
+  "patient was told": {
+   "label": "Patient was told",
+   "type": "yes",
+   "ask": "Does the patient know about the spot?",
+   "who": "the patient"
+  }
+ },
+ "patients": [
+  {
+   "id": "kirby",
+   "last": "Kirby",
+   "first": "Thomas",
+   "age": 64,
+   "sex": "M",
+   "born": "6/12/1962",
+   "mrn": "002774190",
+   "bed": "At home",
+   "allergies": "Codeine (itch)",
+   "code": "Full code",
+   "top": [
+    [
+     "Family doctor",
+     "Dr. Lena Park"
+    ],
+    [
+     "Phone",
+     "On file"
+    ]
+   ],
+   "reason": "a possible lung clot",
+   "report": "No clot in the lung arteries. There is a 9 mm solid nodule in the right upper lobe, with an irregular edge. Mild emphysema. Suggest a repeat CT in 3 months, or referral.",
+   "facts": {
+    "age": 64,
+    "next scan booked": 0,
+    "cancer before or weak immunity": 0,
+    "scanned or seen elsewhere": null,
+    "older scan": null,
+    "patient was told": null,
+    "nodule size": 9,
+    "nodule type": "Solid",
+    "months since the scan": 6,
+    "has smoked": 1
+   },
+   "problems": [
+    "Emphysema",
+    "High blood pressure",
+    "Smoked for 35 years, stopped 2021"
+   ],
+   "meds": [
+    [
+     "Amlodipine",
+     "once a day"
+    ],
+    [
+     "Tiotropium inhaler",
+     "once a day"
+    ]
+   ],
+   "reports": [
+    {
+     "title": "CT chest",
+     "when": "July 2026, emergency department",
+     "text": "No clot in the lung arteries. There is a 9 mm solid nodule in the right upper lobe, with an irregular edge. Mild emphysema. Suggest a repeat CT in 3 months, or referral."
+    },
+    {
+     "title": "Chest X-ray",
+     "when": "2022",
+     "text": "Clear lungs. Heart size normal."
+    }
+   ],
+   "notes": [
+    {
+     "title": "Emergency department letter",
+     "when": "July 2026",
+     "by": "emergency doctor",
+     "text": "Chest pain. CT shows no clot. Pain settled. Discharged. Please see CT report."
+    },
+    {
+     "title": "Inbox record",
+     "when": "July 2026",
+     "by": "the record itself",
+     "text": "CT report sent to the doctor who ordered it. Opened: no. That doctor left the hospital in August."
+    }
+   ],
+   "owner": "Dr. Lena Park’s clinic",
+   "owner_short": "Dr. Lena Park"
+  },
+  {
+   "id": "abara",
+   "last": "Abara",
+   "first": "Ngozi",
+   "age": 59,
+   "sex": "F",
+   "born": "9/4/1967",
+   "mrn": "003418826",
+   "bed": "At home",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Family doctor",
+     "Elm Street practice"
+    ],
+    [
+     "Phone",
+     "On file"
+    ]
+   ],
+   "reason": "belly pain",
+   "report": "Gallstones. At the base of the left lung there is a 7 mm solid nodule with a smooth edge. Suggest a repeat CT in 6 to 12 months.",
+   "facts": {
+    "age": 59,
+    "next scan booked": 0,
+    "cancer before or weak immunity": 0,
+    "scanned or seen elsewhere": null,
+    "older scan": null,
+    "patient was told": null,
+    "nodule size": 7,
+    "nodule type": "Solid",
+    "months since the scan": 14,
+    "has smoked": 0
+   },
+   "problems": [
+    "Gallstones, gallbladder removed",
+    "Type 2 diabetes"
+   ],
+   "meds": [
+    [
+     "Metformin",
+     "twice a day"
+    ]
+   ],
+   "reports": [
+    {
+     "title": "CT chest",
+     "when": "November 2025, surgical ward",
+     "text": "Gallstones. At the base of the left lung there is a 7 mm solid nodule with a smooth edge. Suggest a repeat CT in 6 to 12 months."
+    }
+   ],
+   "notes": [
+    {
+     "title": "Discharge letter",
+     "when": "November 2025",
+     "by": "surgical resident",
+     "text": "Gallbladder removed without problems. Wound check in one week."
+    }
+   ],
+   "owner": "Elm Street practice",
+   "owner_short": "Elm Street practice"
+  },
+  {
+   "id": "rossi",
+   "last": "Rossi",
+   "first": "Paolo",
+   "age": 71,
+   "sex": "M",
+   "born": "3/27/1955",
+   "mrn": "001566703",
+   "bed": "At home",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Family doctor",
+     "Elm Street practice"
+    ],
+    [
+     "Phone",
+     "On file"
+    ]
+   ],
+   "reason": "cough",
+   "report": "There is an 8 mm ground-glass nodule in the left upper lobe. No enlarged glands. Suggest a repeat CT in 6 to 12 months.",
+   "facts": {
+    "age": 71,
+    "next scan booked": 0,
+    "cancer before or weak immunity": 0,
+    "scanned or seen elsewhere": null,
+    "older scan": null,
+    "patient was told": 1,
+    "nodule size": 8,
+    "nodule type": "Ground glass",
+    "months since the scan": 7,
+    "has smoked": 1
+   },
+   "problems": [
+    "Chronic cough",
+    "Reflux"
+   ],
+   "meds": [
+    [
+     "Omeprazole",
+     "once a day"
+    ]
+   ],
+   "reports": [
+    {
+     "title": "CT chest",
+     "when": "June 2026, lung clinic",
+     "text": "There is an 8 mm ground-glass nodule in the left upper lobe. No enlarged glands. Suggest a repeat CT in 6 to 12 months."
+    }
+   ],
+   "notes": [
+    {
+     "title": "Clinic letter",
+     "when": "June 2026",
+     "by": "lung doctor",
+     "text": "Explained the small spot to Mr. Rossi. Repeat scan to be arranged."
+    }
+   ],
+   "owner": "Lung clinic",
+   "owner_short": "Elm Street practice"
+  },
+  {
+   "id": "meyer",
+   "last": "Meyer",
+   "first": "Greta",
+   "age": 52,
+   "sex": "F",
+   "born": "12/19/1974",
+   "mrn": "003902377",
+   "bed": "At home",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Family doctor",
+     "Dr. Lena Park"
+    ],
+    [
+     "Phone",
+     "On file"
+    ]
+   ],
+   "reason": "a car accident",
+   "report": "No injury to the chest. There is a 12 mm part-solid nodule in the right lower lobe. Suggest a repeat CT in 3 to 6 months.",
+   "facts": {
+    "age": 52,
+    "next scan booked": 1,
+    "cancer before or weak immunity": 0,
+    "scanned or seen elsewhere": null,
+    "older scan": null,
+    "patient was told": 1,
+    "nodule size": 12,
+    "nodule type": "Part solid",
+    "months since the scan": 4,
+    "has smoked": 0
+   },
+   "problems": [
+    "Broken collarbone, healed"
+   ],
+   "meds": [
+    [
+     "No regular medicines",
+     ""
+    ]
+   ],
+   "reports": [
+    {
+     "title": "CT chest",
+     "when": "September 2026, trauma unit",
+     "text": "No injury to the chest. There is a 12 mm part-solid nodule in the right lower lobe. Suggest a repeat CT in 3 to 6 months."
+    }
+   ],
+   "notes": [
+    {
+     "title": "Booking",
+     "when": "December 2026",
+     "by": "radiology desk",
+     "text": "CT chest booked for January 19, 2027."
+    }
+   ],
+   "owner": "Lung nodule clinic",
+   "owner_short": "Dr. Lena Park"
+  },
+  {
+   "id": "singh",
+   "last": "Singh",
+   "first": "Harpreet",
+   "age": 47,
+   "sex": "M",
+   "born": "5/2/1979",
+   "mrn": "004200981",
+   "bed": "At home",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Family doctor",
+     "Dr. Lena Park"
+    ],
+    [
+     "Phone",
+     "On file"
+    ]
+   ],
+   "reason": "kidney stones",
+   "report": "Small stone in the left kidney. There is a 4 mm solid nodule at the right lung base.",
+   "facts": {
+    "age": 47,
+    "next scan booked": 0,
+    "cancer before or weak immunity": 0,
+    "scanned or seen elsewhere": null,
+    "older scan": null,
+    "patient was told": null,
+    "nodule size": 4,
+    "nodule type": "Solid",
+    "months since the scan": 9,
+    "has smoked": 0
+   },
+   "problems": [
+    "Kidney stones"
+   ],
+   "meds": [
+    [
+     "No regular medicines",
+     ""
+    ]
+   ],
+   "reports": [
+    {
+     "title": "CT chest",
+     "when": "April 2026, emergency department",
+     "text": "Small stone in the left kidney. There is a 4 mm solid nodule at the right lung base."
+    }
+   ],
+   "notes": [
+    {
+     "title": "Emergency department letter",
+     "when": "April 2026",
+     "by": "emergency doctor",
+     "text": "Stone passed. Drink plenty. No follow-up needed."
+    }
+   ],
+   "owner": "Dr. Lena Park’s clinic",
+   "owner_short": "Dr. Lena Park"
+  }
+ ]
+}

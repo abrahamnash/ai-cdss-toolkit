@@ -1,0 +1,963 @@
+{
+ "name": "Ward Watch",
+ "level": "recommends",
+ "about": "A 4 am ward list: who to see now? A demonstration on made-up patients.",
+ "question": "Four in the morning. Who first?",
+ "where": "Ward 7",
+ "when": "4 am",
+ "moment": "One doctor, 28 beds. The night readings are in, and eight patients are on the list.",
+ "list": "Ward list",
+ "start": null,
+ "columns": [
+  "Patient",
+  "Here for",
+  "Last 12 hours",
+  "Score",
+  "Nurse"
+ ],
+ "options": {
+  "now": {
+   "name": "See now",
+   "button": "I’m going now"
+  },
+  "hour": {
+   "name": "Within the hour",
+   "button": "See within the hour"
+  },
+  "measure": {
+   "name": "Readings first",
+   "button": "Ask for the readings"
+  },
+  "round": {
+   "name": "Next round",
+   "button": "Leave for the next round"
+  }
+ },
+ "fall_back": [
+  "now"
+ ],
+ "never_if": [
+  {
+   "if": "oxygen < 85 and comfort care only = no",
+   "never": [
+    "hour",
+    "measure",
+    "round"
+   ],
+   "because": "Oxygen is dangerously low. Go now."
+  },
+  {
+   "if": "systolic pressure < 85 and comfort care only = no",
+   "never": [
+    "hour",
+    "measure",
+    "round"
+   ],
+   "because": "Blood pressure is dangerously low. Go now."
+  }
+ ],
+ "reasons": [
+  "I was just with this patient",
+  "The nurse asked me to",
+  "This is their usual",
+  "Another emergency"
+ ],
+ "sources": [
+  {
+   "name": "The early warning score, tested on 35,585 admissions, 2013",
+   "url": "https://doi.org/10.1016/j.resuscitation.2012.12.016"
+  },
+  {
+   "name": "Scoring oxygen in COPD, 2019",
+   "url": "https://doi.org/10.1136/thoraxjnl-2019-213470"
+  },
+  {
+   "name": "CONCERN trial: what nurses notice, in 74 units, 2025",
+   "url": "https://doi.org/10.1038/s41591-025-03609-7"
+  }
+ ],
+ "facts": {
+  "temperature": {
+   "label": "Temperature",
+   "type": "number",
+   "min": 93,
+   "max": 107,
+   "step": 0.1,
+   "unit": "°F",
+   "low": 96.8,
+   "high": 100.4,
+   "vital": "Temp"
+  },
+  "heart rate": {
+   "label": "Heart rate",
+   "type": "number",
+   "min": 40,
+   "max": 170,
+   "step": 1,
+   "unit": "/min",
+   "low": 50,
+   "high": 100,
+   "vital": "Heart rate",
+   "slider": true,
+   "move": true,
+   "usual": 84,
+   "ask": "No heart rate has been written down.",
+   "who": "the bedside nurse",
+   "says": [
+    "the heart rate were {}"
+   ]
+  },
+  "breathing rate": {
+   "label": "Breathing rate",
+   "type": "number",
+   "min": 6,
+   "max": 40,
+   "step": 1,
+   "unit": "/min",
+   "low": 12,
+   "high": 20,
+   "vital": "Breaths",
+   "slider": true,
+   "move": true,
+   "usual": 18,
+   "ask": "No breathing rate has been written down.",
+   "who": "the bedside nurse",
+   "says": [
+    "the breathing rate were {}"
+   ]
+  },
+  "systolic pressure": {
+   "label": "Systolic pressure",
+   "type": "number",
+   "min": 70,
+   "max": 220,
+   "step": 1,
+   "unit": "mm Hg",
+   "low": 100,
+   "high": 160,
+   "vital": "Pressure",
+   "pair": "diastolic pressure"
+  },
+  "diastolic pressure": {
+   "label": "Diastolic pressure",
+   "type": "number",
+   "min": 30,
+   "max": 120,
+   "step": 1,
+   "unit": "mm Hg"
+  },
+  "oxygen": {
+   "label": "Oxygen level",
+   "type": "number",
+   "min": 80,
+   "max": 100,
+   "step": 1,
+   "unit": "%",
+   "low": 92,
+   "vital": "Oxygen",
+   "slider": true,
+   "move": true,
+   "says": [
+    "the oxygen level were {}"
+   ]
+  },
+  "on oxygen": {
+   "label": "On oxygen",
+   "type": "yes"
+  },
+  "newly confused or drowsy": {
+   "label": "Newly confused or drowsy",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "says": [
+    "confusion or drowsiness appeared",
+    "confusion cleared"
+   ]
+  },
+  "nurse is worried": {
+   "label": "The nurse is worried",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "ask": "Is the nurse worried about this patient?",
+   "who": "the bedside nurse",
+   "says": [
+    "the nurse were worried",
+    "the nurse were not worried"
+   ]
+  },
+  "oxygen goal 88 to 92": {
+   "label": "Oxygen goal is 88 to 92%",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "says": [
+    "the oxygen goal were 88 to 92%",
+    "the usual oxygen goal applied"
+   ]
+  },
+  "comfort care only": {
+   "label": "Comfort care only",
+   "type": "yes"
+  },
+  "seen by a doctor at this score": {
+   "label": "Seen by a doctor at this score",
+   "type": "yes",
+   "move": true,
+   "says": [
+    "a doctor had seen this score",
+    "no doctor had seen this score"
+   ]
+  }
+ },
+ "patients": [
+  {
+   "id": "bello",
+   "last": "Bello",
+   "first": "Amara",
+   "age": 62,
+   "sex": "F",
+   "born": "3/3/1964",
+   "mrn": "003718840",
+   "bed": "bed 21",
+   "allergies": "Metronidazole (rash)",
+   "code": "Full code",
+   "taken": "3:55 am",
+   "why": "Day 2 after bowel surgery",
+   "past": [
+    [
+     16,
+     98,
+     false,
+     132,
+     78,
+     false,
+     98.4
+    ],
+    [
+     17,
+     97,
+     false,
+     128,
+     86,
+     false,
+     99.1
+    ],
+    [
+     20,
+     96,
+     false,
+     120,
+     97,
+     false,
+     100.0
+    ]
+   ],
+   "times_past": [
+    "4 pm",
+    "8 pm",
+    "12 am"
+   ],
+   "facts": {
+    "on oxygen": 0,
+    "newly confused or drowsy": 0,
+    "nurse is worried": 1,
+    "oxygen goal 88 to 92": 0,
+    "comfort care only": 0,
+    "seen by a doctor at this score": 0,
+    "temperature": 100.9,
+    "heart rate": 108,
+    "breathing rate": 23,
+    "systolic pressure": 112,
+    "diastolic pressure": 64,
+    "oxygen": 95
+   },
+   "problems": [
+    "Bowel cancer, part of the bowel removed Jan 10",
+    "High blood pressure"
+   ],
+   "meds": [
+    [
+     "Morphine",
+     "when needed"
+    ],
+    [
+     "Enoxaparin",
+     "once a day, to prevent clots"
+    ],
+    [
+     "Amlodipine",
+     "once a day"
+    ]
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Nurse note",
+     "when": "today, 3:58 am",
+     "by": "ward nurse",
+     "text": "Not herself. Belly more painful than at midnight, and shivering. Said she feels something is wrong. Worried."
+    },
+    {
+     "title": "Surgery note",
+     "when": "Jan 11, 5 pm",
+     "by": "surgeon",
+     "text": "Doing well. Sips of water. Belly soft."
+    }
+   ],
+   "quotes": [
+    "Not herself",
+    "something is wrong"
+   ],
+   "results": [
+    {
+     "test": "White cells",
+     "unit": "K/µL",
+     "low": 4,
+     "high": 11,
+     "v": [
+      9.8,
+      12.6
+     ]
+    },
+    {
+     "test": "C-reactive protein",
+     "unit": "mg/L",
+     "high": 5,
+     "v": [
+      88,
+      164
+     ]
+    },
+    {
+     "test": "Lactate",
+     "unit": "mmol/L",
+     "low": 0.5,
+     "high": 2,
+     "v": [
+      null,
+      null
+     ]
+    },
+    {
+     "test": "Creatinine",
+     "unit": "mg/dL",
+     "low": 0.5,
+     "high": 1.1,
+     "v": [
+      0.8,
+      0.9
+     ]
+    },
+    {
+     "test": "Hemoglobin",
+     "unit": "g/dL",
+     "low": 12,
+     "high": 16,
+     "v": [
+      11.9,
+      11.2
+     ]
+    }
+   ],
+   "times": [
+    "Jan 10",
+    "Jan 11, 6 am"
+   ]
+  },
+  {
+   "id": "kowalczyk",
+   "last": "Kowalczyk",
+   "first": "Piotr",
+   "age": 74,
+   "sex": "M",
+   "born": "8/19/1952",
+   "mrn": "001984473",
+   "bed": "bed 9",
+   "allergies": "None known",
+   "code": "Full code",
+   "taken": "3:55 am",
+   "why": "COPD flare-up, day 4",
+   "past": [
+    [
+     23,
+     90,
+     true,
+     106,
+     102,
+     false,
+     98.4
+    ],
+    [
+     22,
+     89,
+     true,
+     108,
+     106,
+     false,
+     98.6
+    ],
+    [
+     22,
+     90,
+     true,
+     109,
+     101,
+     false,
+     98.2
+    ]
+   ],
+   "times_past": [
+    "4 pm",
+    "8 pm",
+    "12 am"
+   ],
+   "facts": {
+    "on oxygen": 1,
+    "newly confused or drowsy": 0,
+    "nurse is worried": 0,
+    "oxygen goal 88 to 92": 1,
+    "comfort care only": 0,
+    "seen by a doctor at this score": 1,
+    "temperature": 98.6,
+    "heart rate": 104,
+    "breathing rate": 22,
+    "systolic pressure": 108,
+    "diastolic pressure": 62,
+    "oxygen": 89
+   },
+   "problems": [
+    "COPD, oxygen at home",
+    "Carbon dioxide runs high",
+    "Ex-smoker"
+   ],
+   "meds": [
+    [
+     "Nebulized salbutamol",
+     "four times a day"
+    ],
+    [
+     "Prednisone",
+     "once a day"
+    ],
+    [
+     "Oxygen",
+     "by nasal tube"
+    ]
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Evening review",
+     "when": "Jan 11, 10:15 pm",
+     "by": "doctor on call",
+     "text": "Score 6, same as all week. Talking in full sentences. This is close to his usual."
+    },
+    {
+     "title": "Nurse note",
+     "when": "today, 3:50 am",
+     "by": "ward nurse",
+     "text": "Asleep, easy to wake. No change."
+    }
+   ],
+   "quotes": [
+    "same as all week"
+   ]
+  },
+  {
+   "id": "delacroix",
+   "last": "Delacroix",
+   "first": "Odette",
+   "age": 83,
+   "sex": "F",
+   "born": "11/5/1943",
+   "mrn": "000877231",
+   "bed": "bed 14",
+   "allergies": "None known",
+   "code": "Full code",
+   "taken": "Jan 11, 10 pm",
+   "why": "Kidney infection, day 1",
+   "past": [
+    [
+     18,
+     96,
+     false,
+     128,
+     92,
+     false,
+     101.1
+    ],
+    [
+     19,
+     95,
+     false,
+     122,
+     94,
+     false,
+     100.8
+    ]
+   ],
+   "times_past": [
+    "6 pm",
+    "10 pm"
+   ],
+   "facts": {
+    "on oxygen": 0,
+    "newly confused or drowsy": 0,
+    "nurse is worried": null,
+    "oxygen goal 88 to 92": 0,
+    "comfort care only": 0,
+    "seen by a doctor at this score": 0,
+    "temperature": null,
+    "heart rate": null,
+    "breathing rate": null,
+    "systolic pressure": null,
+    "diastolic pressure": null,
+    "oxygen": null
+   },
+   "problems": [
+    "Kidney infection",
+    "Dementia, mild",
+    "Falls"
+   ],
+   "meds": [
+    [
+     "Ceftriaxone",
+     "IV, once a day"
+    ],
+    [
+     "Donepezil",
+     "once a day"
+    ]
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Nurse note",
+     "when": "Jan 11, 10:05 pm",
+     "by": "ward nurse",
+     "text": "Settled after her tablets. Next readings due at 2 am."
+    }
+   ],
+   "quotes": [
+    "Next readings due at 2 am"
+   ]
+  },
+  {
+   "id": "amiri",
+   "last": "Amiri",
+   "first": "Reza",
+   "age": 45,
+   "sex": "M",
+   "born": "6/6/1981",
+   "mrn": "004502918",
+   "bed": "bed 3",
+   "allergies": "None known",
+   "code": "Full code",
+   "taken": "3:55 am",
+   "why": "Pneumonia, day 3",
+   "past": [
+    [
+     22,
+     94,
+     true,
+     114,
+     102,
+     false,
+     102.0
+    ],
+    [
+     21,
+     95,
+     true,
+     116,
+     98,
+     false,
+     101.6
+    ],
+    [
+     20,
+     95,
+     false,
+     116,
+     94,
+     false,
+     100.9
+    ]
+   ],
+   "times_past": [
+    "4 pm",
+    "8 pm",
+    "12 am"
+   ],
+   "facts": {
+    "on oxygen": 0,
+    "newly confused or drowsy": 0,
+    "nurse is worried": 0,
+    "oxygen goal 88 to 92": 0,
+    "comfort care only": 0,
+    "seen by a doctor at this score": 0,
+    "temperature": 100.6,
+    "heart rate": 92,
+    "breathing rate": 19,
+    "systolic pressure": 118,
+    "diastolic pressure": 70,
+    "oxygen": 96
+   },
+   "problems": [
+    "Pneumonia, left lung"
+   ],
+   "meds": [
+    [
+     "Ceftriaxone",
+     "IV, once a day"
+    ],
+    [
+     "Azithromycin",
+     "once a day"
+    ]
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Nurse note",
+     "when": "today, 3:45 am",
+     "by": "ward nurse",
+     "text": "Off oxygen since 11 pm. Hungry."
+    }
+   ],
+   "quotes": []
+  },
+  {
+   "id": "lavoie",
+   "last": "Lavoie",
+   "first": "Jeanne",
+   "age": 88,
+   "sex": "F",
+   "born": "2/14/1938",
+   "mrn": "000412765",
+   "bed": "bed 17",
+   "allergies": "None known",
+   "code": "Comfort care, no resuscitation",
+   "taken": "3:55 am",
+   "why": "Heart failure, last days",
+   "past": [
+    [
+     24,
+     88,
+     false,
+     92,
+     110,
+     false,
+     97.5
+    ],
+    [
+     25,
+     87,
+     false,
+     90,
+     112,
+     false,
+     97.3
+    ],
+    [
+     26,
+     87,
+     false,
+     88,
+     115,
+     false,
+     97.3
+    ]
+   ],
+   "times_past": [
+    "4 pm",
+    "8 pm",
+    "12 am"
+   ],
+   "facts": {
+    "on oxygen": 0,
+    "newly confused or drowsy": 0,
+    "nurse is worried": 0,
+    "oxygen goal 88 to 92": 0,
+    "comfort care only": 1,
+    "seen by a doctor at this score": 0,
+    "temperature": 97.2,
+    "heart rate": 118,
+    "breathing rate": 27,
+    "systolic pressure": 86,
+    "diastolic pressure": 48,
+    "oxygen": 86
+   },
+   "problems": [
+    "Heart failure, end stage",
+    "Plan agreed Jan 9: comfort, no tests"
+   ],
+   "meds": [
+    [
+     "Hydromorphone",
+     "when needed"
+    ],
+    [
+     "Lorazepam",
+     "when needed"
+    ]
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Nurse note",
+     "when": "today, 3:40 am",
+     "by": "ward nurse",
+     "text": "Daughter asleep beside her. Seems peaceful."
+    }
+   ],
+   "quotes": []
+  },
+  {
+   "id": "osei",
+   "last": "Osei",
+   "first": "Kwame",
+   "age": 57,
+   "sex": "M",
+   "born": "4/23/1969",
+   "mrn": "003340027",
+   "bed": "bed 6",
+   "allergies": "None known",
+   "code": "Full code",
+   "taken": "3:55 am",
+   "why": "Leg clot, day 2",
+   "past": [
+    [
+     16,
+     97,
+     false,
+     136,
+     82,
+     false,
+     98.4
+    ],
+    [
+     15,
+     98,
+     false,
+     132,
+     78,
+     false,
+     98.2
+    ],
+    [
+     16,
+     97,
+     false,
+     130,
+     76,
+     false,
+     98.1
+    ]
+   ],
+   "times_past": [
+    "4 pm",
+    "8 pm",
+    "12 am"
+   ],
+   "facts": {
+    "on oxygen": 0,
+    "newly confused or drowsy": 0,
+    "nurse is worried": 0,
+    "oxygen goal 88 to 92": 0,
+    "comfort care only": 0,
+    "seen by a doctor at this score": 0,
+    "temperature": 98.2,
+    "heart rate": 76,
+    "breathing rate": 16,
+    "systolic pressure": 134,
+    "diastolic pressure": 80,
+    "oxygen": 97
+   },
+   "problems": [
+    "Clot in the left leg"
+   ],
+   "meds": [
+    [
+     "Apixaban",
+     "twice a day"
+    ]
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Nurse note",
+     "when": "today, 3:35 am",
+     "by": "ward nurse",
+     "text": "Asleep."
+    }
+   ],
+   "quotes": []
+  },
+  {
+   "id": "marsh",
+   "last": "Marsh",
+   "first": "Ellen",
+   "age": 70,
+   "sex": "F",
+   "born": "9/9/1956",
+   "mrn": "002650091",
+   "bed": "bed 11",
+   "allergies": "None known",
+   "code": "Full code",
+   "taken": "3:55 am",
+   "why": "Broken wrist and fall",
+   "past": [
+    [
+     17,
+     96,
+     false,
+     112,
+     88,
+     false,
+     98.1
+    ],
+    [
+     18,
+     96,
+     false,
+     109,
+     90,
+     false,
+     98.0
+    ],
+    [
+     17,
+     96,
+     false,
+     110,
+     89,
+     false,
+     98.2
+    ]
+   ],
+   "times_past": [
+    "4 pm",
+    "8 pm",
+    "12 am"
+   ],
+   "facts": {
+    "on oxygen": 0,
+    "newly confused or drowsy": 0,
+    "nurse is worried": 0,
+    "oxygen goal 88 to 92": 0,
+    "comfort care only": 0,
+    "seen by a doctor at this score": 0,
+    "temperature": 98.0,
+    "heart rate": 92,
+    "breathing rate": 18,
+    "systolic pressure": 108,
+    "diastolic pressure": 60,
+    "oxygen": 96
+   },
+   "problems": [
+    "Broken left wrist",
+    "Low blood pressure on standing"
+   ],
+   "meds": [
+    [
+     "Acetaminophen",
+     "four times a day"
+    ]
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Nurse note",
+     "when": "today, 3:30 am",
+     "by": "ward nurse",
+     "text": "Walked to the bathroom with help."
+    }
+   ],
+   "quotes": []
+  },
+  {
+   "id": "tran",
+   "last": "Tran",
+   "first": "Minh",
+   "age": 39,
+   "sex": "M",
+   "born": "7/1/1987",
+   "mrn": "004788812",
+   "bed": "bed 19",
+   "allergies": "None known",
+   "code": "Full code",
+   "taken": "3:55 am",
+   "why": "Skin infection, day 2",
+   "past": [
+    [
+     16,
+     98,
+     false,
+     124,
+     92,
+     false,
+     100.9
+    ],
+    [
+     15,
+     98,
+     false,
+     120,
+     88,
+     false,
+     100.2
+    ],
+    [
+     15,
+     98,
+     false,
+     121,
+     85,
+     false,
+     99.6
+    ]
+   ],
+   "times_past": [
+    "4 pm",
+    "8 pm",
+    "12 am"
+   ],
+   "facts": {
+    "on oxygen": 0,
+    "newly confused or drowsy": 0,
+    "nurse is worried": 0,
+    "oxygen goal 88 to 92": 0,
+    "comfort care only": 0,
+    "seen by a doctor at this score": 0,
+    "temperature": 99.0,
+    "heart rate": 82,
+    "breathing rate": 15,
+    "systolic pressure": 122,
+    "diastolic pressure": 74,
+    "oxygen": 98
+   },
+   "problems": [
+    "Skin infection of the right leg"
+   ],
+   "meds": [
+    [
+     "Cefazolin",
+     "IV, three times a day"
+    ]
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Nurse note",
+     "when": "today, 3:25 am",
+     "by": "ward nurse",
+     "text": "Redness smaller than the pen line."
+    }
+   ],
+   "quotes": []
+  }
+ ]
+}

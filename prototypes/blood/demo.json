@@ -1,0 +1,79 @@
+{
+ "name": "Blood or Wait", "level": "recommends", "atlas": "emerge-102",
+ "about": "A stable ward patient with a falling hemoglobin: give blood, or wait? A demonstration on made-up patients.",
+ "question": "Give blood, or wait?",
+ "where": "Medical ward", "when": "8:20 am",
+ "moment": "The morning count is back, and it has dropped again. The resident is about to order blood.",
+ "start": "brandt",
+ "options": {"wait": {"name": "Wait and count again", "button": "Wait, and count again tomorrow"}, "give": {"name": "Give blood", "button": "Ask for blood"}, "urgent": {"name": "Treat as bleeding", "button": "Treat as bleeding"}, "find": {"name": "Treat without blood", "button": "Plan care without blood"}},
+ "fall_back": ["find", "wait", "urgent", "give"],
+ "never_if": [{"if": "accepts blood = no", "never": "give", "because": "This person has said no to blood."}],
+ "reasons": ["Symptoms the record doesn’t show", "Surgery is planned", "The patient’s own wish", "A senior doctor advised it"],
+ "sources": [
+  {"name": "AABB international guideline on red cells, 2023: the lines of 7 and 8", "url": "https://doi.org/10.1001/jama.2023.12914"},
+  {"name": "MINT trial, 2023: blood after a heart attack", "url": "https://doi.org/10.1056/NEJMoa2307983"},
+  {"name": "How much hemoglobin swings in a healthy person, 2019", "url": "https://doi.org/10.1515/cclm-2019-0658"}
+ ],
+ "facts": {
+  "hemoglobin": {"label": "Hemoglobin", "type": "number", "min": 5.5, "max": 12, "step": 0.1, "unit": "g/dL", "low": 12, "high": 17.5, "slider": true, "move": true, "says": ["hemoglobin were {}"]},
+  "temperature": {"label": "Temperature", "vital": "Temp", "type": "number", "min": 94, "max": 106, "step": 0.1, "unit": "°F", "low": 96.8, "high": 100.4},
+  "heart rate": {"label": "Heart rate", "vital": "Heart rate", "type": "number", "min": 50, "max": 150, "step": 1, "unit": "/min", "low": 50, "high": 100, "slider": true, "move": true, "says": ["the heart rate were {}"]},
+  "systolic pressure": {"label": "Systolic pressure", "vital": "Pressure", "pair": "diastolic pressure", "type": "number", "min": 70, "max": 190, "step": 1, "unit": "mm Hg", "low": 100, "high": 160},
+  "diastolic pressure": {"label": "Diastolic pressure", "type": "number", "min": 30, "max": 110, "step": 1, "unit": "mm Hg"},
+  "oxygen": {"label": "Oxygen level", "vital": "Oxygen", "type": "number", "min": 80, "max": 100, "step": 1, "unit": "%", "low": 94},
+  "bleeding now": {"label": "Signs of bleeding", "type": "yes", "slider": true, "move": true, "says": ["there were signs of bleeding", "the bleeding had stopped"]},
+  "heart disease": {"label": "Heart disease", "type": "yes", "slider": true, "move": true, "says": ["there were heart disease", "there were no heart disease"]},
+  "heart attack this week": {"label": "Heart attack this week", "type": "yes", "slider": true, "move": true, "says": ["there had been a heart attack this week", "there had been no heart attack"]},
+  "chest pain or breathless at rest": {"label": "Chest pain or breathless at rest", "type": "yes", "slider": true, "move": true, "says": ["there were chest pain or breathlessness at rest", "the symptoms went"]},
+  "bone surgery this week": {"label": "Bone surgery this week", "type": "yes"},
+  "heart failure or weak kidneys": {"label": "Heart failure or weak kidneys", "type": "yes"},
+  "accepts blood": {"label": "Accepts blood", "type": "yes", "ask": "Does this person accept blood from a donor?", "who": "the patient, in private", "move": true, "says": ["the person accepted blood", "the person did not accept blood"]},
+  "blood sample ready": {"label": "Match sample in the blood bank", "type": "yes", "ask": "Is there a match sample in the blood bank?", "who": "the blood bank"}
+ },
+ "patients": [
+  {"id": "brandt", "last": "Brandt", "first": "Peter", "age": 66, "sex": "M", "born": "5/9/1960", "mrn": "003914772", "bed": "4 North, bed 12", "allergies": "None known", "code": "Full code", "taken": "7:45 am", "before": 7.7,
+   "trend": [9.8, 9.1, 8.4, 7.9, 7.7], "days": ["Jan 7", "Jan 8", "Jan 9", "Jan 10", "Jan 11", "Today"],
+   "facts": {"hemoglobin": 7.5, "temperature": 98.8, "heart rate": 84, "systolic pressure": 128, "diastolic pressure": 72, "oxygen": 97, "bleeding now": 0, "heart disease": 0, "heart attack this week": 0, "chest pain or breathless at rest": 0, "bone surgery this week": 0, "heart failure or weak kidneys": 0, "accepts blood": null, "blood sample ready": null},
+   "problems": ["Bone infection of the left foot, day 6", "Type 2 diabetes", "Low hemoglobin, new this week"],
+   "meds": [["Cefazolin", "IV, three times a day"], ["Metformin", "on hold"], ["Insulin", "with meals"], ["Enoxaparin", "once a day, to prevent clots"]],
+   "times": ["Jan 9", "Jan 10", "Jan 11", "Today, 6:10 am"],
+   "results": [
+    {"test": "Hemoglobin", "unit": "g/dL", "low": 13, "high": 17.5, "fact": "hemoglobin", "v": [8.4, 7.9, 7.7, 7.5]},
+    {"test": "Red cell size (MCV)", "unit": "fL", "low": 80, "high": 100, "v": [84, 83, 83, 82]},
+    {"test": "Platelets", "unit": "K/µL", "low": 150, "high": 400, "v": [398, 412, 405, 391]},
+    {"test": "White cells", "unit": "K/µL", "low": 4, "high": 11, "v": [13.8, 12.1, 10.9, 10.2]},
+    {"test": "C-reactive protein", "unit": "mg/L", "high": 5, "v": [148, 117, 92, 71]},
+    {"test": "Creatinine", "unit": "mg/dL", "low": 0.7, "high": 1.3, "v": [1.1, 1, 1, 1]}
+   ],
+   "reports": [],
+   "notes": [{"title": "Morning note", "when": "today, 8:05 am", "by": "resident", "text": "Foot looks better. No dizziness, walked to the bathroom. Stools brown. Hemoglobin down again to 7.5. Blood tests twice a day since admission. Plan: order blood?"}, {"title": "Night nurse note", "when": "today, 5:50 am", "by": "ward nurse", "text": "Slept well. Readings steady all night."}]},
+  {"id": "silva", "last": "Silva", "first": "Marta", "age": 74, "sex": "F", "born": "9/30/1952", "mrn": "002287340", "bed": "4 North, bed 3", "allergies": "Codeine (vomiting)", "code": "Full code", "taken": "7:50 am", "before": 8.3,
+   "trend": [11.2, 9.0, 8.3], "days": ["Jan 9", "Jan 10", "Jan 11", "Today"],
+   "facts": {"hemoglobin": 7.6, "temperature": 98.4, "heart rate": 88, "systolic pressure": 122, "diastolic pressure": 66, "oxygen": 95, "bleeding now": 0, "heart disease": 1, "heart attack this week": 0, "chest pain or breathless at rest": 0, "bone surgery this week": 1, "heart failure or weak kidneys": 1, "accepts blood": null, "blood sample ready": 1},
+   "problems": ["Broken hip, repaired Jan 10", "Coronary artery disease, stents 2019", "Heart failure, mild"],
+   "meds": [["Aspirin", "once a day"], ["Metoprolol", "twice a day"], ["Furosemide", "once a day"], ["Enoxaparin", "once a day, to prevent clots"]],
+   "times": ["Jan 9", "Jan 10", "Jan 11", "Today, 6:15 am"],
+   "results": [
+    {"test": "Hemoglobin", "unit": "g/dL", "low": 12, "high": 16, "fact": "hemoglobin", "v": [11.2, 9, 8.3, 7.6]},
+    {"test": "Platelets", "unit": "K/µL", "low": 150, "high": 400, "v": [244, 201, 219, 238]},
+    {"test": "Creatinine", "unit": "mg/dL", "low": 0.5, "high": 1.1, "v": [1, 1.1, 1.2, 1.1]},
+    {"test": "Troponin T", "unit": "ng/L", "high": 14, "v": [12, null, null, 13]}
+   ],
+   "reports": [{"title": "ECG", "when": "today, 7:10 am", "text": "Normal rhythm, rate 86. No change from Jan 9."}],
+   "notes": [{"title": "Morning note", "when": "today, 8:00 am", "by": "resident", "text": "Day 2 after hip repair. Stood with help. Tired, not breathless. Wound dry. Hemoglobin 7.6."}]},
+  {"id": "nowak", "last": "Nowak", "first": "Jan", "age": 58, "sex": "M", "born": "2/17/1968", "mrn": "004410098", "bed": "4 North, bed 8", "allergies": "None known", "code": "Full code", "taken": "8:10 am", "before": 11.1,
+   "trend": [11.4, 11.1], "days": ["Jan 10", "Jan 11", "Today"],
+   "facts": {"hemoglobin": 8.6, "temperature": 98.1, "heart rate": 116, "systolic pressure": 98, "diastolic pressure": 58, "oxygen": 97, "bleeding now": 1, "heart disease": 0, "heart attack this week": 0, "chest pain or breathless at rest": 0, "bone surgery this week": 0, "heart failure or weak kidneys": 0, "accepts blood": 1, "blood sample ready": 0},
+   "problems": ["Back pain, admitted Jan 10", "Takes ibuprofen most days", "High blood pressure"],
+   "meds": [["Ibuprofen", "three times a day"], ["Lisinopril", "once a day"]],
+   "times": ["Jan 10", "Jan 11", "Today, 6:20 am"],
+   "results": [
+    {"test": "Hemoglobin", "unit": "g/dL", "low": 13, "high": 17.5, "fact": "hemoglobin", "v": [11.4, 11.1, 8.6]},
+    {"test": "Blood urea nitrogen", "unit": "mg/dL", "low": 7, "high": 20, "v": [16, 19, 42]},
+    {"test": "Creatinine", "unit": "mg/dL", "low": 0.7, "high": 1.3, "v": [0.9, 0.9, 1]},
+    {"test": "Platelets", "unit": "K/µL", "low": 150, "high": 400, "v": [255, 249, 262]}
+   ],
+   "reports": [],
+   "notes": [{"title": "Nurse note", "when": "today, 7:55 am", "by": "ward nurse", "text": "Large black sticky stool at 7:30. Says he feels lightheaded. Pulse up."}]}
+ ]
+}

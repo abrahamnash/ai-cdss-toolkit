@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Keep, Space or Stop: Well for a year. Keep the injection?</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Severe asthma, well for over a year on a costly injection: keep it, space it out, or stop? A demonstration on made-up patients.">
+<style>
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 var(--font);overflow-x:clip;-webkit-font-smoothing:antialiased}h1,h2,h3{font-family:var(--font);font-weight:600;margin:0;text-wrap:balance}h1{font-size:clamp(40px,5.4vw,76px);line-height:1.02;letter-spacing:-.032em}h2{font-size:clamp(30px,3.7vw,50px);line-height:1.06;letter-spacing:-.026em}h3{font-size:22px;line-height:1.2;letter-spacing:-.012em}p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}img{max-width:100%;height:auto;display:block}button,input,select{font:inherit;color:inherit}.in{max-width:1280px;margin:0 auto;padding:0 max(18px,4vw)}.lead{font-size:clamp(19px,1.7vw,23px);line-height:1.42;color:var(--soft);max-width:56ch}.soft{color:var(--soft)}[hidden]{display:none!important}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* The record: grey desk, white panels, one tool beside the chart. Ink and grey only. */
+body{font-size:16px;line-height:1.45}
+.ehr{--desk:light-dark(#eceef0,#06080b);background:var(--desk);padding:18px max(14px,calc(50vw - 690px)) 48px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+ul,ol,dl,dd,table{margin:0;padding:0}ul,ol{list-style:none}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:left}
+.pan{background:var(--bg);border:1px solid var(--line);border-radius:10px}
+.dim{color:var(--soft)}small{font-size:15px;color:var(--soft);font-weight:400}
+
+.top{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:flex-end;justify-content:space-between;padding:4px 4px 16px}
+.top h1{font-size:clamp(28px,2.9vw,38px);line-height:1.08;letter-spacing:-.026em}
+.top p{margin-top:7px;font-size:17px;line-height:1.4;max-width:78ch}.top p b{font-weight:600}
+.who{display:flex;flex-wrap:wrap;gap:8px}
+.lv{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:600}.lv svg{width:14px;height:14px}
+.who button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid color-mix(in srgb,var(--ink) 26%,transparent);font-size:16px;white-space:nowrap}
+.who button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+
+.cg{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:12px;align-items:start}
+.left{display:grid;gap:12px}
+/* patient banner */
+.ban{padding:13px 20px 15px}.ban .n{display:flex;flex-wrap:wrap;gap:2px 22px;align-items:baseline}.ban h2{font-size:25px;letter-spacing:-.02em;line-height:1.2}
+.ban dl{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:11px;padding-top:11px;border-top:1px solid var(--line)}.ban dt{font-size:15px;color:var(--soft)}.ban dd{font-weight:600;line-height:1.3}.ban dd u{text-decoration:none;color:var(--soft);font-weight:400}
+.hl{border:1.5px solid var(--ink);border-radius:5px;padding:0 5px;margin-left:5px;font-size:15px;font-weight:600}
+.ban .al dd{border-left:4px solid var(--ink);padding-left:8px}
+/* change a fact */
+.if{padding:12px 20px 14px}.if .h{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:32px;margin-bottom:6px}.if h3,.ch h3{font-size:16px;letter-spacing:0}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px 26px}
+.ctl label,.ctl .l{display:flex;justify-content:space-between;gap:8px;font-size:15px;line-height:1.3;color:var(--soft)}input[type=range]{display:block}.ctl b{color:var(--ink);font-weight:600;font-size:16px;white-space:nowrap}
+.ctl input[type=range]{width:100%;height:34px;margin:0;background:none;cursor:pointer;appearance:none;-webkit-appearance:none}
+.ctl input::-webkit-slider-runnable-track{height:2px;background:color-mix(in srgb,var(--ink) 30%,transparent)}.ctl input::-moz-range-track{height:2px;background:color-mix(in srgb,var(--ink) 30%,transparent)}
+.ctl input::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-10px;border-radius:50%;background:var(--ink);border:3px solid var(--bg);box-shadow:0 0 0 1.5px var(--ink)}.ctl input::-moz-range-thumb{width:17px;height:17px;border-radius:50%;background:var(--ink);border:3px solid var(--bg);box-shadow:0 0 0 1.5px var(--ink)}
+.seg{display:flex;border:1px solid color-mix(in srgb,var(--ink) 30%,transparent);border-radius:9px;overflow:hidden;margin-top:5px}.seg button{flex:1 1 auto;min-height:36px;padding:0 10px;text-align:center;font-size:15px}.seg button+button{border-left:1px solid var(--line)}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+#app select{width:100%;min-height:38px;margin-top:5px;padding:0 10px;border:1px solid color-mix(in srgb,var(--ink) 30%,transparent);border-radius:9px;background:var(--bg);font-size:15px}
+.lk{white-space:nowrap;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;min-height:32px;font-size:15px}.lk[disabled]{opacity:.35;cursor:default}
+/* the chart */
+.tabs{display:flex;gap:4px;padding:0 10px;border-bottom:1px solid var(--line);overflow-x:auto}.tabs button{min-height:46px;padding:0 12px;color:var(--soft);white-space:nowrap}.tabs button[aria-selected=true]{color:var(--ink);font-weight:600;box-shadow:inset 0 -3px var(--ink)}
+.bd{padding:16px 20px 22px}.bd h3{margin:22px 0 8px}.bd>h3:first-child,.two h3{margin-top:0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 36px;margin-top:22px}.two li{padding:3px 0}
+.pic{margin:0}.pic figcaption{font-weight:600;margin-bottom:10px}.pic svg{display:block;width:100%;overflow:visible}.pic text{font:400 15px var(--font);fill:var(--soft)}.pic .k{fill:var(--ink);font-weight:600}.pic p{font-size:15px;color:var(--soft);margin-top:6px}
+.bx{display:grid;gap:14px}.bx b{display:block;font-weight:600;font-size:16px;margin-bottom:6px}.bx .r{display:flex;flex-wrap:wrap;gap:6px}.bx i{font-style:normal;font-size:15px;line-height:1.2;padding:7px 10px;border-radius:7px;border:1px solid var(--line);color:var(--soft)}.bx i.on{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}.bx i.un{border-style:dashed;border-color:var(--soft)}
+.sc{overflow-x:auto}.rt{border-collapse:separate;border-spacing:0;width:100%;font-variant-numeric:tabular-nums;font-size:15px}.rt th{font-weight:600;color:var(--soft);text-align:right;padding:6px 10px;border-bottom:1px solid var(--line);line-height:1.25;vertical-align:bottom;white-space:nowrap}.rt td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}.rt .t{text-align:left;padding-left:0;white-space:normal}.rt .nw{background:var(--panel);color:var(--ink);font-weight:600}.rt td.l{text-align:left;color:var(--soft)}.rt tr:last-child td{border-bottom:0}
+.rep{max-width:72ch}.rep+.rep{margin-top:14px}.rep b{font-weight:600}.rep mark{background:none;color:inherit;font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+/* the tool */
+.tool{padding:16px 18px 16px}
+.by{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:center;font-size:15px;margin-bottom:12px}.by b{font-size:17px;font-weight:600}.by span{display:flex;align-items:center;gap:7px}.by svg{width:13px;height:13px;flex:none}
+.ly{border-top:1px solid var(--line);padding-top:14px;margin-top:16px}.ly:first-of-type{border:0;margin:0;padding:0}
+.ly>h3{display:flex;align-items:center;gap:10px;font-size:16px;letter-spacing:0;margin-bottom:10px}.ly>h3 i{font-style:normal;width:25px;height:25px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:15px}
+.ans{background:var(--ink);color:var(--bg);border-radius:10px;padding:15px 18px 17px}.ans h2{font-size:29px;line-height:1.08;letter-spacing:-.026em}.ans p{margin-top:8px;line-height:1.4}.ans.ask{background:none;color:var(--ink);border:2px dashed var(--ink)}
+.q{border:1.5px dashed var(--ink);border-radius:10px;padding:11px 14px 4px;margin-top:10px}.tool .q h4{margin:0 0 2px}.m{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:8px 0 9px;line-height:1.35}.m+.m{border-top:1px solid var(--line)}.q .acts{display:flex;flex-wrap:wrap;gap:6px}.q .acts button{min-height:40px;padding:0 14px;border:1px solid var(--ink);border-radius:20px;font-weight:600;font-size:15px}.m:has(.acts button:only-child),.m:has(.acts button:nth-child(3)){grid-template-columns:minmax(0,1fr)}.q .acts:empty{display:none}
+.op{border-top:1px solid var(--line)}.op:first-child{border:0}.op summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:46px;font-weight:600}.op summary::-webkit-details-marker{display:none}.op summary::after{content:"";width:8px;height:8px;border:solid var(--soft);border-width:0 1.5px 1.5px 0;transform:rotate(45deg) translate(-3px,-1px);margin-left:auto;flex:none}.op[open] summary::after{transform:rotate(225deg) translate(-2px,-2px)}.op summary em{font-style:normal;font-weight:600;font-size:15px;border:1.5px solid var(--ink);border-radius:12px;padding:1px 9px}.op summary em.no{border-style:dashed;font-weight:400}
+.op dl{display:grid;grid-template-columns:66px minmax(0,1fr);gap:5px 8px;padding:0 0 12px}.op dt{color:var(--soft)}.op dd+dd{grid-column:2}.op .pick{margin-bottom:12px}
+.opts{margin-top:10px}.btn{width:100%;min-height:46px;font-size:16px}
+.ck li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;padding:6px 0;line-height:1.38}.ck i{font-style:normal;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:15px;font-weight:700;border:1.5px solid var(--soft);color:var(--soft);margin-top:1px}.ck i.hot{background:var(--ink);border-color:var(--ink);color:var(--bg)}.ck i.un{border-style:dashed;border-color:var(--ink);color:var(--ink)}.ck b{font-weight:600}
+.tool h4{font-size:16px;font-weight:600;margin:12px 0 4px}.fl button{display:block;width:100%;padding:7px 0;line-height:1.38;min-height:36px}.fl button:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}.fl b{font-weight:600}
+.src a{display:block;padding:5px 0;font-size:15px;line-height:1.35}
+.vo{display:flex;background:var(--panel);border-radius:10px;padding:3px}.vo button{flex:1;min-height:40px;border-radius:8px;text-align:center;font-size:15px}.vo button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}.say{margin:12px 0 8px;font-size:17px;line-height:1.5}
+.fin{border:1px solid var(--ink);border-radius:10px;padding:14px 16px}.fin h2{font-size:23px;line-height:1.15;letter-spacing:-.018em}.fin>p{margin-top:4px}.nx li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;padding:9px 0;border-top:1px solid var(--line);line-height:1.38}.nx li:first-child{border:0}.nx i{font-style:normal;color:var(--soft)}.fin .acts{display:flex;gap:10px;margin-top:8px}
+.warn{border-left:4px solid var(--ink);padding:4px 0 4px 12px;margin-bottom:12px}.warn b{font-weight:600}
+.rs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.rs button{min-height:38px;padding:0 14px;border:1px solid color-mix(in srgb,var(--ink) 30%,transparent);border-radius:19px;font-size:15px}.rs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+/* the list */
+.lead1{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--bg);border-radius:10px;padding:17px 22px 19px;margin-bottom:12px}.lead1 h2{font-size:30px;line-height:1.08;letter-spacing:-.026em}.lead1 p{margin-top:6px;max-width:82ch;text-wrap:pretty}.lead1>div{flex:1 1 420px}.lead1 .by{margin:0}
+.lst{overflow:hidden}.lt{width:100%;border-collapse:collapse;font-size:16px}.lt th{text-align:left;font-weight:600;font-size:15px;color:var(--soft);padding:11px 14px;background:var(--panel);border-bottom:1px solid var(--line);white-space:nowrap}.lt td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.35}.lt tr:last-child td{border:0}.lt tbody tr{cursor:pointer}.lt tbody tr:hover{background:var(--panel)}.lt td small{display:block}.lt .nm{font-weight:600;min-height:24px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,var(--ink) 35%,transparent)}.lt td:last-child{min-width:280px}
+.cp{display:inline-block;border-radius:13px;padding:2px 11px;font-weight:600;font-size:15px;line-height:1.45;border:1.5px solid var(--ink)}.cp.a{background:var(--ink);color:var(--bg)}.cp.c{border-color:transparent;background:var(--panel)}.cp.q0{border-style:dashed}.lt svg{display:block}
+#mini{display:none}
+@media(max-width:1080px){.cg{grid-template-columns:minmax(0,1fr) 390px}}
+@media(max-width:920px){
+.ehr{padding:14px 10px 84px}.cg,.left{display:flex;flex-direction:column;align-items:stretch}.left{display:contents}.ban{order:1}.tool{order:2}.if{order:3}.ch{order:4}.ban,.if,.bd{padding-left:16px;padding-right:16px}.tool{padding:14px 14px 16px}.two{grid-template-columns:minmax(0,1fr)}
+.lt,.lt tbody,.lt tr,.lt td{display:block}.lt thead{display:none}.lt tr{padding:13px 16px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:3px 18px}.lt tr:last-child{border:0}.lt td{padding:0;border:0}.lt td:first-child,.lt td:last-child{flex:1 1 100%}.lt td:last-child{margin-top:5px;min-width:0}.lt td[data-h]::before{content:attr(data-h) " ";color:var(--soft);font-size:15px}.lt td small{display:inline}.lt td svg{display:inline-block;vertical-align:-9px}
+#mini{display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--bg);border-top:1px solid var(--ink);padding:12px 18px 14px;font-weight:600;line-height:1.25;transition:transform .2s}#mini.away{transform:translateY(110%);visibility:hidden}}
+@media(max-width:520px){.ctl{grid-template-columns:minmax(0,1fr)}.seg button,.who button,.q .acts button{min-height:44px}.who{flex-wrap:nowrap;overflow-x:auto;margin:0 -10px;padding:2px 10px;max-width:100vw;scrollbar-width:none}.top h1{font-size:30px}.rt{font-size:15px}.rt th,.rt td{padding-left:8px;padding-right:8px}}
+
+</style>
+</head>
+<body>
+<!--brand--><style>@font-face{font-family:"Hanken Grotesk";src:local("Hanken Grotesk Variable"),url("https://abrahamnash.github.io/clinical-decision-atlas/assets/font/hanken-grotesk.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0e12);--ink:light-dark(#111315,#f3f0e9);--soft:light-dark(#5b6168,#a7adb4);--line:light-dark(#e1e4e7,#2a3038);--panel:light-dark(#f4f5f6,#151a20);--A:light-dark(#1f6fd6,#5b9df0);--B:light-dark(#a87400,#e0ae3a);--C:light-dark(#c2392b,#f0616d);--font:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+.night{color-scheme:dark;background:#0b0e12;color:#f3f0e9;--bg:#0b0e12;--ink:#f3f0e9;--soft:#a7adb4;--line:#2a3038;--panel:#151a20;--A:#5b9df0;--B:#e0ae3a;--C:#f0616d}
+.mA{fill:var(--A)}.mB{fill:var(--B)}.mC{fill:var(--C)}
+.hd{position:relative;z-index:40;background:var(--bg);color:var(--ink);font:400 16px/1.3 var(--font);border-bottom:1px solid var(--line)}.embed .hd,.embed .ft{display:none}.hd .r{display:flex;align-items:center;gap:0 30px;min-height:64px;max-width:1280px;margin:0 auto;padding:0 max(18px,4vw)}.hd a{color:inherit;text-decoration:none;display:flex;align-items:center;min-height:44px;white-space:nowrap}.hd a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}.hd .l{gap:10px;font-weight:600;font-size:17px;letter-spacing:-.01em;margin-right:auto}.hd .l svg{width:40px;height:11px;flex:none}.hd a[aria-current=page]{font-weight:600}.hd .gh svg{width:22px;height:22px;fill:currentColor}.hd details{display:none}.hd :focus-visible,.ft :focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media(max-width:860px){.hd .r>a:not(.l){display:none}.hd details{display:block}.hd summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;padding:0 18px;border:1px solid var(--line);border-radius:22px;font-weight:600}.hd summary::-webkit-details-marker{display:none}.hd details>div{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:6px max(18px,4vw) 18px}.hd details a{min-height:54px;font-size:20px}.hd details a+a{border-top:1px solid var(--line)}}@media(max-width:350px){.hd .l svg{display:none}}
+.ft{background:var(--bg);color:var(--ink);border-top:1px solid var(--line);font:400 16px/1.5 var(--font);padding:56px 0 48px}.ft .r{max-width:1280px;margin:0 auto;padding:0 max(18px,4vw)}.ft .c{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 32px}.ft b{display:block;font-weight:600;margin-bottom:8px}.ft a{display:block;color:var(--soft);text-decoration:none;padding:5px 0}.ft a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}.ft p{margin:44px 0 0;max-width:none;color:var(--soft);font-size:15px}.ft p strong{color:var(--ink);font-weight:600}@media(max-width:700px){.ft .c{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:25px;background:var(--ink);color:var(--bg);border:1px solid var(--ink);font:600 17px/1.2 var(--font);text-decoration:none;cursor:pointer}.btn:hover{opacity:.86}.btn.two{background:none;color:var(--ink);border-color:color-mix(in srgb,var(--ink) 38%,transparent)}
+.state{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;margin:0;padding:0;font:400 15px/1.3 var(--font);color:var(--soft)}.state li{display:flex;align-items:center;gap:8px}.state li::before{content:"";width:11px;height:11px;border-radius:50%;border:1.5px solid var(--soft);flex:none}.state .y{color:var(--ink)}.state .y::before{background:var(--ink);border-color:var(--ink)}</style><header class="hd"><div class="r"><a class="l" href="https://abrahamnash.github.io/clinical-decision-atlas/"><svg viewBox="0 0 44 12" aria-hidden="true"><path class="mA" d="M0 0h12v12H0z"/><circle class="mB" cx="22" cy="6" r="6"/><path class="mC" d="M38 0l6 12H32z"/></svg>Clinical Decision Atlas</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/tools/" aria-current="page">Tools</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/map/">Atlas</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/library/">Library</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/hospitals/">For hospitals</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/trust/">Trust</a><a class="gh" href="https://github.com/abrahamnash/clinical-decision-atlas" aria-label="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0"/></svg></a><details><summary>Menu</summary><div><a href="https://abrahamnash.github.io/clinical-decision-atlas/tools/" aria-current="page">Tools</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/map/">Atlas</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/library/">Library</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/hospitals/">For hospitals</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/trust/">Trust</a><a href="https://github.com/abrahamnash/clinical-decision-atlas">Source code</a></div></details></div></header><!--/brand-->
+<main class="ehr" id="app"></main>
+<div id="mini" class="away" aria-hidden="true"></div>
+<noscript><p class="in">This demonstration needs JavaScript.</p></noscript>
+<script>
+const DATA = {"name":"Keep, Space or Stop","level":"recommends","atlas":"allerg-238","about":"Severe asthma, well for over a year on a costly injection: keep it, space it out, or stop? A demonstration on made-up patients.","question":"Well for a year. Keep the injection?","where":"Severe asthma clinic","when":"10:30 am","moment":"A yearly review. The injection is costly and a burden, and it may be what keeps the attacks away.","start":"keller","options":{"keep":{"name":"Keep","button":"Keep it as it is"},"space":{"name":"Space out","button":"Agree to try a longer gap"},"stop":{"name":"Stop","button":"Stop the injection"},"rethink":{"name":"Full review","button":"Ask for a full review"}},"fall_back":["keep","stop"],"never_if":[{"if":"bad reaction to the injection = yes","never":["keep","space"],"because":"A bad reaction means no more of this injection until a specialist has looked at it."},{"if":"steroid tablets every day = yes","never":"space","because":"Steroid tablets come down first, while the injection protects."}],"reasons":["The patient’s own wish","Planning a pregnancy","Work or travel","A change in cover"],"sources":[{"name":"OPTIMAL trial: a longer gap between injections, 2024","url":"https://doi.org/10.1183/13993003.00404-2024"},{"name":"COMET trial: stopping after three years or more, 2022","url":"https://doi.org/10.1183/13993003.00396-2021"}],"facts":{"months without an attack":{"label":"Months without an attack","type":"number","min":0,"max":48,"step":1,"slider":true,"move":true,"says":["it were only {} months without an attack"]},"attacks in the past year":{"label":"Attacks in the past year","type":"number","min":0,"max":6,"step":1,"slider":true,"move":true,"says":["there were {} attacks in the past year"]},"symptom score":{"label":"Control score (0 best, 6 worst)","type":"number","min":0,"max":6,"step":0.1,"high":1.5,"slider":true,"move":true,"says":["the control score were {}"]},"steroid tablets every day":{"label":"Steroid tablets every day","type":"yes","slider":true,"move":true,"says":["steroid tablets were needed every day","steroid tablets were no longer needed"]},"inhaler refills":{"label":"Inhalers picked up","type":"number","min":0,"max":100,"step":5,"unit":"%","low":80,"slider":true,"move":true,"usual":90,"ask":"Are the daily inhalers being picked up?","who":"their pharmacy, for 12 months of refills","says":["only {} of inhalers were picked up"]},"would like fewer injections":{"label":"Would like fewer injections","type":"yes","slider":true,"move":true,"ask":"Would this person like fewer injections?","who":"the patient, today","says":["they wanted fewer injections","they were happy as they are"]},"months on the injection":{"label":"Months on the injection","type":"number","min":0,"max":72,"step":1,"unit":"months"},"lung function":{"label":"Lung function","type":"number","min":30,"max":110,"step":1,"unit":"% of best","low":80},"eosinophils":{"label":"Eosinophils","type":"number","min":0,"max":1500,"step":10,"unit":"/µL","high":300},"attack that nearly killed":{"label":"An attack once nearly killed","type":"yes","move":true,"says":["an attack had once nearly killed","no attack had ever nearly killed"]},"another illness it treats":{"label":"The injection also treats another illness","type":"yes","move":true,"says":["the injection also treated another illness","the injection treated only asthma"]},"bad reaction to the injection":{"label":"Bad reaction to the injection","type":"yes","move":true,"says":["there had been a bad reaction","the reaction were ruled out"]}},"patients":[{"id":"keller","last":"Keller","first":"Maya","age":41,"sex":"F","born":"8/8/1985","mrn":"003690045","bed":"Asthma clinic, room 2","allergies":"None known","code":"Full code","top":[["Next injection due","Jan 20"]],"facts":{"attack that nearly killed":0,"another illness it treats":0,"bad reaction to the injection":0,"months without an attack":19,"attacks in the past year":0,"symptom score":0.5,"steroid tablets every day":0,"inhaler refills":null,"would like fewer injections":null,"months on the injection":22,"lung function":97,"eosinophils":40},"attacks":[-22,-19,-15,-11,-8,-5,-2,3],"problems":["Severe asthma with high eosinophils","Hay fever"],"meds":[["Mepolizumab injection","every 4 weeks"],["Budesonide and formoterol inhaler","twice a day"],["Steroid tablets","none since June 2025"]],"times":["Mar 2025","Jan 2026","Jul 2026","Today"],"results":[{"test":"Eosinophils","unit":"/µL","high":300,"fact":"eosinophils","v":[640,60,50,40]},{"test":"Lung function (FEV1)","unit":"% of best","low":80,"fact":"lung function","v":[68,94,96,97]},{"test":"Control score (ACQ)","unit":"0 to 6","high":1.5,"fact":"symptom score","v":[3.1,0.8,0.6,0.5]},{"test":"Nitric oxide in breath","unit":"ppb","high":25,"v":[58,31,28,26]}],"reports":[],"notes":[{"title":"Clinic note","when":"today, 10:20 am","by":"asthma nurse","text":"Best year she can remember. Ran a 10 km race. Takes half a day off work for each injection. Asks: do I need this for ever?"}],"quotes":["do I need this for ever?"],"would":{"inhaler refills":90}},{"id":"dubois","last":"Dubois","first":"Marc","age":55,"sex":"M","born":"2/26/1971","mrn":"002245719","bed":"Asthma clinic, room 2","allergies":"Aspirin (wheeze)","code":"Full code","top":[["Next injection due","Jan 20"]],"facts":{"attack that nearly killed":0,"another illness it treats":0,"bad reaction to the injection":0,"months without an attack":3,"attacks in the past year":3,"symptom score":2.4,"steroid tablets every day":1,"inhaler refills":null,"would like fewer injections":null,"months on the injection":14,"lung function":71,"eosinophils":60},"attacks":[-23,-20,-16,-12,-9,-4,2,6,8,11],"problems":["Severe asthma","Overweight","Smoked until 2019"],"meds":[["Benralizumab injection","every 8 weeks"],["Fluticasone and vilanterol inhaler","once a day"],["Prednisone","every day"]],"times":["Nov 2025","May 2026","Today"],"results":[{"test":"Eosinophils","unit":"/µL","high":300,"fact":"eosinophils","v":[510,70,60]},{"test":"Lung function (FEV1)","unit":"% of best","low":80,"fact":"lung function","v":[66,70,71]},{"test":"Control score (ACQ)","unit":"0 to 6","high":1.5,"fact":"symptom score","v":[3,2.6,2.4]}],"reports":[],"notes":[{"title":"Clinic note","when":"today, 10:45 am","by":"asthma nurse","text":"Three courses of steroid tablets on top of his daily ones. Moved to a damp apartment last spring. Not sure which inhaler is which."}],"quotes":["Moved to a damp apartment last spring","Not sure which inhaler is which"],"would":{"inhaler refills":45}},{"id":"ngata","last":"Ngata","first":"Aroha","age":36,"sex":"F","born":"4/12/1990","mrn":"004011863","bed":"Asthma clinic, room 2","allergies":"None known","code":"Full code","top":[["Next injection due","Jan 20"]],"facts":{"attack that nearly killed":1,"another illness it treats":0,"bad reaction to the injection":0,"months without an attack":16,"attacks in the past year":0,"symptom score":0.7,"steroid tablets every day":0,"inhaler refills":95,"would like fewer injections":1,"months on the injection":30,"lung function":92,"eosinophils":30},"attacks":[-21,-18,-13,-9,-6,-1,8,14],"problems":["Severe asthma","On a breathing machine for asthma, 2023","Nasal polyps, settled"],"meds":[["Mepolizumab injection","every 4 weeks"],["Budesonide and formoterol inhaler","twice a day"]],"times":["Jul 2024","Jul 2025","Today"],"results":[{"test":"Eosinophils","unit":"/µL","high":300,"fact":"eosinophils","v":[720,40,30]},{"test":"Lung function (FEV1)","unit":"% of best","low":80,"fact":"lung function","v":[61,90,92]},{"test":"Control score (ACQ)","unit":"0 to 6","high":1.5,"fact":"symptom score","v":[3.6,0.9,0.7]}],"reports":[],"notes":[{"title":"Clinic note","when":"today, 11:05 am","by":"asthma nurse","text":"Very well. Would like fewer trips. Five days on a breathing machine in 2023, and she still dreams about it."}],"quotes":["Five days on a breathing machine in 2023"]}]};
+/* The toolkit's engines, in the browser. Each one matches the Python it is named after, and test_prototypes.py compares the two on made-up cases.
+
+   rules      scaffolds/rules.py    safety rules a clinician can read. They outrank everything else
+   changed    cdss.HasItChanged     is this change bigger than chance?
+   trend      cdss.GettingWorse     which way is this number heading?
+   weigh      cdss.WeighItTogether  which option costs this person least, by what they mind most?
+   flips      after cdss.Explainer.counterfactual: the smallest single change that gives another answer */
+const Engines = {
+  /* "age >= 65 and platelets < 50" as [[fact, sign, number]]. Read, never run. */
+  parse(text, names) {
+    return text.split(/\s+and\s+(?=.+?[<>=!])/).map(part => {
+      const m = part.trim().match(/^(.+?)\s*(<=|>=|!=|<|>|=)\s*(-?\d+(?:\.\d+)?|yes|no)$/)
+      if (!m) throw Error(`Can't read this rule: ${part}`)
+      if (names && !names.includes(m[1].trim())) throw Error(`The rule uses '${m[1].trim()}', which isn't in the list of facts.`)
+      return [m[1].trim(), m[2], m[3] === 'yes' ? 1 : m[3] === 'no' ? 0 : +m[3]]
+    })
+  },
+
+  /* The rules that hold for this person. A blank fact can't set one off, so the tool asks for it. */
+  rules(list, f) {
+    const is = { '<=': (a, b) => a <= b, '>=': (a, b) => a >= b, '!=': (a, b) => a !== b, '<': (a, b) => a < b, '>': (a, b) => a > b, '=': (a, b) => a === b }
+    return (list || []).filter(r => Engines.parse(r.if).every(([k, o, v]) => f[k] != null && is[o](+f[k], v)))
+  },
+
+  /* How far a result can move by chance alone, in percent. noise: the lab's own. swing: one healthy person's. */
+  limits(noise, swing) {
+    const w = 1.96 * Math.sqrt(2 * (Math.log1p((noise / 100) ** 2) + Math.log1p((swing / 100) ** 2)))
+    return [-100 * Math.expm1(-w), 100 * Math.expm1(w)]
+  },
+  changed(before, after, noise, swing) {
+    const [fall, rise] = Engines.limits(noise, swing), c = 100 * (after - before) / before
+    return { percent: c, needed: c > 0 ? rise : fall, real: Math.abs(c) > (c > 0 ? rise : fall) }
+  },
+
+  /* A straight line through the readings. real: would chance alone explain this slope less than 1 time in 20? */
+  trend(t, v) {
+    const n = t.length, mt = t.reduce((a, b) => a + b, 0) / n, mv = v.reduce((a, b) => a + b, 0) / n
+    const sxx = t.reduce((a, x) => a + (x - mt) ** 2, 0), slope = t.reduce((a, x, i) => a + (x - mt) * (v[i] - mv), 0) / sxx
+    const s = Math.sqrt(v.reduce((a, y, i) => a + (y - mv - slope * (t[i] - mt)) ** 2, 0) / (n - 2))
+    const T = [12.706, 4.303, 3.182, 2.776, 2.571, 2.447, 2.365, 2.306, 2.262, 2.228, 2.201, 2.179, 2.160, 2.145, 2.131, 2.120]
+    return { slope, real: n > 2 && Math.abs(slope) / (Math.max(s, 1e-9) / Math.sqrt(sxx)) > (T[n - 3] || 2.1) }
+  },
+
+  /* options: name -> {harm: chance}. minds: harm -> how bad it is to this person, out of 100. */
+  weigh(options, minds) {
+    const burden = Object.fromEntries(Object.entries(options).map(([o, h]) => [o, Object.entries(h).reduce((a, [k, p]) => a + minds[k] * p, 0)]))
+    return { burden, order: Object.keys(options).sort((a, b) => burden[a] - burden[b]) }
+  },
+
+  /* One fact at a time: what is the nearest value that gives a different answer? answer: facts -> key. defs: the facts that may move. */
+  flips(answer, f, defs) {
+    const now = answer(f), out = []
+    for (const d of defs) {
+      const was = f[d.name]; if (was == null) continue
+      const tries = d.type === 'yes' ? [1 - was] : d.type === 'pick' ? d.values.filter(v => v !== was) : []
+      if (d.type === 'number') for (let k = 1, n = Math.round((d.max - d.min) / d.step); k <= n; k++) for (const s of [-1, 1]) {
+        const v = Engines.tidy(was + s * k * d.step, d.step); if (v >= d.min - 1e-9 && v <= d.max + 1e-9) tries.push(v)
+      }
+      const hit = tries.find(v => answer({ ...f, [d.name]: v }) !== now)
+      if (hit !== undefined) out.push({ fact: d.name, from: was, to: hit, then: answer({ ...f, [d.name]: hit }), far: d.type === 'number' ? Math.abs(hit - was) / (d.max - d.min) : .2 })
+    }
+    return out.sort((a, b) => a.far - b.far)
+  },
+  tidy(v, step) { return +(Math.round(v / step) * step).toFixed(3) }
+}
+/* The asthma injection: keep it, space it out, or stop?
+
+   The drug is one of the "biologics" that block eosinophils, a white cell that drives some asthma.
+   1. Is it working? Attacks or daily steroid tablets on treatment mean no: look again at the whole plan.
+   2. Is anything a reason to leave it alone: under a year well, a past attack that nearly killed, another illness the drug also treats?
+   3. Well for a year, off steroid tablets, symptoms light, inhalers truly taken: then spacing out is open, and the person decides.
+   It never suggests stopping outright, unless the drug itself did harm. In a trial, people who stopped had more attacks. */
+const Logic = (E, D) => {
+  function decide(f, p, off) {
+    const well = f['months without an attack'], score = f['symptom score'], taken = f['inhaler refills'], wants = f['would like fewer injections'], tabs = f['steroid tablets every day'] === 1
+    const failing = f['months on the injection'] >= 6 && (f['attacks in the past year'] >= 2 || tabs && f['attacks in the past year'] >= 1), hold = [well < 12 && `well for only ${well} ${well === 1 ? 'month' : 'months'}`, tabs && 'still on steroid tablets', score >= 1.5 && 'symptoms not controlled', f['lung function'] < 80 && 'lung function below its best', f['attack that nearly killed'] === 1 && 'an attack once nearly killed', f['another illness it treats'] === 1 && 'the injection also treats another illness'].filter(Boolean)
+    const harm = f['bad reaction to the injection'] === 1, open = !hold.length && !failing, ready = open && taken >= 80 && wants === 1, ask = open && (taken == null || wants == null) && !(taken != null && taken < 80) && wants !== 0
+    let key = harm ? 'stop' : failing ? 'rethink' : ready || ask ? 'space' : 'keep'
+    if (off[key]) key = D.fall_back.find(o => !off[o])
+    const many = hold.length, head = { keep: 'Keep it as it is', space: ask ? 'Could space out, if two things are true' : 'Ready to try spacing out', stop: 'Stop it, and replace it', rethink: 'It isn’t doing its job. Look again' }[key].replace('two things are', (taken == null) + (wants == null) === 1 ? 'one thing is' : 'two things are')
+    const up = s => s[0].toUpperCase() + s.slice(1)
+    const say = harm ? 'There was a bad reaction. The injection shouldn’t be given again until a specialist has looked at it.' : failing ? `${f['attacks in the past year']} attacks in the past year, while on the injection.` : key === 'space' ? `${well} months without an attack, no steroid tablets, and symptoms are light.` : many ? `${up(hold.slice(0, 2).join(', and '))}.` : taken < 80 ? `Well, but only ${taken}% of inhalers were picked up. The injection may be doing all the work.` : 'Well for over a year, and happy with things as they are.'
+    return {
+      key, head, say, tone: ask ? 'ask' : key === 'keep' ? 'wait' : 'now', quotes: p.quotes, settled: many || failing || harm ? ['would like fewer injections', ...(failing ? [] : ['inhaler refills'])] : [], chip: D.options[key].name, short: many ? up(hold[0]) : `${well} months well`, rank: 0, working: [12, 80, 1.5, 32, 17, 100, 3, 73],
+      pic: { type: 'time', title: `Asthma attacks, before and since the injection`, from: -24, to: f['months on the injection'], spans: [{ from: 0, to: f['months on the injection'], label: `On the injection, ${f['months on the injection']} months` }], marks: [...p.attacks.map(t => ({ at: t, kind: 'cross', label: '' })), { at: -24, kind: 'open', label: '2 years before' }, { at: 0, kind: 'open', label: 'Started', key: true }, { at: f['months on the injection'], kind: 'full', label: 'Today', key: true }], note: `Each cross is an attack that needed steroid tablets. ${p.attacks.filter(t => t < 0).length} in the two years before, ${p.attacks.filter(t => t >= 0).length} since.` },
+      checks: [
+        ['Attacks', failing || well < 12 ? 'hot' : 'ok', `${f['attacks in the past year']} in the past year. The last one was ${well} ${well === 1 ? 'month' : 'months'} ago.`],
+        ['Steroid tablets', tabs ? 'hot' : 'ok', tabs ? 'Still taken every day.' : 'None.'],
+        ['Symptoms', score >= 1.5 ? 'hot' : 'ok', `Control score ${score}. ${score >= 1.5 ? 'That is not well controlled.' : score <= .75 ? 'That is well controlled.' : 'In between.'}`],
+        ['Inhalers', taken == null ? 'ask' : taken < 80 ? 'hot' : 'ok', taken == null ? 'Nobody has checked if they are being picked up.' : `${taken}% picked up.`],
+        ['What this person wants', wants == null ? 'ask' : 'ok', wants == null ? 'Not asked yet.' : wants ? 'Would like fewer injections.' : 'Happy to carry on.'],
+        ...(f['attack that nearly killed'] || f['another illness it treats'] ? [['Reasons to leave it', 'hot', up(hold.filter(x => /killed|another/.test(x)).join(', and ')) + '.']] : [])
+      ],
+      options: {
+        keep: { for: [open ? 'It is working. Nobody knows yet who can safely have less.' : many ? up(hold[0]) + ', so this isn’t the time to change.' : 'Nothing else has to change today.'], against: [failing ? 'More of the same, when it isn’t working.' : harm ? 'It did harm.' : 'Injections, visits and blood tests for life, perhaps without needing them all.'] },
+        space: { for: ['Fewer injections, and a way back if asthma stirs.', 'In a small trial, most people who spaced out stayed well.'], against: ['In that trial, 32 of 100 who spaced out had an attack within a year, against 17 of 100 who didn’t. It had 73 people, so that could be chance.', ...(open ? [] : [failing ? 'Attacks are still happening.' : many ? up(hold[0]) + '.' : 'They are content as they are.'])] },
+        stop: { for: [harm ? 'It did harm.' : 'No more injections.'], against: [harm ? 'Asthma may come back, so a replacement plan is needed first.' : 'In a trial of people on it for 3 years or more, those who stopped had attacks sooner, and more symptoms.'] },
+        rethink: { for: [failing ? 'Something else may be wrong: inhalers, smoke, mold, or the wrong target.' : 'Worth a look if attacks return.'], against: [failing ? 'Takes a full visit, and a team.' : 'It is working, so there is nothing to solve.'] }
+      },
+      next: {
+        keep: [['Carry on. Ask this question again in 6 months', 'Asthma clinic'], ['If inhaled steroid is high, think about lowering that first', 'Asthma doctor'], ['Check inhaler technique', 'Asthma nurse, today']],
+        space: [['Agree the signs that mean going straight back', 'Asthma doctor and patient, today'], ['Lengthen the gap by one step. The step is for you to complete', 'Asthma doctor'], ['Breathing test, symptom score and eosinophils before each next step', 'Asthma nurse, every 3 months'], ['One attack, or steroid tablets: back to the old gap at once', 'Patient calls the clinic']],
+        stop: [[harm ? 'Report the reaction, and add it to the allergy list' : 'Write an attack plan that the patient can follow', 'Asthma doctor, today'], ['See again within weeks', 'Asthma clinic'], ['Plan what comes next if asthma returns', 'Asthma doctor']],
+        rethink: [['Get pharmacy refill records, and watch the inhaler being used', 'Asthma nurse, today'], ['Look for smoke, mold, polyps, reflux and the wrong diagnosis', 'Asthma doctor'], ['Bring it to the team meeting: switch, or stop?', 'Severe asthma team']]
+      },
+      words: {
+        Doctor: `Severe asthma, ${f['months on the injection']} months on the injection. Last attack ${well} ${well === 1 ? 'month' : 'months'} ago, ${f['attacks in the past year']} in the past year. ${tabs ? 'On daily steroid tablets.' : 'No steroid tablets.'} Control score ${score}, lung function ${f['lung function']}% of best, eosinophils ${f.eosinophils}. ${taken == null ? 'Inhaler refills not checked.' : `Inhaler refills ${taken}%.`} ${{ keep: 'This supports no change.', space: ask ? 'Spacing out is open once refills and wishes are known.' : 'This supports trying a longer gap, with checks.', stop: 'This supports stopping.', rethink: 'This supports a full review.' }[key]}`,
+        Patient: { keep: 'The injection is helping, and we think it is best to leave it as it is for now. We will ask again in 6 months.', space: 'You have been well for a long time. Some people can stay well with a longer gap between injections. Others start to have attacks again, and then we go straight back. Would you like to try?', stop: 'The injection caused a bad reaction, so we are stopping it. We will plan what to use instead, before your asthma has a chance to come back.', rethink: 'You are still having attacks, and that isn’t good enough. Before we change the injection, we want to check your inhalers and look for anything else that could be setting your asthma off.' }[key],
+        'Family doctor': `${p.last}, ${p.age}. ${{ keep: 'No change to the asthma injection.', space: 'We are discussing a longer gap between asthma injections.', stop: 'The asthma injection is being stopped after a reaction.', rethink: 'Attacks continue, so the plan is under review.' }[key]} Please call the clinic if steroid tablets are ever needed.`
+      }
+    }
+  }
+  return { decide }
+}
+/* What every prototype does the same way: apply the safety rules, run the demo's own logic, list what is missing, and check the words.
+   A demo adds two things: demo.json (the made-up people and the facts) and logic.js (the rules for its one decision). */
+const Tool = (D, E, makeLogic) => {
+  const L = makeLogic(E, D), defs = Object.entries(D.facts).map(([name, d]) => ({ name, ...d }))
+  const numbers = s => (String(s).match(/\d+(?:,\d{3})*(?:\.\d+)?/g) || []).map(x => +x.replace(/,/g, ''))
+
+  function run(f, p) {
+    const off = {}
+    for (const r of E.rules(D.never_if, f)) for (const o of [].concat(r.never)) off[o] = r.because
+    const r = L.decide(f, p, off)
+    if (off[r.key]) { r.key = D.fall_back.find(o => !off[o]); r.head = D.options[r.key].name + '.'; r.say = `A safety rule decides this: ${Object.values(off)[0]}` }
+    r.off = off
+    r.missing = defs.filter(d => d.ask && f[d.name] == null && !(r.settled || []).includes(d.name)).map(d => ({ fact: d.name, ask: d.ask, who: d.who }))
+    /* The third layer may only repeat numbers that are in the record or in the working. Anything else is thrown out. */
+    const known = new Set([f, p, r.checks, r.say, r.head, r.working || '', r.options].flatMap(x => numbers(JSON.stringify(x))))
+    for (const k in r.words) if (numbers(r.words[k]).some(n => !known.has(n))) r.words[k] = `${r.head} ${r.say}`
+    return r
+  }
+  const key = p => f => run(f, p).key
+  const flips = (f, p) => E.flips(key(p), f, defs.filter(d => d.move))
+  return { run, flips, defs, row: L.row, all: L.all, numbers }
+}
+/* The screen every prototype shares: a list or a chart as a hospital record shows it, and the tool beside it.
+   It knows nothing about medicine. Everything clinical comes from the demo's own demo.json and logic.js. */
+const T = Tool(DATA, Engines, Logic), D = DATA, P = D.patients, S = { id: D.start || null, f: {}, done: {}, log: {}, tab: 'sum', voice: null, open: null }
+const $ = s => document.querySelector(s), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+const up = s => s ? s[0].toUpperCase() + s.slice(1) : s, who = id => P.find(p => p.id === id), def = n => D.facts[n], call = p => `${p.last}, ${p.first}`
+const fresh = p => Object.fromEntries(T.defs.map(d => [d.name, p.facts[d.name] ?? null])); P.forEach(p => S.f[p.id] = fresh(p))
+const look = p => T.run(S.f[p.id], p), fmt = v => typeof v === 'number' ? (Math.abs(v) >= 1000 ? v.toLocaleString('en-US') : String(+v.toFixed(2))) : v
+const val = (n, v) => v == null ? 'Not known' : def(n).type === 'yes' ? (v ? 'Yes' : 'No') : fmt(v)
+const flag = (v, lo, hi) => v == null || v === '' || typeof v !== 'number' ? '' : hi != null && v > hi ? '<span class="hl">H</span>' : lo != null && v < lo ? '<span class="hl">L</span>' : ''
+const MARK = { acts: '<svg viewBox="0 0 12 12" aria-hidden="true"><path class="mA" d="M0 0h12v12H0z"/></svg>AI acts, you check', recommends: '<svg viewBox="0 0 12 12" aria-hidden="true"><circle class="mB" cx="6" cy="6" r="6"/></svg>AI recommends, you decide', informs: '<svg viewBox="0 0 12 12" aria-hidden="true"><path class="mC" d="M6 0l6 12H0z"/></svg>AI informs, you decide' }
+
+/* ---------- small pictures, in ink and grey ---------- */
+const wide = () => innerWidth < 921 ? Math.max(280, innerWidth - 54) : Math.min(768, innerWidth - 510)          // drawn at true size, so the type never shrinks
+const Pic = {
+  line(s, W = wide(), H = 168) {
+    const ys = [...s.y.filter(v => v != null), ...(s.lines || []).map(l => l.at), ...(s.band || [])], a = Math.min(...ys), b = Math.max(...ys), pad = (b - a || 1) * .16, lo = a - pad, hi = b + pad, n = s.y.length
+    const L = 14, R = s.lines ? (W < 500 ? 84 : 168) : 40, x = i => L + i * (W - L - R) / (n - 1 || 1), y = v => 10 + (hi - v) / (hi - lo) * (H - 44), pts = s.y.map((v, i) => v == null ? null : [x(i), y(v), v]).filter(Boolean)
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(s.title)}: ${pts.map(p => p[2]).join(', ')}">${s.band ? `<rect x="0" y="${y(s.band[1])}" width="${W - R + 14}" height="${y(s.band[0]) - y(s.band[1])}" fill="var(--panel)"/>` : ''}${(s.lines || []).map(l => `<path d="M0 ${y(l.at)}H${W - R + 14}" stroke="${l.on ? 'var(--ink)' : 'var(--soft)'}" stroke-width="${l.on ? 2 : 1.2}" stroke-dasharray="${l.on ? '' : '5 5'}"/><text class="${l.on ? 'k' : ''}" x="${W - R + 22}" y="${y(l.at) + 5}">${esc(W < 500 && l.small || l.label)}</text>`).join('')}<path d="M${pts.map(p => p[0] + ' ' + p[1]).join('L')}" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>${pts.map((p, i) => `<circle cx="${p[0]}" cy="${p[1]}" r="${i === pts.length - 1 ? 6 : 4}" fill="var(--ink)" stroke="var(--bg)" stroke-width="2"/><text class="${i === pts.length - 1 ? 'k' : ''}" x="${p[0]}" y="${p[1] - 12}" text-anchor="${i ? 'middle' : 'start'}">${fmt(p[2])}</text>`).join('')}${s.x.map((t, i) => t && (W > 500 || n < 5 || i === 0 || i === n - 1 || i === n >> 1) ? `<text x="${x(i)}" y="${H - 6}" text-anchor="${i ? 'middle' : 'start'}">${esc(t)}</text>` : '').join('')}</svg>`
+  },
+  /* marks: [{at, label, kind: 'full' | 'open' | 'cross'}] on a line from..to. spans: [{from, to, label}] */
+  time(s, W = wide(), H = 112) {
+    const x = t => 12 + (t - s.from) / (s.to - s.from) * (W - 24), Y = 56, side = t => x(t) < 90 ? 'start' : x(t) > W - 90 ? 'end' : 'middle', X = t => side(t) === 'start' ? x(t) - 7 : side(t) === 'end' ? x(t) + 7 : x(t)
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(s.title)}: ${esc(s.marks.map(m => m.label).join('; '))}"><path d="M12 ${Y}H${W - 12}" stroke="var(--soft)" stroke-width="1.5"/>${(s.spans || []).map(q => `<path d="M${x(q.from)} ${Y}H${x(q.to)}" stroke="var(--ink)" stroke-width="7"/><text class="k" x="${Math.min((x(q.from) + x(q.to)) / 2, W - 2 - q.label.length * 3.9)}" y="${Y - 16}" text-anchor="middle">${esc(q.label)}</text>`).join('')}${s.marks.map(m => `${m.kind === 'cross' ? `<path d="M${x(m.at) - 6} ${Y - 6}l12 12m0-12l-12 12" stroke="var(--ink)" stroke-width="2.5"/>` : `<circle cx="${x(m.at)}" cy="${Y}" r="7" fill="${m.kind === 'open' ? 'var(--bg)' : 'var(--ink)'}" stroke="var(--ink)" stroke-width="2"/>`}${m.label ? `<text class="${m.key ? 'k' : ''}" x="${X(m.at)}" y="${m.up ? Y - 16 : Y + 27}" text-anchor="${side(m.at)}">${esc(m.label)}</text>` : ''}${m.sub ? `<text x="${X(m.at)}" y="${m.up ? Y - 34 : Y + 46}" text-anchor="${side(m.at)}">${esc(m.sub)}</text>` : ''}`).join('')}</svg>`
+  },
+  bars(s, W = wide()) {
+    const H = s.rows.length * 52, top = s.top || 100
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(s.title)}: ${esc(s.rows.map(r => r.name + ' ' + r.v).join('; '))}">${s.rows.map((r, i) => { const y = i * 52, w = v => v / top * (W - 70); return `<text class="${r.on ? 'k' : ''}" x="0" y="${y + 15}">${esc(r.name)}</text><rect x="0" y="${y + 24}" width="${W - 70}" height="10" fill="var(--panel)"/><rect x="0" y="${y + 24}" width="${w(r.v)}" height="10" fill="${r.on ? 'var(--ink)' : 'var(--soft)'}"/><text class="${r.on ? 'k' : ''}" x="${W}" y="${y + 34}" text-anchor="end">${esc(r.text ?? r.v)}</text>` }).join('')}</svg>`
+  },
+  boxes(s) { return `<div class="bx">${s.rows.map(r => `<div><b>${esc(r.name)}</b><div class="r">${r.items.map(i => `<i class="${i.on == null ? 'un' : i.on ? 'on' : ''}">${esc(i.t)}${i.on == null ? '?' : ''}</i>`).join('')}</div></div>`).join('')}</div>` },
+  spark(v, W = 92, H = 30) { const k = v.filter(x => x != null), a = Math.min(...k, 0), b = Math.max(...k, 8), pt = v.map((y, i) => y == null ? null : [4 + i * (W - 10) / (v.length - 1), 4 + (b - y) / (b - a || 1) * (H - 8)]).filter(Boolean); return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${v.join(', ')}"><path d="M${pt.map(p => p.join(' ')).join('L')}" fill="none" stroke="var(--ink)" stroke-width="1.8"/><circle cx="${pt.at(-1)[0]}" cy="${pt.at(-1)[1]}" r="3.5" fill="var(--ink)"/></svg>` }
+}
+const draw = s => s ? `<figure class="pic"><figcaption>${esc(s.title)}</figcaption>${Pic[s.type](s)}${s.note ? `<p>${esc(s.note)}</p>` : ''}</figure>` : ''
+
+/* ---------- top ---------- */
+const head = () => `<header class="top"><div><h1>${D.question}</h1><p><b>${D.where}, ${D.when}.</b> ${D.moment} <span class="dim">The people, the numbers and the hospital are made up.</span></p></div><nav class="who" aria-label="Patients">${D.list ? S.id ? `<button type="button" data-id="">‹ ${D.list}</button>` : `<span class="lv">${MARK[D.level]}</span>` : ''}${P.length < 5 || !D.list ? P.map(p => `<button type="button" data-id="${p.id}" aria-pressed="${S.id === p.id}">${p.last}, ${p.age}</button>`).join('') : ''}</nav></header>`
+
+/* ---------- the list ---------- */
+const chip = (p, r) => S.done[p.id] ? `<span class="cp c">Done</span> ${esc(D.options[S.done[p.id].key].name)}` : `<span class="cp ${{ now: 'a', wait: 'c', ask: 'q0' }[r.tone] || ''}">${esc(r.chip)}</span> ${esc(r.short)}`
+const rows = () => P.map(p => ({ p, f: S.f[p.id], r: look(p) })).sort((a, b) => b.r.rank - a.r.rank)
+function list() {
+  const Q = rows(), a = T.all(Q)
+  return `<section class="lead1" aria-live="polite" id="ans"><div><h2>${esc(a.head)}</h2><p>${esc(a.say)}</p></div><button type="button" class="btn two" style="width:auto;color:inherit;border-color:currentColor" data-id="${a.open}">Open ${esc(who(a.open).last)}’s ${D.page || 'chart'}</button></section>
+  <section class="pan lst"><table class="lt"><thead><tr>${D.columns.map(c => `<th>${esc(c)}</th>`).join('')}<th>${esc(D.name)}</th></tr></thead><tbody>${Q.map(({ p, f, r }) => `<tr data-id="${p.id}">${T.row(f, p, r).map((c, i) => `<td${i ? ` data-h="${esc(D.columns[i])}"` : ''}>${i ? '' : `<button type="button" class="nm" data-id="${p.id}">`}${Array.isArray(c) ? (Array.isArray(c[0]) ? Pic.spark(c[0]) : esc(c[0])) : esc(c)}${i ? '' : '</button>'}${Array.isArray(c) && c[1] ? `<small> ${esc(c[1])}</small>` : ''}</td>`).join('')}<td>${chip(p, r)}</td></tr>`).join('')}</tbody></table></section>`
+}
+
+/* ---------- the chart ---------- */
+function banner(p) {
+  const f = S.f[p.id], none = /^None/.test(p.allergies), v = Object.keys(D.facts).filter(n => def(n).vital && f[n] !== undefined)
+  return `<section class="pan ban" aria-label="Patient banner"><div class="n"><h2>${call(p)}</h2><span>${p.age} y, ${p.sex === 'F' ? 'female' : 'male'}</span><span><small>Born</small> ${p.born}</span><span><small>Record no.</small> ${p.mrn}</span><span>${p.bed}</span></div>
+  <dl><div class="${none ? '' : 'al'}"><dt>Allergies</dt><dd>${esc(p.allergies)}</dd></div><div><dt>Code status</dt><dd>${esc(p.code)}</dd></div>${(p.top || []).map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}${v.map(n => `<div><dt>${def(n).vital}</dt><dd>${f[n] == null ? 'Not taken' : fmt(f[n]) + (def(n).pair ? '/' + fmt(f[def(n).pair]) : '')} <u>${def(n).unit || ''}</u>${flag(f[n], def(n).low, def(n).high)}</dd></div>`).join('')}${p.taken ? `<div><dt>Taken</dt><dd>${p.taken}</dd></div>` : ''}</dl></section>`
+}
+function control(p, d) {
+  const v = S.f[p.id][d.name], id = 'c-' + d.name.replace(/\W/g, '')
+  if (d.type === 'number') return `<div><label for="${id}">${esc(d.label)} <b>${v == null ? 'Not known' : fmt(v) + (d.unit ? ' ' + d.unit : '')}</b></label><input type="range" id="${id}" data-f="${esc(d.name)}" min="${d.min}" max="${d.max}" step="${d.step}" value="${v ?? d.min}"></div>`
+  const o = [...(d.type === 'yes' ? [[1, 'Yes'], [0, 'No']] : d.values.map(x => [x, x])), ...(d.ask ? [[null, 'Not known']] : [])]
+  if (o.length > 3) return `<div><label for="${id}">${esc(d.label)}</label><select id="${id}" data-pick="${esc(d.name)}">${o.map(([x, t]) => `<option value="${esc(JSON.stringify(x))}" ${v === x ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></div>`
+  return `<div><div class="l" id="${id}">${esc(d.label)}</div><div class="seg" role="group" aria-labelledby="${id}">${o.map(([x, t]) => `<button type="button" data-f="${esc(d.name)}" data-v="${esc(JSON.stringify(x))}" aria-pressed="${v === x}">${esc(t)}</button>`).join('')}</div></div>`
+}
+const whatif = p => `<section class="pan if" aria-label="Change a fact"><div class="h"><h3>Change a fact, and watch the answer</h3><button type="button" class="lk" data-a="reset" ${JSON.stringify(S.f[p.id]) === JSON.stringify(fresh(p)) ? 'disabled' : ''}>Put back</button></div><div class="ctl">${T.defs.filter(d => d.slider && !(p.hide || []).includes(d.name)).map(d => control(p, d)).join('')}</div></section>`
+function table(p) {
+  if (!p.results) return ''
+  const t = p.times, n = t.length - 1, f = S.f[p.id], now = r => r.fact ? f[r.fact] : r.v[n]
+  return `<h3>${p.results_title || 'Results'}</h3><div class="sc"><table class="rt"><thead><tr><th class="t">Test</th><th class="nw">${esc(t[n])}</th><th style="text-align:left">Unit</th><th style="text-align:left">Range</th>${t.slice(0, n).reverse().map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${p.results.map(r => `<tr><td class="t">${esc(r.test)}</td><td class="nw">${now(r) == null ? 'Not sent' : fmt(now(r))}${flag(now(r), r.low, r.high)}</td><td class="l">${esc(r.unit)}</td><td class="l">${r.low != null && r.high != null ? `${r.low} to ${r.high}` : r.high != null ? `${r.high} or less` : r.low != null ? `${r.low} or more` : ''}</td>${r.v.slice(0, n).reverse().map(x => `<td class="dim">${x == null ? '' : fmt(x)}${flag(x, r.low, r.high)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
+}
+const report = (x, quotes = []) => { let t = esc(x.text); for (const q of quotes) t = t.replace(esc(q), m => `<mark>${m}</mark>`); return `<div class="rep"><b>${esc(x.title)}</b> <span class="dim">${esc(x.when)}${x.by ? ', ' + esc(x.by) : ''}</span><br>${t}</div>` }
+const TABS = {
+  sum: ['Summary', (p, r) => `${draw(r.pic)}${p.letter ? `<h3>${esc(p.letter.title)}</h3>${report({ ...p.letter, title: p.letter.from }, r.quotes)}` : ''}<div class="two"><section><h3>Problems</h3><ol>${p.problems.map(x => `<li>${esc(x)}</li>`).join('')}</ol></section><section><h3>Medicines</h3><ul>${p.meds.map(m => `<li>${esc(m[0])} <span class="dim">${esc(m[1])}</span></li>`).join('')}</ul></section></div>${table(p)}${(p.reports || []).length ? `<h3>Reports</h3>${p.reports.map(x => report(x, r.quotes)).join('')}` : ''}`],
+  note: ['Notes', (p, r) => [...(S.log[p.id] || []).slice().reverse().map(x => ({ title: 'Draft note, for you to sign', when: D.when, text: x })), ...p.notes].map(x => report(x, r.quotes)).join('')]
+}
+const chart = (p, r) => `<section class="pan ch" aria-label="Chart"><div class="tabs" role="tablist">${Object.entries(TABS).filter(([k]) => k !== 'note' || p.notes.length || (S.log[p.id] || []).length).map(([k, [t]]) => `<button type="button" role="tab" data-t="${k}" aria-selected="${S.tab === k}">${t}${k === 'note' ? ` (${p.notes.length + (S.log[p.id] || []).length})` : ''}</button>`).join('')}</div><div class="bd" role="tabpanel">${TABS[S.tab][1](p, r)}</div></section>`
+
+/* ---------- the tool, in its three layers ---------- */
+const layer = (n, t, h) => `<section class="ly"><h3><i>${n}</i>${t}</h3>${h}</section>`
+const then = (p, r, k) => (typeof r.next[k] === 'function' ? r.next[k]() : r.next[k]) || []
+function options(r) {
+  return `<div class="opts">${Object.entries(D.options).map(([k, o]) => { const x = r.options[k], best = k === r.key; return `<details class="op" data-k="${k}" ${(S.open === null ? best : S.open === k) ? 'open' : ''}><summary>${esc(o.name)}${r.off[k] ? '<em class="no">Ruled out</em>' : best ? `<em>${D.level === 'informs' ? 'Points here' : 'Suggested'}</em>` : ''}</summary><dl>${r.off[k] ? `<dt>Rule</dt><dd>${esc(r.off[k])}</dd>` : ''}<dt>For</dt>${x.for.map(t => `<dd>${esc(t)}</dd>`).join('')}<dt>Against</dt>${x.against.map(t => `<dd>${esc(t)}</dd>`).join('')}</dl><button type="button" class="btn pick ${best ? '' : 'two'}" data-a="choose" data-k="${k}">${esc(o.button)}</button></details>` }).join('')}</div>`
+}
+function done(p, r) {
+  const d = S.done[p.id], o = D.options[d.key], moved = r.key !== d.said
+  return `${moved ? `<div class="warn"><b>Something changed since you chose.</b> The tool now says: ${esc(r.head)} Undo to look again.</div>` : ''}<div class="fin" id="ans"><h2>You chose: ${esc(o.name)}</h2><p class="dim">${d.key === d.said ? 'This matches the tool.' : 'The tool said something else. Your choice stands.'}</p>${d.key !== d.said ? `<div class="rs" role="group" aria-label="Why?">${D.reasons.map(x => `<button type="button" data-a="because" data-v="${esc(x)}" aria-pressed="${d.why === x}">${esc(x)}</button>`).join('')}</div>` : ''}<h4>What happens next</h4><ol class="nx">${d.next.map(([what, who], i) => `<li><i>${i + 1}</i><span>${esc(what)} <span class="dim">${esc(who)}</span></span></li>`).join('')}</ol><div class="acts"><button type="button" class="btn two" data-a="undo">Undo</button>${D.list ? '<button type="button" class="btn" data-id="">Back to the list</button>' : ''}</div></div>`
+}
+function tool(p, r) {
+  const f = S.f[p.id], V = Object.keys(r.words), v = V.includes(S.voice) ? S.voice : V[0], F = T.flips(f, p).slice(0, 4)
+  const answer = m => { const d = def(m.fact), b = (v, t) => `<button type="button" data-f="${esc(m.fact)}" data-v="${esc(JSON.stringify(v))}">${esc(t)}</button>`, back = p.would?.[m.fact] ?? d.usual; return d.type === 'yes' ? b(1, 'Yes') + b(0, 'No') : d.type === 'pick' ? d.values.map(x => b(x, x)).join('') : back != null ? b(back, `Show a result: ${fmt(back)}${d.unit ? ' ' + d.unit : ''}`) : '' }
+  const ask = r.missing.length ? `<div class="q"><h4>Missing. Ask first</h4>${r.missing.map(m => `<div class="m"><div>${esc(m.ask)} <span class="dim">Ask ${esc(m.who)}.</span></div><div class="acts">${answer(m)}</div></div>`).join('')}</div>` : ''
+  return `<aside class="pan tool" aria-label="${esc(D.name)}"><div class="by"><b>${esc(D.name)}</b><span>${MARK[D.level]}</span></div>
+  ${layer(1, 'Works it out', S.done[p.id] ? done(p, r) : `<div class="ans ${r.tone === 'ask' ? 'ask' : ''}" id="ans" aria-live="polite"><h2>${esc(r.head)}</h2><p>${esc(r.say)}</p></div>${ask}${options(r)}`)}
+  ${layer(2, 'Shows why', `<ul class="ck">${r.checks.map(([n, s, t]) => `<li><i class="${s === 'hot' ? 'hot' : s === 'ask' ? 'un' : ''}" role="img" aria-label="${{ hot: 'Counts', ask: 'Not known', ok: 'Fine' }[s]}">${{ hot: '!', ask: '?', ok: '✓' }[s]}</i><span><b>${esc(n)}</b> ${esc(t)}</span></li>`).join('')}</ul>${F.length ? `<h4>What would change it</h4><div class="fl">${F.map(x => { const d = def(x.fact); return `<button type="button" data-f="${esc(x.fact)}" data-v="${esc(JSON.stringify(x.to))}">If ${esc(d.says ? d.says[d.type === 'yes' ? (x.to ? 0 : 1) : 0].replace('{}', (d.type === 'pick' ? val(x.fact, x.to).toLowerCase() : val(x.fact, x.to)) + (d.unit ? ' ' + d.unit : '')) : `${d.label.toLowerCase()} were ${val(x.fact, x.to)}`)}: <b>${esc(D.options[x.then].name.toLowerCase())}</b></button>` }).join('')}</div>` : '<h4>What would change it</h4><p class="dim">No single fact above would. It would take two.</p>'}<div class="src"><h4>What it leans on</h4>${D.sources.map(s => `<a href="${s.url}">${esc(s.name)}</a>`).join('')}</div>`)}
+  ${layer(3, 'Puts it in words', `<div class="vo" role="group" aria-label="Who is it for?">${V.map(k => `<button type="button" data-w="${k}" aria-pressed="${k === v}">${k}</button>`).join('')}</div><p class="say">${esc(r.words[v])}</p><p class="dim" style="font-size:15px">Fixed sentences, filled in from the facts. No language model runs in this demo.</p>`)}</aside>`
+}
+
+/* ---------- putting it together ---------- */
+function show() {
+  const a = document.activeElement, keep = a && a.dataset && (a.dataset.f && a.dataset.v || a.id) ? (a.id ? '#' + a.id : `[data-f="${a.dataset.f}"][data-v='${a.dataset.v}']`) : null, p = who(S.id), r = p && look(p)
+  $('#app').innerHTML = head() + (p ? `<div class="cg"><div class="left">${banner(p)}${whatif(p)}${chart(p, r)}</div>${tool(p, r)}</div>` : list())
+  if (keep) { const b = $(keep); if (b) b.focus({ preventScroll: true }) }
+  $('#mini').textContent = p ? (S.done[p.id] ? 'You chose: ' + D.options[S.done[p.id].key].name : r.head) : ''; watch()
+}
+let eye; function watch() { eye && eye.disconnect(); const a = $('#ans'); if (!S.id || !a || !window.IntersectionObserver) return $('#mini').classList.add('away'); eye = new IntersectionObserver(e => $('#mini').classList.toggle('away', e[0].isIntersecting)); eye.observe(a) }
+const set = (n, v) => { S.f[S.id][n] = v; S.open = null; show() }
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-id],[data-f][data-v],[data-t],[data-w],[data-a]'); if (!b || b.disabled) return
+  const d = b.dataset, p = who(S.id)
+  if (d.id !== undefined) { S.id = d.id || null; S.tab = 'sum'; S.open = null; show(); scrollTo(0, 0) }
+  else if (d.f) set(d.f, JSON.parse(d.v))
+  else if (d.t) { S.tab = d.t; show() }
+  else if (d.w) { S.voice = d.w; show() }
+  else if (d.a === 'reset') { S.f[S.id] = fresh(p); S.open = null; show() }
+  else if (d.a === 'choose') { const r = look(p); S.done[p.id] = { key: d.k, said: r.key, next: then(p, r, d.k) }; (S.log[p.id] ||= []).push(`${D.name}: ${r.head} ${r.say} Chosen: ${D.options[d.k].name}. ${r.checks.filter(c => c[1] !== 'ok').map(c => c[0] + ' ' + c[2]).join(' ')}`); S.open = null; show(); if (innerWidth < 921) $('.tool').scrollIntoView() }
+  else if (d.a === 'because') { S.done[p.id].why = d.v; show() }
+  else if (d.a === 'undo') { S.tab = 'sum'; delete S.done[p.id]; S.log[p.id].pop(); S.open = null; show() }
+})
+document.addEventListener('change', e => { if (e.target.dataset.pick) set(e.target.dataset.pick, JSON.parse(e.target.value)) })
+document.addEventListener('toggle', e => { if (e.target.matches?.('.op') && e.target.open) document.querySelectorAll('.op[open]').forEach(o => { if (o !== e.target) o.open = false }) }, true)
+/* While a slider moves, everything is drawn again except the sliders, so the hand never loses its grip. */
+document.addEventListener('input', e => {
+  const n = e.target.dataset.f; if (!n) return
+  S.f[S.id][n] = +e.target.value; S.open = null; const p = who(S.id), r = look(p), b = e.target.parentElement.querySelector('b')
+  b.textContent = fmt(S.f[p.id][n]) + (def(n).unit ? ' ' + def(n).unit : ''); $('.if .lk').disabled = false
+  $('.ban').outerHTML = banner(p); $('.ch').outerHTML = chart(p, r); $('.tool').outerHTML = tool(p, r); $('#mini').textContent = S.done[p.id] ? 'You chose: ' + D.options[S.done[p.id].key].name : r.head; watch()
+})
+const from = new URLSearchParams(location.search).get('p'); if (from && who(from)) S.id = from
+let wasWide = innerWidth; addEventListener('resize', () => { if (innerWidth !== wasWide) { wasWide = innerWidth; show() } })
+show()
+</script>
+<!--foot--><footer class="ft"><div class="r"><div class="c"><div><b>Tools</b><a href="https://abrahamnash.github.io/iv-to-oral-cdss/app/">IV to Oral</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/tools/#all">All the tools</a><a href="https://abrahamnash.github.io/ai-cdss-toolkit/explore/">How a tool is built</a></div><div><b>Atlas</b><a href="https://abrahamnash.github.io/clinical-decision-atlas/map/">The map</a><a href="https://abrahamnash.github.io/ai-cdss-toolkit/matches/">Existing tools and studies</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/world/">Hospitals worldwide</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/map/hospitals.html">Running studies</a></div><div><b>Library</b><a href="https://abrahamnash.github.io/ai-cdss-toolkit/explore/#library">Papers and code</a><a href="https://abrahamnash.github.io/ai-cdss-toolkit/library/labs/">Labs</a><a href="https://abrahamnash.github.io/ai-cdss-toolkit/open-data/catalog/">Datasets</a><a href="https://github.com/abrahamnash/clinical-decision-atlas">Source code</a></div><div><b>About</b><a href="https://abrahamnash.github.io/clinical-decision-atlas/trust/#who">Who is behind it</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/trust/">How sure are we?</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/hospitals/">For hospitals</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/hospitals/#start">Write to us</a></div></div><p><strong>Research only. No clinician has reviewed it. Never use it for patient care.</strong> The Atlas, the toolkit and IV to Oral are open source. Made by Abraham Nash, a medical doctor and computer scientist.</p></div></footer><!--/foot-->
+</body>
+</html>

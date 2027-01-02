@@ -1,0 +1,84 @@
+{
+ "name": "The Right Bed",
+ "level": "recommends",
+ "atlas": "emerge-045",
+ "about": "Pneumonia in the emergency department at night: intensive care, ward or home? A demonstration on made-up patients.",
+ "question": "Intensive care, ward or home?",
+ "where": "Emergency department", "when": "2:10 am",
+ "moment": "Pneumonia on the X-ray. The doctor on call has to ask for a bed.",
+ "start": "moreau",
+ "options": {"icu": {"name": "Intensive care", "button": "Ask for intensive care"}, "ward": {"name": "Ward", "button": "Ask for a ward bed"}, "home": {"name": "Home", "button": "Send home with a check"}},
+ "fall_back": ["ward", "icu", "home"],
+ "never_if": [
+  {"if": "oxygen < 90", "never": "home", "because": "Oxygen is too low to leave hospital."},
+  {"if": "new confusion = yes", "never": "home", "because": "New confusion needs watching."},
+  {"if": "systolic pressure < 90", "never": "home", "because": "Blood pressure is too low to leave hospital."}
+ ],
+ "reasons": ["I see something the record doesn’t", "The patient’s own wish", "No bed", "A senior doctor advised it"],
+ "sources": [
+  {"name": "ATS and IDSA guideline on pneumonia, 2019: the signs of severe pneumonia", "url": "https://doi.org/10.1164/rccm.201908-1581ST"},
+  {"name": "CURB-65, tested in three countries, 2003", "url": "https://doi.org/10.1136/thorax.58.5.377"},
+  {"name": "How well the severe signs predict intensive care, 2014", "url": "https://doi.org/10.1183/09031936.00089513"}
+ ],
+ "facts": {
+  "age": {"label": "Age", "type": "number", "min": 18, "max": 100, "step": 1, "unit": "years"},
+  "temperature": {"label": "Temperature", "vital": "Temp", "type": "number", "min": 94, "max": 106, "step": 0.1, "unit": "°F", "low": 96.8, "high": 100.4},
+  "heart rate": {"label": "Heart rate", "vital": "Heart rate", "type": "number", "min": 40, "max": 180, "step": 1, "unit": "/min", "low": 50, "high": 100},
+  "breathing rate": {"label": "Breathing rate", "vital": "Breaths", "type": "number", "min": 10, "max": 44, "step": 1, "unit": "/min", "low": 12, "high": 20, "slider": true, "move": true, "says": ["breathing rate were {}"]},
+  "systolic pressure": {"label": "Systolic pressure", "vital": "Pressure", "pair": "diastolic pressure", "type": "number", "min": 70, "max": 200, "step": 1, "unit": "mm Hg", "low": 100, "high": 160, "move": true, "says": ["systolic pressure were {}"]},
+  "diastolic pressure": {"label": "Diastolic pressure", "type": "number", "min": 30, "max": 110, "step": 1, "unit": "mm Hg", "low": 60, "high": 95},
+  "oxygen": {"label": "Oxygen level", "vital": "Oxygen", "type": "number", "min": 80, "max": 100, "step": 1, "unit": "%", "low": 94, "move": true, "slider": true, "says": ["the oxygen level were {}"]},
+  "oxygen ratio": {"label": "Blood gas ratio", "type": "number", "min": 80, "max": 500, "step": 10, "low": 300, "move": true, "slider": true, "usual": 240, "ask": "No blood gas has been sent. Oxygen transfer could be a severe sign.", "who": "the bedside nurse or respiratory therapist, for an arterial gas", "says": ["the blood gas ratio were {}"]},
+  "new confusion": {"label": "New confusion", "type": "yes", "slider": true, "move": true, "says": ["confusion appeared", "confusion cleared"]},
+  "blood urea nitrogen": {"label": "Blood urea nitrogen", "type": "number", "min": 4, "max": 80, "step": 1, "unit": "mg/dL", "low": 7, "high": 20},
+  "white cells": {"label": "White cells", "type": "number", "min": 0.5, "max": 40, "step": 0.1, "unit": "K/µL", "low": 4, "high": 11},
+  "platelets": {"label": "Platelets", "type": "number", "min": 20, "max": 600, "step": 1, "unit": "K/µL", "low": 150, "high": 400, "move": true, "slider": true, "says": ["platelets were {}"]},
+  "more than one lobe": {"label": "More than one lobe", "type": "yes", "move": true, "says": ["a second lobe were involved", "only one lobe were involved"]},
+  "needs a drug to hold pressure": {"label": "Needs a drug to hold blood pressure", "type": "yes"},
+  "keeps tablets down": {"label": "Keeps tablets down", "type": "yes", "ask": "Can this person keep tablets down?", "who": "the bedside nurse", "move": true, "says": ["tablets stayed down", "tablets didn’t stay down"]},
+  "someone at home": {"label": "Someone at home tonight", "type": "yes", "ask": "Is anyone at home tonight?", "who": "the patient or the person with them", "move": true, "says": ["someone were at home", "nobody were at home"]},
+  "wants intensive care": {"label": "Wants intensive care if needed", "type": "yes", "ask": "Would this person want intensive care?", "who": "the patient, or the person who speaks for them", "move": true, "says": ["intensive care were wanted", "intensive care were not wanted"]},
+  "intensive care bed free": {"label": "Intensive care bed free", "type": "yes", "slider": true}
+ },
+ "patients": [
+  {"id": "moreau", "last": "Moreau", "first": "Claire", "age": 47, "sex": "F", "born": "3/14/1979", "mrn": "004861207", "bed": "ED bay 7", "allergies": "Penicillin (rash, age 9)", "code": "Full code", "taken": "2:04 am",
+   "facts": {"age": 47, "temperature": 102.4, "heart rate": 118, "breathing rate": 28, "systolic pressure": 104, "diastolic pressure": 64, "oxygen": 91, "oxygen ratio": 190, "new confusion": 0, "blood urea nitrogen": 18, "white cells": 14.8, "platelets": 92, "more than one lobe": 1, "needs a drug to hold pressure": 0, "keeps tablets down": 1, "someone at home": 1, "wants intensive care": 1, "intensive care bed free": 1},
+   "problems": ["Pneumonia, both lower lobes, today", "Asthma, mild", "Iron deficiency"],
+   "meds": [["Salbutamol inhaler", "when needed"], ["Ferrous sulfate", "once a day"], ["First antibiotics given", "1:35 am"]],
+   "times": ["Mar 2026", "Today, 12:50 am"],
+   "results": [
+    {"test": "Blood urea nitrogen", "unit": "mg/dL", "low": 7, "high": 20, "fact": "blood urea nitrogen", "v": [12, 18]},
+    {"test": "Creatinine", "unit": "mg/dL", "low": 0.5, "high": 1.1, "v": [0.7, 1]},
+    {"test": "White cells", "unit": "K/µL", "low": 4, "high": 11, "fact": "white cells", "v": [6.9, 14.8]},
+    {"test": "Platelets", "unit": "K/µL", "low": 150, "high": 400, "fact": "platelets", "v": [231, 92]},
+    {"test": "Lactate", "unit": "mmol/L", "low": 0.5, "high": 2, "v": [null, 2.6]},
+    {"test": "Blood gas ratio (PaO2/FiO2)", "unit": "", "low": 300, "fact": "oxygen ratio", "v": [null, 190]}
+   ],
+   "reports": [{"title": "Chest X-ray", "when": "today, 1:12 am", "text": "Patchy shadowing in both lower lobes, more on the right. No fluid. Heart size normal."}],
+   "notes": [{"title": "Emergency note", "when": "1:20 am", "by": "emergency doctor", "text": "Four days of fever and cough, breathless since this evening. Talking in short sentences. On oxygen by mask. Lives with partner and two children. Was well last week."}, {"title": "Triage note", "when": "12:38 am", "by": "triage nurse", "text": "Walked in with partner. Looks tired. Oxygen low on arrival, mask started."}]},
+  {"id": "okoro", "last": "Okoro", "first": "Daniel", "age": 34, "sex": "M", "born": "8/2/1992", "mrn": "004870915", "bed": "ED bay 3", "allergies": "None known", "code": "Full code", "taken": "1:58 am",
+   "facts": {"age": 34, "temperature": 101.3, "heart rate": 96, "breathing rate": 20, "systolic pressure": 124, "diastolic pressure": 78, "oxygen": 96, "oxygen ratio": null, "new confusion": 0, "blood urea nitrogen": 11, "white cells": 13.1, "platelets": 262, "more than one lobe": 0, "needs a drug to hold pressure": 0, "keeps tablets down": null, "someone at home": null, "wants intensive care": null, "intensive care bed free": 1},
+   "problems": ["Pneumonia, right middle lobe, today"], "meds": [["No regular medicines", ""]],
+   "times": ["Today, 1:05 am"],
+   "results": [
+    {"test": "Blood urea nitrogen", "unit": "mg/dL", "low": 7, "high": 20, "fact": "blood urea nitrogen", "v": [11]},
+    {"test": "Creatinine", "unit": "mg/dL", "low": 0.7, "high": 1.3, "v": [0.9]},
+    {"test": "White cells", "unit": "K/µL", "low": 4, "high": 11, "fact": "white cells", "v": [13.1]},
+    {"test": "Platelets", "unit": "K/µL", "low": 150, "high": 400, "fact": "platelets", "v": [262]}
+   ],
+   "reports": [{"title": "Chest X-ray", "when": "today, 1:30 am", "text": "Shadowing in the right middle lobe. No fluid."}],
+   "notes": [{"title": "Emergency note", "when": "1:40 am", "by": "emergency doctor", "text": "Two days of cough and fever. Comfortable, full sentences. Vomited once yesterday."}]},
+  {"id": "haas", "last": "Haas", "first": "Ingrid", "age": 79, "sex": "F", "born": "11/21/1947", "mrn": "003355618", "bed": "ED bay 11", "allergies": "None known", "code": "Full code", "taken": "2:00 am",
+   "facts": {"age": 79, "temperature": 100.9, "heart rate": 92, "breathing rate": 23, "systolic pressure": 126, "diastolic pressure": 70, "oxygen": 92, "oxygen ratio": null, "new confusion": 0, "blood urea nitrogen": 27, "white cells": 12.4, "platelets": 188, "more than one lobe": 1, "needs a drug to hold pressure": 0, "keeps tablets down": 1, "someone at home": 0, "wants intensive care": null, "intensive care bed free": 1},
+   "problems": ["Pneumonia, right lung, two lobes, today", "High blood pressure", "Osteoarthritis"], "meds": [["Amlodipine", "once a day"], ["Acetaminophen", "when needed"], ["First antibiotics given", "1:10 am"]],
+   "times": ["Nov 2026", "Today, 12:25 am"],
+   "results": [
+    {"test": "Blood urea nitrogen", "unit": "mg/dL", "low": 7, "high": 20, "fact": "blood urea nitrogen", "v": [19, 27]},
+    {"test": "Creatinine", "unit": "mg/dL", "low": 0.5, "high": 1.1, "v": [0.9, 1.2]},
+    {"test": "White cells", "unit": "K/µL", "low": 4, "high": 11, "fact": "white cells", "v": [7.2, 12.4]},
+    {"test": "Platelets", "unit": "K/µL", "low": 150, "high": 400, "fact": "platelets", "v": [204, 188]}
+   ],
+   "reports": [{"title": "Chest X-ray", "when": "today, 12:55 am", "text": "Shadowing in the right upper and lower lobes. Small amount of fluid on the right."}],
+   "notes": [{"title": "Emergency note", "when": "1:15 am", "by": "emergency doctor", "text": "Three days of cough, eating less. Lives alone, usually walks to the shops. Clear in her mind. Daughter lives two hours away."}]}
+ ]
+}

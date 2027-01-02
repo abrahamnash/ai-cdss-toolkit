@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What Matters: Is it time to ask what matters?</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A person with advanced illness is admitted again: is it time for a talk about what matters to them? A demonstration on made-up patients.">
+<style>
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.5 var(--font);overflow-x:clip;-webkit-font-smoothing:antialiased}h1,h2,h3{font-family:var(--font);font-weight:600;margin:0;text-wrap:balance}h1{font-size:clamp(40px,5.4vw,76px);line-height:1.02;letter-spacing:-.032em}h2{font-size:clamp(30px,3.7vw,50px);line-height:1.06;letter-spacing:-.026em}h3{font-size:22px;line-height:1.2;letter-spacing:-.012em}p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}img{max-width:100%;height:auto;display:block}button,input,select{font:inherit;color:inherit}.in{max-width:1280px;margin:0 auto;padding:0 max(18px,4vw)}.lead{font-size:clamp(19px,1.7vw,23px);line-height:1.42;color:var(--soft);max-width:56ch}.soft{color:var(--soft)}[hidden]{display:none!important}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* The record: grey desk, white panels, one tool beside the chart. Ink and grey only. */
+body{font-size:16px;line-height:1.45}
+.ehr{--desk:light-dark(#eceef0,#06080b);background:var(--desk);padding:18px max(14px,calc(50vw - 690px)) 48px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+ul,ol,dl,dd,table{margin:0;padding:0}ul,ol{list-style:none}
+button{cursor:pointer;background:none;border:0;padding:0;text-align:left}
+.pan{background:var(--bg);border:1px solid var(--line);border-radius:10px}
+.dim{color:var(--soft)}small{font-size:15px;color:var(--soft);font-weight:400}
+
+.top{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:flex-end;justify-content:space-between;padding:4px 4px 16px}
+.top h1{font-size:clamp(28px,2.9vw,38px);line-height:1.08;letter-spacing:-.026em}
+.top p{margin-top:7px;font-size:17px;line-height:1.4;max-width:78ch}.top p b{font-weight:600}
+.who{display:flex;flex-wrap:wrap;gap:8px}
+.lv{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:600}.lv svg{width:14px;height:14px}
+.who button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid color-mix(in srgb,var(--ink) 26%,transparent);font-size:16px;white-space:nowrap}
+.who button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+
+.cg{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:12px;align-items:start}
+.left{display:grid;gap:12px}
+/* patient banner */
+.ban{padding:13px 20px 15px}.ban .n{display:flex;flex-wrap:wrap;gap:2px 22px;align-items:baseline}.ban h2{font-size:25px;letter-spacing:-.02em;line-height:1.2}
+.ban dl{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:11px;padding-top:11px;border-top:1px solid var(--line)}.ban dt{font-size:15px;color:var(--soft)}.ban dd{font-weight:600;line-height:1.3}.ban dd u{text-decoration:none;color:var(--soft);font-weight:400}
+.hl{border:1.5px solid var(--ink);border-radius:5px;padding:0 5px;margin-left:5px;font-size:15px;font-weight:600}
+.ban .al dd{border-left:4px solid var(--ink);padding-left:8px}
+/* change a fact */
+.if{padding:12px 20px 14px}.if .h{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:32px;margin-bottom:6px}.if h3,.ch h3{font-size:16px;letter-spacing:0}
+.ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px 26px}
+.ctl label,.ctl .l{display:flex;justify-content:space-between;gap:8px;font-size:15px;line-height:1.3;color:var(--soft)}input[type=range]{display:block}.ctl b{color:var(--ink);font-weight:600;font-size:16px;white-space:nowrap}
+.ctl input[type=range]{width:100%;height:34px;margin:0;background:none;cursor:pointer;appearance:none;-webkit-appearance:none}
+.ctl input::-webkit-slider-runnable-track{height:2px;background:color-mix(in srgb,var(--ink) 30%,transparent)}.ctl input::-moz-range-track{height:2px;background:color-mix(in srgb,var(--ink) 30%,transparent)}
+.ctl input::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-10px;border-radius:50%;background:var(--ink);border:3px solid var(--bg);box-shadow:0 0 0 1.5px var(--ink)}.ctl input::-moz-range-thumb{width:17px;height:17px;border-radius:50%;background:var(--ink);border:3px solid var(--bg);box-shadow:0 0 0 1.5px var(--ink)}
+.seg{display:flex;border:1px solid color-mix(in srgb,var(--ink) 30%,transparent);border-radius:9px;overflow:hidden;margin-top:5px}.seg button{flex:1 1 auto;min-height:36px;padding:0 10px;text-align:center;font-size:15px}.seg button+button{border-left:1px solid var(--line)}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+#app select{width:100%;min-height:38px;margin-top:5px;padding:0 10px;border:1px solid color-mix(in srgb,var(--ink) 30%,transparent);border-radius:9px;background:var(--bg);font-size:15px}
+.lk{white-space:nowrap;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;min-height:32px;font-size:15px}.lk[disabled]{opacity:.35;cursor:default}
+/* the chart */
+.tabs{display:flex;gap:4px;padding:0 10px;border-bottom:1px solid var(--line);overflow-x:auto}.tabs button{min-height:46px;padding:0 12px;color:var(--soft);white-space:nowrap}.tabs button[aria-selected=true]{color:var(--ink);font-weight:600;box-shadow:inset 0 -3px var(--ink)}
+.bd{padding:16px 20px 22px}.bd h3{margin:22px 0 8px}.bd>h3:first-child,.two h3{margin-top:0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 36px;margin-top:22px}.two li{padding:3px 0}
+.pic{margin:0}.pic figcaption{font-weight:600;margin-bottom:10px}.pic svg{display:block;width:100%;overflow:visible}.pic text{font:400 15px var(--font);fill:var(--soft)}.pic .k{fill:var(--ink);font-weight:600}.pic p{font-size:15px;color:var(--soft);margin-top:6px}
+.bx{display:grid;gap:14px}.bx b{display:block;font-weight:600;font-size:16px;margin-bottom:6px}.bx .r{display:flex;flex-wrap:wrap;gap:6px}.bx i{font-style:normal;font-size:15px;line-height:1.2;padding:7px 10px;border-radius:7px;border:1px solid var(--line);color:var(--soft)}.bx i.on{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}.bx i.un{border-style:dashed;border-color:var(--soft)}
+.sc{overflow-x:auto}.rt{border-collapse:separate;border-spacing:0;width:100%;font-variant-numeric:tabular-nums;font-size:15px}.rt th{font-weight:600;color:var(--soft);text-align:right;padding:6px 10px;border-bottom:1px solid var(--line);line-height:1.25;vertical-align:bottom;white-space:nowrap}.rt td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}.rt .t{text-align:left;padding-left:0;white-space:normal}.rt .nw{background:var(--panel);color:var(--ink);font-weight:600}.rt td.l{text-align:left;color:var(--soft)}.rt tr:last-child td{border-bottom:0}
+.rep{max-width:72ch}.rep+.rep{margin-top:14px}.rep b{font-weight:600}.rep mark{background:none;color:inherit;font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+/* the tool */
+.tool{padding:16px 18px 16px}
+.by{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:center;font-size:15px;margin-bottom:12px}.by b{font-size:17px;font-weight:600}.by span{display:flex;align-items:center;gap:7px}.by svg{width:13px;height:13px;flex:none}
+.ly{border-top:1px solid var(--line);padding-top:14px;margin-top:16px}.ly:first-of-type{border:0;margin:0;padding:0}
+.ly>h3{display:flex;align-items:center;gap:10px;font-size:16px;letter-spacing:0;margin-bottom:10px}.ly>h3 i{font-style:normal;width:25px;height:25px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:15px}
+.ans{background:var(--ink);color:var(--bg);border-radius:10px;padding:15px 18px 17px}.ans h2{font-size:29px;line-height:1.08;letter-spacing:-.026em}.ans p{margin-top:8px;line-height:1.4}.ans.ask{background:none;color:var(--ink);border:2px dashed var(--ink)}
+.q{border:1.5px dashed var(--ink);border-radius:10px;padding:11px 14px 4px;margin-top:10px}.tool .q h4{margin:0 0 2px}.m{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:8px 0 9px;line-height:1.35}.m+.m{border-top:1px solid var(--line)}.q .acts{display:flex;flex-wrap:wrap;gap:6px}.q .acts button{min-height:40px;padding:0 14px;border:1px solid var(--ink);border-radius:20px;font-weight:600;font-size:15px}.m:has(.acts button:only-child),.m:has(.acts button:nth-child(3)){grid-template-columns:minmax(0,1fr)}.q .acts:empty{display:none}
+.op{border-top:1px solid var(--line)}.op:first-child{border:0}.op summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:46px;font-weight:600}.op summary::-webkit-details-marker{display:none}.op summary::after{content:"";width:8px;height:8px;border:solid var(--soft);border-width:0 1.5px 1.5px 0;transform:rotate(45deg) translate(-3px,-1px);margin-left:auto;flex:none}.op[open] summary::after{transform:rotate(225deg) translate(-2px,-2px)}.op summary em{font-style:normal;font-weight:600;font-size:15px;border:1.5px solid var(--ink);border-radius:12px;padding:1px 9px}.op summary em.no{border-style:dashed;font-weight:400}
+.op dl{display:grid;grid-template-columns:66px minmax(0,1fr);gap:5px 8px;padding:0 0 12px}.op dt{color:var(--soft)}.op dd+dd{grid-column:2}.op .pick{margin-bottom:12px}
+.opts{margin-top:10px}.btn{width:100%;min-height:46px;font-size:16px}
+.ck li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;padding:6px 0;line-height:1.38}.ck i{font-style:normal;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:15px;font-weight:700;border:1.5px solid var(--soft);color:var(--soft);margin-top:1px}.ck i.hot{background:var(--ink);border-color:var(--ink);color:var(--bg)}.ck i.un{border-style:dashed;border-color:var(--ink);color:var(--ink)}.ck b{font-weight:600}
+.tool h4{font-size:16px;font-weight:600;margin:12px 0 4px}.fl button{display:block;width:100%;padding:7px 0;line-height:1.38;min-height:36px}.fl button:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}.fl b{font-weight:600}
+.src a{display:block;padding:5px 0;font-size:15px;line-height:1.35}
+.vo{display:flex;background:var(--panel);border-radius:10px;padding:3px}.vo button{flex:1;min-height:40px;border-radius:8px;text-align:center;font-size:15px}.vo button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}.say{margin:12px 0 8px;font-size:17px;line-height:1.5}
+.fin{border:1px solid var(--ink);border-radius:10px;padding:14px 16px}.fin h2{font-size:23px;line-height:1.15;letter-spacing:-.018em}.fin>p{margin-top:4px}.nx li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px;padding:9px 0;border-top:1px solid var(--line);line-height:1.38}.nx li:first-child{border:0}.nx i{font-style:normal;color:var(--soft)}.fin .acts{display:flex;gap:10px;margin-top:8px}
+.warn{border-left:4px solid var(--ink);padding:4px 0 4px 12px;margin-bottom:12px}.warn b{font-weight:600}
+.rs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.rs button{min-height:38px;padding:0 14px;border:1px solid color-mix(in srgb,var(--ink) 30%,transparent);border-radius:19px;font-size:15px}.rs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+/* the list */
+.lead1{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;background:var(--ink);color:var(--bg);border-radius:10px;padding:17px 22px 19px;margin-bottom:12px}.lead1 h2{font-size:30px;line-height:1.08;letter-spacing:-.026em}.lead1 p{margin-top:6px;max-width:82ch;text-wrap:pretty}.lead1>div{flex:1 1 420px}.lead1 .by{margin:0}
+.lst{overflow:hidden}.lt{width:100%;border-collapse:collapse;font-size:16px}.lt th{text-align:left;font-weight:600;font-size:15px;color:var(--soft);padding:11px 14px;background:var(--panel);border-bottom:1px solid var(--line);white-space:nowrap}.lt td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.35}.lt tr:last-child td{border:0}.lt tbody tr{cursor:pointer}.lt tbody tr:hover{background:var(--panel)}.lt td small{display:block}.lt .nm{font-weight:600;min-height:24px;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,var(--ink) 35%,transparent)}.lt td:last-child{min-width:280px}
+.cp{display:inline-block;border-radius:13px;padding:2px 11px;font-weight:600;font-size:15px;line-height:1.45;border:1.5px solid var(--ink)}.cp.a{background:var(--ink);color:var(--bg)}.cp.c{border-color:transparent;background:var(--panel)}.cp.q0{border-style:dashed}.lt svg{display:block}
+#mini{display:none}
+@media(max-width:1080px){.cg{grid-template-columns:minmax(0,1fr) 390px}}
+@media(max-width:920px){
+.ehr{padding:14px 10px 84px}.cg,.left{display:flex;flex-direction:column;align-items:stretch}.left{display:contents}.ban{order:1}.tool{order:2}.if{order:3}.ch{order:4}.ban,.if,.bd{padding-left:16px;padding-right:16px}.tool{padding:14px 14px 16px}.two{grid-template-columns:minmax(0,1fr)}
+.lt,.lt tbody,.lt tr,.lt td{display:block}.lt thead{display:none}.lt tr{padding:13px 16px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:3px 18px}.lt tr:last-child{border:0}.lt td{padding:0;border:0}.lt td:first-child,.lt td:last-child{flex:1 1 100%}.lt td:last-child{margin-top:5px;min-width:0}.lt td[data-h]::before{content:attr(data-h) " ";color:var(--soft);font-size:15px}.lt td small{display:inline}.lt td svg{display:inline-block;vertical-align:-9px}
+#mini{display:block;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--bg);border-top:1px solid var(--ink);padding:12px 18px 14px;font-weight:600;line-height:1.25;transition:transform .2s}#mini.away{transform:translateY(110%);visibility:hidden}}
+@media(max-width:520px){.ctl{grid-template-columns:minmax(0,1fr)}.seg button,.who button,.q .acts button{min-height:44px}.who{flex-wrap:nowrap;overflow-x:auto;margin:0 -10px;padding:2px 10px;max-width:100vw;scrollbar-width:none}.top h1{font-size:30px}.rt{font-size:15px}.rt th,.rt td{padding-left:8px;padding-right:8px}}
+
+</style>
+</head>
+<body>
+<!--brand--><style>@font-face{font-family:"Hanken Grotesk";src:local("Hanken Grotesk Variable"),url("https://abrahamnash.github.io/clinical-decision-atlas/assets/font/hanken-grotesk.woff2") format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0e12);--ink:light-dark(#111315,#f3f0e9);--soft:light-dark(#5b6168,#a7adb4);--line:light-dark(#e1e4e7,#2a3038);--panel:light-dark(#f4f5f6,#151a20);--A:light-dark(#1f6fd6,#5b9df0);--B:light-dark(#a87400,#e0ae3a);--C:light-dark(#c2392b,#f0616d);--font:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif}
+.night{color-scheme:dark;background:#0b0e12;color:#f3f0e9;--bg:#0b0e12;--ink:#f3f0e9;--soft:#a7adb4;--line:#2a3038;--panel:#151a20;--A:#5b9df0;--B:#e0ae3a;--C:#f0616d}
+.mA{fill:var(--A)}.mB{fill:var(--B)}.mC{fill:var(--C)}
+.hd{position:relative;z-index:40;background:var(--bg);color:var(--ink);font:400 16px/1.3 var(--font);border-bottom:1px solid var(--line)}.embed .hd,.embed .ft{display:none}.hd .r{display:flex;align-items:center;gap:0 30px;min-height:64px;max-width:1280px;margin:0 auto;padding:0 max(18px,4vw)}.hd a{color:inherit;text-decoration:none;display:flex;align-items:center;min-height:44px;white-space:nowrap}.hd a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}.hd .l{gap:10px;font-weight:600;font-size:17px;letter-spacing:-.01em;margin-right:auto}.hd .l svg{width:40px;height:11px;flex:none}.hd a[aria-current=page]{font-weight:600}.hd .gh svg{width:22px;height:22px;fill:currentColor}.hd details{display:none}.hd :focus-visible,.ft :focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media(max-width:860px){.hd .r>a:not(.l){display:none}.hd details{display:block}.hd summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;padding:0 18px;border:1px solid var(--line);border-radius:22px;font-weight:600}.hd summary::-webkit-details-marker{display:none}.hd details>div{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:6px max(18px,4vw) 18px}.hd details a{min-height:54px;font-size:20px}.hd details a+a{border-top:1px solid var(--line)}}@media(max-width:350px){.hd .l svg{display:none}}
+.ft{background:var(--bg);color:var(--ink);border-top:1px solid var(--line);font:400 16px/1.5 var(--font);padding:56px 0 48px}.ft .r{max-width:1280px;margin:0 auto;padding:0 max(18px,4vw)}.ft .c{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 32px}.ft b{display:block;font-weight:600;margin-bottom:8px}.ft a{display:block;color:var(--soft);text-decoration:none;padding:5px 0}.ft a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}.ft p{margin:44px 0 0;max-width:none;color:var(--soft);font-size:15px}.ft p strong{color:var(--ink);font-weight:600}@media(max-width:700px){.ft .c{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:25px;background:var(--ink);color:var(--bg);border:1px solid var(--ink);font:600 17px/1.2 var(--font);text-decoration:none;cursor:pointer}.btn:hover{opacity:.86}.btn.two{background:none;color:var(--ink);border-color:color-mix(in srgb,var(--ink) 38%,transparent)}
+.state{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;margin:0;padding:0;font:400 15px/1.3 var(--font);color:var(--soft)}.state li{display:flex;align-items:center;gap:8px}.state li::before{content:"";width:11px;height:11px;border-radius:50%;border:1.5px solid var(--soft);flex:none}.state .y{color:var(--ink)}.state .y::before{background:var(--ink);border-color:var(--ink)}</style><header class="hd"><div class="r"><a class="l" href="https://abrahamnash.github.io/clinical-decision-atlas/"><svg viewBox="0 0 44 12" aria-hidden="true"><path class="mA" d="M0 0h12v12H0z"/><circle class="mB" cx="22" cy="6" r="6"/><path class="mC" d="M38 0l6 12H32z"/></svg>Clinical Decision Atlas</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/tools/" aria-current="page">Tools</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/map/">Atlas</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/library/">Library</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/hospitals/">For hospitals</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/trust/">Trust</a><a class="gh" href="https://github.com/abrahamnash/clinical-decision-atlas" aria-label="Source code on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.77-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0"/></svg></a><details><summary>Menu</summary><div><a href="https://abrahamnash.github.io/clinical-decision-atlas/tools/" aria-current="page">Tools</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/map/">Atlas</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/library/">Library</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/hospitals/">For hospitals</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/trust/">Trust</a><a href="https://github.com/abrahamnash/clinical-decision-atlas">Source code</a></div></details></div></header><!--/brand-->
+<main class="ehr" id="app"></main>
+<div id="mini" class="away" aria-hidden="true"></div>
+<noscript><p class="in">This demonstration needs JavaScript.</p></noscript>
+<script>
+const DATA = {"name":"What Matters","level":"informs","atlas":"geriat-061","about":"A person with advanced illness is admitted again: is it time for a talk about what matters to them? A demonstration on made-up patients.","question":"Is it time to ask what matters?","where":"Medical ward","when":"9:10 am, on the round","moment":"Here again. Nobody has written down what this person would want.","start":"harlow","options":{"talk":{"name":"Talk this week","button":"Plan the talk"},"prepare":{"name":"Prepare, and talk when clear","button":"Prepare for the talk"},"keep":{"name":"Use the plan on file","button":"Use the plan on file"},"later":{"name":"Not now","button":"Not now, ask again later"}},"fall_back":["later"],"never_if":[{"if":"said no to this talk = yes","never":["talk","prepare"],"because":"This person has said no to the talk for now."},{"if":"clear in mind today = no","never":"talk","because":"Confused today. Wait until the mind is clear, or speak with the person who decides for them."}],"reasons":["They talked with me already","Family asked to wait","Another doctor is doing this","The patient isn’t ready"],"sources":[{"name":"Serious illness talks in cancer clinics, a trial, 2019","url":"https://doi.org/10.1001/jamainternmed.2019.0077"},{"name":"A computer prompt to have the talk, a trial, 2023","url":"https://doi.org/10.1001/jamaoncol.2022.6303"},{"name":"Finding inpatients who may need it, two hospitals, 2019","url":"https://doi.org/10.1136/bmjqs-2018-009285"}],"facts":{"temperature":{"label":"Temperature","type":"number","min":93,"max":107,"step":0.1,"unit":"°F","low":96.8,"high":100.4,"vital":"Temp"},"heart rate":{"label":"Heart rate","type":"number","min":40,"max":170,"step":1,"unit":"/min","low":50,"high":100,"vital":"Heart rate"},"breathing rate":{"label":"Breathing rate","type":"number","min":6,"max":40,"step":1,"unit":"/min","low":12,"high":20,"vital":"Breaths"},"systolic pressure":{"label":"Systolic pressure","type":"number","min":70,"max":220,"step":1,"unit":"mm Hg","low":100,"high":160,"vital":"Pressure","pair":"diastolic pressure"},"diastolic pressure":{"label":"Diastolic pressure","type":"number","min":30,"max":120,"step":1,"unit":"mm Hg"},"oxygen":{"label":"Oxygen level","type":"number","min":80,"max":100,"step":1,"unit":"%","low":88,"vital":"Oxygen"},"illness that can’t be cured":{"label":"Illness that can’t be cured","type":"yes"},"emergency stays in 6 months":{"label":"Emergency stays in 6 months","type":"number","min":0,"max":6,"step":1,"slider":true,"move":true,"says":["there were {} emergency stays in 6 months"]},"needs help every day":{"label":"Needs help every day","type":"yes","slider":true,"move":true,"says":["help were needed every day","no daily help were needed"]},"losing weight":{"label":"Losing weight","type":"yes","move":true,"says":["weight were falling","weight were steady"]},"doctor thinks death is possible this year":{"label":"Doctor thinks this may be the last year","type":"yes","slider":true,"move":true,"ask":"Do you think this person could die within the year?","who":"the doctor who knows them best","says":["the doctor thought this may be the last year","the doctor did not expect death this year"]},"plan on file":{"label":"A plan is already on file","type":"yes","slider":true,"move":true,"says":["there were a plan on file","there were no plan on file"]},"changed since that plan":{"label":"Life has changed since that plan","type":"yes","move":true,"says":["life had changed since that plan","nothing had changed since that plan"]},"clear in mind today":{"label":"Clear in mind today","type":"yes","slider":true,"move":true,"says":["the mind were clear","the mind were not clear today"]},"someone named to speak for them":{"label":"Someone named to speak for them","type":"yes","ask":"Is someone named to speak for them?","who":"the patient first, then family"},"said no to this talk":{"label":"Said no to this talk","type":"yes","slider":true,"move":true,"says":["they said no to this talk","they agreed to this talk"]}},"patients":[{"id":"harlow","last":"Harlow","first":"Edwin","age":78,"sex":"M","born":"5/30/1948","mrn":"001204456","bed":"6 South, bed 4","allergies":"None known","code":"Full code","taken":"7:40 am","main":"COPD and heart failure","stays":[-10.5,-4.8,-2.1,0],"talk":null,"facts":{"said no to this talk":0,"changed since that plan":0,"plan on file":0,"temperature":98.1,"heart rate":92,"breathing rate":24,"systolic pressure":118,"diastolic pressure":66,"oxygen":90,"illness that can’t be cured":1,"emergency stays in 6 months":3,"needs help every day":1,"losing weight":1,"doctor thinks death is possible this year":null,"clear in mind today":1,"someone named to speak for them":null},"problems":["COPD, very severe, oxygen at home","Heart failure","Weight down 19 lb in a year"],"meds":[["Oxygen","at home, day and night"],["Tiotropium and olodaterol inhaler","once a day"],["Furosemide","once a day"],["Prednisone","short course"]],"times":["Aug 2026","Nov 2026","Today, 6 am"],"results":[{"test":"Weight","unit":"lb","v":[151,142,138]},{"test":"Albumin","unit":"g/dL","low":3.5,"high":5,"v":[3.6,3.2,2.9]},{"test":"Hemoglobin","unit":"g/dL","low":13,"high":17.5,"v":[12.4,11.8,11.6]},{"test":"Carbon dioxide (venous)","unit":"mmHg","low":41,"high":51,"v":[54,58,61]}],"reports":[],"notes":[{"title":"Ward round","when":"today, 8:30 am","by":"ward doctor","text":"Third stay since August. Breathing a little easier than on arrival. Wife now helps him wash and dress. Says he is “fed up with this place”. Full code by default."},{"title":"Physiotherapy","when":"yesterday, 2 pm","by":"physiotherapist","text":"Manages bed to chair with one person. In November he walked to the door."}],"quotes":["Wife now helps him wash and dress","fed up with this place","Full code by default"]},{"id":"santos","last":"Santos","first":"Lucia","age":66,"sex":"F","born":"1/8/1961","mrn":"003055927","bed":"6 South, bed 10","allergies":"Latex (rash)","code":"Full code","taken":"7:40 am","main":"cancer of the pancreas that has spread","stays":[-5.2,-2.4,0],"talk":null,"facts":{"said no to this talk":0,"changed since that plan":0,"plan on file":0,"temperature":100.2,"heart rate":104,"breathing rate":20,"systolic pressure":108,"diastolic pressure":62,"oxygen":95,"illness that can’t be cured":1,"emergency stays in 6 months":2,"needs help every day":1,"losing weight":1,"doctor thinks death is possible this year":1,"clear in mind today":0,"someone named to speak for them":null},"problems":["Cancer of the pancreas, spread to the liver","Confusion, new since last night","Infection of the bile ducts"],"meds":[["Piperacillin and tazobactam","IV"],["Hydromorphone","when needed"],["Pancreas enzymes","with meals"]],"times":["Oct 2026","Dec 2026","Today, 6 am"],"results":[{"test":"Weight","unit":"lb","v":[134,126,119]},{"test":"Bilirubin","unit":"mg/dL","low":0.2,"high":1.2,"v":[0.9,1.4,5.8]},{"test":"Albumin","unit":"g/dL","low":3.5,"high":5,"v":[3.4,3.1,2.6]},{"test":"White cells","unit":"K/µL","low":4,"high":11,"v":[7.8,8.1,16.9]}],"reports":[],"notes":[{"title":"Night note","when":"today, 4:20 am","by":"ward nurse","text":"Pulling at the sheets, thinks she is at home. Clear when she came in yesterday. Son phoned, arrives this afternoon."}],"quotes":["Clear when she came in yesterday"]},{"id":"whitmore","last":"Whitmore","first":"Joan","age":84,"sex":"F","born":"10/17/1942","mrn":"000915338","bed":"6 South, bed 13","allergies":"None known","code":"No resuscitation, other treatment yes","taken":"7:40 am","main":"heart failure","stays":[-3.5,0],"talk":-0.7,"facts":{"said no to this talk":0,"changed since that plan":0,"plan on file":1,"temperature":97.9,"heart rate":78,"breathing rate":18,"systolic pressure":122,"diastolic pressure":70,"oxygen":94,"illness that can’t be cured":1,"emergency stays in 6 months":2,"needs help every day":1,"losing weight":0,"doctor thinks death is possible this year":1,"clear in mind today":1,"someone named to speak for them":1},"problems":["Heart failure, end stage","Kidney disease, stage 4"],"meds":[["Furosemide","twice a day"],["Bisoprolol","once a day"]],"times":["Sep 2026","Today, 6 am"],"results":[{"test":"Weight","unit":"lb","v":[129,131]},{"test":"Creatinine","unit":"mg/dL","low":0.5,"high":1.1,"v":[2.2,2.4]},{"test":"Hemoglobin","unit":"g/dL","low":12,"high":16,"v":[10.8,10.5]}],"reports":[],"notes":[{"title":"Plan, in her words","when":"Dec 21, 2026","by":"family doctor","text":"I want to be at home with my cat. I don’t want machines. If treatment might get me home, try it. My niece Ruth speaks for me."},{"title":"Ward round","when":"today, 8:55 am","by":"ward doctor","text":"Came in with swollen legs. Improving. No change at home since December."}],"quotes":["I want to be at home with my cat","I don’t want machines"]}]};
+/* The toolkit's engines, in the browser. Each one matches the Python it is named after, and test_prototypes.py compares the two on made-up cases.
+
+   rules      scaffolds/rules.py    safety rules a clinician can read. They outrank everything else
+   changed    cdss.HasItChanged     is this change bigger than chance?
+   trend      cdss.GettingWorse     which way is this number heading?
+   weigh      cdss.WeighItTogether  which option costs this person least, by what they mind most?
+   flips      after cdss.Explainer.counterfactual: the smallest single change that gives another answer */
+const Engines = {
+  /* "age >= 65 and platelets < 50" as [[fact, sign, number]]. Read, never run. */
+  parse(text, names) {
+    return text.split(/\s+and\s+(?=.+?[<>=!])/).map(part => {
+      const m = part.trim().match(/^(.+?)\s*(<=|>=|!=|<|>|=)\s*(-?\d+(?:\.\d+)?|yes|no)$/)
+      if (!m) throw Error(`Can't read this rule: ${part}`)
+      if (names && !names.includes(m[1].trim())) throw Error(`The rule uses '${m[1].trim()}', which isn't in the list of facts.`)
+      return [m[1].trim(), m[2], m[3] === 'yes' ? 1 : m[3] === 'no' ? 0 : +m[3]]
+    })
+  },
+
+  /* The rules that hold for this person. A blank fact can't set one off, so the tool asks for it. */
+  rules(list, f) {
+    const is = { '<=': (a, b) => a <= b, '>=': (a, b) => a >= b, '!=': (a, b) => a !== b, '<': (a, b) => a < b, '>': (a, b) => a > b, '=': (a, b) => a === b }
+    return (list || []).filter(r => Engines.parse(r.if).every(([k, o, v]) => f[k] != null && is[o](+f[k], v)))
+  },
+
+  /* How far a result can move by chance alone, in percent. noise: the lab's own. swing: one healthy person's. */
+  limits(noise, swing) {
+    const w = 1.96 * Math.sqrt(2 * (Math.log1p((noise / 100) ** 2) + Math.log1p((swing / 100) ** 2)))
+    return [-100 * Math.expm1(-w), 100 * Math.expm1(w)]
+  },
+  changed(before, after, noise, swing) {
+    const [fall, rise] = Engines.limits(noise, swing), c = 100 * (after - before) / before
+    return { percent: c, needed: c > 0 ? rise : fall, real: Math.abs(c) > (c > 0 ? rise : fall) }
+  },
+
+  /* A straight line through the readings. real: would chance alone explain this slope less than 1 time in 20? */
+  trend(t, v) {
+    const n = t.length, mt = t.reduce((a, b) => a + b, 0) / n, mv = v.reduce((a, b) => a + b, 0) / n
+    const sxx = t.reduce((a, x) => a + (x - mt) ** 2, 0), slope = t.reduce((a, x, i) => a + (x - mt) * (v[i] - mv), 0) / sxx
+    const s = Math.sqrt(v.reduce((a, y, i) => a + (y - mv - slope * (t[i] - mt)) ** 2, 0) / (n - 2))
+    const T = [12.706, 4.303, 3.182, 2.776, 2.571, 2.447, 2.365, 2.306, 2.262, 2.228, 2.201, 2.179, 2.160, 2.145, 2.131, 2.120]
+    return { slope, real: n > 2 && Math.abs(slope) / (Math.max(s, 1e-9) / Math.sqrt(sxx)) > (T[n - 3] || 2.1) }
+  },
+
+  /* options: name -> {harm: chance}. minds: harm -> how bad it is to this person, out of 100. */
+  weigh(options, minds) {
+    const burden = Object.fromEntries(Object.entries(options).map(([o, h]) => [o, Object.entries(h).reduce((a, [k, p]) => a + minds[k] * p, 0)]))
+    return { burden, order: Object.keys(options).sort((a, b) => burden[a] - burden[b]) }
+  },
+
+  /* One fact at a time: what is the nearest value that gives a different answer? answer: facts -> key. defs: the facts that may move. */
+  flips(answer, f, defs) {
+    const now = answer(f), out = []
+    for (const d of defs) {
+      const was = f[d.name]; if (was == null) continue
+      const tries = d.type === 'yes' ? [1 - was] : d.type === 'pick' ? d.values.filter(v => v !== was) : []
+      if (d.type === 'number') for (let k = 1, n = Math.round((d.max - d.min) / d.step); k <= n; k++) for (const s of [-1, 1]) {
+        const v = Engines.tidy(was + s * k * d.step, d.step); if (v >= d.min - 1e-9 && v <= d.max + 1e-9) tries.push(v)
+      }
+      const hit = tries.find(v => answer({ ...f, [d.name]: v }) !== now)
+      if (hit !== undefined) out.push({ fact: d.name, from: was, to: hit, then: answer({ ...f, [d.name]: hit }), far: d.type === 'number' ? Math.abs(hit - was) / (d.max - d.min) : .2 })
+    }
+    return out.sort((a, b) => a.far - b.far)
+  },
+  tidy(v, step) { return +(Math.round(v / step) * step).toFixed(3) }
+}
+/* What matters: is it time for a talk about what matters to this person?
+
+   It never predicts when someone will die, and never decides what they want. It notices that the talk is due, and that nobody has had it.
+   1. Is there an illness that can't be cured?
+   2. Are there signs that things are changing: emergency stays, help with daily care, weight loss, a doctor who thinks this may be the last year?
+      One illness and two signs: the talk is due.
+   3. Is there already a plan on file, and does it still fit?
+   4. Is today a good day: is the person clear in their mind, and do they want this? */
+const Logic = (E, D) => {
+  const signsOf = f => [['Two or more emergency stays in 6 months', f['emergency stays in 6 months'] >= 2], ['Needs help every day', f['needs help every day'] === 1], ['Losing weight', f['losing weight'] === 1], ['Doctor thinks this may be the last year', f['doctor thinks death is possible this year'] == null ? null : f['doctor thinks death is possible this year'] === 1]]
+  const month = t => ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][((Math.round(t) % 12) + 12) % 12]
+  function decide(f, p, off) {
+    const S = signsOf(f), n = S.filter(x => x[1]).length, ill = f['illness that can’t be cured'] === 1, due = ill && n >= 2, plan = f['plan on file'] === 1, old = f['changed since that plan'] === 1, clear = f['clear in mind today'] === 1, no = f['said no to this talk'] === 1
+    let key = plan && !old ? 'keep' : due ? (clear ? 'talk' : 'prepare') : 'later'
+    if (off[key]) key = D.fall_back.find(o => !off[o])
+    const nearly = key === 'later' && ill && n === 1 && f['doctor thinks death is possible this year'] == null
+    const head = no ? 'Not now. They have said no' : { talk: 'A talk is due, this week', prepare: 'A talk is due. Today isn’t the day', keep: 'There is already a plan. Use it', later: nearly ? 'One question decides this' : 'Not yet' }[key]
+    const on = S.filter(x => x[1]).map(x => x[0].toLowerCase())
+    const say = no ? 'Respect that. Leave the door open, and ask again another day.' : key === 'talk' ? `${n} signs of change, and ${plan ? 'the plan on file is out of date' : 'nobody has written down what matters to this person'}.` : key === 'prepare' ? 'The signs are there, but this person isn’t clear in their mind today. Find out who speaks for them.' : key === 'keep' ? 'It was made recently, and nothing big has changed. Don’t make them say it all again.' : nearly ? 'One sign so far. The doctor’s own view would be the second.' : ill ? `${n === 0 ? 'No sign' : 'One sign'} of change so far. Look again at the next stay.` : 'Nothing in the record says this is needed now.'
+    const pr = p.sex === 'F' ? ['she', 'her'] : ['he', 'him']
+    return {
+      key, head, say, tone: nearly ? 'ask' : key === 'talk' || key === 'prepare' ? 'now' : 'wait', quotes: p.quotes, settled: key === 'keep' || no ? ['doctor thinks death is possible this year', 'someone named to speak for them'] : key === 'talk' ? ['doctor thinks death is possible this year'] : [],
+      chip: D.options[key].name, short: `${n} signs of change`, rank: n, working: [n, 6, 2, 12],
+      pic: { type: 'time', title: 'The past 12 months', from: -12, to: 0, marks: [...p.stays.map((t, i) => ({ at: t, kind: 'full', label: i === p.stays.length - 1 ? 'In hospital now' : month(t), key: i === p.stays.length - 1 })), ...(p.talk != null ? [{ at: p.talk, kind: 'open', up: true, label: 'Plan written', key: true }] : [])], note: `Each filled dot is a hospital stay: ${p.stays.length} in a year.${p.talk == null ? ' No talk about what matters is on file.' : ''}` },
+      checks: [
+        ['Illness', ill ? 'hot' : 'ok', ill ? 'Can’t be cured, and likely to get worse.' : 'No illness of this kind on the list.'],
+        ['Signs of change', n >= 2 ? 'hot' : 'ok', `${n} of 4${on.length ? `: ${on.join(', ')}` : ''}.`],
+        ['Plan on file', plan && !old ? 'ok' : 'hot', plan ? (old ? 'Yes, but life has changed since then.' : 'Yes, and it still fits.') : 'None.'],
+        ['Clear in mind today', clear ? 'ok' : 'hot', clear ? 'Yes. Able to talk this through.' : 'No. Confused today, and that often passes.'],
+        ['Who speaks for them', f['someone named to speak for them'] == null ? 'ask' : f['someone named to speak for them'] ? 'ok' : 'hot', f['someone named to speak for them'] == null ? 'Not written down.' : f['someone named to speak for them'] ? 'Named, and in the record.' : 'Nobody is named.']
+      ],
+      options: {
+        talk: { for: [key === 'talk' ? 'Care can follow what this person wants, before a crisis decides.' : 'Few people regret being asked.', 'In one trial, patients in clinics that offered this talk were less anxious months later. Its two main goals showed no difference.'], against: [no ? 'They have said no.' : !clear ? 'Not fair to ask someone who is confused today.' : key === 'keep' ? 'They already told us. Asking again can feel like nobody listened.' : 'It takes half an hour, and can be upsetting if it comes as a surprise. Ask first.'] },
+        prepare: { for: [clear ? 'Gives time to gather family.' : 'Confusion often clears in days, and the family can be found meanwhile.'], against: [clear && due ? 'Each delay makes it likelier that a crisis comes first.' : 'If things turn quickly, someone else will have to decide.'] },
+        keep: { for: [plan ? 'Their own words are already on file.' : 'Right if a plan turns up from another hospital.'], against: [plan ? (old ? 'It was written for a different time.' : 'A plan nobody can find is no plan. Check that it shows on the front page.') : 'There is no plan on file.'] },
+        later: { for: [due ? 'Some people aren’t ready, and that is their choice.' : 'No need to worry someone who is doing well.'], against: [due ? 'The signs are here now.' : 'Put a date on it, or it won’t happen.'] }
+      },
+      next: {
+        talk: [[`Ask if ${pr[0]} would like this talk, and who should be there`, 'Ward doctor, today'], ['Book 30 quiet minutes, sitting down', 'Ward doctor, in the next 3 days'], ['Ask the palliative care team to join, if symptoms are hard to settle', 'Ward doctor'], ['Write the plan in their own words, on the front page of the record', 'Ward doctor, same day']],
+        prepare: [['Look for causes of the confusion, and treat them', 'Ward doctor, today'], ['Find out who speaks for this person by law', 'Ward clerk and family, today'], ['Ask again each morning if the mind is clear', 'Bedside nurse'], ['If things turn quickly, call the person who speaks for them', 'Ward doctor']],
+        keep: [['Read the plan, and check that today’s treatment fits it', 'Ward doctor, today'], ['Say: “We have read what you told us. Is it still right?”', 'Ward doctor'], ['Make sure that it shows on the front page', 'Ward clerk']],
+        later: [[no ? 'Write down that it was offered' : 'Note when to look again', 'Ward doctor'], ['Ask this again at the next stay, or if something changes', 'The tool'], ['Leave the door open: “Tell me any time”', 'Everyone']]
+      },
+      words: {
+        Doctor: `${p.age}-year-old, ${p.main}. ${n} of 4 signs of change${on.length ? `: ${on.join(', ')}` : ''}. ${plan ? (old ? 'The plan on file predates this.' : 'A recent plan is on file.') : 'No plan on file.'} ${clear ? 'Clear in mind today.' : 'Confused today.'} ${{ talk: 'A talk about what matters looks due during this stay.', prepare: 'A talk looks due once the confusion clears.', keep: 'This supports using the plan that is there.', later: 'No talk is needed during this stay, going by the record.' }[key]}`,
+        'Opening words': { talk: 'You have been in hospital a lot lately. I would like to understand what matters most to you, so that we get this right. Would that be all right? Is there anyone you would like to have here?', prepare: 'To the family: we would like to plan the care that fits who this person is. Who knows them best, and who speaks for them when they can’t?', keep: 'I have read what you told us last time about what matters to you. Is that still how you feel?', later: no ? 'That is fine. If you ever want to talk about it, tell any of us.' : 'How do you feel things have been going these past months?' }[key]
+      }
+    }
+  }
+  return { decide, signsOf }
+}
+/* What every prototype does the same way: apply the safety rules, run the demo's own logic, list what is missing, and check the words.
+   A demo adds two things: demo.json (the made-up people and the facts) and logic.js (the rules for its one decision). */
+const Tool = (D, E, makeLogic) => {
+  const L = makeLogic(E, D), defs = Object.entries(D.facts).map(([name, d]) => ({ name, ...d }))
+  const numbers = s => (String(s).match(/\d+(?:,\d{3})*(?:\.\d+)?/g) || []).map(x => +x.replace(/,/g, ''))
+
+  function run(f, p) {
+    const off = {}
+    for (const r of E.rules(D.never_if, f)) for (const o of [].concat(r.never)) off[o] = r.because
+    const r = L.decide(f, p, off)
+    if (off[r.key]) { r.key = D.fall_back.find(o => !off[o]); r.head = D.options[r.key].name + '.'; r.say = `A safety rule decides this: ${Object.values(off)[0]}` }
+    r.off = off
+    r.missing = defs.filter(d => d.ask && f[d.name] == null && !(r.settled || []).includes(d.name)).map(d => ({ fact: d.name, ask: d.ask, who: d.who }))
+    /* The third layer may only repeat numbers that are in the record or in the working. Anything else is thrown out. */
+    const known = new Set([f, p, r.checks, r.say, r.head, r.working || '', r.options].flatMap(x => numbers(JSON.stringify(x))))
+    for (const k in r.words) if (numbers(r.words[k]).some(n => !known.has(n))) r.words[k] = `${r.head} ${r.say}`
+    return r
+  }
+  const key = p => f => run(f, p).key
+  const flips = (f, p) => E.flips(key(p), f, defs.filter(d => d.move))
+  return { run, flips, defs, row: L.row, all: L.all, numbers }
+}
+/* The screen every prototype shares: a list or a chart as a hospital record shows it, and the tool beside it.
+   It knows nothing about medicine. Everything clinical comes from the demo's own demo.json and logic.js. */
+const T = Tool(DATA, Engines, Logic), D = DATA, P = D.patients, S = { id: D.start || null, f: {}, done: {}, log: {}, tab: 'sum', voice: null, open: null }
+const $ = s => document.querySelector(s), esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+const up = s => s ? s[0].toUpperCase() + s.slice(1) : s, who = id => P.find(p => p.id === id), def = n => D.facts[n], call = p => `${p.last}, ${p.first}`
+const fresh = p => Object.fromEntries(T.defs.map(d => [d.name, p.facts[d.name] ?? null])); P.forEach(p => S.f[p.id] = fresh(p))
+const look = p => T.run(S.f[p.id], p), fmt = v => typeof v === 'number' ? (Math.abs(v) >= 1000 ? v.toLocaleString('en-US') : String(+v.toFixed(2))) : v
+const val = (n, v) => v == null ? 'Not known' : def(n).type === 'yes' ? (v ? 'Yes' : 'No') : fmt(v)
+const flag = (v, lo, hi) => v == null || v === '' || typeof v !== 'number' ? '' : hi != null && v > hi ? '<span class="hl">H</span>' : lo != null && v < lo ? '<span class="hl">L</span>' : ''
+const MARK = { acts: '<svg viewBox="0 0 12 12" aria-hidden="true"><path class="mA" d="M0 0h12v12H0z"/></svg>AI acts, you check', recommends: '<svg viewBox="0 0 12 12" aria-hidden="true"><circle class="mB" cx="6" cy="6" r="6"/></svg>AI recommends, you decide', informs: '<svg viewBox="0 0 12 12" aria-hidden="true"><path class="mC" d="M6 0l6 12H0z"/></svg>AI informs, you decide' }
+
+/* ---------- small pictures, in ink and grey ---------- */
+const wide = () => innerWidth < 921 ? Math.max(280, innerWidth - 54) : Math.min(768, innerWidth - 510)          // drawn at true size, so the type never shrinks
+const Pic = {
+  line(s, W = wide(), H = 168) {
+    const ys = [...s.y.filter(v => v != null), ...(s.lines || []).map(l => l.at), ...(s.band || [])], a = Math.min(...ys), b = Math.max(...ys), pad = (b - a || 1) * .16, lo = a - pad, hi = b + pad, n = s.y.length
+    const L = 14, R = s.lines ? (W < 500 ? 84 : 168) : 40, x = i => L + i * (W - L - R) / (n - 1 || 1), y = v => 10 + (hi - v) / (hi - lo) * (H - 44), pts = s.y.map((v, i) => v == null ? null : [x(i), y(v), v]).filter(Boolean)
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(s.title)}: ${pts.map(p => p[2]).join(', ')}">${s.band ? `<rect x="0" y="${y(s.band[1])}" width="${W - R + 14}" height="${y(s.band[0]) - y(s.band[1])}" fill="var(--panel)"/>` : ''}${(s.lines || []).map(l => `<path d="M0 ${y(l.at)}H${W - R + 14}" stroke="${l.on ? 'var(--ink)' : 'var(--soft)'}" stroke-width="${l.on ? 2 : 1.2}" stroke-dasharray="${l.on ? '' : '5 5'}"/><text class="${l.on ? 'k' : ''}" x="${W - R + 22}" y="${y(l.at) + 5}">${esc(W < 500 && l.small || l.label)}</text>`).join('')}<path d="M${pts.map(p => p[0] + ' ' + p[1]).join('L')}" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>${pts.map((p, i) => `<circle cx="${p[0]}" cy="${p[1]}" r="${i === pts.length - 1 ? 6 : 4}" fill="var(--ink)" stroke="var(--bg)" stroke-width="2"/><text class="${i === pts.length - 1 ? 'k' : ''}" x="${p[0]}" y="${p[1] - 12}" text-anchor="${i ? 'middle' : 'start'}">${fmt(p[2])}</text>`).join('')}${s.x.map((t, i) => t && (W > 500 || n < 5 || i === 0 || i === n - 1 || i === n >> 1) ? `<text x="${x(i)}" y="${H - 6}" text-anchor="${i ? 'middle' : 'start'}">${esc(t)}</text>` : '').join('')}</svg>`
+  },
+  /* marks: [{at, label, kind: 'full' | 'open' | 'cross'}] on a line from..to. spans: [{from, to, label}] */
+  time(s, W = wide(), H = 112) {
+    const x = t => 12 + (t - s.from) / (s.to - s.from) * (W - 24), Y = 56, side = t => x(t) < 90 ? 'start' : x(t) > W - 90 ? 'end' : 'middle', X = t => side(t) === 'start' ? x(t) - 7 : side(t) === 'end' ? x(t) + 7 : x(t)
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(s.title)}: ${esc(s.marks.map(m => m.label).join('; '))}"><path d="M12 ${Y}H${W - 12}" stroke="var(--soft)" stroke-width="1.5"/>${(s.spans || []).map(q => `<path d="M${x(q.from)} ${Y}H${x(q.to)}" stroke="var(--ink)" stroke-width="7"/><text class="k" x="${Math.min((x(q.from) + x(q.to)) / 2, W - 2 - q.label.length * 3.9)}" y="${Y - 16}" text-anchor="middle">${esc(q.label)}</text>`).join('')}${s.marks.map(m => `${m.kind === 'cross' ? `<path d="M${x(m.at) - 6} ${Y - 6}l12 12m0-12l-12 12" stroke="var(--ink)" stroke-width="2.5"/>` : `<circle cx="${x(m.at)}" cy="${Y}" r="7" fill="${m.kind === 'open' ? 'var(--bg)' : 'var(--ink)'}" stroke="var(--ink)" stroke-width="2"/>`}${m.label ? `<text class="${m.key ? 'k' : ''}" x="${X(m.at)}" y="${m.up ? Y - 16 : Y + 27}" text-anchor="${side(m.at)}">${esc(m.label)}</text>` : ''}${m.sub ? `<text x="${X(m.at)}" y="${m.up ? Y - 34 : Y + 46}" text-anchor="${side(m.at)}">${esc(m.sub)}</text>` : ''}`).join('')}</svg>`
+  },
+  bars(s, W = wide()) {
+    const H = s.rows.length * 52, top = s.top || 100
+    return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(s.title)}: ${esc(s.rows.map(r => r.name + ' ' + r.v).join('; '))}">${s.rows.map((r, i) => { const y = i * 52, w = v => v / top * (W - 70); return `<text class="${r.on ? 'k' : ''}" x="0" y="${y + 15}">${esc(r.name)}</text><rect x="0" y="${y + 24}" width="${W - 70}" height="10" fill="var(--panel)"/><rect x="0" y="${y + 24}" width="${w(r.v)}" height="10" fill="${r.on ? 'var(--ink)' : 'var(--soft)'}"/><text class="${r.on ? 'k' : ''}" x="${W}" y="${y + 34}" text-anchor="end">${esc(r.text ?? r.v)}</text>` }).join('')}</svg>`
+  },
+  boxes(s) { return `<div class="bx">${s.rows.map(r => `<div><b>${esc(r.name)}</b><div class="r">${r.items.map(i => `<i class="${i.on == null ? 'un' : i.on ? 'on' : ''}">${esc(i.t)}${i.on == null ? '?' : ''}</i>`).join('')}</div></div>`).join('')}</div>` },
+  spark(v, W = 92, H = 30) { const k = v.filter(x => x != null), a = Math.min(...k, 0), b = Math.max(...k, 8), pt = v.map((y, i) => y == null ? null : [4 + i * (W - 10) / (v.length - 1), 4 + (b - y) / (b - a || 1) * (H - 8)]).filter(Boolean); return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${v.join(', ')}"><path d="M${pt.map(p => p.join(' ')).join('L')}" fill="none" stroke="var(--ink)" stroke-width="1.8"/><circle cx="${pt.at(-1)[0]}" cy="${pt.at(-1)[1]}" r="3.5" fill="var(--ink)"/></svg>` }
+}
+const draw = s => s ? `<figure class="pic"><figcaption>${esc(s.title)}</figcaption>${Pic[s.type](s)}${s.note ? `<p>${esc(s.note)}</p>` : ''}</figure>` : ''
+
+/* ---------- top ---------- */
+const head = () => `<header class="top"><div><h1>${D.question}</h1><p><b>${D.where}, ${D.when}.</b> ${D.moment} <span class="dim">The people, the numbers and the hospital are made up.</span></p></div><nav class="who" aria-label="Patients">${D.list ? S.id ? `<button type="button" data-id="">‹ ${D.list}</button>` : `<span class="lv">${MARK[D.level]}</span>` : ''}${P.length < 5 || !D.list ? P.map(p => `<button type="button" data-id="${p.id}" aria-pressed="${S.id === p.id}">${p.last}, ${p.age}</button>`).join('') : ''}</nav></header>`
+
+/* ---------- the list ---------- */
+const chip = (p, r) => S.done[p.id] ? `<span class="cp c">Done</span> ${esc(D.options[S.done[p.id].key].name)}` : `<span class="cp ${{ now: 'a', wait: 'c', ask: 'q0' }[r.tone] || ''}">${esc(r.chip)}</span> ${esc(r.short)}`
+const rows = () => P.map(p => ({ p, f: S.f[p.id], r: look(p) })).sort((a, b) => b.r.rank - a.r.rank)
+function list() {
+  const Q = rows(), a = T.all(Q)
+  return `<section class="lead1" aria-live="polite" id="ans"><div><h2>${esc(a.head)}</h2><p>${esc(a.say)}</p></div><button type="button" class="btn two" style="width:auto;color:inherit;border-color:currentColor" data-id="${a.open}">Open ${esc(who(a.open).last)}’s ${D.page || 'chart'}</button></section>
+  <section class="pan lst"><table class="lt"><thead><tr>${D.columns.map(c => `<th>${esc(c)}</th>`).join('')}<th>${esc(D.name)}</th></tr></thead><tbody>${Q.map(({ p, f, r }) => `<tr data-id="${p.id}">${T.row(f, p, r).map((c, i) => `<td${i ? ` data-h="${esc(D.columns[i])}"` : ''}>${i ? '' : `<button type="button" class="nm" data-id="${p.id}">`}${Array.isArray(c) ? (Array.isArray(c[0]) ? Pic.spark(c[0]) : esc(c[0])) : esc(c)}${i ? '' : '</button>'}${Array.isArray(c) && c[1] ? `<small> ${esc(c[1])}</small>` : ''}</td>`).join('')}<td>${chip(p, r)}</td></tr>`).join('')}</tbody></table></section>`
+}
+
+/* ---------- the chart ---------- */
+function banner(p) {
+  const f = S.f[p.id], none = /^None/.test(p.allergies), v = Object.keys(D.facts).filter(n => def(n).vital && f[n] !== undefined)
+  return `<section class="pan ban" aria-label="Patient banner"><div class="n"><h2>${call(p)}</h2><span>${p.age} y, ${p.sex === 'F' ? 'female' : 'male'}</span><span><small>Born</small> ${p.born}</span><span><small>Record no.</small> ${p.mrn}</span><span>${p.bed}</span></div>
+  <dl><div class="${none ? '' : 'al'}"><dt>Allergies</dt><dd>${esc(p.allergies)}</dd></div><div><dt>Code status</dt><dd>${esc(p.code)}</dd></div>${(p.top || []).map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}${v.map(n => `<div><dt>${def(n).vital}</dt><dd>${f[n] == null ? 'Not taken' : fmt(f[n]) + (def(n).pair ? '/' + fmt(f[def(n).pair]) : '')} <u>${def(n).unit || ''}</u>${flag(f[n], def(n).low, def(n).high)}</dd></div>`).join('')}${p.taken ? `<div><dt>Taken</dt><dd>${p.taken}</dd></div>` : ''}</dl></section>`
+}
+function control(p, d) {
+  const v = S.f[p.id][d.name], id = 'c-' + d.name.replace(/\W/g, '')
+  if (d.type === 'number') return `<div><label for="${id}">${esc(d.label)} <b>${v == null ? 'Not known' : fmt(v) + (d.unit ? ' ' + d.unit : '')}</b></label><input type="range" id="${id}" data-f="${esc(d.name)}" min="${d.min}" max="${d.max}" step="${d.step}" value="${v ?? d.min}"></div>`
+  const o = [...(d.type === 'yes' ? [[1, 'Yes'], [0, 'No']] : d.values.map(x => [x, x])), ...(d.ask ? [[null, 'Not known']] : [])]
+  if (o.length > 3) return `<div><label for="${id}">${esc(d.label)}</label><select id="${id}" data-pick="${esc(d.name)}">${o.map(([x, t]) => `<option value="${esc(JSON.stringify(x))}" ${v === x ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></div>`
+  return `<div><div class="l" id="${id}">${esc(d.label)}</div><div class="seg" role="group" aria-labelledby="${id}">${o.map(([x, t]) => `<button type="button" data-f="${esc(d.name)}" data-v="${esc(JSON.stringify(x))}" aria-pressed="${v === x}">${esc(t)}</button>`).join('')}</div></div>`
+}
+const whatif = p => `<section class="pan if" aria-label="Change a fact"><div class="h"><h3>Change a fact, and watch the answer</h3><button type="button" class="lk" data-a="reset" ${JSON.stringify(S.f[p.id]) === JSON.stringify(fresh(p)) ? 'disabled' : ''}>Put back</button></div><div class="ctl">${T.defs.filter(d => d.slider && !(p.hide || []).includes(d.name)).map(d => control(p, d)).join('')}</div></section>`
+function table(p) {
+  if (!p.results) return ''
+  const t = p.times, n = t.length - 1, f = S.f[p.id], now = r => r.fact ? f[r.fact] : r.v[n]
+  return `<h3>${p.results_title || 'Results'}</h3><div class="sc"><table class="rt"><thead><tr><th class="t">Test</th><th class="nw">${esc(t[n])}</th><th style="text-align:left">Unit</th><th style="text-align:left">Range</th>${t.slice(0, n).reverse().map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${p.results.map(r => `<tr><td class="t">${esc(r.test)}</td><td class="nw">${now(r) == null ? 'Not sent' : fmt(now(r))}${flag(now(r), r.low, r.high)}</td><td class="l">${esc(r.unit)}</td><td class="l">${r.low != null && r.high != null ? `${r.low} to ${r.high}` : r.high != null ? `${r.high} or less` : r.low != null ? `${r.low} or more` : ''}</td>${r.v.slice(0, n).reverse().map(x => `<td class="dim">${x == null ? '' : fmt(x)}${flag(x, r.low, r.high)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
+}
+const report = (x, quotes = []) => { let t = esc(x.text); for (const q of quotes) t = t.replace(esc(q), m => `<mark>${m}</mark>`); return `<div class="rep"><b>${esc(x.title)}</b> <span class="dim">${esc(x.when)}${x.by ? ', ' + esc(x.by) : ''}</span><br>${t}</div>` }
+const TABS = {
+  sum: ['Summary', (p, r) => `${draw(r.pic)}${p.letter ? `<h3>${esc(p.letter.title)}</h3>${report({ ...p.letter, title: p.letter.from }, r.quotes)}` : ''}<div class="two"><section><h3>Problems</h3><ol>${p.problems.map(x => `<li>${esc(x)}</li>`).join('')}</ol></section><section><h3>Medicines</h3><ul>${p.meds.map(m => `<li>${esc(m[0])} <span class="dim">${esc(m[1])}</span></li>`).join('')}</ul></section></div>${table(p)}${(p.reports || []).length ? `<h3>Reports</h3>${p.reports.map(x => report(x, r.quotes)).join('')}` : ''}`],
+  note: ['Notes', (p, r) => [...(S.log[p.id] || []).slice().reverse().map(x => ({ title: 'Draft note, for you to sign', when: D.when, text: x })), ...p.notes].map(x => report(x, r.quotes)).join('')]
+}
+const chart = (p, r) => `<section class="pan ch" aria-label="Chart"><div class="tabs" role="tablist">${Object.entries(TABS).filter(([k]) => k !== 'note' || p.notes.length || (S.log[p.id] || []).length).map(([k, [t]]) => `<button type="button" role="tab" data-t="${k}" aria-selected="${S.tab === k}">${t}${k === 'note' ? ` (${p.notes.length + (S.log[p.id] || []).length})` : ''}</button>`).join('')}</div><div class="bd" role="tabpanel">${TABS[S.tab][1](p, r)}</div></section>`
+
+/* ---------- the tool, in its three layers ---------- */
+const layer = (n, t, h) => `<section class="ly"><h3><i>${n}</i>${t}</h3>${h}</section>`
+const then = (p, r, k) => (typeof r.next[k] === 'function' ? r.next[k]() : r.next[k]) || []
+function options(r) {
+  return `<div class="opts">${Object.entries(D.options).map(([k, o]) => { const x = r.options[k], best = k === r.key; return `<details class="op" data-k="${k}" ${(S.open === null ? best : S.open === k) ? 'open' : ''}><summary>${esc(o.name)}${r.off[k] ? '<em class="no">Ruled out</em>' : best ? `<em>${D.level === 'informs' ? 'Points here' : 'Suggested'}</em>` : ''}</summary><dl>${r.off[k] ? `<dt>Rule</dt><dd>${esc(r.off[k])}</dd>` : ''}<dt>For</dt>${x.for.map(t => `<dd>${esc(t)}</dd>`).join('')}<dt>Against</dt>${x.against.map(t => `<dd>${esc(t)}</dd>`).join('')}</dl><button type="button" class="btn pick ${best ? '' : 'two'}" data-a="choose" data-k="${k}">${esc(o.button)}</button></details>` }).join('')}</div>`
+}
+function done(p, r) {
+  const d = S.done[p.id], o = D.options[d.key], moved = r.key !== d.said
+  return `${moved ? `<div class="warn"><b>Something changed since you chose.</b> The tool now says: ${esc(r.head)} Undo to look again.</div>` : ''}<div class="fin" id="ans"><h2>You chose: ${esc(o.name)}</h2><p class="dim">${d.key === d.said ? 'This matches the tool.' : 'The tool said something else. Your choice stands.'}</p>${d.key !== d.said ? `<div class="rs" role="group" aria-label="Why?">${D.reasons.map(x => `<button type="button" data-a="because" data-v="${esc(x)}" aria-pressed="${d.why === x}">${esc(x)}</button>`).join('')}</div>` : ''}<h4>What happens next</h4><ol class="nx">${d.next.map(([what, who], i) => `<li><i>${i + 1}</i><span>${esc(what)} <span class="dim">${esc(who)}</span></span></li>`).join('')}</ol><div class="acts"><button type="button" class="btn two" data-a="undo">Undo</button>${D.list ? '<button type="button" class="btn" data-id="">Back to the list</button>' : ''}</div></div>`
+}
+function tool(p, r) {
+  const f = S.f[p.id], V = Object.keys(r.words), v = V.includes(S.voice) ? S.voice : V[0], F = T.flips(f, p).slice(0, 4)
+  const answer = m => { const d = def(m.fact), b = (v, t) => `<button type="button" data-f="${esc(m.fact)}" data-v="${esc(JSON.stringify(v))}">${esc(t)}</button>`, back = p.would?.[m.fact] ?? d.usual; return d.type === 'yes' ? b(1, 'Yes') + b(0, 'No') : d.type === 'pick' ? d.values.map(x => b(x, x)).join('') : back != null ? b(back, `Show a result: ${fmt(back)}${d.unit ? ' ' + d.unit : ''}`) : '' }
+  const ask = r.missing.length ? `<div class="q"><h4>Missing. Ask first</h4>${r.missing.map(m => `<div class="m"><div>${esc(m.ask)} <span class="dim">Ask ${esc(m.who)}.</span></div><div class="acts">${answer(m)}</div></div>`).join('')}</div>` : ''
+  return `<aside class="pan tool" aria-label="${esc(D.name)}"><div class="by"><b>${esc(D.name)}</b><span>${MARK[D.level]}</span></div>
+  ${layer(1, 'Works it out', S.done[p.id] ? done(p, r) : `<div class="ans ${r.tone === 'ask' ? 'ask' : ''}" id="ans" aria-live="polite"><h2>${esc(r.head)}</h2><p>${esc(r.say)}</p></div>${ask}${options(r)}`)}
+  ${layer(2, 'Shows why', `<ul class="ck">${r.checks.map(([n, s, t]) => `<li><i class="${s === 'hot' ? 'hot' : s === 'ask' ? 'un' : ''}" role="img" aria-label="${{ hot: 'Counts', ask: 'Not known', ok: 'Fine' }[s]}">${{ hot: '!', ask: '?', ok: '✓' }[s]}</i><span><b>${esc(n)}</b> ${esc(t)}</span></li>`).join('')}</ul>${F.length ? `<h4>What would change it</h4><div class="fl">${F.map(x => { const d = def(x.fact); return `<button type="button" data-f="${esc(x.fact)}" data-v="${esc(JSON.stringify(x.to))}">If ${esc(d.says ? d.says[d.type === 'yes' ? (x.to ? 0 : 1) : 0].replace('{}', (d.type === 'pick' ? val(x.fact, x.to).toLowerCase() : val(x.fact, x.to)) + (d.unit ? ' ' + d.unit : '')) : `${d.label.toLowerCase()} were ${val(x.fact, x.to)}`)}: <b>${esc(D.options[x.then].name.toLowerCase())}</b></button>` }).join('')}</div>` : '<h4>What would change it</h4><p class="dim">No single fact above would. It would take two.</p>'}<div class="src"><h4>What it leans on</h4>${D.sources.map(s => `<a href="${s.url}">${esc(s.name)}</a>`).join('')}</div>`)}
+  ${layer(3, 'Puts it in words', `<div class="vo" role="group" aria-label="Who is it for?">${V.map(k => `<button type="button" data-w="${k}" aria-pressed="${k === v}">${k}</button>`).join('')}</div><p class="say">${esc(r.words[v])}</p><p class="dim" style="font-size:15px">Fixed sentences, filled in from the facts. No language model runs in this demo.</p>`)}</aside>`
+}
+
+/* ---------- putting it together ---------- */
+function show() {
+  const a = document.activeElement, keep = a && a.dataset && (a.dataset.f && a.dataset.v || a.id) ? (a.id ? '#' + a.id : `[data-f="${a.dataset.f}"][data-v='${a.dataset.v}']`) : null, p = who(S.id), r = p && look(p)
+  $('#app').innerHTML = head() + (p ? `<div class="cg"><div class="left">${banner(p)}${whatif(p)}${chart(p, r)}</div>${tool(p, r)}</div>` : list())
+  if (keep) { const b = $(keep); if (b) b.focus({ preventScroll: true }) }
+  $('#mini').textContent = p ? (S.done[p.id] ? 'You chose: ' + D.options[S.done[p.id].key].name : r.head) : ''; watch()
+}
+let eye; function watch() { eye && eye.disconnect(); const a = $('#ans'); if (!S.id || !a || !window.IntersectionObserver) return $('#mini').classList.add('away'); eye = new IntersectionObserver(e => $('#mini').classList.toggle('away', e[0].isIntersecting)); eye.observe(a) }
+const set = (n, v) => { S.f[S.id][n] = v; S.open = null; show() }
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-id],[data-f][data-v],[data-t],[data-w],[data-a]'); if (!b || b.disabled) return
+  const d = b.dataset, p = who(S.id)
+  if (d.id !== undefined) { S.id = d.id || null; S.tab = 'sum'; S.open = null; show(); scrollTo(0, 0) }
+  else if (d.f) set(d.f, JSON.parse(d.v))
+  else if (d.t) { S.tab = d.t; show() }
+  else if (d.w) { S.voice = d.w; show() }
+  else if (d.a === 'reset') { S.f[S.id] = fresh(p); S.open = null; show() }
+  else if (d.a === 'choose') { const r = look(p); S.done[p.id] = { key: d.k, said: r.key, next: then(p, r, d.k) }; (S.log[p.id] ||= []).push(`${D.name}: ${r.head} ${r.say} Chosen: ${D.options[d.k].name}. ${r.checks.filter(c => c[1] !== 'ok').map(c => c[0] + ' ' + c[2]).join(' ')}`); S.open = null; show(); if (innerWidth < 921) $('.tool').scrollIntoView() }
+  else if (d.a === 'because') { S.done[p.id].why = d.v; show() }
+  else if (d.a === 'undo') { S.tab = 'sum'; delete S.done[p.id]; S.log[p.id].pop(); S.open = null; show() }
+})
+document.addEventListener('change', e => { if (e.target.dataset.pick) set(e.target.dataset.pick, JSON.parse(e.target.value)) })
+document.addEventListener('toggle', e => { if (e.target.matches?.('.op') && e.target.open) document.querySelectorAll('.op[open]').forEach(o => { if (o !== e.target) o.open = false }) }, true)
+/* While a slider moves, everything is drawn again except the sliders, so the hand never loses its grip. */
+document.addEventListener('input', e => {
+  const n = e.target.dataset.f; if (!n) return
+  S.f[S.id][n] = +e.target.value; S.open = null; const p = who(S.id), r = look(p), b = e.target.parentElement.querySelector('b')
+  b.textContent = fmt(S.f[p.id][n]) + (def(n).unit ? ' ' + def(n).unit : ''); $('.if .lk').disabled = false
+  $('.ban').outerHTML = banner(p); $('.ch').outerHTML = chart(p, r); $('.tool').outerHTML = tool(p, r); $('#mini').textContent = S.done[p.id] ? 'You chose: ' + D.options[S.done[p.id].key].name : r.head; watch()
+})
+const from = new URLSearchParams(location.search).get('p'); if (from && who(from)) S.id = from
+let wasWide = innerWidth; addEventListener('resize', () => { if (innerWidth !== wasWide) { wasWide = innerWidth; show() } })
+show()
+</script>
+<!--foot--><footer class="ft"><div class="r"><div class="c"><div><b>Tools</b><a href="https://abrahamnash.github.io/iv-to-oral-cdss/app/">IV to Oral</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/tools/#all">All the tools</a><a href="https://abrahamnash.github.io/ai-cdss-toolkit/explore/">How a tool is built</a></div><div><b>Atlas</b><a href="https://abrahamnash.github.io/clinical-decision-atlas/map/">The map</a><a href="https://abrahamnash.github.io/ai-cdss-toolkit/matches/">Existing tools and studies</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/world/">Hospitals worldwide</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/map/hospitals.html">Running studies</a></div><div><b>Library</b><a href="https://abrahamnash.github.io/ai-cdss-toolkit/explore/#library">Papers and code</a><a href="https://abrahamnash.github.io/ai-cdss-toolkit/library/labs/">Labs</a><a href="https://abrahamnash.github.io/ai-cdss-toolkit/open-data/catalog/">Datasets</a><a href="https://github.com/abrahamnash/clinical-decision-atlas">Source code</a></div><div><b>About</b><a href="https://abrahamnash.github.io/clinical-decision-atlas/trust/#who">Who is behind it</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/trust/">How sure are we?</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/hospitals/">For hospitals</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/hospitals/#start">Write to us</a></div></div><p><strong>Research only. No clinician has reviewed it. Never use it for patient care.</strong> The Atlas, the toolkit and IV to Oral are open source. Made by Abraham Nash, a medical doctor and computer scientist.</p></div></footer><!--/foot-->
+</body>
+</html>

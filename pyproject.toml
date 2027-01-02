@@ -29,6 +29,6 @@ packages = ["cdss", "cdss.starter", "cdss.starter.kit", "cdss.starter.kit.data",
 "cdss.starter.kit.data" = ["*"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests", "examples"]
+testpaths = ["tests", "examples", "explore", "prototypes"]
 addopts = "-m 'not slow'"
 markers = ["slow: takes more than a few seconds. Run everything with: python -m pytest -m 'slow or not slow'"]

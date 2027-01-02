@@ -1,0 +1,1093 @@
+{
+ "name": "The Referral Pile",
+ "level": "recommends",
+ "about": "A referral pile for one clinic: same week, this month, or written advice? A demonstration on made-up patients.",
+ "question": "Eight letters. Who is seen first?",
+ "where": "Stomach and bowel clinic",
+ "when": "Monday, 8:30 am",
+ "moment": "The clinic doctor has ten minutes for the pile, and three same-week places.",
+ "list": "The pile",
+ "start": null,
+ "page": "letter",
+ "slots": 3,
+ "columns": [
+  "Patient",
+  "The letter says",
+  "Waiting",
+  "Stool blood test",
+  "Hemoglobin"
+ ],
+ "options": {
+  "today": {
+   "name": "Emergency today",
+   "button": "Send to emergency today"
+  },
+  "week": {
+   "name": "Same week",
+   "button": "Book this week"
+  },
+  "month": {
+   "name": "This month",
+   "button": "Book this month"
+  },
+  "test": {
+   "name": "One test first",
+   "button": "Ask for the test"
+  },
+  "advice": {
+   "name": "Written advice",
+   "button": "Send the advice"
+  }
+ },
+ "fall_back": [
+  "today",
+  "week"
+ ],
+ "never_if": [
+  {
+   "if": "bleeding now = yes",
+   "never": [
+    "week",
+    "month",
+    "test",
+    "advice"
+   ],
+   "because": "Heavy bleeding can’t wait for a clinic."
+  },
+  {
+   "if": "yellow skin = yes and fever = yes",
+   "never": [
+    "week",
+    "month",
+    "test",
+    "advice"
+   ],
+   "because": "Yellow skin with fever can be an infection that turns dangerous within hours."
+  }
+ ],
+ "reasons": [
+  "I know this patient",
+  "The letter reads worse than the facts",
+  "Already being seen elsewhere",
+  "No places left"
+ ],
+ "sources": [
+  {
+   "name": "Canadian consensus on waiting times for stomach and bowel care, 2006",
+   "url": "https://doi.org/10.1155/2006/343686"
+  },
+  {
+   "name": "British joint guideline on the stool blood test, 2022",
+   "url": "https://doi.org/10.1136/gutjnl-2022-327985"
+  },
+  {
+   "name": "American guideline on low iron, 2020",
+   "url": "https://doi.org/10.1053/j.gastro.2020.06.046"
+  },
+  {
+   "name": "Written advice for older adults in Ontario, 2023",
+   "url": "https://doi.org/10.1002/nop2.1476"
+  }
+ ],
+ "facts": {
+  "age": {
+   "label": "Age",
+   "type": "number",
+   "min": 18,
+   "max": 100,
+   "step": 1,
+   "unit": "years",
+   "slider": true,
+   "move": true,
+   "says": [
+    "the age were {}"
+   ]
+  },
+  "trouble swallowing": {
+   "label": "Trouble swallowing",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "says": [
+    "there were trouble swallowing",
+    "swallowing were normal"
+   ]
+  },
+  "losing weight": {
+   "label": "Losing weight",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "says": [
+    "weight were falling",
+    "weight were steady"
+   ]
+  },
+  "yellow skin": {
+   "label": "Yellow skin",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "says": [
+    "the skin were yellow",
+    "the skin were not yellow"
+   ]
+  },
+  "blood in the stool": {
+   "label": "Blood in the stool",
+   "type": "yes",
+   "move": true,
+   "says": [
+    "there were blood in the stool",
+    "there were no blood in the stool"
+   ]
+  },
+  "change in bowel habit": {
+   "label": "Change in bowel habit",
+   "type": "yes"
+  },
+  "bleeding now": {
+   "label": "Heavy bleeding now",
+   "type": "yes",
+   "move": true,
+   "says": [
+    "there were heavy bleeding now",
+    "the bleeding had stopped"
+   ]
+  },
+  "fever": {
+   "label": "Fever",
+   "type": "yes",
+   "move": true,
+   "says": [
+    "there were fever",
+    "there were no fever"
+   ]
+  },
+  "stool blood test": {
+   "label": "Stool blood test (FIT)",
+   "type": "number",
+   "min": 0,
+   "max": 200,
+   "step": 1,
+   "unit": "µg/g",
+   "high": 9,
+   "slider": true,
+   "move": true,
+   "usual": 4,
+   "ask": "No stool blood test in the letter.",
+   "who": "the family doctor’s office. The kit can be mailed",
+   "says": [
+    "the stool blood test were {}"
+   ]
+  },
+  "calprotectin": {
+   "label": "Calprotectin in stool",
+   "type": "number",
+   "min": 0,
+   "max": 1000,
+   "step": 10,
+   "unit": "µg/g",
+   "high": 50,
+   "slider": true,
+   "move": true,
+   "usual": 30,
+   "ask": "No calprotectin in the letter.",
+   "who": "the family doctor’s office",
+   "says": [
+    "calprotectin were {}"
+   ]
+  },
+  "hemoglobin": {
+   "label": "Hemoglobin",
+   "type": "number",
+   "min": 6,
+   "max": 18,
+   "step": 0.1,
+   "unit": "g/dL",
+   "low": 12,
+   "high": 17.5,
+   "move": true,
+   "says": [
+    "hemoglobin were {}"
+   ]
+  },
+  "ferritin": {
+   "label": "Ferritin",
+   "type": "number",
+   "min": 1,
+   "max": 500,
+   "step": 1,
+   "unit": "ng/mL",
+   "low": 30,
+   "high": 300
+  }
+ },
+ "patients": [
+  {
+   "id": "moran",
+   "last": "Moran",
+   "first": "Declan",
+   "age": 61,
+   "sex": "M",
+   "born": "10/10/1965",
+   "mrn": "005120034",
+   "bed": "Not seen here before",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Letter came",
+     "Jan 2"
+    ],
+    [
+     "Waiting",
+     "9 days"
+    ],
+    [
+     "From",
+     "Elm Street practice"
+    ]
+   ],
+   "asks": "Trouble swallowing",
+   "waiting": 9,
+   "facts": {
+    "trouble swallowing": 1,
+    "losing weight": 1,
+    "yellow skin": 0,
+    "blood in the stool": 0,
+    "change in bowel habit": 0,
+    "bleeding now": 0,
+    "fever": 0,
+    "stool blood test": null,
+    "calprotectin": null,
+    "hemoglobin": 12.8,
+    "ferritin": 60,
+    "age": 61
+   },
+   "letter": {
+    "title": "The letter",
+    "from": "Elm Street practice",
+    "when": "Jan 2",
+    "text": "Thank you for seeing this man, who has noticed over two months that bread and meat stick in his chest. He has lost 14 lb without trying. He has had heartburn for years and buys his own tablets. He still smokes."
+   },
+   "problems": [
+    "Heartburn for years",
+    "Smokes"
+   ],
+   "meds": [
+    [
+     "Omeprazole",
+     "buys his own"
+    ]
+   ],
+   "times": [
+    "With the letter"
+   ],
+   "results_title": "Results sent with the letter",
+   "results": [
+    {
+     "test": "Hemoglobin",
+     "unit": "g/dL",
+     "low": 13,
+     "high": 17.5,
+     "fact": "hemoglobin",
+     "v": [
+      12.8
+     ]
+    },
+    {
+     "test": "Ferritin",
+     "unit": "ng/mL",
+     "low": 30,
+     "high": 300,
+     "fact": "ferritin",
+     "v": [
+      60
+     ]
+    },
+    {
+     "test": "Stool blood test (FIT)",
+     "unit": "µg/g",
+     "high": 9,
+     "fact": "stool blood test",
+     "v": [
+      null
+     ]
+    },
+    {
+     "test": "Calprotectin in stool",
+     "unit": "µg/g",
+     "high": 50,
+     "fact": "calprotectin",
+     "v": [
+      null
+     ]
+    }
+   ],
+   "notes": [],
+   "quotes": [
+    "bread and meat stick in his chest",
+    "lost 14 lb without trying"
+   ]
+  },
+  {
+   "id": "yildiz",
+   "last": "Yildiz",
+   "first": "Elif",
+   "age": 72,
+   "sex": "F",
+   "born": "2/20/1954",
+   "mrn": "005120101",
+   "bed": "Not seen here before",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Letter came",
+     "Dec 26"
+    ],
+    [
+     "Waiting",
+     "16 days"
+    ],
+    [
+     "From",
+     "Riverside practice"
+    ]
+   ],
+   "asks": "Tired, low iron",
+   "waiting": 16,
+   "facts": {
+    "trouble swallowing": 0,
+    "losing weight": 0,
+    "yellow skin": 0,
+    "blood in the stool": 0,
+    "change in bowel habit": 0,
+    "bleeding now": 0,
+    "fever": 0,
+    "stool blood test": 48,
+    "calprotectin": null,
+    "hemoglobin": 9.6,
+    "ferritin": 8,
+    "age": 72
+   },
+   "letter": {
+    "title": "The letter",
+    "from": "Riverside practice",
+    "when": "Dec 26",
+    "text": "Please see this lady about tiredness. Her hemoglobin has dropped and her iron is low. Her bowels are unchanged and she has not seen any blood. She eats well."
+   },
+   "problems": [
+    "Low iron, new",
+    "High blood pressure"
+   ],
+   "meds": [
+    [
+     "Ferrous sulfate",
+     "once a day"
+    ],
+    [
+     "Ramipril",
+     "once a day"
+    ]
+   ],
+   "times": [
+    "With the letter"
+   ],
+   "results_title": "Results sent with the letter",
+   "results": [
+    {
+     "test": "Hemoglobin",
+     "unit": "g/dL",
+     "low": 12,
+     "high": 17.5,
+     "fact": "hemoglobin",
+     "v": [
+      9.6
+     ]
+    },
+    {
+     "test": "Ferritin",
+     "unit": "ng/mL",
+     "low": 30,
+     "high": 300,
+     "fact": "ferritin",
+     "v": [
+      8
+     ]
+    },
+    {
+     "test": "Stool blood test (FIT)",
+     "unit": "µg/g",
+     "high": 9,
+     "fact": "stool blood test",
+     "v": [
+      48
+     ]
+    },
+    {
+     "test": "Calprotectin in stool",
+     "unit": "µg/g",
+     "high": 50,
+     "fact": "calprotectin",
+     "v": [
+      null
+     ]
+    }
+   ],
+   "notes": [],
+   "quotes": [
+    "Her hemoglobin has dropped and her iron is low"
+   ]
+  },
+  {
+   "id": "carter",
+   "last": "Carter",
+   "first": "Joel",
+   "age": 27,
+   "sex": "M",
+   "born": "7/7/1999",
+   "mrn": "005120188",
+   "bed": "Not seen here before",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Letter came",
+     "Jan 6"
+    ],
+    [
+     "Waiting",
+     "5 days"
+    ],
+    [
+     "From",
+     "Student health"
+    ]
+   ],
+   "asks": "Loose stools with blood",
+   "waiting": 5,
+   "facts": {
+    "trouble swallowing": 0,
+    "losing weight": 0,
+    "yellow skin": 0,
+    "blood in the stool": 1,
+    "change in bowel habit": 1,
+    "bleeding now": 0,
+    "fever": 0,
+    "stool blood test": null,
+    "calprotectin": 780,
+    "hemoglobin": 12.2,
+    "ferritin": 22,
+    "age": 27
+   },
+   "letter": {
+    "title": "The letter",
+    "from": "Student health",
+    "when": "Jan 6",
+    "text": "Six weeks of loose stools, four or five times a day, with blood most days. Cramps. No fever. He has missed a term. Mother has Crohn’s disease."
+   },
+   "problems": [
+    "Loose stools, 6 weeks"
+   ],
+   "meds": [
+    [
+     "No regular medicines",
+     ""
+    ]
+   ],
+   "times": [
+    "With the letter"
+   ],
+   "results_title": "Results sent with the letter",
+   "results": [
+    {
+     "test": "Hemoglobin",
+     "unit": "g/dL",
+     "low": 13,
+     "high": 17.5,
+     "fact": "hemoglobin",
+     "v": [
+      12.2
+     ]
+    },
+    {
+     "test": "Ferritin",
+     "unit": "ng/mL",
+     "low": 30,
+     "high": 300,
+     "fact": "ferritin",
+     "v": [
+      22
+     ]
+    },
+    {
+     "test": "Stool blood test (FIT)",
+     "unit": "µg/g",
+     "high": 9,
+     "fact": "stool blood test",
+     "v": [
+      null
+     ]
+    },
+    {
+     "test": "Calprotectin in stool",
+     "unit": "µg/g",
+     "high": 50,
+     "fact": "calprotectin",
+     "v": [
+      780
+     ]
+    }
+   ],
+   "notes": [],
+   "quotes": [
+    "four or five times a day, with blood most days"
+   ]
+  },
+  {
+   "id": "berg",
+   "last": "Berg",
+   "first": "Astrid",
+   "age": 58,
+   "sex": "F",
+   "born": "6/1/1968",
+   "mrn": "005120215",
+   "bed": "Not seen here before",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Letter came",
+     "Dec 30"
+    ],
+    [
+     "Waiting",
+     "12 days"
+    ],
+    [
+     "From",
+     "Elm Street practice"
+    ]
+   ],
+   "asks": "Positive stool test",
+   "waiting": 12,
+   "facts": {
+    "trouble swallowing": 0,
+    "losing weight": 0,
+    "yellow skin": 0,
+    "blood in the stool": 0,
+    "change in bowel habit": 0,
+    "bleeding now": 0,
+    "fever": 0,
+    "stool blood test": 32,
+    "calprotectin": null,
+    "hemoglobin": 13.4,
+    "ferritin": 88,
+    "age": 58
+   },
+   "letter": {
+    "title": "The letter",
+    "from": "Elm Street practice",
+    "when": "Dec 30",
+    "text": "Her screening stool test came back positive. She feels entirely well, with no weight loss and no change in her bowels."
+   },
+   "problems": [
+    "Positive screening test"
+   ],
+   "meds": [
+    [
+     "Levothyroxine",
+     "once a day"
+    ]
+   ],
+   "times": [
+    "With the letter"
+   ],
+   "results_title": "Results sent with the letter",
+   "results": [
+    {
+     "test": "Hemoglobin",
+     "unit": "g/dL",
+     "low": 12,
+     "high": 17.5,
+     "fact": "hemoglobin",
+     "v": [
+      13.4
+     ]
+    },
+    {
+     "test": "Ferritin",
+     "unit": "ng/mL",
+     "low": 30,
+     "high": 300,
+     "fact": "ferritin",
+     "v": [
+      88
+     ]
+    },
+    {
+     "test": "Stool blood test (FIT)",
+     "unit": "µg/g",
+     "high": 9,
+     "fact": "stool blood test",
+     "v": [
+      32
+     ]
+    },
+    {
+     "test": "Calprotectin in stool",
+     "unit": "µg/g",
+     "high": 50,
+     "fact": "calprotectin",
+     "v": [
+      null
+     ]
+    }
+   ],
+   "notes": [],
+   "quotes": [
+    "screening stool test came back positive"
+   ]
+  },
+  {
+   "id": "hughes",
+   "last": "Hughes",
+   "first": "Martin",
+   "age": 54,
+   "sex": "M",
+   "born": "11/11/1972",
+   "mrn": "005120239",
+   "bed": "Not seen here before",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Letter came",
+     "Dec 21"
+    ],
+    [
+     "Waiting",
+     "21 days"
+    ],
+    [
+     "From",
+     "Harbor practice"
+    ]
+   ],
+   "asks": "Change in bowel habit",
+   "waiting": 21,
+   "facts": {
+    "trouble swallowing": 0,
+    "losing weight": 0,
+    "yellow skin": 0,
+    "blood in the stool": 0,
+    "change in bowel habit": 1,
+    "bleeding now": 0,
+    "fever": 0,
+    "stool blood test": null,
+    "calprotectin": null,
+    "hemoglobin": 14.6,
+    "ferritin": 110,
+    "age": 54
+   },
+   "letter": {
+    "title": "The letter",
+    "from": "Harbor practice",
+    "when": "Dec 21",
+    "text": "This man reports looser stools for three months. No weight loss. I could not feel anything on examination. He is worried because a friend has bowel cancer."
+   },
+   "problems": [
+    "Looser stools, 3 months",
+    "No bowel cancer in the family"
+   ],
+   "meds": [
+    [
+     "Atorvastatin",
+     "once a day"
+    ]
+   ],
+   "times": [
+    "With the letter"
+   ],
+   "results_title": "Results sent with the letter",
+   "results": [
+    {
+     "test": "Hemoglobin",
+     "unit": "g/dL",
+     "low": 13,
+     "high": 17.5,
+     "fact": "hemoglobin",
+     "v": [
+      14.6
+     ]
+    },
+    {
+     "test": "Ferritin",
+     "unit": "ng/mL",
+     "low": 30,
+     "high": 300,
+     "fact": "ferritin",
+     "v": [
+      110
+     ]
+    },
+    {
+     "test": "Stool blood test (FIT)",
+     "unit": "µg/g",
+     "high": 9,
+     "fact": "stool blood test",
+     "v": [
+      null
+     ]
+    },
+    {
+     "test": "Calprotectin in stool",
+     "unit": "µg/g",
+     "high": 50,
+     "fact": "calprotectin",
+     "v": [
+      null
+     ]
+    }
+   ],
+   "notes": [],
+   "quotes": [
+    "looser stools for three months",
+    "No weight loss"
+   ],
+   "would": {
+    "stool blood test": 26
+   }
+  },
+  {
+   "id": "novak2",
+   "last": "Novak",
+   "first": "Petra",
+   "age": 31,
+   "sex": "F",
+   "born": "3/25/1995",
+   "mrn": "005120260",
+   "bed": "Not seen here before",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Letter came",
+     "Dec 8"
+    ],
+    [
+     "Waiting",
+     "34 days"
+    ],
+    [
+     "From",
+     "Riverside practice"
+    ]
+   ],
+   "asks": "Bloating and cramps",
+   "waiting": 34,
+   "facts": {
+    "trouble swallowing": 0,
+    "losing weight": 0,
+    "yellow skin": 0,
+    "blood in the stool": 0,
+    "change in bowel habit": 1,
+    "bleeding now": 0,
+    "fever": 0,
+    "stool blood test": null,
+    "calprotectin": 20,
+    "hemoglobin": 13.1,
+    "ferritin": 41,
+    "age": 31
+   },
+   "letter": {
+    "title": "The letter",
+    "from": "Riverside practice",
+    "when": "Dec 8",
+    "text": "Bloating and cramps for years, worse when stressed, better after going. Weight steady. No blood. She has read about food intolerance and would like a scope."
+   },
+   "problems": [
+    "Bloating and cramps for years"
+   ],
+   "meds": [
+    [
+     "Peppermint oil",
+     "when needed"
+    ]
+   ],
+   "times": [
+    "With the letter"
+   ],
+   "results_title": "Results sent with the letter",
+   "results": [
+    {
+     "test": "Hemoglobin",
+     "unit": "g/dL",
+     "low": 12,
+     "high": 17.5,
+     "fact": "hemoglobin",
+     "v": [
+      13.1
+     ]
+    },
+    {
+     "test": "Ferritin",
+     "unit": "ng/mL",
+     "low": 30,
+     "high": 300,
+     "fact": "ferritin",
+     "v": [
+      41
+     ]
+    },
+    {
+     "test": "Stool blood test (FIT)",
+     "unit": "µg/g",
+     "high": 9,
+     "fact": "stool blood test",
+     "v": [
+      null
+     ]
+    },
+    {
+     "test": "Calprotectin in stool",
+     "unit": "µg/g",
+     "high": 50,
+     "fact": "calprotectin",
+     "v": [
+      20
+     ]
+    }
+   ],
+   "notes": [],
+   "quotes": [
+    "Weight steady. No blood"
+   ]
+  },
+  {
+   "id": "idris",
+   "last": "Idris",
+   "first": "Samira",
+   "age": 43,
+   "sex": "F",
+   "born": "8/30/1983",
+   "mrn": "005120277",
+   "bed": "Not seen here before",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Letter came",
+     "Dec 15"
+    ],
+    [
+     "Waiting",
+     "27 days"
+    ],
+    [
+     "From",
+     "Harbor practice"
+    ]
+   ],
+   "asks": "Heartburn",
+   "waiting": 27,
+   "facts": {
+    "trouble swallowing": 0,
+    "losing weight": 0,
+    "yellow skin": 0,
+    "blood in the stool": 0,
+    "change in bowel habit": 0,
+    "bleeding now": 0,
+    "fever": 0,
+    "stool blood test": null,
+    "calprotectin": null,
+    "hemoglobin": 12.9,
+    "ferritin": 55,
+    "age": 43
+   },
+   "letter": {
+    "title": "The letter",
+    "from": "Harbor practice",
+    "when": "Dec 15",
+    "text": "Heartburn most evenings. It settles with tablets and comes back when she stops. No trouble swallowing, no weight loss. She asks if she needs a scope."
+   },
+   "problems": [
+    "Heartburn",
+    "Overweight"
+   ],
+   "meds": [
+    [
+     "Famotidine",
+     "when needed"
+    ]
+   ],
+   "times": [
+    "With the letter"
+   ],
+   "results_title": "Results sent with the letter",
+   "results": [
+    {
+     "test": "Hemoglobin",
+     "unit": "g/dL",
+     "low": 12,
+     "high": 17.5,
+     "fact": "hemoglobin",
+     "v": [
+      12.9
+     ]
+    },
+    {
+     "test": "Ferritin",
+     "unit": "ng/mL",
+     "low": 30,
+     "high": 300,
+     "fact": "ferritin",
+     "v": [
+      55
+     ]
+    },
+    {
+     "test": "Stool blood test (FIT)",
+     "unit": "µg/g",
+     "high": 9,
+     "fact": "stool blood test",
+     "v": [
+      null
+     ]
+    },
+    {
+     "test": "Calprotectin in stool",
+     "unit": "µg/g",
+     "high": 50,
+     "fact": "calprotectin",
+     "v": [
+      null
+     ]
+    }
+   ],
+   "notes": [],
+   "quotes": [
+    "settles with tablets and comes back when she stops"
+   ]
+  },
+  {
+   "id": "lefevre",
+   "last": "Lefevre",
+   "first": "Alain",
+   "age": 69,
+   "sex": "M",
+   "born": "1/17/1957",
+   "mrn": "005120290",
+   "bed": "Not seen here before",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Letter came",
+     "Jan 10"
+    ],
+    [
+     "Waiting",
+     "1 day"
+    ],
+    [
+     "From",
+     "Elm Street practice"
+    ]
+   ],
+   "asks": "Yellow skin",
+   "waiting": 1,
+   "facts": {
+    "trouble swallowing": 0,
+    "losing weight": 1,
+    "yellow skin": 1,
+    "blood in the stool": 0,
+    "change in bowel habit": 0,
+    "bleeding now": 0,
+    "fever": 0,
+    "stool blood test": null,
+    "calprotectin": null,
+    "hemoglobin": 13.6,
+    "ferritin": 240,
+    "age": 69
+   },
+   "letter": {
+    "title": "The letter",
+    "from": "Elm Street practice",
+    "when": "Jan 10",
+    "text": "His wife noticed that his eyes were yellow on Friday. He itches. Dark urine, pale stools. No pain and no fever. Pants are loose."
+   },
+   "problems": [
+    "Yellow skin, new",
+    "Type 2 diabetes, since October"
+   ],
+   "meds": [
+    [
+     "Metformin",
+     "twice a day"
+    ]
+   ],
+   "times": [
+    "With the letter"
+   ],
+   "results_title": "Results sent with the letter",
+   "results": [
+    {
+     "test": "Hemoglobin",
+     "unit": "g/dL",
+     "low": 13,
+     "high": 17.5,
+     "fact": "hemoglobin",
+     "v": [
+      13.6
+     ]
+    },
+    {
+     "test": "Ferritin",
+     "unit": "ng/mL",
+     "low": 30,
+     "high": 300,
+     "fact": "ferritin",
+     "v": [
+      240
+     ]
+    },
+    {
+     "test": "Stool blood test (FIT)",
+     "unit": "µg/g",
+     "high": 9,
+     "fact": "stool blood test",
+     "v": [
+      null
+     ]
+    },
+    {
+     "test": "Calprotectin in stool",
+     "unit": "µg/g",
+     "high": 50,
+     "fact": "calprotectin",
+     "v": [
+      null
+     ]
+    },
+    {
+     "test": "Bilirubin",
+     "unit": "mg/dL",
+     "low": 0.2,
+     "high": 1.2,
+     "v": [
+      9.4
+     ]
+    }
+   ],
+   "notes": [],
+   "quotes": [
+    "his eyes were yellow on Friday",
+    "No pain and no fever",
+    "Pants are loose"
+   ]
+  }
+ ]
+}

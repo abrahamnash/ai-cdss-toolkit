@@ -1,0 +1,555 @@
+{
+ "name": "Keep, Space or Stop",
+ "level": "recommends",
+ "atlas": "allerg-238",
+ "about": "Severe asthma, well for over a year on a costly injection: keep it, space it out, or stop? A demonstration on made-up patients.",
+ "question": "Well for a year. Keep the injection?",
+ "where": "Severe asthma clinic",
+ "when": "10:30 am",
+ "moment": "A yearly review. The injection is costly and a burden, and it may be what keeps the attacks away.",
+ "start": "keller",
+ "options": {
+  "keep": {
+   "name": "Keep",
+   "button": "Keep it as it is"
+  },
+  "space": {
+   "name": "Space out",
+   "button": "Agree to try a longer gap"
+  },
+  "stop": {
+   "name": "Stop",
+   "button": "Stop the injection"
+  },
+  "rethink": {
+   "name": "Full review",
+   "button": "Ask for a full review"
+  }
+ },
+ "fall_back": [
+  "keep",
+  "stop"
+ ],
+ "never_if": [
+  {
+   "if": "bad reaction to the injection = yes",
+   "never": [
+    "keep",
+    "space"
+   ],
+   "because": "A bad reaction means no more of this injection until a specialist has looked at it."
+  },
+  {
+   "if": "steroid tablets every day = yes",
+   "never": "space",
+   "because": "Steroid tablets come down first, while the injection protects."
+  }
+ ],
+ "reasons": [
+  "The patient’s own wish",
+  "Planning a pregnancy",
+  "Work or travel",
+  "A change in cover"
+ ],
+ "sources": [
+  {
+   "name": "OPTIMAL trial: a longer gap between injections, 2024",
+   "url": "https://doi.org/10.1183/13993003.00404-2024"
+  },
+  {
+   "name": "COMET trial: stopping after three years or more, 2022",
+   "url": "https://doi.org/10.1183/13993003.00396-2021"
+  }
+ ],
+ "facts": {
+  "months without an attack": {
+   "label": "Months without an attack",
+   "type": "number",
+   "min": 0,
+   "max": 48,
+   "step": 1,
+   "slider": true,
+   "move": true,
+   "says": [
+    "it were only {} months without an attack"
+   ]
+  },
+  "attacks in the past year": {
+   "label": "Attacks in the past year",
+   "type": "number",
+   "min": 0,
+   "max": 6,
+   "step": 1,
+   "slider": true,
+   "move": true,
+   "says": [
+    "there were {} attacks in the past year"
+   ]
+  },
+  "symptom score": {
+   "label": "Control score (0 best, 6 worst)",
+   "type": "number",
+   "min": 0,
+   "max": 6,
+   "step": 0.1,
+   "high": 1.5,
+   "slider": true,
+   "move": true,
+   "says": [
+    "the control score were {}"
+   ]
+  },
+  "steroid tablets every day": {
+   "label": "Steroid tablets every day",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "says": [
+    "steroid tablets were needed every day",
+    "steroid tablets were no longer needed"
+   ]
+  },
+  "inhaler refills": {
+   "label": "Inhalers picked up",
+   "type": "number",
+   "min": 0,
+   "max": 100,
+   "step": 5,
+   "unit": "%",
+   "low": 80,
+   "slider": true,
+   "move": true,
+   "usual": 90,
+   "ask": "Are the daily inhalers being picked up?",
+   "who": "their pharmacy, for 12 months of refills",
+   "says": [
+    "only {} of inhalers were picked up"
+   ]
+  },
+  "would like fewer injections": {
+   "label": "Would like fewer injections",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "ask": "Would this person like fewer injections?",
+   "who": "the patient, today",
+   "says": [
+    "they wanted fewer injections",
+    "they were happy as they are"
+   ]
+  },
+  "months on the injection": {
+   "label": "Months on the injection",
+   "type": "number",
+   "min": 0,
+   "max": 72,
+   "step": 1,
+   "unit": "months"
+  },
+  "lung function": {
+   "label": "Lung function",
+   "type": "number",
+   "min": 30,
+   "max": 110,
+   "step": 1,
+   "unit": "% of best",
+   "low": 80
+  },
+  "eosinophils": {
+   "label": "Eosinophils",
+   "type": "number",
+   "min": 0,
+   "max": 1500,
+   "step": 10,
+   "unit": "/µL",
+   "high": 300
+  },
+  "attack that nearly killed": {
+   "label": "An attack once nearly killed",
+   "type": "yes",
+   "move": true,
+   "says": [
+    "an attack had once nearly killed",
+    "no attack had ever nearly killed"
+   ]
+  },
+  "another illness it treats": {
+   "label": "The injection also treats another illness",
+   "type": "yes",
+   "move": true,
+   "says": [
+    "the injection also treated another illness",
+    "the injection treated only asthma"
+   ]
+  },
+  "bad reaction to the injection": {
+   "label": "Bad reaction to the injection",
+   "type": "yes",
+   "move": true,
+   "says": [
+    "there had been a bad reaction",
+    "the reaction were ruled out"
+   ]
+  }
+ },
+ "patients": [
+  {
+   "id": "keller",
+   "last": "Keller",
+   "first": "Maya",
+   "age": 41,
+   "sex": "F",
+   "born": "8/8/1985",
+   "mrn": "003690045",
+   "bed": "Asthma clinic, room 2",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Next injection due",
+     "Jan 20"
+    ]
+   ],
+   "facts": {
+    "attack that nearly killed": 0,
+    "another illness it treats": 0,
+    "bad reaction to the injection": 0,
+    "months without an attack": 19,
+    "attacks in the past year": 0,
+    "symptom score": 0.5,
+    "steroid tablets every day": 0,
+    "inhaler refills": null,
+    "would like fewer injections": null,
+    "months on the injection": 22,
+    "lung function": 97,
+    "eosinophils": 40
+   },
+   "attacks": [
+    -22,
+    -19,
+    -15,
+    -11,
+    -8,
+    -5,
+    -2,
+    3
+   ],
+   "problems": [
+    "Severe asthma with high eosinophils",
+    "Hay fever"
+   ],
+   "meds": [
+    [
+     "Mepolizumab injection",
+     "every 4 weeks"
+    ],
+    [
+     "Budesonide and formoterol inhaler",
+     "twice a day"
+    ],
+    [
+     "Steroid tablets",
+     "none since June 2025"
+    ]
+   ],
+   "times": [
+    "Mar 2025",
+    "Jan 2026",
+    "Jul 2026",
+    "Today"
+   ],
+   "results": [
+    {
+     "test": "Eosinophils",
+     "unit": "/µL",
+     "high": 300,
+     "fact": "eosinophils",
+     "v": [
+      640,
+      60,
+      50,
+      40
+     ]
+    },
+    {
+     "test": "Lung function (FEV1)",
+     "unit": "% of best",
+     "low": 80,
+     "fact": "lung function",
+     "v": [
+      68,
+      94,
+      96,
+      97
+     ]
+    },
+    {
+     "test": "Control score (ACQ)",
+     "unit": "0 to 6",
+     "high": 1.5,
+     "fact": "symptom score",
+     "v": [
+      3.1,
+      0.8,
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "test": "Nitric oxide in breath",
+     "unit": "ppb",
+     "high": 25,
+     "v": [
+      58,
+      31,
+      28,
+      26
+     ]
+    }
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Clinic note",
+     "when": "today, 10:20 am",
+     "by": "asthma nurse",
+     "text": "Best year she can remember. Ran a 10 km race. Takes half a day off work for each injection. Asks: do I need this for ever?"
+    }
+   ],
+   "quotes": [
+    "do I need this for ever?"
+   ],
+   "would": {
+    "inhaler refills": 90
+   }
+  },
+  {
+   "id": "dubois",
+   "last": "Dubois",
+   "first": "Marc",
+   "age": 55,
+   "sex": "M",
+   "born": "2/26/1971",
+   "mrn": "002245719",
+   "bed": "Asthma clinic, room 2",
+   "allergies": "Aspirin (wheeze)",
+   "code": "Full code",
+   "top": [
+    [
+     "Next injection due",
+     "Jan 20"
+    ]
+   ],
+   "facts": {
+    "attack that nearly killed": 0,
+    "another illness it treats": 0,
+    "bad reaction to the injection": 0,
+    "months without an attack": 3,
+    "attacks in the past year": 3,
+    "symptom score": 2.4,
+    "steroid tablets every day": 1,
+    "inhaler refills": null,
+    "would like fewer injections": null,
+    "months on the injection": 14,
+    "lung function": 71,
+    "eosinophils": 60
+   },
+   "attacks": [
+    -23,
+    -20,
+    -16,
+    -12,
+    -9,
+    -4,
+    2,
+    6,
+    8,
+    11
+   ],
+   "problems": [
+    "Severe asthma",
+    "Overweight",
+    "Smoked until 2019"
+   ],
+   "meds": [
+    [
+     "Benralizumab injection",
+     "every 8 weeks"
+    ],
+    [
+     "Fluticasone and vilanterol inhaler",
+     "once a day"
+    ],
+    [
+     "Prednisone",
+     "every day"
+    ]
+   ],
+   "times": [
+    "Nov 2025",
+    "May 2026",
+    "Today"
+   ],
+   "results": [
+    {
+     "test": "Eosinophils",
+     "unit": "/µL",
+     "high": 300,
+     "fact": "eosinophils",
+     "v": [
+      510,
+      70,
+      60
+     ]
+    },
+    {
+     "test": "Lung function (FEV1)",
+     "unit": "% of best",
+     "low": 80,
+     "fact": "lung function",
+     "v": [
+      66,
+      70,
+      71
+     ]
+    },
+    {
+     "test": "Control score (ACQ)",
+     "unit": "0 to 6",
+     "high": 1.5,
+     "fact": "symptom score",
+     "v": [
+      3,
+      2.6,
+      2.4
+     ]
+    }
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Clinic note",
+     "when": "today, 10:45 am",
+     "by": "asthma nurse",
+     "text": "Three courses of steroid tablets on top of his daily ones. Moved to a damp apartment last spring. Not sure which inhaler is which."
+    }
+   ],
+   "quotes": [
+    "Moved to a damp apartment last spring",
+    "Not sure which inhaler is which"
+   ],
+   "would": {
+    "inhaler refills": 45
+   }
+  },
+  {
+   "id": "ngata",
+   "last": "Ngata",
+   "first": "Aroha",
+   "age": 36,
+   "sex": "F",
+   "born": "4/12/1990",
+   "mrn": "004011863",
+   "bed": "Asthma clinic, room 2",
+   "allergies": "None known",
+   "code": "Full code",
+   "top": [
+    [
+     "Next injection due",
+     "Jan 20"
+    ]
+   ],
+   "facts": {
+    "attack that nearly killed": 1,
+    "another illness it treats": 0,
+    "bad reaction to the injection": 0,
+    "months without an attack": 16,
+    "attacks in the past year": 0,
+    "symptom score": 0.7,
+    "steroid tablets every day": 0,
+    "inhaler refills": 95,
+    "would like fewer injections": 1,
+    "months on the injection": 30,
+    "lung function": 92,
+    "eosinophils": 30
+   },
+   "attacks": [
+    -21,
+    -18,
+    -13,
+    -9,
+    -6,
+    -1,
+    8,
+    14
+   ],
+   "problems": [
+    "Severe asthma",
+    "On a breathing machine for asthma, 2023",
+    "Nasal polyps, settled"
+   ],
+   "meds": [
+    [
+     "Mepolizumab injection",
+     "every 4 weeks"
+    ],
+    [
+     "Budesonide and formoterol inhaler",
+     "twice a day"
+    ]
+   ],
+   "times": [
+    "Jul 2024",
+    "Jul 2025",
+    "Today"
+   ],
+   "results": [
+    {
+     "test": "Eosinophils",
+     "unit": "/µL",
+     "high": 300,
+     "fact": "eosinophils",
+     "v": [
+      720,
+      40,
+      30
+     ]
+    },
+    {
+     "test": "Lung function (FEV1)",
+     "unit": "% of best",
+     "low": 80,
+     "fact": "lung function",
+     "v": [
+      61,
+      90,
+      92
+     ]
+    },
+    {
+     "test": "Control score (ACQ)",
+     "unit": "0 to 6",
+     "high": 1.5,
+     "fact": "symptom score",
+     "v": [
+      3.6,
+      0.9,
+      0.7
+     ]
+    }
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Clinic note",
+     "when": "today, 11:05 am",
+     "by": "asthma nurse",
+     "text": "Very well. Would like fewer trips. Five days on a breathing machine in 2023, and she still dreams about it."
+    }
+   ],
+   "quotes": [
+    "Five days on a breathing machine in 2023"
+   ]
+  }
+ ]
+}

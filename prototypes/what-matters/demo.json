@@ -1,0 +1,579 @@
+{
+ "name": "What Matters",
+ "level": "informs",
+ "atlas": "geriat-061",
+ "about": "A person with advanced illness is admitted again: is it time for a talk about what matters to them? A demonstration on made-up patients.",
+ "question": "Is it time to ask what matters?",
+ "where": "Medical ward",
+ "when": "9:10 am, on the round",
+ "moment": "Here again. Nobody has written down what this person would want.",
+ "start": "harlow",
+ "options": {
+  "talk": {
+   "name": "Talk this week",
+   "button": "Plan the talk"
+  },
+  "prepare": {
+   "name": "Prepare, and talk when clear",
+   "button": "Prepare for the talk"
+  },
+  "keep": {
+   "name": "Use the plan on file",
+   "button": "Use the plan on file"
+  },
+  "later": {
+   "name": "Not now",
+   "button": "Not now, ask again later"
+  }
+ },
+ "fall_back": [
+  "later"
+ ],
+ "never_if": [
+  {
+   "if": "said no to this talk = yes",
+   "never": [
+    "talk",
+    "prepare"
+   ],
+   "because": "This person has said no to the talk for now."
+  },
+  {
+   "if": "clear in mind today = no",
+   "never": "talk",
+   "because": "Confused today. Wait until the mind is clear, or speak with the person who decides for them."
+  }
+ ],
+ "reasons": [
+  "They talked with me already",
+  "Family asked to wait",
+  "Another doctor is doing this",
+  "The patient isn’t ready"
+ ],
+ "sources": [
+  {
+   "name": "Serious illness talks in cancer clinics, a trial, 2019",
+   "url": "https://doi.org/10.1001/jamainternmed.2019.0077"
+  },
+  {
+   "name": "A computer prompt to have the talk, a trial, 2023",
+   "url": "https://doi.org/10.1001/jamaoncol.2022.6303"
+  },
+  {
+   "name": "Finding inpatients who may need it, two hospitals, 2019",
+   "url": "https://doi.org/10.1136/bmjqs-2018-009285"
+  }
+ ],
+ "facts": {
+  "temperature": {
+   "label": "Temperature",
+   "type": "number",
+   "min": 93,
+   "max": 107,
+   "step": 0.1,
+   "unit": "°F",
+   "low": 96.8,
+   "high": 100.4,
+   "vital": "Temp"
+  },
+  "heart rate": {
+   "label": "Heart rate",
+   "type": "number",
+   "min": 40,
+   "max": 170,
+   "step": 1,
+   "unit": "/min",
+   "low": 50,
+   "high": 100,
+   "vital": "Heart rate"
+  },
+  "breathing rate": {
+   "label": "Breathing rate",
+   "type": "number",
+   "min": 6,
+   "max": 40,
+   "step": 1,
+   "unit": "/min",
+   "low": 12,
+   "high": 20,
+   "vital": "Breaths"
+  },
+  "systolic pressure": {
+   "label": "Systolic pressure",
+   "type": "number",
+   "min": 70,
+   "max": 220,
+   "step": 1,
+   "unit": "mm Hg",
+   "low": 100,
+   "high": 160,
+   "vital": "Pressure",
+   "pair": "diastolic pressure"
+  },
+  "diastolic pressure": {
+   "label": "Diastolic pressure",
+   "type": "number",
+   "min": 30,
+   "max": 120,
+   "step": 1,
+   "unit": "mm Hg"
+  },
+  "oxygen": {
+   "label": "Oxygen level",
+   "type": "number",
+   "min": 80,
+   "max": 100,
+   "step": 1,
+   "unit": "%",
+   "low": 88,
+   "vital": "Oxygen"
+  },
+  "illness that can’t be cured": {
+   "label": "Illness that can’t be cured",
+   "type": "yes"
+  },
+  "emergency stays in 6 months": {
+   "label": "Emergency stays in 6 months",
+   "type": "number",
+   "min": 0,
+   "max": 6,
+   "step": 1,
+   "slider": true,
+   "move": true,
+   "says": [
+    "there were {} emergency stays in 6 months"
+   ]
+  },
+  "needs help every day": {
+   "label": "Needs help every day",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "says": [
+    "help were needed every day",
+    "no daily help were needed"
+   ]
+  },
+  "losing weight": {
+   "label": "Losing weight",
+   "type": "yes",
+   "move": true,
+   "says": [
+    "weight were falling",
+    "weight were steady"
+   ]
+  },
+  "doctor thinks death is possible this year": {
+   "label": "Doctor thinks this may be the last year",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "ask": "Do you think this person could die within the year?",
+   "who": "the doctor who knows them best",
+   "says": [
+    "the doctor thought this may be the last year",
+    "the doctor did not expect death this year"
+   ]
+  },
+  "plan on file": {
+   "label": "A plan is already on file",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "says": [
+    "there were a plan on file",
+    "there were no plan on file"
+   ]
+  },
+  "changed since that plan": {
+   "label": "Life has changed since that plan",
+   "type": "yes",
+   "move": true,
+   "says": [
+    "life had changed since that plan",
+    "nothing had changed since that plan"
+   ]
+  },
+  "clear in mind today": {
+   "label": "Clear in mind today",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "says": [
+    "the mind were clear",
+    "the mind were not clear today"
+   ]
+  },
+  "someone named to speak for them": {
+   "label": "Someone named to speak for them",
+   "type": "yes",
+   "ask": "Is someone named to speak for them?",
+   "who": "the patient first, then family"
+  },
+  "said no to this talk": {
+   "label": "Said no to this talk",
+   "type": "yes",
+   "slider": true,
+   "move": true,
+   "says": [
+    "they said no to this talk",
+    "they agreed to this talk"
+   ]
+  }
+ },
+ "patients": [
+  {
+   "id": "harlow",
+   "last": "Harlow",
+   "first": "Edwin",
+   "age": 78,
+   "sex": "M",
+   "born": "5/30/1948",
+   "mrn": "001204456",
+   "bed": "6 South, bed 4",
+   "allergies": "None known",
+   "code": "Full code",
+   "taken": "7:40 am",
+   "main": "COPD and heart failure",
+   "stays": [
+    -10.5,
+    -4.8,
+    -2.1,
+    0
+   ],
+   "talk": null,
+   "facts": {
+    "said no to this talk": 0,
+    "changed since that plan": 0,
+    "plan on file": 0,
+    "temperature": 98.1,
+    "heart rate": 92,
+    "breathing rate": 24,
+    "systolic pressure": 118,
+    "diastolic pressure": 66,
+    "oxygen": 90,
+    "illness that can’t be cured": 1,
+    "emergency stays in 6 months": 3,
+    "needs help every day": 1,
+    "losing weight": 1,
+    "doctor thinks death is possible this year": null,
+    "clear in mind today": 1,
+    "someone named to speak for them": null
+   },
+   "problems": [
+    "COPD, very severe, oxygen at home",
+    "Heart failure",
+    "Weight down 19 lb in a year"
+   ],
+   "meds": [
+    [
+     "Oxygen",
+     "at home, day and night"
+    ],
+    [
+     "Tiotropium and olodaterol inhaler",
+     "once a day"
+    ],
+    [
+     "Furosemide",
+     "once a day"
+    ],
+    [
+     "Prednisone",
+     "short course"
+    ]
+   ],
+   "times": [
+    "Aug 2026",
+    "Nov 2026",
+    "Today, 6 am"
+   ],
+   "results": [
+    {
+     "test": "Weight",
+     "unit": "lb",
+     "v": [
+      151,
+      142,
+      138
+     ]
+    },
+    {
+     "test": "Albumin",
+     "unit": "g/dL",
+     "low": 3.5,
+     "high": 5,
+     "v": [
+      3.6,
+      3.2,
+      2.9
+     ]
+    },
+    {
+     "test": "Hemoglobin",
+     "unit": "g/dL",
+     "low": 13,
+     "high": 17.5,
+     "v": [
+      12.4,
+      11.8,
+      11.6
+     ]
+    },
+    {
+     "test": "Carbon dioxide (venous)",
+     "unit": "mmHg",
+     "low": 41,
+     "high": 51,
+     "v": [
+      54,
+      58,
+      61
+     ]
+    }
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Ward round",
+     "when": "today, 8:30 am",
+     "by": "ward doctor",
+     "text": "Third stay since August. Breathing a little easier than on arrival. Wife now helps him wash and dress. Says he is “fed up with this place”. Full code by default."
+    },
+    {
+     "title": "Physiotherapy",
+     "when": "yesterday, 2 pm",
+     "by": "physiotherapist",
+     "text": "Manages bed to chair with one person. In November he walked to the door."
+    }
+   ],
+   "quotes": [
+    "Wife now helps him wash and dress",
+    "fed up with this place",
+    "Full code by default"
+   ]
+  },
+  {
+   "id": "santos",
+   "last": "Santos",
+   "first": "Lucia",
+   "age": 66,
+   "sex": "F",
+   "born": "1/8/1961",
+   "mrn": "003055927",
+   "bed": "6 South, bed 10",
+   "allergies": "Latex (rash)",
+   "code": "Full code",
+   "taken": "7:40 am",
+   "main": "cancer of the pancreas that has spread",
+   "stays": [
+    -5.2,
+    -2.4,
+    0
+   ],
+   "talk": null,
+   "facts": {
+    "said no to this talk": 0,
+    "changed since that plan": 0,
+    "plan on file": 0,
+    "temperature": 100.2,
+    "heart rate": 104,
+    "breathing rate": 20,
+    "systolic pressure": 108,
+    "diastolic pressure": 62,
+    "oxygen": 95,
+    "illness that can’t be cured": 1,
+    "emergency stays in 6 months": 2,
+    "needs help every day": 1,
+    "losing weight": 1,
+    "doctor thinks death is possible this year": 1,
+    "clear in mind today": 0,
+    "someone named to speak for them": null
+   },
+   "problems": [
+    "Cancer of the pancreas, spread to the liver",
+    "Confusion, new since last night",
+    "Infection of the bile ducts"
+   ],
+   "meds": [
+    [
+     "Piperacillin and tazobactam",
+     "IV"
+    ],
+    [
+     "Hydromorphone",
+     "when needed"
+    ],
+    [
+     "Pancreas enzymes",
+     "with meals"
+    ]
+   ],
+   "times": [
+    "Oct 2026",
+    "Dec 2026",
+    "Today, 6 am"
+   ],
+   "results": [
+    {
+     "test": "Weight",
+     "unit": "lb",
+     "v": [
+      134,
+      126,
+      119
+     ]
+    },
+    {
+     "test": "Bilirubin",
+     "unit": "mg/dL",
+     "low": 0.2,
+     "high": 1.2,
+     "v": [
+      0.9,
+      1.4,
+      5.8
+     ]
+    },
+    {
+     "test": "Albumin",
+     "unit": "g/dL",
+     "low": 3.5,
+     "high": 5,
+     "v": [
+      3.4,
+      3.1,
+      2.6
+     ]
+    },
+    {
+     "test": "White cells",
+     "unit": "K/µL",
+     "low": 4,
+     "high": 11,
+     "v": [
+      7.8,
+      8.1,
+      16.9
+     ]
+    }
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Night note",
+     "when": "today, 4:20 am",
+     "by": "ward nurse",
+     "text": "Pulling at the sheets, thinks she is at home. Clear when she came in yesterday. Son phoned, arrives this afternoon."
+    }
+   ],
+   "quotes": [
+    "Clear when she came in yesterday"
+   ]
+  },
+  {
+   "id": "whitmore",
+   "last": "Whitmore",
+   "first": "Joan",
+   "age": 84,
+   "sex": "F",
+   "born": "10/17/1942",
+   "mrn": "000915338",
+   "bed": "6 South, bed 13",
+   "allergies": "None known",
+   "code": "No resuscitation, other treatment yes",
+   "taken": "7:40 am",
+   "main": "heart failure",
+   "stays": [
+    -3.5,
+    0
+   ],
+   "talk": -0.7,
+   "facts": {
+    "said no to this talk": 0,
+    "changed since that plan": 0,
+    "plan on file": 1,
+    "temperature": 97.9,
+    "heart rate": 78,
+    "breathing rate": 18,
+    "systolic pressure": 122,
+    "diastolic pressure": 70,
+    "oxygen": 94,
+    "illness that can’t be cured": 1,
+    "emergency stays in 6 months": 2,
+    "needs help every day": 1,
+    "losing weight": 0,
+    "doctor thinks death is possible this year": 1,
+    "clear in mind today": 1,
+    "someone named to speak for them": 1
+   },
+   "problems": [
+    "Heart failure, end stage",
+    "Kidney disease, stage 4"
+   ],
+   "meds": [
+    [
+     "Furosemide",
+     "twice a day"
+    ],
+    [
+     "Bisoprolol",
+     "once a day"
+    ]
+   ],
+   "times": [
+    "Sep 2026",
+    "Today, 6 am"
+   ],
+   "results": [
+    {
+     "test": "Weight",
+     "unit": "lb",
+     "v": [
+      129,
+      131
+     ]
+    },
+    {
+     "test": "Creatinine",
+     "unit": "mg/dL",
+     "low": 0.5,
+     "high": 1.1,
+     "v": [
+      2.2,
+      2.4
+     ]
+    },
+    {
+     "test": "Hemoglobin",
+     "unit": "g/dL",
+     "low": 12,
+     "high": 16,
+     "v": [
+      10.8,
+      10.5
+     ]
+    }
+   ],
+   "reports": [],
+   "notes": [
+    {
+     "title": "Plan, in her words",
+     "when": "Dec 21, 2026",
+     "by": "family doctor",
+     "text": "I want to be at home with my cat. I don’t want machines. If treatment might get me home, try it. My niece Ruth speaks for me."
+    },
+    {
+     "title": "Ward round",
+     "when": "today, 8:55 am",
+     "by": "ward doctor",
+     "text": "Came in with swollen legs. Improving. No change at home since December."
+    }
+   ],
+   "quotes": [
+    "I want to be at home with my cat",
+    "I don’t want machines"
+   ]
+  }
+ ]
+}

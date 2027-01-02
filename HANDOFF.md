@@ -1,12 +1,13 @@
 # For whoever continues the work
 
-Last updated 2 January 2027. Version 0.6. Visitors want the [README](README.md).
+Last updated 2 January 2027. Version 0.6. Visitors want the [README](README.md). The whole site, its look and its aims are in the [Atlas handover](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/HANDOFF.md).
 
 ## Do next
 
 | Part | Where it stands | Next |
 | :--- | :--- | :--- |
 | [The eleven tools](scaffolds/README.md) | All run. Five met real public data, and one passed its tests | Open data for the other six. A stronger engine in one |
+| [Nine prototypes](prototypes/README.md) | Working screens on made-up people, with 57 tests | A clinician to check each one. Then real records |
 | [By clinical task](library/by-task/README.md) | The research, code and data behind each tool | Fill the gaps each page lists |
 | [The one prompt](prompts/BUILD.md) | Run once, by an AI. It built a tool and rightly called it not ready | Run it on a different kind of decision, and with a clinician |
 | [The labs](library/labs/README.md) | 1,104 projects listed. None run | Run the [picks](library/labs/picks.csv) |
@@ -22,6 +23,7 @@ Last updated 2 January 2027. Version 0.6. Visitors want the [README](README.md).
 | The labs | `python library/labs/build.py` |
 | The studies by specialty | `python library/landscape/scripts/build.py` |
 | The shared look | `python scripts/brand.py ../clinical-decision-atlas`, then rebuild the pages made from templates |
+| A prototype, or the shared look | `python prototypes/build.py` |
 | The picture in the README | `python scripts/build_hero.py` |
 | Anything | `python -m pytest` |
 
