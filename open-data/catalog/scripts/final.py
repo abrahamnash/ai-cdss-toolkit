@@ -43,7 +43,7 @@ for k,v in D.items():
     if re.fullmatch(r'[A-Z][\w\'-]+,( and)? [A-Z]\..*',n): n='Muscle signals, '+n
     t=' '.join((n,v.get('about') or '',v.get('ctx') or '',' '.join(v['src'])if h!='physionet' else '',k)).lower()
     t2=' '.join((n,v.get('about') or '',v.get('ctx') or '',k if h not in('doi','osf','zenodo','figshare','synapse') else '')).lower()
-    if re.search(r'\b(mouse|mice|murine|rats?|rodents?|macaques?|monkeys?|marmosets?|zebrafish|porcine|swine|pigs?|canine|dogs?|ovine|sheep|primates?|songbirds?|drosophila|c\. elegans)\b',re.sub('monkey ?pox|rats-|rat spn','',t2)) and not o: continue
+    if re.search(r'\b(mouse|mice|murine|rats?|rodents?|macaques?|monkeys?|marmosets?|zebrafish|porcine|swine|pigs?|canine|dogs?|ovine|sheep|primates?|songbirds?|drosophila|c\. elegans)\b',re.sub(r'monkey ?pox|rats-|rat spn|mouse[- ]track\w*|(mouse|directional mouse) cursor|gc:monkey|^monkey\b','',t2)) and not o: continue
     if re.search(r'simulator|toolbox|\btool\b|software|blast databases|brainglobe|^openneuro|american community survey|handwritten|digits|stack overflow|farmland|snp 500|smartphone-usage|blast\)|cell phone',t2): continue
     kind=MAP.get(v.get('kind'),v.get('kind') or '')
     if o: kind=MAP.get(o['kind'],kind)

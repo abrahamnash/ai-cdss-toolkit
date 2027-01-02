@@ -1,6 +1,6 @@
 # The full catalog
 
-**5,810 medical datasets in one table, merged from 127 public lists, with the repeats removed.** It holds links, not patient data.
+**5,814 medical datasets in one table, merged from 127 public lists, with the repeats removed.** It holds links, not patient data.
 
 Open [`catalog.csv`](catalog.csv), or run `python -m http.server` in this folder and open `index.html` to search it by specialty, kind and licence.
 
@@ -8,8 +8,8 @@ Open [`catalog.csv`](catalog.csv), or run `python -m http.server` in this folder
 
 | Kind | Datasets | Any use with credit |
 | --- | ---: | ---: |
-| Scans and pictures | 2,145 | 356 |
-| Brain research studies, often of healthy volunteers | 1,834 | 1,760 |
+| Scans and pictures | 2,146 | 356 |
+| Brain research studies, often of healthy volunteers | 1,837 | 1,763 |
 | UK records, by request | 603 | 0 |
 | Body signals, such as heart tracings | 535 | 161 |
 | Notes, reports and questions | 157 | 1 |
@@ -33,7 +33,7 @@ This is a reading of the licence name, not legal advice. Open the source before 
 
 ## How far to trust it
 
-- **77 rows were looked up at the source**, and [`datasets.csv`](../datasets.csv) has their details. The other 5,733 say what a list said.
+- **77 rows were looked up at the source**, and [`datasets.csv`](../datasets.csv) has their details. The other 5,737 say what a list said.
 - **A test of what it misses.** We wrote down 106 well-known datasets and searched for each. 90 were there. The 16 missing were mostly US registries, and we added them by hand.
 - Kind and specialty were set by matching words in the name and description, so some are wrong or blank. No clinician has checked them.
 - Links were not all opened. Some will be dead. The UK rows come from a public copy of the gateway's list, which may be out of date, and link to the gateway's front page.

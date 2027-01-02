@@ -2,8 +2,8 @@ list,link,datasets_here,found_only_there,licence
 uni-medical/Project-Imaging-X,https://github.com/uni-medical/Project-Imaging-X,804,312,MIT
 JungOhLee/radiology-dataset-hub,https://github.com/JungOhLee/radiology-dataset-hub,774,355,"own terms, see the page"
 HDRUK/datasets,https://github.com/HDRUK/datasets,603,603,none stated
-awslabs/open-data-registry,https://github.com/awslabs/open-data-registry,366,240,Apache-2.0
-m-aryayi/Medical-Imaging-Datasets,https://github.com/m-aryayi/Medical-Imaging-Datasets,366,39,MIT
+awslabs/open-data-registry,https://github.com/awslabs/open-data-registry,367,240,Apache-2.0
+m-aryayi/Medical-Imaging-Datasets,https://github.com/m-aryayi/Medical-Imaging-Datasets,367,39,MIT
 openmedlab/Awesome-Medical-Dataset,https://github.com/openmedlab/Awesome-Medical-Dataset,225,14,none stated
 halleewong/biomedical-imaging-datasets,https://github.com/halleewong/biomedical-imaging-datasets,115,23,none stated
 TIanCat/open-medical-ultrasound-datasets,https://github.com/TIanCat/open-medical-ultrasound-datasets,100,68,MIT
@@ -25,7 +25,7 @@ zhaoziheng/SAT-DS,https://github.com/zhaoziheng/SAT-DS,43,1,none stated
 Core-Creates/awesome-eeg-software,https://github.com/Core-Creates/awesome-eeg-software,43,14,CC0-1.0
 x-labs-xyz/awesome-emg-data,https://github.com/x-labs-xyz/awesome-emg-data,40,40,none stated
 CVLife/Awesome-medical-segmentation-datasets,https://github.com/CVLife/Awesome-medical-segmentation-datasets,31,1,MIT
-openlists/ElectrophysiologyData,https://github.com/openlists/ElectrophysiologyData,27,2,none stated
+openlists/ElectrophysiologyData,https://github.com/openlists/ElectrophysiologyData,28,2,none stated
 mk-runner/Awesome-Radiology-Report-Generation,https://github.com/mk-runner/Awesome-Radiology-Report-Generation,26,10,MIT
 ahammadmejbah/Awesome-Datasets-Hub,https://github.com/ahammadmejbah/Awesome-Datasets-Hub,25,13,none stated
 hugofigueiras/Breast-Cancer-Imaging-Datasets,https://github.com/hugofigueiras/Breast-Cancer-Imaging-Datasets,25,8,none stated
