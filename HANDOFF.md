@@ -1,57 +1,39 @@
-# Handoff: AI-CDSS toolkit
+# Pick up the work
 
-Last updated 1 January 2027.
-
-**New: any decision becomes code.** `python -m cdss new <atlas-id>` makes a runnable three-layer kit from [`cdss/starter/`](cdss/starter/). A random 60 were made and all passed their own tests. After the Atlas changes, run `python scripts/update_starter.py ../clinical-decision-atlas`. **Job D has landed:** the library is filled and the first kit works. Connect `configurations/which-treatment/` to this command, so there is one way in and not two.
-
-**Do this next:** the rest of [job D](handoffs/D-library-and-kits.md). The engine faults are fixed. Run the best code (stage 2), then build the other four kits.
+Last updated 2 January 2027.
 
 | Part | Where it stands | Next |
-| --- | --- | --- |
-| [`explore/`](explore/) | Four pages in one file: AI-CDSS explained, library, open data, hospitals. Rules sort all decisions, and agree with two AI reviewers on 77 of 96 they had never seen | A clinician checks a sample |
-| [`library/`](library/README.md) | About 3,200 papers, 2,200 code projects and 353 existing systems. Nine short pages say [what to build with](library/build-with/README.md) | Run the best code. Search computer science conferences |
-| [`configurations/`](configurations/README.md) | **"Which treatment?" works** on invented people: 120 tests. Reviewed by a second AI, which found serious faults, now fixed. No clinician has tested it | Four more kits |
-| [`open-data/`](open-data/README.md) | 77 of 244 datasets checked | Check the rest. **Waits for Abraham** |
-| [`hospitals/`](hospitals/README.md) | 40 profiles. About half passed a fact check, so treat them as leads | Parked. It is an extra, not a step |
-| [`cdss/`](cdss/README.md) | Five decisions, seven ingredients and the XAI methods work on made-up patients. The starter command turns any decision into a kit. The eight faults job D found are fixed. 133 tests, and 120 more for the first kit | A clinician reads the rules |
+| :--- | :--- | :--- |
+| [`scaffolds/`](scaffolds/README.md) | Eleven, all working. Five met real public data: one passed its gates, four turned themselves down | Open data for allocate, chase, agree, time, read and check. Put a stronger engine in one and see if it wins |
+| [`prompts/BUILD.md`](prompts/BUILD.md) | Tested once, cold, by an AI. It built a tool and rightly called it not ready. Its main faults are fixed | Test it on a decision of a different kind, and with a clinician |
+| [`library/labs/`](library/labs/README.md) | 1,104 projects from 66 labs, sorted by computer. **None run** | Run the [49 picks](library/labs/picks.csv) |
+| [`library/`](library/README.md) | About 3,200 papers, 2,200 code projects, 353 systems | Computer science conferences |
+| [`matches/`](matches/README.md) | Every problem in the Atlas | Search words for the 679 new problems |
+| [`open-data/`](open-data/README.md) | 7,325 datasets listed, 77 of the best 244 checked | Check the rest |
+| [`explore/`](explore/) | The moving page, now on the eleven kinds | |
+| [`configurations/`](configurations/README.md) | One teaching kit | Leave it. Scaffolds replaced it |
 
-**Where things go.** Code, tables and pictures live here. Interactive pages are Claude artifacts, built from `explore/`. Large downloads stay out. Patient data never enters any repo. Each finished tool gets its own repo, and nothing about one disease belongs here.
+## After you change something
 
-To rebuild the page: `python explore/build.py ../clinical-decision-atlas`.
+| You changed | Run |
+| :--- | :--- |
+| The Atlas | `python scripts/update_starter.py ../clinical-decision-atlas`, then `explore/build.py` and `matches/build.py` with the same path |
+| A scaffold | `python -m scaffolds.showcase`, `python -m scaffolds.real.run`, `python -m scaffolds.docs` |
+| The labs | `python library/labs/build.py` |
+| Anything | `python -m pytest` |
 
-## State
+## Waiting for a person
 
-- **Going public.** Abraham decided this on 1 January 2027, for this repo and the Atlas. Both have been public since then. Treat everything pushed here as visible to anyone, every branch included. Check for contact details, private notes and file paths before each push.
-
-- Version 0.5 works from start to finish on made-up patients. All tests pass.
-- The toolkit itself has never seen a real patient or a real language model. One tool built this way, `iv-to-oral-cdss`, has been run on 50 real anonymous records. The sentences come from a simple stand-in.
-
-## What we decided
-
-- **The problem:** AI explanations are written for engineers, as numbers and vectors. The toolkit turns them into words a doctor can use.
-- **Two routes, both kept.** Translate any model's explanation, or start with a model simple enough to explain itself.
-- **It stays general.** It isn't tied to one product or disease yet.
-- **The language model only words the result.** It never produces the risk, and a checker compares its words with the numbers.
-
-## Next steps for building, in order
-
-1. **Connect a real language model** in `cdss/language.py`. Count how often the checker rejects its notes, and how often a wrong note gets through.
-2. **Ask three to five clinicians** to read about 20 notes each. Do they understand them, and can they spot a wrong one?
-3. **Run it on MIMIC-IV,** a large set of anonymized US hospital records. Access needs a short training course and a signed agreement, in Abraham's name.
-4. **Choose one real decision** from the Clinical Decision Atlas.
-
-5. **From the library:** make fixed-rule text the default, teach the checker to notice when reasons are listed in the wrong order, and include wrong advice in every test with clinicians.
-
-*Stop if* clinicians trust wrong notes more because they read well. That is the main danger of this idea.
-
-## Waiting on Abraham
-
-- Which language model may we use, and with whose account?
-- Who are the clinicians?
-- Will you apply for MIMIC-IV access?
+- **Clinicians** to try the scaffolds and say what is wrong. None has yet.
+- **Which language model** may be used, and on whose account?
+- **MIMIC-IV access,** a large set of anonymous US hospital records. It needs a short course and a signature.
 
 ## Rules to keep
 
-- No patient data in this repo. MIMIC-IV data must not be sent to an outside language model unless its terms allow it.
-- Run `python -m pytest` after every change.
-- The thinking and references are in [`docs/design.md`](docs/design.md).
+- No patient data here, and no real person on any page, not even one row. Totals only.
+- No doses, and no copied guideline text.
+- Everything here is public. Check for contact details, private notes and file paths before each push.
+- Nothing about one disease. Each finished tool gets its own repo.
+- An AI check is never called a clinician's review.
+
+The thinking is in [`docs/design.md`](docs/design.md), and the first plans in [`docs/plans/`](docs/plans/README.md).

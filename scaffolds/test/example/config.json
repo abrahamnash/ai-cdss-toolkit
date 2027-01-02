@@ -1,0 +1,77 @@
+{
+  "decision": {
+    "id": "emerge-092",
+    "question": "Use D-dimer, go straight to CT angiography, or do neither when a lung clot is possible?",
+    "field": "Emergency medicine",
+    "problem": "Pulmonary embolism"
+  },
+  "scaffold": "test",
+  "status": "MADE UP. Every number here is a placeholder, and so is every person in the example data.",
+  "invented": true,
+  "reviewed_by_clinician": null,
+  "trained_on": null,
+  "facts": [
+    {
+      "name": "clot score",
+      "unit": "points",
+      "usual": [
+        0,
+        10
+      ],
+      "possible": [
+        0,
+        13
+      ]
+    },
+    {
+      "name": "heart rate",
+      "unit": "a minute",
+      "usual": [
+        58,
+        135
+      ],
+      "possible": [
+        20,
+        250
+      ]
+    },
+    {
+      "name": "oxygen level",
+      "unit": "%",
+      "usual": [
+        86,
+        99
+      ],
+      "possible": [
+        50,
+        100
+      ]
+    },
+    {
+      "name": "age",
+      "unit": "years",
+      "usual": [
+        20,
+        90
+      ],
+      "possible": [
+        18,
+        110
+      ]
+    }
+  ],
+  "options": [
+    "No testing",
+    "D-dimer with adjusted threshold",
+    "CT angiography now"
+  ],
+  "outcome": "a lung clot",
+  "tests": {
+    "D-dimer": 0.01,
+    "leg ultrasound": 0.04,
+    "CT angiogram": 0.1
+  },
+  "good_of_treating": 1,
+  "harm_of_treating_for_nothing": 0.35,
+  "example": "Real units, made-up limits and made-up people."
+}

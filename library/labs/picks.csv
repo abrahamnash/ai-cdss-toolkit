@@ -1,0 +1,50 @@
+scaffold,project,lab,why,licence,can_i_build_on_it,last_change,stars,link
+estimate,soda-inria/tabicl,Inria Soda,A ready-trained model for small tables. Try it when the readable model falls short,NOASSERTION,Read the licence,2026-12-24,1570,https://github.com/soda-inria/tabicl
+estimate,interpretml/interpret,Microsoft Research health,Boosted trees you can still read as curves,MIT,"Any use, with credit",2026-12-21,7017,https://github.com/interpretml/interpret
+estimate,ustunb/riskslim,Ustun lab,"Turns a model into a points score, proven to be the best of its size",BSD-3-Clause,"Any use, with credit",2027-01-01,143,https://github.com/ustunb/riskslim
+estimate,sebp/scikit-survival,Survival analysis community,"When the question is how long, not only whether",GPL-3.0,"Any use, but share your changes",2027-01-02,1338,https://github.com/sebp/scikit-survival
+estimate,vanderschaarlab/autoprognosis,van der Schaar lab,"Searches many models at once, built for medicine",Apache-2.0,"Any use, with credit",2025-03-26,187,https://github.com/vanderschaarlab/autoprognosis
+estimate,scikit-learn-contrib/MAPIE,Conformal prediction tools,"Adds an honest ""not sure"" to any model",BSD-3-Clause,"Any use, with credit",2026-12-30,1740,https://github.com/scikit-learn-contrib/MAPIE
+choose,py-why/EconML,PyWhy,The strongest open engine for who benefits from what,NOASSERTION,Read the licence,2026-12-21,4908,https://github.com/py-why/EconML
+choose,py-why/dowhy,PyWhy,"Makes you write down your assumptions, then tries to break them",MIT,"Any use, with credit",2026-12-26,8469,https://github.com/py-why/dowhy
+choose,grf-labs/grf,,"Causal forests, with honest ranges",GPL-3.0,"Any use, but share your changes",2026-11-30,1125,https://github.com/grf-labs/grf
+choose,autonlab/auton-survival,Auton Lab,The same question when the outcome is time,MIT,"Any use, with credit",2024-04-04,372,https://github.com/autonlab/auton-survival
+choose,ioanabica/SCIGAN,Liò group and alumni,"From the Cambridge groups: effects of a dose, not only yes or no",MIT,"Any use, with credit",2021-01-08,31,https://github.com/ioanabica/SCIGAN
+time,takuseno/d3rlpy,,Learns from past decisions without experimenting on anyone,MIT,"Any use, with credit",2025-09-10,1691,https://github.com/takuseno/d3rlpy
+time,ioanabica/Counterfactual-Recurrent-Network,Liò group and alumni,What would have happened had we acted on another day,MIT,"Any use, with credit",2024-03-21,76,https://github.com/ioanabica/Counterfactual-Recurrent-Network
+time,Valentyn1997/CausalTransformer,Feuerriegel lab,A newer take on the same question,MIT,"Any use, with credit",2024-08-13,198,https://github.com/Valentyn1997/CausalTransformer
+time,MLD3/RL-Set-Valued-Policy,MLD3,"Offers several near-best choices, so the clinician still chooses",,No licence: ask first,2020-12-08,15,https://github.com/MLD3/RL-Set-Valued-Policy
+time,deepcharles/ruptures,,Finds the moment something began to change,BSD-2-Clause,"Any use, with credit",2026-12-22,2154,https://github.com/deepcharles/ruptures
+dose,metrumresearchgroup/mrgsolve,,Simulates how a drug rises and falls in the body,GPL-2.0,"Any use, but share your changes",2027-01-01,175,https://github.com/metrumresearchgroup/mrgsolve
+dose,do-mpc/do-mpc,,"Plans a setting, checks the response, plans again",LGPL-3.0,"Any use, but share your changes",2026-09-22,1492,https://github.com/do-mpc/do-mpc
+dose,cornellius-gp/gpytorch,,Flexible curves with honest uncertainty,MIT,"Any use, with credit",2026-12-29,3954,https://github.com/cornellius-gp/gpytorch
+dose,rlabbe/filterpy,,Follows the true value behind noisy readings,MIT,"Any use, with credit",2026-12-27,3919,https://github.com/rlabbe/filterpy
+test,a-norcliffe/SEFA,,Newest open method for picking the next fact to buy,MIT,"Any use, with credit",2025-08-27,13,https://github.com/a-norcliffe/SEFA
+test,MAGIC-AI4Med/DiagGym,"Medical language models, Shanghai Jiao Tong",A pretend clinic where a model orders tests and learns,NOASSERTION,Read the licence,2026-02-12,116,https://github.com/MAGIC-AI4Med/DiagGym
+test,pyro-ppl/pyro,,Designs the most useful next measurement,Apache-2.0,"Any use, with credit",2026-12-30,9083,https://github.com/pyro-ppl/pyro
+test,douglasrizzo/catsim,,Adaptive exams: the next question depends on the last answer,BSD-3-Clause,"Any use, with credit",2027-01-01,154,https://github.com/douglasrizzo/catsim
+read,Project-MONAI/MONAI,Project MONAI,The standard toolkit for medical images,Apache-2.0,"Any use, with credit",2026-12-20,8945,https://github.com/Project-MONAI/MONAI
+read,MIC-DKFZ/nnUNet,"Medical Image Computing, DKFZ","Outlines almost anything in a scan, and tunes itself",Apache-2.0,"Any use, with credit",2026-12-28,9213,https://github.com/MIC-DKFZ/nnUNet
+read,mlmed/torchxrayvision,Mila health,Ready-trained chest X-ray models,NOASSERTION,Read the licence,2026-12-09,1232,https://github.com/mlmed/torchxrayvision
+read,mahmoodlab/UNI,Mahmood lab,Reads tissue slides. Check its licence before any product,NOASSERTION,Read the licence,2025-03-26,803,https://github.com/mahmoodlab/UNI
+read,pyc-team/pytorch_concepts,Liò group and alumni,From Liò's circle: reasons through ideas a doctor can name and correct,Apache-2.0,"Any use, with credit",2026-12-31,353,https://github.com/pyc-team/pytorch_concepts
+read,mateoespinosa/cem,Liò group and alumni,"From Cambridge: change a concept, and the answer follows",MIT,"Any use, with credit",2026-11-27,86,https://github.com/mateoespinosa/cem
+allocate,google/or-tools,,The solver airlines and delivery firms use,Apache-2.0,"Any use, with credit",2027-01-01,17111,https://github.com/google/or-tools
+allocate,CiwPython/Ciw,,Tries a new rota on a pretend hospital first,MIT,"Any use, with credit",2025-12-05,176,https://github.com/CiwPython/Ciw
+allocate,UCL-CORU/patientflow,UCLH and UCL health data,"Predicts beds needed in the next hours, built with a London hospital",MIT,"Any use, with credit",2026-12-16,41,https://github.com/UCL-CORU/patientflow
+allocate,TimefoldAI/timefold-solver,,Staff rotas within the rules,Apache-2.0,"Any use, with credit",2027-01-02,1918,https://github.com/TimefoldAI/timefold-solver
+allocate,daffidwilde/matching,,"Fair matching, from kidney exchange and school places",MIT,"Any use, with credit",2025-10-03,170,https://github.com/daffidwilde/matching
+check,cqframework/clinical_quality_language,Decision support standards,The health standard for writing rules,Apache-2.0,"Any use, with credit",2026-12-29,345,https://github.com/cqframework/clinical_quality_language
+check,Z3Prover/z3,,Proves that two rules never contradict,NOASSERTION,Read the licence,2027-01-02,13249,https://github.com/Z3Prover/z3
+check,CatalaLang/catala,,Law written so that a judge and a computer read the same text,Apache-2.0,"Any use, with credit",2026-12-23,2524,https://github.com/CatalaLang/catala
+check,som-shahlab/clinical_trial_patient_matching,Shah lab,Checks trial rules against a patient's notes,,No licence: ask first,2025-03-01,20,https://github.com/som-shahlab/clinical_trial_patient_matching
+watch,VectorInstitute/cyclops,Vector Institute health AI,Watches a clinical model after launch,NOASSERTION,Read the licence,2026-10-20,97,https://github.com/VectorInstitute/cyclops
+watch,evidentlyai/evidently,,Warns when today's patients look different,Apache-2.0,"Any use, with credit",2026-09-29,8194,https://github.com/evidentlyai/evidently
+watch,MIT-LCP/mimic-code,Laboratory for Computational Physiology,"Ready-made definitions for intensive care, such as sepsis",MIT,"Any use, with credit",2026-12-22,3466,https://github.com/MIT-LCP/mimic-code
+watch,yzhao062/pyod,,Flags what doesn't fit the pattern,BSD-2-Clause,"Any use, with credit",2027-01-02,10147,https://github.com/yzhao062/pyod
+chase,process-intelligence-solutions/pm4py,,Redraws the real path of care from time stamps,AGPL-3.0,"Any use, but share your changes",2027-01-01,1113,https://github.com/process-intelligence-solutions/pm4py
+chase,temporalio/temporal,,"Makes sure every step happens, and follows up if not",MIT,"Any use, with credit",2027-01-02,25386,https://github.com/temporalio/temporal
+chase,CamDavidsonPilon/lifelines,Survival analysis community,"How long things take, when some never come back",MIT,"Any use, with credit",2026-03-07,2638,https://github.com/CamDavidsonPilon/lifelines
+agree,michelbierlaire/biogeme,,Measures what people would trade for what,MIT,"Any use, with credit",2026-12-24,140,https://github.com/michelbierlaire/biogeme
+agree,ustunb/spa,Ustun lab,Combines preferences without hiding disagreement,MIT,"Any use, with credit",2025-11-25,3,https://github.com/ustunb/spa
+agree,arviz-devs/preliz,,Turns what an expert believes into numbers,Apache-2.0,"Any use, with credit",2026-12-27,178,https://github.com/arviz-devs/preliz

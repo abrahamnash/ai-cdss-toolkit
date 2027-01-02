@@ -4,23 +4,25 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ai-cdss-toolkit"
-version = "0.5.0"
+version = "0.6.0"
 description = "Parts for building AI clinical decision support in three layers. Research only."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
-dependencies = ["numpy", "scikit-learn", "scipy"]
+dependencies = ["numpy", "scikit-learn", "scipy", "joblib"]
 
 [project.optional-dependencies]
 test = ["pytest"]
+pictures = ["pillow"]
 
 [project.scripts]
 cdss = "cdss.__main__:main"
 
 [tool.setuptools]
-packages = ["cdss", "cdss.starter", "cdss.starter.kit", "cdss.starter.kit.data", "cdss.open_tables"]
+packages = ["cdss", "cdss.starter", "cdss.starter.kit", "cdss.starter.kit.data", "cdss.open_tables", "scaffolds", "scaffolds.agree", "scaffolds.allocate", "scaffolds.chase", "scaffolds.check", "scaffolds.choose", "scaffolds.dose", "scaffolds.estimate", "scaffolds.read", "scaffolds.test", "scaffolds.time", "scaffolds.watch"]
 
 [tool.setuptools.package-data]
+"scaffolds" = ["screen.html", "files/**/*"]
 "cdss.starter" = ["atlas.csv.gz"]
 "cdss.open_tables" = ["*"]
 "cdss.starter.kit" = ["*"]

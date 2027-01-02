@@ -1,0 +1,36 @@
+{
+  "decision": {
+    "id": "",
+    "question": "Who goes to the operating room next?",
+    "field": "",
+    "problem": ""
+  },
+  "scaffold": "allocate",
+  "status": "MADE UP. Every number here is a placeholder, and so is every person in the example data.",
+  "invented": true,
+  "reviewed_by_clinician": null,
+  "trained_on": null,
+  "facts": [
+    {
+      "name": "harm from waiting",
+      "unit": "",
+      "possible": [
+        0,
+        1
+      ]
+    }
+  ],
+  "options": [
+    "Option A",
+    "Option B"
+  ],
+  "places": {
+    "Room 1": 480,
+    "Room 2": 480
+  },
+  "plan_for": 0.6,
+  "longest_wait_days": 14,
+  "thing": "operation",
+  "place": "room",
+  "example": "Real units, made-up limits and made-up people."
+}

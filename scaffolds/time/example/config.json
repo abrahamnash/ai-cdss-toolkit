@@ -1,0 +1,74 @@
+{
+  "decision": {
+    "id": "infect-027",
+    "question": "Switch from intravenous to oral antibiotics today?",
+    "field": "Infectious disease",
+    "problem": "Intravenous to oral switch"
+  },
+  "scaffold": "time",
+  "status": "MADE UP. Every number here is a placeholder, and so is every person in the example data.",
+  "invented": true,
+  "reviewed_by_clinician": null,
+  "trained_on": null,
+  "facts": [
+    {
+      "name": "highest temperature in 24 hours",
+      "unit": "°C",
+      "usual": [
+        36.2,
+        39.6
+      ],
+      "possible": [
+        30,
+        43
+      ]
+    },
+    {
+      "name": "heart rate",
+      "unit": "a minute",
+      "usual": [
+        58,
+        128
+      ],
+      "possible": [
+        20,
+        250
+      ]
+    },
+    {
+      "name": "white cell count",
+      "unit": "x10⁹/L",
+      "usual": [
+        4,
+        20
+      ],
+      "possible": [
+        0,
+        200
+      ]
+    },
+    {
+      "name": "breathing rate",
+      "unit": "a minute",
+      "usual": [
+        12,
+        30
+      ],
+      "possible": [
+        4,
+        70
+      ]
+    }
+  ],
+  "options": [
+    "switch today",
+    "stay intravenous",
+    "switch after source control"
+  ],
+  "outcome": "the infection coming back, or a line problem",
+  "act": "Switch to tablets today",
+  "wait": "Stay on the drip",
+  "per": "day",
+  "longest_wait": 3,
+  "example": "Real units, made-up limits and made-up people."
+}

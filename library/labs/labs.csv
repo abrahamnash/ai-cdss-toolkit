@@ -1,0 +1,67 @@
+lab,place,country,led_by,projects,free_to_build_on,last_change,best_known,estimate,choose,time,dose,test,read,allocate,check,watch,chase,agree
+Liò group and alumni,University of Cambridge,UK,Pietro Liò,77,56,2026-12-31,PetarV-/GAT; a-r-j/graphein; PetarV-/DGI,19,53,9,8,0,31,31,5,6,0,2
+OHDSI,Open community,Worldwide,OHDSI network,57,29,2027-01-02,OHDSI/CommonDataModel; OHDSI/WhiteRabbit; OHDSI/PatientLevelPrediction,22,4,5,5,0,10,1,42,27,0,1
+Borgwardt lab,Max Planck Institute of Biochemistry,Germany,Karsten Borgwardt,45,32,2026-06-08,BorgwardtLab/SAT; BorgwardtLab/topological-autoencoders; BorgwardtLab/Set_Functions_for_Time_Series,3,31,7,7,0,13,24,5,6,0,4
+MI2 explainable AI,Warsaw University of Technology,Poland,Przemysław Biecek,44,3,2026-08-31,ModelOriented/DALEX; ModelOriented/DrWhy; ModelOriented/modelStudio,38,35,0,0,0,36,2,2,3,0,0
+Yu group,UC Berkeley,US,Bin Yu,40,14,2026-12-30,csinva/imodels; Yu-Group/covid19-severity-prediction; csinva/weight-space-programming-autoresearch,20,15,2,2,0,24,7,13,3,0,3
+Zitnik lab,Harvard,US,Marinka Zitnik,34,27,2027-01-01,mims-harvard/TDC; mims-harvard/PrimeKG; mims-harvard/UniTS,4,24,2,2,0,19,10,7,2,0,4
+Decision support standards,HL7 and SMART,US,"Ken Mandl, Josh Mandel",34,15,2027-01-01,smart-on-fhir/client-py; cqframework/clinical_quality_language; smart-on-fhir/fhir-parser,0,0,0,0,0,0,1,32,34,0,0
+Mahmood lab,Harvard and Mass General Brigham,US,Faisal Mahmood,33,0,2026-11-26,mahmoodlab/CLAM; mahmoodlab/UNI; mahmoodlab/TRIDENT,1,1,1,0,0,30,1,2,1,0,0
+NHS England data science,NHS England,UK,NHS analytics teams,30,29,2026-06-29,nhsx/covid-chest-imaging-database; nhsx/SynthVAE; nhsx/skunkworks-bed-allocation,11,4,2,1,0,19,6,6,4,0,4
+NHS simulation groups,University of Exeter,UK,"Thomas Monks, Michael Allen",29,23,2026-12-03,MichaelAllen1966/learninghospital; MichaelAllen1966/qambo; MichaelAllen1966/conformal_prediction,2,3,3,3,0,4,21,4,20,0,3
+OpenMEDLab,Shanghai AI Laboratory,China,Shaoting Zhang,28,15,2026-12-22,uni-medical/SAM-Med3D; openmedlab/MedLSAM; uni-medical/Project-Imaging-X,2,3,1,1,0,25,0,2,0,0,0
+Project MONAI,NVIDIA and King's College London,Worldwide,"Jorge Cardoso, Stephen Aylward",26,22,2027-01-02,Project-MONAI/MONAI; Project-MONAI/research-contributions; Project-MONAI/MONAILabel,0,0,0,0,0,26,0,0,0,0,0
+Broad Institute,Broad Institute,US,"Puneet Batra, Anthony Philippakis",26,15,2027-01-01,broadinstitute/gatk; broadinstitute/infercnv; broadinstitute/CellBender,0,24,0,0,0,25,1,0,0,0,0
+Laboratory for Computational Physiology,MIT,US,"Leo Celi, Roger Mark",25,19,2027-01-02,MIT-LCP/mimic-code; MIT-LCP/wfdb-python; MIT-LCP/mimic-iv,0,1,23,23,0,0,1,1,24,0,0
+"Medical Image Computing, DKFZ",German Cancer Research Center,Germany,Klaus Maier-Hein,25,23,2026-12-25,MIC-DKFZ/medicaldetectiontoolkit; MIC-DKFZ/nnDetection; MIC-DKFZ/nnInteractive,1,0,0,0,0,25,0,0,0,0,0
+NCBI and NLM AI,National Library of Medicine,US,Zhiyong Lu,25,0,2027-01-01,ncbi-nlp/BioSentVec; ncbi-nlp/bluebert; ncbi/datasets,3,16,2,2,0,22,0,3,2,0,2
+Kather and Bressem groups,TU Munich and Dresden,Germany,"Keno Bressem, Jakob Kather",24,9,2026-12-21,kbressem/medAlpaca; KatherLab/STAMP; KatherLab/HIA,5,2,0,0,0,23,0,7,0,0,6
+Inria Soda,Inria,France,Gaël Varoquaux,24,13,2026-12-29,soda-inria/tabicl; soda-inria/nanotabicl; soda-inria/hazardous,8,11,7,5,0,9,5,1,1,0,0
+NYU Langone ML,New York University,US,"Krzysztof Geras, Eric Oermann",21,2,2026-11-03,nyukat/breast_cancer_classifier; NYUMedML/GNN_for_EHR; NYUMedML/DeepEHR,0,1,0,0,0,20,1,7,0,0,7
+Rätsch lab,ETH Zurich,Switzerland,Gunnar Rätsch,21,13,2026-12-30,ratschlab/RGAN; ratschlab/metagraph; ratschlab/spladder,2,14,3,3,0,15,2,0,4,0,0
+AI in Medicine program,Harvard and Mass General Brigham,US,Hugo Aerts,20,11,2026-11-12,AIM-Harvard/pyradiomics; AIM-Harvard/foundation-cancer-image-biomarker; AIM-Harvard/SlicerRadiomics,2,3,3,1,0,14,2,4,2,0,2
+OATML and CHI lab,University of Oxford,UK,"Yarin Gal, David Clifton",20,7,2026-12-21,OATML/bdl-benchmarks; OxWearables/biobankAccelerometerAnalysis; OxWearables/ssl-wearables,3,3,14,14,0,3,2,3,13,0,0
+CUHK and HKUST medical AI,CUHK and HKUST,Hong Kong,"Pheng-Ann Heng, Hao Chen",20,7,2026-09-27,med-air/SurRoL; med-air/EndoNeRF; med-air/3DSAM-adapter,4,1,4,4,0,16,0,1,0,0,1
+"Medical language models, Shanghai Jiao Tong",Shanghai Jiao Tong University,China,"Weidi Xie, Yanfeng Wang",20,11,2026-12-31,chaoyi-wu/PMC-LLaMA; chaoyi-wu/RadFM; MAGIC-AI4Med/MMedLM,0,2,1,1,1,16,0,7,3,0,5
+Lee lab,University of Washington,US,Su-In Lee,19,8,2026-03-04,suinleelab/path_explain; suinleelab/attributionpriors; suinleelab/MONET,10,13,1,1,0,16,1,2,1,0,0
+CDC modelling,US CDC,US,CDC forecasting teams,19,18,2027-01-01,CDCgov/phoenix; CDCgov/mycosnp-nf; CDCgov/prime-simplereport,2,8,2,2,0,9,2,3,7,0,0
+Conformal prediction tools,UC Berkeley and community,Worldwide,"Anastasios Angelopoulos, MAPIE team",18,17,2027-01-02,scikit-learn-contrib/hdbscan; scikit-learn-contrib/MAPIE; aangelopoulos/conformal-prediction,12,2,3,3,0,12,1,2,2,0,0
+van der Schaar lab,University of Cambridge,UK,Mihaela van der Schaar,16,13,2026-11-05,vanderschaarlab/synthcity; vanderschaarlab/hyperimpute; vanderschaarlab/autoprognosis,12,5,3,2,0,9,0,3,2,0,2
+Shah lab,Stanford,US,Nigam Shah,14,8,2026-12-21,som-shahlab/ehrshot-benchmark; som-shahlab/femr; som-shahlab/medalign,3,2,4,2,0,3,1,9,5,0,2
+BioMedIA,Imperial College London and TU Munich,UK,"Daniel Rueckert, Ben Glocker",14,11,2026-07-05,BioMedIA/MIRTK; biomedia-mira/istn; biomedia-mira/blast-ct,0,2,1,1,0,12,0,0,1,0,0
+Open hospital records,Open community,Worldwide,"OpenMRS, Medplum, HAPI, LibreHealth",14,5,2027-01-02,medplum/medplum; hapifhir/hapi-fhir; openmrs/openmrs-core,0,0,0,0,0,1,0,13,13,0,0
+CCAIM and Cambridge ML,University of Cambridge,UK,"Carola-Bibiane Schönlieb, Michael Roberts, José Miguel Hernández-Lobato",13,8,2025-11-13,cambridge-mlg/DUN; cambridge-mlg/CLUE; cambridge-mlg/IRTracker.jl,7,4,1,1,1,7,2,0,1,0,1
+Sontag clinical ML,MIT,US,David Sontag,13,6,2024-08-25,clinicalml/embeddings; clinicalml/deepDiagnosis; clinicalml/omop-learn,1,4,6,6,0,4,1,2,5,0,0
+Stanford AIMI and MIMI,Stanford,US,"Curtis Langlotz, Akshay Chaudhari",13,10,2026-11-04,StanfordMIMI/Merlin; StanfordMIMI/MedVAE; StanfordMIMI/DDM2,0,1,0,0,0,10,1,4,2,0,2
+Stanford ML group,Stanford,US,Andrew Ng,12,6,2025-11-21,stanfordmlgroup/chexpert-labeler; stanfordmlgroup/MedAgentBench; stanfordmlgroup/CheXbert,3,1,3,2,0,8,0,1,1,0,0
+AI4LIFE,Harvard,US,Hima Lakkaraju,12,8,2026-02-14,AI4LIFE-GROUP/OpenXAI; AI4LIFE-GROUP/SpLiCE; AI4LIFE-GROUP/med-safety-bench,8,6,1,1,0,8,1,3,2,0,1
+Auton Lab,Carnegie Mellon,US,Artur Dubrawski,12,9,2026-05-30,autonlab/auton-survival; autonlab/weasel; autonlab/DeepSurvivalMachines,3,0,9,7,0,2,0,1,5,0,0
+Feuerriegel lab,LMU Munich,Germany,Stefan Feuerriegel,12,3,2026-04-22,Valentyn1997/CausalTransformer; Valentyn1997/xray; Valentyn1997/kg-alignment-lessons-learned,2,9,7,7,0,4,1,0,0,0,0
+CogStack,King's College London,UK,"Richard Dobson, James Teo",12,7,2026-12-22,CogStack/MedCAT; CogStack/OpenGPT; CogStack/CogStack-SemEHR,4,0,1,1,0,8,0,9,2,0,6
+MLD3,Michigan,US,Jenna Wiens,11,3,2026-03-19,MLD3/FIDDLE; MLD3/FIDDLE-experiments; MLD3/RL-Set-Valued-Policy,1,1,9,8,0,1,0,1,4,0,0
+Microsoft Research health,Microsoft Research,US,"Rich Caruana, Javier Alvarez-Valle, Hoifung Poon",11,10,2026-12-31,interpretml/interpret; microsoft/Graphormer; microsoft/LLaVA-Med,9,7,0,0,0,6,1,3,0,0,0
+KAIST medical AI,KAIST,South Korea,Edward Choi,11,9,2026-06-25,mp2893/medgan; mp2893/retain; starmpcc/Asclepius,3,1,1,1,0,6,0,8,4,0,4
+Survival analysis community,Open community,Worldwide,"Cam Davidson-Pilon, Sebastian Pölsterl",11,7,2027-01-02,CamDavidsonPilon/lifelines; sebp/scikit-survival; havakv/pycox,7,3,6,0,0,0,3,1,0,0,1
+Jameel Clinic and Barzilay,MIT,US,"Regina Barzilay, Adam Yala",10,9,2026-05-29,jwohlwend/boltz; gcorso/DiffDock; gcorso/torsional-diffusion,1,8,1,1,0,6,3,0,0,0,0
+Owkin,Owkin,France,Owkin research,10,3,2026-12-21,owkin/HistoSSLscaling; owkin/HE2RNA_code; owkin/plism-benchmark,3,4,1,1,0,6,1,2,1,0,0
+PyWhy,Open community,Worldwide,"Amit Sharma, Emre Kiciman",9,8,2026-12-26,py-why/dowhy; py-why/EconML; py-why/causal-learn,0,9,7,7,0,0,2,0,0,0,0
+Vector Institute health AI,"Vector Institute, Toronto",Canada,Vector AI engineering,8,5,2027-01-02,VectorInstitute/cyclops; VectorInstitute/odyssey; VectorInstitute/FL4Health,3,1,3,2,0,2,0,2,3,0,1
+Synthea,MITRE,US,Jason Walonoski,7,7,2026-12-28,synthetichealth/synthea; synthetichealth/chatty-notes; synthetichealth/fhir-visualizers,3,0,0,0,0,3,0,4,4,0,0
+Healthy ML,MIT,US,Marzyeh Ghassemi,6,4,2027-01-01,MLforHealth/MIMIC_Extract; healthylaife/MIMIC-IV-Data-Pipeline; MLforHealth/HurtfulWords,0,0,4,4,0,1,1,1,4,0,0
+Vogt lab,ETH Zurich,Switzerland,Julia Vogt,6,0,2025-08-18,i6092467/GVAR; i6092467/vadesc; i6092467/semi-supervised-multiview-cbm,3,2,3,2,0,1,1,2,0,0,0
+Mila health,"Mila, Montreal",Canada,Joseph Paul Cohen and others,6,0,2026-12-09,mlmed/torchxrayvision; mlmed/chester-xray; mila-iqia/gene-graph-conv,1,2,0,0,0,6,0,0,0,0,0
+HealthRex,Stanford,US,Jonathan Chen,5,3,2026-12-08,HealthRex/CDSS; HealthRex/PhysicianBench; HealthRex/SimEHR,2,0,0,0,0,0,0,4,3,0,0
+Ustun lab,UC San Diego,US,Berk Ustun,5,4,2027-01-01,ustunb/riskslim; ustunb/ctfdist; ustunb/dcptree,2,1,0,0,0,1,2,3,0,0,1
+Rajpurkar lab,Harvard,US,Pranav Rajpurkar,4,3,2026-12-05,rajpurkarlab/FactCheXcker; rajpurkarlab/CheXzero; rajpurkarlab/CTLink,0,0,0,0,0,4,0,1,0,0,1
+OpenSAFELY and Bennett Institute,University of Oxford,UK,Ben Goldacre,3,1,2026-12-30,opensafely-core/cohort-extractor; opensafely/risk-factors-research; opensafely-core/ehrql,1,0,0,0,0,0,0,3,2,0,0
+IBM trustworthy AI,IBM Research and community,US,IBM Research,3,3,2026-12-28,Trusted-AI/adversarial-robustness-toolbox; Trusted-AI/AIF360; Trusted-AI/AIX360,2,1,0,0,0,2,1,1,0,0,0
+Rudin interpretable ML,Duke,US,Cynthia Rudin,2,1,2022-05-31,zhiCHEN96/ConceptWhitening; ubc-systopia/dsn-2022-rad-artifact,2,0,0,0,0,2,0,0,0,0,0
+Google Health,Google,US,Google Research health teams,2,1,2026-12-16,Google-Health/genomics-research; Google-Health/healthcare-streaming-simulator,0,1,1,1,0,1,0,0,1,0,0
+EPFL health language models,EPFL,Switzerland,"Martin Jaggi, Mary-Anne Hartley",2,2,2026-12-26,epfLLM/meditron; EPFLiGHT/FullyOpenMeditron,0,0,0,0,0,2,0,2,0,0,2
+Alan Turing Institute,Turing Institute,UK,Health programme,2,1,2022-04-08,alan-turing-institute/protein_folding; alan-turing-institute/CounterfactualCovid19,1,2,0,0,0,2,0,0,0,0,0
+Nan Liu lab,Duke-NUS,Singapore,Nan Liu,2,0,2025-11-29,nliulab/mimic4ed-benchmark; nliulab/AutoScore,1,0,1,1,0,0,0,1,1,0,0
+Mengling Feng lab,National University of Singapore,Singapore,Mengling Feng,2,0,2021-06-01,nus-mornin-lab/echo-mimiciii; nus-mornin-lab/oxygenation_kc,0,0,2,2,0,0,0,0,2,0,0
+Fairlearn,Open community,Worldwide,Fairlearn community,2,2,2027-01-02,fairlearn/fairlearn; fairlearn/fairlearn-proposals,0,0,0,0,0,0,2,2,0,0,0
+SHAP community,Open community,Worldwide,Scott Lundberg and community,1,1,2027-01-01,shap/shap,1,1,0,0,0,1,0,0,0,0,0
+Sun lab,Illinois,US,Jimeng Sun,1,1,2027-01-02,sunlabuiuc/PyHealth,0,0,1,1,0,0,0,0,1,0,0
+UCLH and UCL health data,University College London,UK,"Steve Harris, Zella King",1,1,2026-12-16,UCL-CORU/patientflow,0,0,0,0,0,0,1,0,1,0,0

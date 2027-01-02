@@ -31,6 +31,9 @@ for q in sp:
 geo = J('hospital_dots.json')['land']; geo = json.loads(geo) if isinstance(geo, str) else geo
 mix = [[0] * len(K) for _ in sp]
 for r in rows: mix[r[1]][r[4]] += 1
+CT = [('estimate', 'Risk', 'estimate'), ('test', 'Investigation', 'test'), ('read', 'Diagnosis', 'read'), ('medicine', 'Which medicine', 'choose'), ('procedure', 'Surgery or procedure', 'choose'), ('time', 'Start, stop or wait', 'time'), ('dose', 'Dose', 'dose'), ('check', 'Safety', 'check'), ('agree', 'Consent and goals', 'agree'), ('place', 'Admit or discharge', 'choose'), ('allocate', 'Beds and lists', 'allocate'), ('watch', 'Getting worse', 'watch'), ('chase', 'Follow-up', 'chase')]
+at = {'Choice of medicine': 3, 'Surgery, procedure or other care': 4, 'Admit, refer or discharge': 9}; one = {c[2]: i for i, c in enumerate(CT) if c[2] != 'choose'}; smix = [[0] * len(CT) for _ in sp]
+for d in D: smix[sp.index(d['specialty'])][at.get(d['clinical_task'], one.get(d['scaffold']))] += 1
 # open data: every dataset as one dot, coloured by how hard it is to get
 ds = L('open-data/datasets.csv'); wd = {'find what is wrong': 0, 'name the problem': 0, 'choose a treatment': 1, 'how much, when, how long': 2, 'order another test': 3, 'where, how fast, by whom': 4}
 def gate(x):
@@ -39,6 +42,6 @@ def gate(x):
 data = [[x['name'], x['kind'], gate(x), [wd[y.strip()] for y in x['actions'].split(';') if y.strip() in wd], x['link'], x['people'][:80], x['known_faults'][:170], ['start here', 'useful', 'only if needed', ''].index(x['verdict'])] for x in ds]
 placed = {s['nct_id'] for s in L('landscape/data/sites.csv') if s['lat']}; trials = [t for t in T.values() if t['status'] in run and t['nct_id'] in placed]
 import library; count, fields = library.build(); print('library.js', count, fields, 'other fields')
-out = dict(lib=[*count.values(), fields], data=data, trials=len(trials), made='1 January 2027', sp=sp, act=[act.NAMES[k] for k in K], mix=mix, hosp=hosp, land=geo)
+out = dict(lib=[*count.values(), fields], data=data, trials=len(trials), made='1 January 2027', sp=sp, act=[act.NAMES[k] for k in K], mix=mix, sc=[[c[1], c[2]] for c in CT], smix=smix, hosp=hosp, land=geo)
 open(os.path.join(act.HERE, 'data.js'), 'w').write('/* made by explore/build.py. Do not edit by hand. */\nconst ALL=' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print('data.js', os.path.getsize(os.path.join(act.HERE, 'data.js')) // 1024, 'KB;', {act.NAMES[k]: sum(r[4] == i for r in rows) for i, k in enumerate(K)}, '; checks', '%d of %d' % (sum(a == b for _, a, b in S[1]), len(S[1])))

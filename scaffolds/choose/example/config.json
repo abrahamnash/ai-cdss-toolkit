@@ -1,0 +1,70 @@
+{
+  "decision": {
+    "id": "cardio-176",
+    "question": "Restore rhythm early or only slow the rate when recent atrial fibrillation causes few symptoms?",
+    "field": "Cardiology",
+    "problem": "Atrial fibrillation"
+  },
+  "scaffold": "choose",
+  "status": "MADE UP. Every number here is a placeholder, and so is every person in the example data.",
+  "invented": true,
+  "reviewed_by_clinician": null,
+  "trained_on": null,
+  "facts": [
+    {
+      "name": "years since it began",
+      "unit": "years",
+      "usual": [
+        0,
+        8
+      ],
+      "possible": [
+        0,
+        60
+      ]
+    },
+    {
+      "name": "stroke risk score",
+      "unit": "points",
+      "usual": [
+        0,
+        8
+      ],
+      "possible": [
+        0,
+        9
+      ]
+    },
+    {
+      "name": "left atrial size",
+      "unit": "mm",
+      "usual": [
+        32,
+        58
+      ],
+      "possible": [
+        15,
+        110
+      ]
+    },
+    {
+      "name": "age",
+      "unit": "years",
+      "usual": [
+        45,
+        90
+      ],
+      "possible": [
+        18,
+        110
+      ]
+    }
+  ],
+  "options": [
+    "Restore the rhythm",
+    "Slow the rate"
+  ],
+  "outcome": "stroke, heart failure or death within five years",
+  "randomized": false,
+  "example": "Real units, made-up limits and made-up people."
+}

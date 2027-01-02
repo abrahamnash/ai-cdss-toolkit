@@ -1,0 +1,35 @@
+choose|Causal forests, from economics|grf-labs/grf py-why/EconML uber/causalml|Estimates who benefits from which treatment
+choose|Recommenders, from online shops|benfred/implicit NicolasHug/Surprise RUCAIBox/RecBole|Ranks options by what suited similar people
+time|Offline reinforcement learning, from robotics|takuseno/d3rlpy Farama-Foundation/Minari|Learns when to start, change or stop from past care, without experimenting
+time|Change point detection, from engineering|deepcharles/ruptures facebookresearch/Kats|Finds the moment something started to change
+time|Forecasting, from retail and energy|unit8co/darts Nixtla/statsforecast sktime/sktime|Predicts the next hours or weeks from the last ones
+dose|Model predictive control, from chemical plants|do-mpc/do-mpc casadi/casadi|Plans the next setting, checks the response, plans again
+dose|Kalman filters, from navigation|rlabbe/filterpy pykalman/pykalman|Tracks the true value behind noisy readings
+dose|Gaussian processes and Bayesian tuning|cornellius-gp/gpytorch pytorch/botorch facebook/Ax|Finds a good setting in few, careful tries
+dose|Drug level modelling|pharmpy/pharmpy metrumresearchgroup/mrgsolve|Simulates how a drug rises and falls in a body
+test|Asking the best next question, from games and adaptive exams|douglasrizzo/catsim eribean/girth|Picks the next question that tells you most
+test|Experiment design, from physics|pyro-ppl/pyro emukit/emukit|Chooses the measurement worth most
+estimate|Credit scorecards, from banking|guillermo-navas-palencia/optbinning ShichenXie/scorecardpy|Turns a model into points a person can add up
+estimate|Forecast scoring, from weather|properscoring/properscoring frazane/scoringrules|Rewards honest probabilities, not lucky guesses
+estimate|Bayesian modelling|pymc-devs/pymc stan-dev/stan|Combines old knowledge with new data
+read|Image foundation models|facebookresearch/segment-anything-2 facebookresearch/dinov2 huggingface/transformers|Starts from a model that already knows shapes
+read|Small readable networks|KindXiaoming/pykan MilesCranmer/PySR|Finds a formula you can print
+allocate|Scheduling and routing, from airlines and delivery|google/or-tools Pyomo/pyomo coin-or/pulp|Finds the best order under real limits
+allocate|Hospital simulation, from factories|CiwPython/Ciw salabim/salabim projectmesa/mesa|Tests a new rota on a pretend hospital first
+allocate|Fair matching, from kidney exchange and school places|daffidwilde/matching jamesdickerson/KidneyExchange|Matches people and places so nobody would rather swap
+allocate|Rostering, from shift work|TimefoldAI/timefold-solver|Fills shifts within the rules
+check|Rules as code, from tax and law|openfisca/openfisca-core CatalaLang/catala|Writes a rule once, so a computer and a person read the same thing
+check|Proof checkers, from chip design|Z3Prover/z3 potassco/clingo|Proves two rules never contradict each other
+check|Data tests, from finance|great-expectations/great_expectations unionai-oss/pandera|Stops bad data at the door
+watch|Drift alarms, from online services|evidentlyai/evidently SeldonIO/alibi-detect NannyML/nannyml|Warns when patients or data no longer look like before
+watch|Odd-one-out detection, from fraud|yzhao062/pyod|Flags what does not fit the pattern
+watch|Process mining, from logistics|process-intelligence-solutions/pm4py|Redraws the real path of care from time stamps
+watch|Workflow engines, from software|temporalio/temporal camunda/camunda apache/airflow|Makes sure every step happens, and chases it if not
+agree|Choice studies, from marketing|timothyb0/xlogit arviz-devs/preliz michelbierlaire/biogeme|Measures what people would trade for what
+agree|Voting and preference learning|argmaxinc/argmax SwissDataScienceCenter/calamus HewlettPackard/swarm-learning|
+agree|Group decisions, from democracy tools|compdemocracy/polis|Shows where a group agrees, without averaging people away
+any|Explanations|shap/shap interpretml/interpret ModelOriented/DALEX|Shows which facts moved the answer
+any|Learning without moving records|adap/flower NVIDIA/NVFlare OpenMined/PySyft|Hospitals train together and keep their data
+any|Language model checks|UKGovernmentBEIS/inspect_ai confident-ai/deepeval NVIDIA/NeMo-Guardrails|Tests what a language model says before a person sees it
+any|Programming with language models|stanfordnlp/dspy guidance-ai/guidance dottxt-ai/outlines|Keeps a language model inside a fixed form
+any|Model passports|tensorflow/model-card-toolkit iterative/dvc mlflow/mlflow|Records what was trained, on what, and when

@@ -1,0 +1,102 @@
+{
+  "decision": {
+    "id": "cardio-413",
+    "question": "Go ahead with planned cardioversion when anticoagulant doses were missed?",
+    "field": "Cardiology",
+    "problem": "Atrial fibrillation"
+  },
+  "scaffold": "check",
+  "status": "MADE UP. Every number here is a placeholder, and so is every person in the example data.",
+  "invented": true,
+  "reviewed_by_clinician": null,
+  "trained_on": null,
+  "facts": [
+    {
+      "name": "missed doses in the last three weeks",
+      "unit": "",
+      "usual": [
+        0,
+        6
+      ],
+      "possible": [
+        0,
+        42
+      ]
+    },
+    {
+      "name": "hours since the last dose",
+      "unit": "hours",
+      "usual": [
+        0,
+        40
+      ],
+      "possible": [
+        0,
+        2000
+      ]
+    },
+    {
+      "name": "kidney function (eGFR)",
+      "unit": "mL/min",
+      "usual": [
+        15,
+        110
+      ],
+      "possible": [
+        0,
+        200
+      ]
+    },
+    {
+      "name": "stroke risk score",
+      "unit": "points",
+      "usual": [
+        0,
+        8
+      ],
+      "possible": [
+        0,
+        9
+      ]
+    }
+  ],
+  "options": [
+    "Look for a clot by echo through the esophagus first",
+    "Postpone and complete a fresh run of treatment",
+    "Go ahead once a pharmacist confirms cover was adequate"
+  ],
+  "go": "Clear to go ahead",
+  "stop": "Don't shock yet",
+  "ask": "Ask the heart team first",
+  "rules": [
+    {
+      "name": "Missed doses",
+      "if": "missed doses in the last three weeks >= 4",
+      "then": "stop",
+      "because": "A clot could have formed (made-up limit)",
+      "source": null
+    },
+    {
+      "name": "Long gap",
+      "if": "hours since the last dose > 36",
+      "then": "stop",
+      "because": "The blood thinner may have worn off (made-up limit)",
+      "source": null
+    },
+    {
+      "name": "Any miss, higher risk",
+      "if": "missed doses in the last three weeks >= 1 and stroke risk score >= 6",
+      "then": "ask",
+      "because": "Less room for error (made-up limit)",
+      "source": null
+    },
+    {
+      "name": "Weak kidneys",
+      "if": "kidney function (eGFR) < 25",
+      "then": "ask",
+      "because": "Drug levels are harder to predict (made-up limit)",
+      "source": null
+    }
+  ],
+  "example": "Real units, made-up limits and made-up people."
+}

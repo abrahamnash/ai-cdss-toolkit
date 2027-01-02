@@ -1,19 +1,21 @@
 # What exists for each decision
 
-The [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas) has 10,720 decisions in 2,106 clinical problems. This folder matches each problem to what already exists for it.
+The [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas) has 12,810 decisions in 2,785 clinical problems. This folder matches each problem to what already exists for it.
 
 **[Open the page](https://abrahamnash.github.io/ai-cdss-toolkit/matches/)**, or download the repo and open `index.html`. Nothing to install.
 
 | We found | Problems | Decisions in them |
 | --- | ---: | ---: |
-| AI studies | 831 | 5,571 |
-| Open data | 737 | 4,890 |
-| Hospitals studying it | 728 | 5,025 |
-| Data marked free for any use, products included | 326 | 2,311 |
-| Data from treatment trials | 257 | 2,069 |
-| Open code | 207 | 1,710 |
-| AI tools, including US authorized products | 133 | 1,283 |
-| **Nothing yet** | **1,006** | **3,849** |
+| AI studies | 849 | 5,992 |
+| Open data | 753 | 5,294 |
+| Hospitals studying it | 741 | 5,413 |
+| Data marked free for any use, products included | 332 | 2,486 |
+| Data from treatment trials | 260 | 2,233 |
+| Open code | 209 | 1,839 |
+| AI tools, including US authorized products | 134 | 1,392 |
+| **Nothing found yet** | **1,655** | **5,403** |
+
+679 of these problems are new and have no search words yet, so only their names were searched. Expect more matches once words are added.
 
 ## How far to trust it
 

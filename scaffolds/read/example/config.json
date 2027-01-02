@@ -1,0 +1,29 @@
+{
+  "decision": {
+    "id": "radiol-044",
+    "question": "Read this adult chest X-ray ahead of the queue for a possible collapsed lung or free air?",
+    "field": "Radiology",
+    "problem": "Reading worklist"
+  },
+  "scaffold": "read",
+  "status": "MADE UP. Every number here is a placeholder, and so is every person in the example data.",
+  "invented": true,
+  "reviewed_by_clinician": null,
+  "trained_on": null,
+  "facts": [
+    {
+      "name": "picture",
+      "unit": "",
+      "possible": null
+    }
+  ],
+  "options": [
+    "Read now",
+    "Ask the bedside team to check the patient first",
+    "Keep queue order"
+  ],
+  "outcome": "a suspicious spot",
+  "most_missed": 0.1,
+  "certain_enough": 0.9,
+  "example": "Real units, made-up limits and made-up people."
+}

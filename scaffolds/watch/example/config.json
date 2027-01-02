@@ -1,0 +1,91 @@
+{
+  "decision": {
+    "id": "medica-056",
+    "question": "Call the rapid response team for a ward patient whose risk score is rising?",
+    "field": "Medication safety and care transitions",
+    "problem": "Ward deterioration"
+  },
+  "scaffold": "watch",
+  "status": "MADE UP. Every number here is a placeholder, and so is every person in the example data.",
+  "invented": true,
+  "reviewed_by_clinician": null,
+  "trained_on": null,
+  "facts": [
+    {
+      "name": "breathing rate",
+      "unit": "a minute",
+      "usual": [
+        8,
+        36
+      ],
+      "possible": [
+        2,
+        80
+      ]
+    },
+    {
+      "name": "blood pressure",
+      "unit": "mmHg",
+      "usual": [
+        70,
+        180
+      ],
+      "possible": [
+        20,
+        300
+      ]
+    },
+    {
+      "name": "heart rate",
+      "unit": "a minute",
+      "usual": [
+        45,
+        145
+      ],
+      "possible": [
+        20,
+        260
+      ]
+    },
+    {
+      "name": "oxygen level",
+      "unit": "%",
+      "usual": [
+        86,
+        100
+      ],
+      "possible": [
+        40,
+        100
+      ]
+    }
+  ],
+  "options": [
+    "Call the team now",
+    "Senior bedside review within minutes",
+    "Agree comfort-focused limits and treat symptoms"
+  ],
+  "outcome": "cardiac arrest or intensive care",
+  "ahead": 6,
+  "quiet": 6,
+  "unit": "hour",
+  "day": 24,
+  "day_name": "day",
+  "false_alarms_per_person_day": 0.25,
+  "ladder_unit": "minute",
+  "ladder": [
+    [
+      "the bedside nurse",
+      15
+    ],
+    [
+      "the doctor on call",
+      30
+    ],
+    [
+      "the rapid response team",
+      0
+    ]
+  ],
+  "example": "Real units, made-up limits and made-up people."
+}

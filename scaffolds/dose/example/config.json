@@ -1,0 +1,76 @@
+{
+  "decision": {
+    "id": "endocr-283",
+    "question": "Raise, hold or lower long-acting insulin from this week's home readings?",
+    "field": "Endocrinology and diabetes",
+    "problem": "Type 2 diabetes"
+  },
+  "scaffold": "dose",
+  "status": "MADE UP. Every number here is a placeholder, and so is every person in the example data.",
+  "invented": true,
+  "reviewed_by_clinician": null,
+  "trained_on": null,
+  "facts": [
+    {
+      "name": "weight",
+      "unit": "kg",
+      "usual": [
+        52,
+        128
+      ],
+      "possible": [
+        25,
+        350
+      ]
+    },
+    {
+      "name": "kidney function (eGFR)",
+      "unit": "mL/min",
+      "usual": [
+        30,
+        110
+      ],
+      "possible": [
+        0,
+        200
+      ]
+    },
+    {
+      "name": "years with diabetes",
+      "unit": "years",
+      "usual": [
+        1,
+        30
+      ],
+      "possible": [
+        0,
+        90
+      ]
+    }
+  ],
+  "options": [
+    "Raise by the agreed step",
+    "Hold the dose",
+    "Lower after a low",
+    "Check technique and missed doses first"
+  ],
+  "reading": "fasting glucose",
+  "reading_unit": "mmol/L",
+  "target": [
+    4.4,
+    7.2
+  ],
+  "danger_below": 3.9,
+  "settings": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "biggest_step": 1,
+  "most_risk": 0.05,
+  "example": "Real units, made-up limits and made-up people."
+}

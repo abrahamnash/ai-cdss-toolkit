@@ -1,10 +1,10 @@
 # The engine
 
-The parts of a decision tool, as working code. **Version 0.5, on invented patients only.** It shows that the parts fit together, and nothing about accuracy in real people.
+The parts of a decision tool: models, explanations, and the checks on them. The [scaffolds](../scaffolds/README.md) are built from these. **Start there** unless you want to change the parts.
 
 ```
 pip install -e .
-python -m cdss new infect-027     # a working tool for one decision, in its own folder
+python -m cdss kit infect-027     # the teaching kit: all three layers, in the smallest code
 python examples/five_decisions.py # all five kinds, side by side
 python -m pytest
 ```

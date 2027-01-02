@@ -1,0 +1,86 @@
+{
+  "decision": {
+    "id": "pulmon-251",
+    "question": "Is readmission likely enough after a COPD flare-up to arrange extra home support before discharge?",
+    "field": "Pulmonology and sleep",
+    "problem": "COPD"
+  },
+  "scaffold": "estimate",
+  "status": "MADE UP. Every number here is a placeholder, and so is every person in the example data.",
+  "invented": true,
+  "reviewed_by_clinician": null,
+  "trained_on": null,
+  "facts": [
+    {
+      "name": "admissions in the past year",
+      "unit": "",
+      "usual": [
+        0,
+        6
+      ],
+      "possible": [
+        0,
+        40
+      ]
+    },
+    {
+      "name": "walking distance",
+      "unit": "meters",
+      "usual": [
+        50,
+        550
+      ],
+      "possible": [
+        0,
+        1000
+      ]
+    },
+    {
+      "name": "carbon dioxide",
+      "unit": "mmHg",
+      "usual": [
+        32,
+        62
+      ],
+      "possible": [
+        15,
+        130
+      ]
+    },
+    {
+      "name": "help at home",
+      "unit": "hours a week",
+      "usual": [
+        0,
+        30
+      ],
+      "possible": [
+        0,
+        168
+      ]
+    },
+    {
+      "name": "age",
+      "unit": "years",
+      "usual": [
+        45,
+        92
+      ],
+      "possible": [
+        18,
+        110
+      ]
+    }
+  ],
+  "options": [
+    "Usual clinic visit within weeks",
+    "Home respiratory therapist plus a visit within days",
+    "Recheck carbon dioxide and plan home ventilation",
+    "Delay discharge"
+  ],
+  "outcome": "coming back to hospital within 30 days",
+  "act_above": 0.25,
+  "if_high": "Arrange home support before discharge",
+  "if_low": "A usual clinic visit is enough",
+  "example": "Real units, made-up limits and made-up people."
+}

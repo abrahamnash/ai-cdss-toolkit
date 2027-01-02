@@ -1,0 +1,70 @@
+van der Schaar lab|University of Cambridge|UK|Mihaela van der Schaar|vanderschaarlab
+Liò group and alumni|University of Cambridge|UK|Pietro Liò|pietrobarbiero mateoespinosa crisbodnar chaitjo ioanabica andreeadeac22 dobrikg iuliaduta paulmorio catalinacangea simeonspasov CancerAI-CL tjiagoM EmmaRocheteau lrnzgiusti Croydon-Brixton cch1999 a-r-j kierandidi rvinas GabrieleCiravegna gabriele-dominici andreimargeloiu ZohrehShams PetarV- pyc-team nikolasim
+CCAIM and Cambridge ML|University of Cambridge|UK|Carola-Bibiane Schönlieb, Michael Roberts, José Miguel Hernández-Lobato|cambridge-image-analysis ccaim cambridge-mlg CambridgeCIA bloodcounts AIX-COVNET CamAIMed
+Sontag clinical ML|MIT|US|David Sontag|clinicalml
+Healthy ML|MIT|US|Marzyeh Ghassemi|MLforHealth healthylaife
+Jameel Clinic and Barzilay|MIT|US|Regina Barzilay, Adam Yala|yala reginabarzilaygroup jwohlwend gcorso
+Laboratory for Computational Physiology|MIT|US|Leo Celi, Roger Mark|MIT-LCP
+Shah lab|Stanford|US|Nigam Shah|som-shahlab
+Stanford ML group|Stanford|US|Andrew Ng|stanfordmlgroup
+Stanford AIMI and MIMI|Stanford|US|Curtis Langlotz, Akshay Chaudhari|StanfordAIMI StanfordMIMI
+HealthRex|Stanford|US|Jonathan Chen|HealthRex
+Rajpurkar lab|Harvard|US|Pranav Rajpurkar|rajpurkarlab
+Zitnik lab|Harvard|US|Marinka Zitnik|mims-harvard
+Mahmood lab|Harvard and Mass General Brigham|US|Faisal Mahmood|mahmoodlab
+AI in Medicine program|Harvard and Mass General Brigham|US|Hugo Aerts|AIM-Harvard AIM-KannLab
+AI4LIFE|Harvard|US|Hima Lakkaraju|AI4LIFE-GROUP
+Rudin interpretable ML|Duke|US|Cynthia Rudin|interpretml-duke jiachangliu ubc-systopia zhiCHEN96 chudizhong Jay-Sparse williebeit
+Ustun lab|UC San Diego|US|Berk Ustun|ustunb ustunb-lab
+Lee lab|University of Washington|US|Su-In Lee|suinleelab
+SHAP community|Open community|Worldwide|Scott Lundberg and community|shap
+Yu group|UC Berkeley|US|Bin Yu|Yu-Group csinva
+Sun lab|Illinois|US|Jimeng Sun|sunlabuiuc
+PyHealth community|Open community|US|Jimeng Sun and community|sunlabuiuc
+MLD3|Michigan|US|Jenna Wiens|MLD3
+Auton Lab|Carnegie Mellon|US|Artur Dubrawski|autonlab
+NYU Langone ML|New York University|US|Krzysztof Geras, Eric Oermann|nyukat nyuolab NYUMedML
+Columbia biomedical informatics|Columbia|US|George Hripcsak, Noémie Elhadad|hripcsaklab
+OHDSI|Open community|Worldwide|OHDSI network|OHDSI
+Microsoft Research health|Microsoft Research|US|Rich Caruana, Javier Alvarez-Valle, Hoifung Poon|interpretml InnerEye!microsoft
+PyWhy|Open community|Worldwide|Amit Sharma, Emre Kiciman|py-why
+Google Health|Google|US|Google Research health teams|Google-Health google-health
+Project MONAI|NVIDIA and King's College London|Worldwide|Jorge Cardoso, Stephen Aylward|Project-MONAI
+Medical Image Computing, DKFZ|German Cancer Research Center|Germany|Klaus Maier-Hein|MIC-DKFZ
+Borgwardt lab|Max Planck Institute of Biochemistry|Germany|Karsten Borgwardt|BorgwardtLab
+Rätsch lab|ETH Zurich|Switzerland|Gunnar Rätsch|ratschlab
+Vogt lab|ETH Zurich|Switzerland|Julia Vogt|i6092467 mds-eth
+EPFL health language models|EPFL|Switzerland|Martin Jaggi, Mary-Anne Hartley|epfLLM EPFLiGHT
+Feuerriegel lab|LMU Munich|Germany|Stefan Feuerriegel|Valentyn1997 DennisFrauen konstantinhess im-ai-lmu
+BioMedIA|Imperial College London and TU Munich|UK|Daniel Rueckert, Ben Glocker|biomedia biomedia-mira compai-lab
+OATML and CHI lab|University of Oxford|UK|Yarin Gal, David Clifton|OATML OxWearables oxai
+Wearables group|University of Oxford|UK|Aiden Doherty|OxWearables
+Alan Turing Institute|Turing Institute|UK|Health programme|alan-turing-institute
+UCLH and UCL health data|University College London|UK|Steve Harris, Zella King|uclh-mlu UCL-CORU inform-health-informatics
+CogStack|King's College London|UK|Richard Dobson, James Teo|CogStack
+NHS England data science|NHS England|UK|NHS analytics teams|nhsengland nhsx
+OpenSAFELY and Bennett Institute|University of Oxford|UK|Ben Goldacre|opensafely-core ebmdatalab opensafely
+Vector Institute health AI|Vector Institute, Toronto|Canada|Vector AI engineering|VectorInstitute
+Mila health|Mila, Montreal|Canada|Joseph Paul Cohen and others|mlmed mila-iqia
+MI2 explainable AI|Warsaw University of Technology|Poland|Przemysław Biecek|ModelOriented MI2DataLab mi2-warsaw
+Nan Liu lab|Duke-NUS|Singapore|Nan Liu|nliulab
+Mengling Feng lab|National University of Singapore|Singapore|Mengling Feng|nus-mornin-lab NUS-HPC-AI-Lab
+CUHK and HKUST medical AI|CUHK and HKUST|Hong Kong|Pheng-Ann Heng, Hao Chen|med-air SmartLab-HKUST
+OpenMEDLab|Shanghai AI Laboratory|China|Shaoting Zhang|openmedlab uni-medical
+Medical language models, Shanghai Jiao Tong|Shanghai Jiao Tong University|China|Weidi Xie, Yanfeng Wang|MAGIC-AI4Med chaoyi-wu
+KAIST medical AI|KAIST|South Korea|Edward Choi|mp2893 starmpcc glee4810
+Kather and Bressem groups|TU Munich and Dresden|Germany|Keno Bressem, Jakob Kather|kbressem KatherLab
+Survival analysis community|Open community|Worldwide|Cam Davidson-Pilon, Sebastian Pölsterl|CamDavidsonPilon sebp havakv
+NCBI and NLM AI|National Library of Medicine|US|Zhiyong Lu|ncbi-nlp ncbi
+IBM trustworthy AI|IBM Research and community|US|IBM Research|Trusted-AI
+Fairlearn|Open community|Worldwide|Fairlearn community|fairlearn
+Conformal prediction tools|UC Berkeley and community|Worldwide|Anastasios Angelopoulos, MAPIE team|aangelopoulos scikit-learn-contrib!mapie
+Decision support standards|HL7 and SMART|US|Ken Mandl, Josh Mandel|cds-hooks smart-on-fhir cqframework
+Synthea|MITRE|US|Jason Walonoski|synthetichealth
+Open hospital records|Open community|Worldwide|OpenMRS, Medplum, HAPI, LibreHealth|openmrs medplum hapifhir
+NHS simulation groups|University of Exeter|UK|Thomas Monks, Michael Allen|pythonhealthdatascience TomMonks MichaelAllen1966 samuel-book
+CDC modelling|US CDC|US|CDC forecasting teams|CDCgov
+Broad Institute|Broad Institute|US|Puneet Batra, Anthony Philippakis|broadinstitute
+Owkin|Owkin|France|Owkin research|owkin
+Inria Soda|Inria|France|Gaël Varoquaux|soda-inria skrub-data neurodata neuralet
+Flower and federated learning|Flower Labs, Cambridge|UK|Daniel Beutel, Nicholas Lane|adap FeatureCloudAI

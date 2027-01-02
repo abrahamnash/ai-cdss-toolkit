@@ -1,0 +1,46 @@
+{
+  "decision": {
+    "id": "medica-053",
+    "question": "Who acts on test results still pending at discharge?",
+    "field": "Medication safety and care transitions",
+    "problem": "Readmission risk"
+  },
+  "scaffold": "chase",
+  "status": "MADE UP. Every number here is a placeholder, and so is every person in the example data.",
+  "invented": true,
+  "reviewed_by_clinician": null,
+  "trained_on": null,
+  "facts": [
+    {
+      "name": "harm if lost",
+      "unit": "",
+      "possible": [
+        0,
+        1
+      ]
+    }
+  ],
+  "options": [
+    "Hospital team keeps the task",
+    "Named clinic accepts it",
+    "Delay discharge for the result"
+  ],
+  "lost_after": 60,
+  "chase_when": 0.4,
+  "ladder": [
+    [
+      "the person who sent it",
+      1
+    ],
+    [
+      "the clinic's named lead",
+      2
+    ],
+    [
+      "the head of service",
+      0
+    ]
+  ],
+  "thing": "result",
+  "example": "Real units, made-up limits and made-up people."
+}

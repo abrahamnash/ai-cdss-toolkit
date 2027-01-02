@@ -49,16 +49,16 @@ function stage(){const i=ing<0?dec:ing,N=NEED[dec];$('#pa').innerHTML=TEN.slice(
   $('#stage').innerHTML=`<div class="cap"><p>${ing<0?'The decision':'An ingredient'}</p><h3>${TEN[i].q}</h3>${ing<0?`<p>${n0(A.mix.reduce((t,r)=>t+r[dec],0))} decisions of this kind</p>`:`<p><button type="button" class="lnk" id="bk">Back to “${TEN[dec].n}”</button></p>`}<p><a href="${REPO}${i<5?'decisions':'ingredients'}.py" target="_blank" rel="noopener">The code: <code>${CODE[i]}</code></a></p></div>${liveBox(i)}`;$('#stage').className='card stage '+(i>4?'sm1':'');$('#rec').innerHTML=`<b>${TEN[dec].n}</b> usually needs ${N.map(j=>TEN[j].n.replace('?','').toLowerCase()).join(', ').replace(/, ([^,]*)$/,' and $1')}.`;swing()}
 $('#ten').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.d){dec=+b.dataset.d;ing=-1}else if(b.id==='bk')ing=-1;else if(b.dataset.i&&b.closest('#pb'))ing=+b.dataset.i===ing?-1:+b.dataset.i;else return;const k=b.dataset.d?`[data-d="${dec}"]`:b.dataset.i?`#pb [data-i="${b.dataset.i}"]`:'';stage();if(k)$(k).focus({preventScroll:true})});stage();
 /* ---------- the river: every dot is a decision on its way to an action ---------- */
-{const cv=$('#river'),g=cv.getContext('2d'),COL=['#ffb067','#5fd0e0','#4fa3ea','#94a1ff','#62d6a4','#7b8b93'],c=A.act.map((_,k)=>A.mix.reduce((t,r)=>t+r[k],0)),N=c.reduce((a,b)=>a+b),D=A.mix.flatMap((r,s)=>r.flatMap((n,k)=>Array(n).fill([s,k])));let W,H,P=[],raf=0,t0=performance.now();
-const spn=A.mix.map(r=>r.reduce((a,b)=>a+b));let sy=[],ay=[],X;
+{const cv=$('#river'),g=cv.getContext('2d'),COL=['#ffb067','#4fa3ea','#5fd0e0','#f2857c','#62d6a4','#94a1ff','#e9d267','#7fb7c9','#ff8fb1','#a6d96a','#c9a6f5','#8fd3c1','#e5a3d0'],c=A.sc.map((_,k)=>A.smix.reduce((t,r)=>t+r[k],0)),N=c.reduce((a,b)=>a+b),D=A.smix.flatMap((r,s)=>r.flatMap((n,k)=>Array(n).fill([s,k])));let W,H,P=[],raf=0,t0=performance.now();
+const rt=c.reduce((a,b)=>a+b**.6,0),spn=A.smix.map(r=>r.reduce((a,b)=>a+b));let sy=[],ay=[],X;
 function size(){const r=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*r;cv.height=H*r;g.setTransform(r,0,0,r,0,0);const slim=W<820,h1=$('#five .wrap').getBoundingClientRect().height,top=Math.min(H*.58,h1+(slim?30:54)),bot=H-34,span=bot-top;X=slim?[.03*W,.40*W,W*1.02]:[.05*W,.50*W,W*1.05];
-  let y=top;sy=spn.map(n=>{const h=n/N*(span-36*1.5),o=[y,h];y+=h+1.5;return o});const gap=span*.055;y=top;ay=c.map(n=>{const h=n/N*(span-gap*5),o=[y,h];y+=h+gap;return o});
+  let y=top;sy=spn.map(n=>{const h=n/N*(span-36*1.5),o=[y,h];y+=h+1.5;return o});const gap=span*.042;y=top;ay=c.map(n=>{const h=n**.6/rt*(span-gap*(c.length-1)),o=[y,h];y+=h+gap;return o});
   P=[];const step=slim?9:4;for(let i=0;i<N;i+=step){const d=D[(i*7919)%N];P.push([d[0],d[1],Math.random(),Math.random(),Math.random()*.7+.65,Math.random()])}
-  $('#labs').innerHTML=A.act.map((n,k)=>`<div class="lab" style="left:${X[1]+16}px;top:${ay[k][0]+ay[k][1]/2}px"><b style="color:${COL[k]}">${n} <span>${n0(c[k])}</span></b></div>`).join('')}
+  $('#labs').innerHTML=A.sc.map((n,k)=>`<div class="lab" style="left:${X[1]+16}px;top:${ay[k][0]+ay[k][1]/2}px"><b style="color:${COL[k]}"><a href="../scaffolds/${n[1]}/example/index.html" style="color:inherit;text-decoration:none">${n[0]}</a> <span>${n0(c[k])}</span></b></div>`).join('')}
 const ease=t=>t*t*(3-2*t);
 function draw(now){raf=0;const T=still?9:(now-t0)/1000;g.clearRect(0,0,W,H);
-  for(let i=0;i<37;i++){g.fillStyle='rgba(140,165,175,.5)';g.fillRect(X[0]-7,sy[i][0],3,Math.max(1,sy[i][1]))}
-  for(let k=0;k<6;k++){g.fillStyle=COL[k];g.globalAlpha=.85;g.fillRect(X[1],ay[k][0],3,ay[k][1])}g.globalAlpha=1;
+  for(let i=0;i<A.sp.length;i++){g.fillStyle='rgba(140,165,175,.5)';g.fillRect(X[0]-7,sy[i][0],3,Math.max(1,sy[i][1]))}
+  for(let k=0;k<c.length;k++){g.fillStyle=COL[k];g.globalAlpha=.85;g.fillRect(X[1],ay[k][0],3,ay[k][1])}g.globalAlpha=1;
   for(const[s,k,u,v,sp,o]of P){let t=((T*.055*sp+o)%1);const ys=sy[s][0]+u*sy[s][1],ye=ay[k][0]+v*ay[k][1];let x,y,a;
     if(t<.62){const q=t/.62,e=ease(q);x=X[0]+(X[1]-X[0])*q;y=ys+(ye-ys)*e;a=.22+.7*q}else{const q=(t-.62)/.38;x=X[1]+4+(X[2]-X[1])*.92*q;y=ye+Math.sin(o*20+q*3)*4*q;a=.75*Math.pow(1-q,1.5)}
     g.globalAlpha=a;g.fillStyle=COL[k];g.beginPath();g.arc(x,y,W<820?1.15:1.5,0,7);g.fill()}

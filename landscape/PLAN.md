@@ -8,15 +8,15 @@
 | ai-cdss-toolkit, this folder | Who has already worked on them, with what code and data? |
 | ai-cdss-toolkit, [`library/`](../library/README.md) | What should we build on, layer by layer? |
 | ai-cdss-toolkit, the rest | How do we build a tool for one? |
-| Open data repo, next | What data can each decision use? ([job B](../handoffs/B-data.md)) |
-| Hospital map, next | Who would use it, and who holds the data? ([job C](../handoffs/C-hospitals.md)) |
+| Open data repo, next | What data can each decision use? ([job B](../docs/plans/B-data.md)) |
+| Hospital map, next | Who would use it, and who holds the data? ([job C](../docs/plans/C-hospitals.md)) |
 | [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss) | A worked tool, kept in its own repo |
 
 **Keep them separate, joined by decision ID.** Each Atlas decision has an ID, such as `emerge-025`. If every tool, dataset and study is tagged with the IDs it serves, merging later is simple. This folder can become its own repo, `clinical-ai-landscape`, whenever Abraham creates one.
 
 ## Steps
 
-**Do now, because it takes time: get PhysioNet access.** It opens the hospital data that step 4 needs, and only Abraham can apply. The steps are in [`handoffs/B-data.md`](../handoffs/B-data.md).
+**Do now, because it takes time: get PhysioNet access.** It opens the hospital data that step 4 needs, and only Abraham can apply. The steps are in [`docs/plans/B-data.md`](../docs/plans/B-data.md).
 
 1. **Join to decisions.** Tag the main code, the main datasets and the randomized studies with decision IDs. Start with one specialty. *Done when* a reader can go from a decision to the tools for it.
 2. **Read the closest works properly.** Start with SurvXAI, TRIAGE and ALEX. Run SurvXAI's code on its public datasets. *Stop if* its results can't be repeated.

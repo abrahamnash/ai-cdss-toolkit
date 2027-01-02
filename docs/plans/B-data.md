@@ -2,7 +2,7 @@
 
 ## Paste this into a new chat
 
-> Read `handoffs/README.md` and `handoffs/B-data.md` in the repo `abrahamnash/ai-cdss-toolkit`, then `library/datasets.csv`. Do stage 2 only: start from Open Health Databases, add the missing columns for its clinical entries and our 28 extra datasets, and show me 20 random rows to check. Wait for my go-ahead before stage 3.
+> Read `docs/plans/README.md` and `docs/plans/B-data.md` in the repo `abrahamnash/ai-cdss-toolkit`, then `library/datasets.csv`. Do stage 2 only: start from Open Health Databases, add the missing columns for its clinical entries and our 28 extra datasets, and show me 20 random rows to check. Wait for my go-ahead before stage 3.
 
 ## The aim
 
@@ -71,7 +71,7 @@ One account opens INSPIRE, MIMIC-IV, eICU and several others. Only Abraham can d
 
 1. **Judge the lists.** Done. See above.
 2. **Fix the record.** One row per dataset: what it holds, how many people, which country, how they were chosen, how to get access, how long that takes, licence, whether AI training is allowed, known faults, and which decision IDs, actions and ingredients it could serve.
-3. **Fill 100 good rows,** not 1,000 thin ones. Start with [our 40](../library/datasets.csv), which cover the scarcest problems: which treatment, how much, and has it changed. Trial data by request matters most here.
+3. **Fill 100 good rows,** not 1,000 thin ones. Start with [our 40](../../library/datasets.csv), which cover the scarcest problems: which treatment, how much, and has it changed. Trial data by request matters most here.
 4. **Test the links to decisions.** A second reviewer, working blind, judges 50 of them. *Stop and fix if* fewer than 45 are right.
 5. **Show the gaps.** Which decisions have no usable data anywhere? That may be the most valuable page in the whole project.
 

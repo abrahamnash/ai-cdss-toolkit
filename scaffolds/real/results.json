@@ -1,0 +1,274 @@
+{
+ "estimate": {
+  "question": "Is breast cancer likely enough to return within three years to add more treatment?",
+  "who": "2,982 women in Rotterdam, tested on 686 in Germany",
+  "source": "Royston and Altman 2013",
+  "data": "survival/rotterdam",
+  "scaffold": "estimate",
+  "people": 555,
+  "passed": false,
+  "scores": [
+   {
+    "name": "Ranking",
+    "plain": "Ranks a person who had it above one who didn't",
+    "tool": 0.7144,
+    "rival": 0.6986,
+    "rival_name": "the best single fact (nodes with cancer)",
+    "better": "higher"
+   },
+   {
+    "name": "Honest chances",
+    "plain": "Gap between the chance it gives and what happened",
+    "tool": 0.0565,
+    "rival": null,
+    "rival_name": "",
+    "better": "lower"
+   },
+   {
+    "name": "Worth using",
+    "plain": "True finds per 100 people, after false alarms",
+    "tool": 17.8636,
+    "rival": 14.8005,
+    "rival_name": "acting on everyone, or no one",
+    "better": "higher"
+   }
+  ],
+  "gates": [
+   {
+    "asks": "At least 100 people had the outcome?",
+    "passed": true,
+    "found": "224 did in this test set"
+   },
+   {
+    "asks": "Are its chances honest?",
+    "passed": false,
+    "found": "Off by 5.7 points on average"
+   },
+   {
+    "asks": "Better than acting on everyone, or no one?",
+    "passed": false,
+    "found": "3.1 more true finds per 100 people (95% range -0.5 to 6.4)"
+   },
+   {
+    "asks": "Can its reasons be trusted?",
+    "passed": true,
+    "found": "Hiding its top two reasons moves the answer by 0.12, and two random facts by 0.07. The top reason survives a small nudge 89% of the time"
+   }
+  ],
+  "notes": [
+   "It uses the readable model. The black box gains between -0.058 and 0.041. That isn't clearly more than 0.02, so keep the model people can read."
+  ]
+ },
+ "choose": {
+  "question": "Which treatment after surgery for stage II or III colon cancer?",
+  "who": "915 people in a randomized trial",
+  "source": "Moertel and colleagues 1990",
+  "data": "survival/colon",
+  "scaffold": "choose",
+  "people": 274,
+  "passed": false,
+  "scores": [
+   {
+    "name": "If everyone got it",
+    "plain": "Chance of cancer returning or death within five years if everyone got the best one: levamisole with fluorouracil",
+    "tool": 0.4245,
+    "rival": 0.5498,
+    "rival_name": "levamisole, the next best",
+    "better": "lower"
+   },
+   {
+    "name": "Choosing person by person",
+    "plain": "Cases of cancer returning or death within five years avoided per 100 people, compared with the same for all",
+    "tool": -0.9141,
+    "rival": null,
+    "rival_name": "",
+    "better": "higher"
+   }
+  ],
+  "gates": [
+   {
+    "asks": "Enough people on every option?",
+    "passed": false,
+    "found": "Watch: 85, Levamisole: 93, Levamisole with fluorouracil: 96"
+   },
+   {
+    "asks": "Could anyone have got either option?",
+    "passed": true,
+    "found": "Yes, every kind of person got each one sometimes"
+   },
+   {
+    "asks": "Does the best option beat the next best?",
+    "passed": false,
+    "found": "Levamisole with fluorouracil against levamisole: 12.5 fewer per 100 people (95% range 4.3 more to 26.0 fewer)"
+   }
+  ],
+  "notes": [
+   "Choosing person by person didn't clearly help, so everyone gets the same advice. That is a finding, not a failure.",
+   "A trial picked who got what, so the options compare fairly."
+  ]
+ },
+ "test": {
+  "question": "Is an exercise test worth doing for chest pain?",
+  "who": "918 people from five older datasets",
+  "source": "Detrano and colleagues 1989, and others",
+  "data": "MLDataR/heartdisease",
+  "scaffold": "test",
+  "people": 367,
+  "passed": true,
+  "scores": [
+   {
+    "name": "Tests per person",
+    "plain": "How many it asks for",
+    "tool": 0.3515,
+    "rival": 2.0,
+    "rival_name": "every test for everyone",
+    "better": "lower"
+   },
+   {
+    "name": "Good done",
+    "plain": "Right treatment, minus harm and the cost of testing, per 100 people",
+    "tool": 37.8011,
+    "rival": 35.5736,
+    "rival_name": "every test for everyone",
+    "better": "higher"
+   }
+  ],
+  "gates": [
+   {
+    "asks": "At least 100 people had the condition?",
+    "passed": true,
+    "found": "247 in the training set"
+   },
+   {
+    "asks": "At least as good as testing everyone for everything?",
+    "passed": true,
+    "found": "+2.2 per 100 people (95% range +0.3 to +4.5)"
+   },
+   {
+    "asks": "Better than no tests at all?",
+    "passed": true,
+    "found": "+4.2 per 100 people (95% range +1.1 to +7.0)"
+   },
+   {
+    "asks": "Does testing less miss many more people?",
+    "passed": true,
+    "found": "It misses 11% of people with it. Every test for everyone misses 15%"
+   }
+  ],
+  "notes": [
+   "The costs and harms in config.json decide this. Agree them with clinicians and patients first."
+  ]
+ },
+ "watch": {
+  "question": "Is it time to refer this person with liver disease for a transplant?",
+  "who": "312 people over up to 14 years",
+  "source": "Murtaugh and colleagues 1994",
+  "data": "survival/pbcseq",
+  "scaffold": "watch",
+  "people": 63,
+  "passed": false,
+  "scores": [
+   {
+    "name": "Caught in time",
+    "plain": "Share of events with an alarm in the 730 days before",
+    "tool": 0.8182,
+    "rival": 0.7879,
+    "rival_name": "one limit on bilirubin, with as many false alarms",
+    "better": "higher"
+   },
+   {
+    "name": "Warning",
+    "plain": "Typical days of warning",
+    "tool": 179.5,
+    "rival": null,
+    "rival_name": "",
+    "better": "higher"
+   },
+   {
+    "name": "False alarms",
+    "plain": "Per person per year",
+    "tool": 0.0916,
+    "rival": null,
+    "rival_name": "",
+    "better": "lower"
+   }
+  ],
+  "gates": [
+   {
+    "asks": "At least 30 events to test on?",
+    "passed": true,
+    "found": "33"
+   },
+   {
+    "asks": "No more false alarms than staff agreed to bear?",
+    "passed": true,
+    "found": "0.09 per person per year. The limit is 0.1"
+   },
+   {
+    "asks": "Catches more than one simple limit?",
+    "passed": false,
+    "found": "3 more per 100 events (95% range -6 to 12)"
+   },
+   {
+    "asks": "Is there time to act?",
+    "passed": false,
+    "found": "180 days of warning, typically"
+   },
+   {
+    "asks": "Does every alarm have an owner?",
+    "passed": true,
+    "found": "the liver clinic (7 days) then the transplant center"
+   }
+  ],
+  "notes": [
+   "Of every 10 alarms, about 5 are real. Tell the staff that."
+  ]
+ },
+ "dose": {
+  "question": "Is this newborn's seizure drug level in range, or does the plan need to change?",
+  "who": "59 newborns",
+  "source": "Grasela and Donn 1985",
+  "data": "nlme/Phenobarb",
+  "scaffold": "dose",
+  "people": 29,
+  "passed": false,
+  "scores": [
+   {
+    "name": "Guessing the next reading",
+    "plain": "How far off it is",
+    "tool": 9.1198,
+    "rival": 10.165,
+    "rival_name": "assuming nothing changes",
+    "better": "lower"
+   },
+   {
+    "name": "Learning the person",
+    "plain": "The same, when it ignores the person's own readings",
+    "tool": 9.1198,
+    "rival": 9.7904,
+    "rival_name": "what is typical",
+    "better": "lower"
+   }
+  ],
+  "gates": [
+   {
+    "asks": "At least 50 people with three or more readings?",
+    "passed": false,
+    "found": "16 people"
+   },
+   {
+    "asks": "Better than assuming nothing changes?",
+    "passed": false,
+    "found": "Closer by 1.05 (95% range -0.75 to 2.77)"
+   },
+   {
+    "asks": "Is its 90% range honest?",
+    "passed": false,
+    "found": "70% of readings fell inside it"
+   }
+  ],
+  "notes": [
+   "Check every step in config.json with a pharmacist before anyone sees this."
+  ]
+ }
+}

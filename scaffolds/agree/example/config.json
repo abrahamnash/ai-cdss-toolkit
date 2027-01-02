@@ -1,0 +1,101 @@
+{
+  "decision": {
+    "id": "nephro-054",
+    "question": "Choose home dialysis or in-center hemodialysis for a patient starting dialysis?",
+    "field": "Nephrology",
+    "problem": "Kidney failure"
+  },
+  "scaffold": "agree",
+  "status": "MADE UP. Every number here is a placeholder, and so is every person in the example data.",
+  "invented": true,
+  "reviewed_by_clinician": null,
+  "trained_on": null,
+  "facts": [
+    {
+      "name": "patient goals",
+      "unit": "",
+      "possible": [
+        0,
+        10
+      ],
+      "fhir": null,
+      "source": null
+    },
+    {
+      "name": "home setting and support",
+      "unit": "",
+      "possible": [
+        0,
+        10
+      ],
+      "fhir": null,
+      "source": null
+    },
+    {
+      "name": "prior abdominal surgery",
+      "unit": "",
+      "possible": [
+        0,
+        10
+      ],
+      "fhir": null,
+      "source": null
+    },
+    {
+      "name": "residual kidney function",
+      "unit": "",
+      "possible": [
+        0,
+        10
+      ],
+      "fhir": null,
+      "source": null
+    },
+    {
+      "name": "work and travel",
+      "unit": "",
+      "possible": [
+        0,
+        10
+      ],
+      "fhir": null,
+      "source": null
+    },
+    {
+      "name": "vision and dexterity",
+      "unit": "",
+      "possible": [
+        0,
+        10
+      ],
+      "fhir": null,
+      "source": null
+    }
+  ],
+  "options": [
+    "Dialysis at a center",
+    "Dialysis at home by night"
+  ],
+  "matters": {
+    "staff close by": 1,
+    "days free of treatment": 1,
+    "being able to travel": 1,
+    "less equipment at home": 1
+  },
+  "option_brings": {
+    "Dialysis at a center": {
+      "staff close by": 0.9,
+      "days free of treatment": 0.4,
+      "being able to travel": 0.2,
+      "less equipment at home": 0.9
+    },
+    "Dialysis at home by night": {
+      "staff close by": 0.2,
+      "days free of treatment": 0.8,
+      "being able to travel": 0.7,
+      "less equipment at home": 0.15
+    }
+  },
+  "most_questions": 8,
+  "example": "Real units, made-up limits and made-up people."
+}

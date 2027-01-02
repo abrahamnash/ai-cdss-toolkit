@@ -1,8 +1,8 @@
 """Turn any decision into a working three-layer starting point.
 
-    python -m cdss find "sepsis fluids"        search the 10,720 decisions in the Clinical Decision Atlas
-    python -m cdss new infect-027              make a folder with running code for that decision
-    python -m cdss new --question "..." --kind which-treatment --facts "a; b; c" --options "x / y"
+    python -m cdss find "sepsis fluids"        search the 12,810 decisions in the Clinical Decision Atlas
+    python -m cdss kit infect-027              make a folder with running code for that decision
+    python -m cdss kit --question "..." --kind which-treatment --facts "a; b; c" --options "x / y"
 
 Every number in a new kit is invented, and marked as invented. It shows how the parts fit. It says nothing about medicine until you replace them.
 """

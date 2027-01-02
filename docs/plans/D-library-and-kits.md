@@ -4,29 +4,29 @@
 
 | Stage | State |
 | --- | --- |
-| **1. Collect** | **Done.** 20 searches, 2,821 new entries, each with its evidence and weakness. One in ten re-checked. Ten searches failed that check and were gone through again. Pages: [`library/build-with/`](../library/build-with/README.md) |
+| **1. Collect** | **Done.** 20 searches, 2,821 new entries, each with its evidence and weakness. One in ten re-checked. Ten searches failed that check and were gone through again. Pages: [`library/build-with/`](../../library/build-with/README.md) |
 | **2. Run the best code** | **Not started.** The three to run for each ingredient are below |
-| **3. Kits** | **One of five.** [`configurations/which-treatment/`](../configurations/which-treatment/README.md) works. 120 tests |
+| **3. Kits** | **One of five.** [`configurations/which-treatment/`](../../configurations/which-treatment/README.md) works. 120 tests |
 
 ### Pick up here, in this order
 
-**1. The engine faults are fixed** (1 January 2027). Each has a test that failed before the fix, in [`tests/test_faults.py`](../tests/test_faults.py).
+**1. The engine faults are fixed** (1 January 2027). Each has a test that failed before the fix, in [`tests/test_faults.py`](../../tests/test_faults.py).
 
 | Where | What it does now |
 | --- | --- |
-| `WhereHowFast`, `WhichTreatment` | Check the facts first ([`cdss/facts.py`](../cdss/facts.py)). A likely wrong unit is named and nothing is worked out |
+| `WhereHowFast`, `WhichTreatment` | Check the facts first ([`cdss/facts.py`](../../cdss/facts.py)). A likely wrong unit is named and nothing is worked out |
 | `WhereHowFast` | Safety rules come before the risk. A full ward is said out loud and never means a less watched place. The hidden 0.1 is gone: order is by place, then chance |
 | `HowMuchWhen` | Tell it when the dose changed (`changed_at`) and it looks only at readings since. Untold, it still notices a clear turn towards the limit |
 | `HasItChanged` | No default swing. `from_table()` uses the open table. Your own lab's noise must be given |
 | `AnotherTest` | Asks for a blank chance. Questions one typed as 30 in place of 0.30 |
 | `WhatIsWrong.best_test` | Picks the test most likely to change the plan, or says none would |
 | `WhatIsWrong` | Can answer with a gap if it makes no difference, can say "none of these", and sees two at once if given a model for each |
-| `check_note`, `check_statements` | Now use the kit's strict check, moved to [`cdss/check.py`](../cdss/check.py) |
+| `check_note`, `check_statements` | Now use the kit's strict check, moved to [`cdss/check.py`](../../cdss/check.py) |
 
 Still open: no clinician has read these rules, and a fresh reviewer should try to break them again.
 
 **2. Run the best code** | **Not started.** The three to run for each ingredient are below |
-| **3. Kits** | **One of five.** [`configurations/which-treatment/`](../configurations/which-treatment/README.md) works. 120 tests |
+| **3. Kits** | **One of five.** [`configurations/which-treatment/`](../../configurations/which-treatment/README.md) works. 120 tests |
 
 ### Pick up here, in this order
 
@@ -56,7 +56,7 @@ Still open: no clinician has read these rules, and a fresh reviewer should try t
 | Weigh it together | rsmaa, dampack, pyAgrum |
 | Which treatment | grf, CRE, evalITR, LIFT-XAI |
 
-**3. Build the other kits.** Start with "Is another test worth it?" or "Where, and how fast?": both have real decisions with good trials behind them. The steps for each are in [`library/build-with/`](../library/build-with/README.md). Copy the shape of the first kit, and have a fresh agent try to break each one before you believe it.
+**3. Build the other kits.** Start with "Is another test worth it?" or "Where, and how fast?": both have real decisions with good trials behind them. The steps for each are in [`library/build-with/`](../../library/build-with/README.md). Copy the shape of the first kit, and have a fresh agent try to break each one before you believe it.
 
 **4. Test the first kit on real trial data.** The International Stroke Trial is open now: 19,435 people, chosen by chance.
 
@@ -71,7 +71,7 @@ Still open: no clinician has read these rules, and a fresh reviewer should try t
 ### What the run cost, and what got in the way
 
 - 97 of the 100 web lookups. arXiv and Crossref couldn't be reached, and the literature review skill wasn't there.
-- Helper scripts are in [`library/scripts/`](../library/scripts/): `known.py` (do we have it?), `repo.py` (open a project safely), `check_inbox.py`, `merge.py`, `check_pages.py`. The briefs beside them list the mistakes agents made. **Read those before sending out more.**
+- Helper scripts are in [`library/scripts/`](../../library/scripts/): `known.py` (do we have it?), `repo.py` (open a project safely), `check_inbox.py`, `merge.py`, `check_pages.py`. The briefs beside them list the mistakes agents made. **Read those before sending out more.**
 - After any change to a file in `library/inbox/`, run `merge.py`, then `explore/build.py`.
 
 ### The one decision for Abraham

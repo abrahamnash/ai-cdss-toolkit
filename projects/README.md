@@ -9,4 +9,4 @@ Each tool helps with one decision and has its own space. When a plan here become
 | **First antibiotic** | Which antibiotic to start with, before the lab knows? | Plan | Three large open datasets are ready | [Plan](first-antibiotic/README.md) |
 | **Surgery scheduling** | Who goes to the operating room next? | Plan | Starts with a made-up hospital | [Plan](surgery-scheduling/README.md) |
 
-All are for research only, never for patient care, and no clinician has checked them. To start your own, see [Turn any decision into code](../README.md#turn-any-decision-into-code).
+All are for research only, never for patient care, and no clinician has checked them. To start your own, use [a scaffold](../scaffolds/README.md) or [the one prompt](../prompts/BUILD.md).

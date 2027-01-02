@@ -1,4 +1,8 @@
-# Handoffs: the jobs, and how to start each one
+# The first plans
+
+Kept as a record. For where things stand today, read [`HANDOFF.md`](../../HANDOFF.md).
+
+## The jobs, and how to start each one
 
 Written 31 December 2026. Each file holds everything a new chat needs. Open a new chat, attach or link this repo, and paste the prompt at the top of the file.
 
@@ -45,7 +49,7 @@ Ingredients were almost never the question itself. "Has it changed?" and "read t
 - **Think two or three steps ahead.** Every tool should end with "if we do this, then what, and what if it fails?"
 - **Choosing between treatments is the biggest action and the one with the weakest methods and data.** That is where to work hardest.
 
-The Atlas writes its decisions as choices, which may push up the first number. The sorted sample is in [`landscape/data/shapes_sample.csv`](../landscape/data/shapes_sample.csv).
+The Atlas writes its decisions as choices, which may push up the first number. The sorted sample is in [`landscape/data/shapes_sample.csv`](../../landscape/data/shapes_sample.csv).
 
 ## The layers
 

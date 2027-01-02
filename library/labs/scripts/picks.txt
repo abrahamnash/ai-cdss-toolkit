@@ -1,0 +1,49 @@
+estimate|soda-inria/tabicl|A ready-trained model for small tables. Try it when the readable model falls short
+estimate|interpretml/interpret|Boosted trees you can still read as curves
+estimate|ustunb/riskslim|Turns a model into a points score, proven to be the best of its size
+estimate|sebp/scikit-survival|When the question is how long, not only whether
+estimate|vanderschaarlab/autoprognosis|Searches many models at once, built for medicine
+estimate|MAPIE|Adds an honest "not sure" to any model
+choose|py-why/EconML|The strongest open engine for who benefits from what
+choose|py-why/dowhy|Makes you write down your assumptions, then tries to break them
+choose|grf-labs/grf|Causal forests, with honest ranges
+choose|autonlab/auton-survival|The same question when the outcome is time
+choose|ioanabica/SCIGAN|From the Cambridge groups: effects of a dose, not only yes or no
+time|takuseno/d3rlpy|Learns from past decisions without experimenting on anyone
+time|ioanabica/Counterfactual-Recurrent-Network|What would have happened had we acted on another day
+time|Valentyn1997/CausalTransformer|A newer take on the same question
+time|MLD3/RL-Set-Valued-Policy|Offers several near-best choices, so the clinician still chooses
+time|deepcharles/ruptures|Finds the moment something began to change
+dose|metrumresearchgroup/mrgsolve|Simulates how a drug rises and falls in the body
+dose|do-mpc/do-mpc|Plans a setting, checks the response, plans again
+dose|cornellius-gp/gpytorch|Flexible curves with honest uncertainty
+dose|rlabbe/filterpy|Follows the true value behind noisy readings
+test|a-norcliffe/SEFA|Newest open method for picking the next fact to buy
+test|MAGIC-AI4Med/DiagGym|A pretend clinic where a model orders tests and learns
+test|pyro-ppl/pyro|Designs the most useful next measurement
+test|douglasrizzo/catsim|Adaptive exams: the next question depends on the last answer
+read|Project-MONAI/MONAI|The standard toolkit for medical images
+read|MIC-DKFZ/nnUNet|Outlines almost anything in a scan, and tunes itself
+read|mlmed/torchxrayvision|Ready-trained chest X-ray models
+read|mahmoodlab/UNI|Reads tissue slides. Check its licence before any product
+read|pyc-team/pytorch_concepts|From Liò's circle: reasons through ideas a doctor can name and correct
+read|mateoespinosa/cem|From Cambridge: change a concept, and the answer follows
+allocate|google/or-tools|The solver airlines and delivery firms use
+allocate|CiwPython/Ciw|Tries a new rota on a pretend hospital first
+allocate|UCL-CORU/patientflow|Predicts beds needed in the next hours, built with a London hospital
+allocate|TimefoldAI/timefold-solver|Staff rotas within the rules
+allocate|daffidwilde/matching|Fair matching, from kidney exchange and school places
+check|cqframework/clinical_quality_language|The health standard for writing rules
+check|Z3Prover/z3|Proves that two rules never contradict
+check|CatalaLang/catala|Law written so that a judge and a computer read the same text
+check|som-shahlab/clinical_trial_patient_matching|Checks trial rules against a patient's notes
+watch|VectorInstitute/cyclops|Watches a clinical model after launch
+watch|evidentlyai/evidently|Warns when today's patients look different
+watch|MIT-LCP/mimic-code|Ready-made definitions for intensive care, such as sepsis
+watch|yzhao062/pyod|Flags what doesn't fit the pattern
+chase|process-intelligence-solutions/pm4py|Redraws the real path of care from time stamps
+chase|temporalio/temporal|Makes sure every step happens, and follows up if not
+chase|CamDavidsonPilon/lifelines|How long things take, when some never come back
+agree|michelbierlaire/biogeme|Measures what people would trade for what
+agree|ustunb/spa|Combines preferences without hiding disagreement
+agree|arviz-devs/preliz|Turns what an expert believes into numbers
