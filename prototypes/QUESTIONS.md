@@ -1,6 +1,6 @@
 # Questions for clinicians
 
-Each takes under a minute. Written by an AI; nobody has answered them yet. "Now" says what the demo does today.
+Each takes under a minute. Nobody has answered them yet. "Now" says what the demo does today.
 
 ## Blood or Wait
 **Haematologist or transfusion doctor**

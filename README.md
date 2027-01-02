@@ -113,7 +113,7 @@ Five tools were run on old public patient data. **One passed all its tests. Four
 - [By clinical task](library/by-task/README.md): the research, code and data in one place
 - [The library](library/README.md): about 3,200 papers and 353 existing tools
 - [The labs](library/labs/README.md): 1,104 open projects from 66 labs
-- [Datasets](open-data/README.md): 7,325, and which to start with
+- [Datasets](open-data/README.md): 22,834, and which to start with
 - [Our tools](projects/README.md): two prototypes and two plans
 - [The code](scaffolds/README.md): settings, tests and how to extend it
 

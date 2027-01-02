@@ -132,7 +132,7 @@ Found, and not run by us yet.
 
 **What nobody has:** A recent, open table for COPD discharge that holds help at home and walking distance. We didn't find one.
 
-[Search all 7,325 datasets](https://abrahamnash.github.io/ai-cdss-toolkit/open-data/catalog/)
+[Search all 22,834 datasets](https://abrahamnash.github.io/ai-cdss-toolkit/open-data/catalog/)
 
 ## What's missing
 

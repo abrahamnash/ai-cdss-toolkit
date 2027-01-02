@@ -5,55 +5,55 @@ HDR UK Gateway,https://healthdatagateway.org/,"UK hospital, GP and registry data
 AWS Open Data,https://registry.opendata.aws/,"Large genetic, imaging and brain sets, free to copy",whole list read
 Cancer Imaging Archive (TCIA),https://www.cancerimagingarchive.net/browse-collections/,Cancer scans and slides,only what other lists name
 Grand Challenge,https://grand-challenge.org/challenges/,Medical imaging contests and their data,only what other lists name
-Zenodo,https://zenodo.org/,"Files that go with papers, every field",only what other lists name
-Kaggle,https://www.kaggle.com/datasets,"Contest and shared sets, mixed quality",only what other lists name
-Hugging Face,https://huggingface.co/datasets,"Medical text, questions and images",only what other lists name
-Figshare,https://figshare.com/,Files that go with papers,only what other lists name
-Mendeley Data,https://data.mendeley.com/,Files that go with papers,only what other lists name
+Zenodo,https://zenodo.org/,"Files that go with papers, every field",partly read
+Kaggle,https://www.kaggle.com/datasets,"Contest and shared sets, mixed quality",partly read
+Hugging Face,https://huggingface.co/datasets,"Medical text, questions and images",partly read
+Figshare,https://figshare.com/,Files that go with papers,partly read
+Mendeley Data,https://data.mendeley.com/,Files that go with papers,partly read
 Synapse,https://www.synapse.org/,"Challenge data, brain tumors, aging brain",only what other lists name
 Stanford AIMI,https://aimi.stanford.edu/shared-datasets,Stanford scans with reports and records,only what other lists name
-UCI Machine Learning Repository,https://archive.ics.uci.edu/,Small classic tables,only what other lists name
-Harvard Dataverse,https://dataverse.harvard.edu/,Social and health research files,only what other lists name
-Dryad,https://datadryad.org/,"Files that go with papers, always free for any use",only what other lists name
+UCI Machine Learning Repository,https://archive.ics.uci.edu/,Small classic tables,whole list read
+Harvard Dataverse,https://dataverse.harvard.edu/,Social and health research files,partly read
+Dryad,https://datadryad.org/,"Files that go with papers, always free for any use",partly read
 National Sleep Research Resource,https://sleepdata.org/,Sleep studies,only what other lists name
 IEEE DataPort,https://ieee-dataport.org/,"Engineering and health signals, some paid",only what other lists name
-Imaging Data Commons,https://portal.imaging.datacommons.cancer.gov/,"US public cancer imaging, in the cloud",not searched yet
-MIDRC,https://www.midrc.org/,US COVID and chest imaging,not searched yet
-NITRC,https://www.nitrc.org/,Brain imaging projects,not searched yet
-DANDI,https://dandiarchive.org/,Brain cell recordings,not searched yet
-EBRAINS,https://www.ebrains.eu/,European brain data,not searched yet
-Brain Data Science Platform,https://bdsp.io/,Hospital EEG and sleep recordings,not searched yet
-Vivli,https://vivli.org/,Patient-level data from thousands of trials,not searched yet
-YODA Project,https://yoda.yale.edu/,Patient-level data from company trials,not searched yet
-ClinicalStudyDataRequest,https://www.clinicalstudydatarequest.com/,Patient-level data from company trials,not searched yet
-Project Data Sphere,https://www.projectdatasphere.org/,Cancer trial data,not searched yet
+Imaging Data Commons,https://portal.imaging.datacommons.cancer.gov/,"US public cancer imaging, in the cloud",whole list read
+MIDRC,https://www.midrc.org/,US COVID and chest imaging,"tried, not read"
+NITRC,https://www.nitrc.org/,Brain imaging projects,partly read
+DANDI,https://dandiarchive.org/,Brain cell recordings,whole list read
+EBRAINS,https://www.ebrains.eu/,European brain data,only what other lists name
+Brain Data Science Platform,https://bdsp.io/,Hospital EEG and sleep recordings,partly read
+Vivli,https://vivli.org/,Patient-level data from thousands of trials,partly read
+YODA Project,https://yoda.yale.edu/,Patient-level data from company trials,partly read
+ClinicalStudyDataRequest,https://www.clinicalstudydatarequest.com/,Patient-level data from company trials,partly read
+Project Data Sphere,https://www.projectdatasphere.org/,Cancer trial data,"looked, none found"
 BioLINCC,https://biolincc.nhlbi.nih.gov/,"US heart, lung and blood trials and cohorts. 289 of 316 set no limit on commercial use of the data",whole list read
-NIDDK Central Repository,https://repository.niddk.nih.gov/,"US diabetes, kidney, liver and gut trials",not searched yet
-NCTN and NCORP Data Archive,https://nctn-data-archive.nci.nih.gov/,US cancer trial data,not searched yet
-AccessClinicalData@NIAID,https://accessclinicaldata.niaid.nih.gov/,US infection and COVID trials,not searched yet
-ImmPort,https://www.immport.org/,Immune studies and vaccines,not searched yet
-Critical Path Institute,https://c-path.org/,Company trial data pooled by disease,not searched yet
-IDDO,https://www.iddo.org/,"Malaria, Ebola and neglected infections",not searched yet
-TB Portals,https://tbportals.niaid.nih.gov/,Drug-resistant TB cases with scans,not searched yet
-dbGaP,https://www.ncbi.nlm.nih.gov/gap/,"Genes with health details, by request",not searched yet
-EGA,https://ega-archive.org/,"European genes with health details, by request",not searched yet
-Genomic Data Commons,https://portal.gdc.cancer.gov/,Cancer genes,not searched yet
-GEO,https://www.ncbi.nlm.nih.gov/geo/,Gene activity studies,not searched yet
+NIDDK Central Repository,https://repository.niddk.nih.gov/,"US diabetes, kidney, liver and gut trials",partly read
+NCTN and NCORP Data Archive,https://nctn-data-archive.nci.nih.gov/,US cancer trial data,partly read
+AccessClinicalData@NIAID,https://accessclinicaldata.niaid.nih.gov/,US infection and COVID trials,partly read
+ImmPort,https://www.immport.org/,Immune studies and vaccines,partly read
+Critical Path Institute,https://c-path.org/,Company trial data pooled by disease,partly read
+IDDO,https://www.iddo.org/,"Malaria, Ebola and neglected infections","tried, not read"
+TB Portals,https://tbportals.niaid.nih.gov/,Drug-resistant TB cases with scans,whole list read
+dbGaP,https://www.ncbi.nlm.nih.gov/gap/,"Genes with health details, by request",most of it read
+EGA,https://ega-archive.org/,"European genes with health details, by request",partly read
+Genomic Data Commons,https://portal.gdc.cancer.gov/,Cancer genes,partly read
+GEO,https://www.ncbi.nlm.nih.gov/geo/,Gene activity studies,big patient studies read
 PRO-ACT,https://ncri1.partners.org/ProACT,Pooled ALS trials,only what other lists name
 Alzheimer's Disease Data Initiative,https://www.alzheimersdata.org/,Alzheimer's and dementia studies,not searched yet
 GAAIN,https://gaain.org/,Index of Alzheimer's study centers,not searched yet
 EMA clinical data,https://clinicaldata.ema.europa.eu/,Company trial reports given to the EU regulator,not searched yet
 Health Canada clinical data,https://clinical-information.canada.ca/search/ci-rc,Company trial reports given to Canada's regulator,not searched yet
 freeBIRD,https://freebird.lshtm.ac.uk/,Injury and bleeding trials from London,only what other lists name
-NIMH Data Archive,https://nda.nih.gov/,Mental health and child development,not searched yet
-ICPSR,https://www.icpsr.umich.edu/,"US social, aging and addiction studies",not searched yet
-US health data (HealthData.gov),https://healthdata.gov/,US government health files,not searched yet
-CDC Data,https://data.cdc.gov/,US public health counts,not searched yet
-CMS Data,https://data.cms.gov/,US Medicare and Medicaid files,not searched yet
-WHO Global Health Observatory,https://www.who.int/data/gho,Country health counts,not searched yet
-DHS Program,https://dhsprogram.com/,Household health surveys in low-income countries,not searched yet
+NIMH Data Archive,https://nda.nih.gov/,Mental health and child development,partly read
+ICPSR,https://www.icpsr.umich.edu/,"US social, aging and addiction studies",partly read
+US health data (HealthData.gov),https://healthdata.gov/,US government health files,only what other lists name
+CDC Data,https://data.cdc.gov/,US public health counts,partly read
+CMS Data,https://data.cms.gov/,US Medicare and Medicaid files,partly read
+WHO Global Health Observatory,https://www.who.int/data/gho,Country health counts,only what other lists name
+DHS Program,https://dhsprogram.com/,Household health surveys in low-income countries,"tried, not read"
 Global Health Data Exchange,https://ghdx.healthdata.org/,Index of world health data,not searched yet
-AI Hub Korea,https://www.aihub.or.kr/,Korean medical images and text,not searched yet
-National Genomics Data Center,https://ngdc.cncb.ac.cn/,Chinese genes and health data,not searched yet
+AI Hub Korea,https://www.aihub.or.kr/,Korean medical images and text,"tried, not read"
+National Genomics Data Center,https://ngdc.cncb.ac.cn/,Chinese genes and health data,partly read
 re3data,https://www.re3data.org/,Index of research data sites,not searched yet
 DataCite Commons,https://commons.datacite.org/,"Index of every dataset with a DOI, a permanent ID",not searched yet

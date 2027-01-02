@@ -7,7 +7,7 @@ Four jobs, written on 31 December 2026. They are finished or folded into the wor
 | Plan | What it asked | What came of it |
 | --- | --- | --- |
 | **A. Methods** | Which papers and open code should each layer rest on? | [What to build with](../../library/build-with/README.md), [what we learned](../../library/FINDINGS.md), and the eleven [scaffolds](../../scaffolds/README.md) |
-| **B. Data** | Which dataset can serve which decision? | [Datasets](../../open-data/README.md): 7,325 listed, and a checked short list |
+| **B. Data** | Which dataset can serve which decision? | [Datasets](../../open-data/README.md): 22,834 listed, and a checked short list |
 | **C. Studies worldwide** | Where is clinical AI being studied? | [A map and a list](../../library/hospitals/README.md). |
 | **D. Library and teaching kit** | Gather every paper, system and open project, and build one full example | [The library](../../library/README.md), and one [teaching kit](../../examples/teaching-kit/README.md) |
 

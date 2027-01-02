@@ -129,7 +129,7 @@ Found, and not run by us yet.
 
 **What nobody has:** A recent open trial of rhythm against rate control, person by person. For most pairs of treatments, the files exist and can't be opened.
 
-[Search all 7,325 datasets](https://abrahamnash.github.io/ai-cdss-toolkit/open-data/catalog/)
+[Search all 22,834 datasets](https://abrahamnash.github.io/ai-cdss-toolkit/open-data/catalog/)
 
 ## What's missing
 

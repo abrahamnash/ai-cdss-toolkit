@@ -12,7 +12,7 @@ Last updated 2 January 2027. Version 0.6. Visitors want the [README](README.md).
 | [The one prompt](prompts/BUILD.md) | Run once, by an AI. It built a tool and rightly called it not ready | Run it on a different kind of decision, and with a clinician |
 | [The labs](library/labs/README.md) | 1,104 projects listed. None run | Run the [picks](library/labs/picks.csv) |
 | [Existing tools and studies](matches/README.md) | Every problem in the Atlas | Search words for the 679 newest problems |
-| [Datasets](open-data/README.md) | 7,325 listed, 77 looked up at the source | Look up the rest of the short list |
+| [Datasets](open-data/README.md) | 22,834 listed, 77 looked up at the source | Look up the rest of the short list |
 
 ## After a change
 

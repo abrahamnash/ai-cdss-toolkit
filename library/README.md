@@ -21,7 +21,7 @@
 | Open projects from leading labs | [The labs](labs/README.md): 1,104 projects from 66 labs |
 | What helped patients, and what didn't | [What we learned](FINDINGS.md) |
 | Studies, code and data by specialty | [Who is working on it](landscape/README.md) |
-| Datasets | [Datasets](../open-data/README.md): 7,325 |
+| Datasets | [Datasets](../open-data/README.md): 22,834 |
 
 > **The finding that matters most.** Tools helped patients when they were tied to a clear next action. Showing a better prediction alone mostly didn't. [The trials](FINDINGS.md#the-most-important-finding)
 
