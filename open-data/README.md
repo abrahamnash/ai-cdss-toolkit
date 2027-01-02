@@ -8,6 +8,7 @@
 | --- | --- |
 | [**Search all 7,325**](https://abrahamnash.github.io/ai-cdss-toolkit/open-data/catalog/) | By specialty, kind and licence. [About the full list](catalog/README.md) |
 | [**The short list**](datasets.csv) | 244 datasets, 77 of them looked up at the source |
+| [**The best five for ten decisions**](ten.md) | From antibiotics to organ offers: what each can show, what it can't, and how to get it |
 | **By clinical task** | Each [task's page](../library/by-task/README.md) names the data that fits it |
 
 ## Start with these
