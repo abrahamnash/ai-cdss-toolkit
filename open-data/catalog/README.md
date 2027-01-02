@@ -1,6 +1,6 @@
 # The full catalog
 
-**7,323 medical datasets in one table, with the repeats removed.** They come from 127 public lists and two searches of our own. It holds links, not patient data.
+**7,324 medical datasets in one table, with the repeats removed.** They come from 127 public lists and two searches of our own. It holds links, not patient data.
 
 Open [`catalog.csv`](catalog.csv), or run `python -m http.server` in this folder and open `index.html` to search it by specialty, kind and licence.
 
@@ -11,24 +11,24 @@ Open [`catalog.csv`](catalog.csv), or run `python -m http.server` in this folder
 | Scans and pictures | 2,145 | 356 |
 | Brain research studies, often of healthy volunteers | 1,837 | 1,763 |
 | Treatment trials | 827 | 78 |
-| Patient data from single studies, often small | 638 | 110 |
+| Patient data from single studies, often small | 637 | 103 |
 | UK records, by request | 603 | 0 |
 | Body signals, such as heart tracings | 535 | 161 |
 | Notes, reports and questions | 157 | 1 |
 | Other health research | 155 | 0 |
 | Surveys, claims and registries | 141 | 6 |
 | Long follow-up of the same people, and registries | 89 | 0 |
-| Hospital records | 84 | 6 |
+| Hospital records | 86 | 8 |
 | Genes, cells and lab | 70 | 9 |
 | Everything else | 42 | 3 |
 
-**If you want to build a product:** data you may freely build on is mostly scans and body signals. Of the 84 sets of hospital records, 6 are marked for any use, and 3 of those are small samples of one hospital's records.
+**If you want to build a product:** data you may freely build on is mostly scans and body signals. Of the 86 sets of hospital records, 8 are marked for any use, and 3 of those are small samples of one hospital's records. The best two are antibiotic resistance records from [Stanford](https://datadryad.org/dataset/doi:10.5061/dryad.jq2bvq8kp) and [UT Southwestern](https://datadryad.org/dataset/doi:10.5061/dryad.0rxwdbsd5).
 
 ## Treatment trials
 
 A trial picks each patient's treatment by chance, so it can show which treatment works better. Ordinary records can't do that well, because sicker patients get stronger treatment. We found two good sources:
 
-- **576 randomized trials with files on a public site.** We searched Europe PMC, a free index of medical papers, for trials whose data statement links to Dryad, Zenodo, OSF, Figshare, Dataverse, Mendeley Data or the London School of Hygiene. 78 of the trials in this table are on [Dryad](https://datadryad.org/), which releases all its data under CC0, meaning free for any use. After setting our filter we read a fresh random sample of 14 data statements, from trials and other patient studies. All 14 said the data was shared and gave a link. We didn't open the data files. Many of these trials are small, and some are about behavior, not medicine.
+- **576 randomized trials with files on a public site.** We searched Europe PMC, a free index of medical papers, for trials whose data statement links to Dryad, Zenodo, OSF, Figshare, Dataverse, Mendeley Data or the London School of Hygiene. 77 of them are on [Dryad](https://datadryad.org/), which releases all its data under CC0, meaning free for any use. Where a file was built from another database, such as MIMIC, we marked it "check the terms", because the first owner's rules may still apply. After setting our filter we read a fresh random sample of 14 data statements, from trials and other patient studies. All 14 said the data was shared and gave a link. We didn't open the data files. Many of these trials are small, and some are about behavior, not medicine.
 - **233 trials in [BioLINCC](https://biolincc.nhlbi.nih.gov/studies/)**, the US library of heart, lung and blood studies, plus 63 long follow-up studies and registries. Its studies page counted 289 of 316 studies with no limit on commercial use of the data. Each study's own page says which. You need an institution's email address, ethics board approval and a signed agreement. The agreement lasts 12 months, then you renew it or destroy the data. We wrote the short descriptions ourselves, so check the study page.
 
 ## Can I build on it?
@@ -43,7 +43,7 @@ This is a reading of the licence name, not legal advice. Open the source before 
 
 ## How far to trust it
 
-- **77 rows were looked up at the source**, and [`datasets.csv`](../datasets.csv) has their details. The other 7,246 say what a list or a paper said.
+- **77 rows were looked up at the source**, and [`datasets.csv`](../datasets.csv) has their details. The other 7,247 say what a list or a paper said.
 - **A test of what it misses.** We wrote down 106 well-known datasets and searched for each. 90 were there. The 16 missing were mostly US registries, and we added them by hand.
 - Kind and specialty were set by matching words in the name and description, so some are wrong or blank. No clinician has checked them.
 - Links were not all opened. Some will be dead. The UK rows come from a public copy of the gateway's list, which may be out of date, and link to the gateway's front page.

@@ -5442,7 +5442,8 @@
 "year": "2026",
 "trial": false,
 "site": "Zenodo",
-"mesh": ""
+"mesh": "",
+"source": "MIMIC"
 },
 {
 "title": "Changes in loss to follow-up among elderly patients with schizophrenia during the COVID-19 pandemic: A study from a specialized center in Peru",
@@ -5460,7 +5461,8 @@
 "year": "2026",
 "trial": false,
 "site": "Figshare",
-"mesh": "Sepsis;Shock, Septic;Blood Gas Analysis;Prognosis;Intensive Care Units;Machine Learning"
+"mesh": "Sepsis;Shock, Septic;Blood Gas Analysis;Prognosis;Intensive Care Units;Machine Learning",
+"source": "MIMIC"
 },
 {
 "title": "The micro-RNA expression profile predicts the severity of SARS-CoV-2 infection",
@@ -5478,7 +5480,8 @@
 "year": "2026",
 "trial": false,
 "site": "Figshare",
-"mesh": "Risk Assessment;ROC Curve;Intensive Care Units, Neonatal;Biomarkers;Deep Learning;Predictive Learning Models;Long Short Term Memory;Prediction Algorithms;Autoencoder"
+"mesh": "Risk Assessment;ROC Curve;Intensive Care Units, Neonatal;Biomarkers;Deep Learning;Predictive Learning Models;Long Short Term Memory;Prediction Algorithms;Autoencoder",
+"source": "MIMIC"
 },
 {
 "title": "Elevated blood urea nitrogen-to-creatinine ratio predicts short-term mortality in intensive care unit patients with ischemic stroke: Evidence from a multicenter cohort",
@@ -5487,7 +5490,8 @@
 "year": "2025",
 "trial": false,
 "site": "Figshare",
-"mesh": "Creatinine;Blood Urea Nitrogen;Prognosis;Hospital Mortality;Intensive Care Units;Biomarkers;Ischemic Stroke"
+"mesh": "Creatinine;Blood Urea Nitrogen;Prognosis;Hospital Mortality;Intensive Care Units;Biomarkers;Ischemic Stroke",
+"source": "eICU"
 },
 {
 "title": "Profile of analgesic prescription by medical specialties: A comparative study of symptomatic management in emergency care between orthopedics and other specialties-A retrospective observational brief report",
@@ -5586,7 +5590,8 @@
 "year": "2026",
 "trial": false,
 "site": "Figshare",
-"mesh": "Rheumatic Diseases;Emergencies;India"
+"mesh": "Rheumatic Diseases;Emergencies;India",
+"source": "mimic"
 },
 {
 "title": "Predictors of mortality and loss to follow-up among people living with HIV in Lao People's Democratic Republic: A retrospective cohort study",
@@ -6279,7 +6284,8 @@
 "year": "2025",
 "trial": false,
 "site": "Dryad",
-"mesh": "Critical Illness;Phosphates;Creatinine;Blood Urea Nitrogen;Nomograms;Risk Assessment;Reproducibility of Results;Predictive Value of Tests;Intensive Care Units;Acute Kidney Injury;Organ Dysfunction Scores;Continuous Renal Replacement Therapy"
+"mesh": "Critical Illness;Phosphates;Creatinine;Blood Urea Nitrogen;Nomograms;Risk Assessment;Reproducibility of Results;Predictive Value of Tests;Intensive Care Units;Acute Kidney Injury;Organ Dysfunction Scores;Continuous Renal Replacement Therapy",
+"source": "Charls"
 },
 {
 "title": "Hybrid diffuse optical appraisal of peripheral and cerebral changes in critically ill patients receiving red blood cell transfusion",
@@ -6351,7 +6357,8 @@
 "year": "2025",
 "trial": false,
 "site": "Dryad",
-"mesh": "Sepsis;Hospital Mortality;Nomograms;Databases, Factual;Intensive Care Units"
+"mesh": "Sepsis;Hospital Mortality;Nomograms;Databases, Factual;Intensive Care Units",
+"source": "eICU"
 },
 {
 "title": "PD-L1 mRNA expression correlates with tumor growth rate in giant cell tumor of bone: a volumetric MRI analysis",
@@ -6513,7 +6520,8 @@
 "year": "2023",
 "trial": false,
 "site": "Mendeley Data",
-"mesh": "Hospital Mortality;Intensive Care Units;COVID-19;SARS-CoV-2"
+"mesh": "Hospital Mortality;Intensive Care Units;COVID-19;SARS-CoV-2",
+"source": "Charls"
 },
 {
 "title": "Association between the triglyceride-glycated hemoglobin index and diabetes risk among patients with Non-alcoholic fatty liver disease: A longitudinal cohort study",
@@ -6693,7 +6701,8 @@
 "year": "2025",
 "trial": false,
 "site": "Dryad",
-"mesh": "Length of Stay;Hospital Mortality;Intensive Care Units;Hospital Rapid Response Team"
+"mesh": "Length of Stay;Hospital Mortality;Intensive Care Units;Hospital Rapid Response Team",
+"source": "Charls"
 },
 {
 "title": "The impact of gestational weeks of Coronavirus disease 2019 (COVID-19) infection on perinatal outcomes",
@@ -6873,7 +6882,8 @@
 "year": "2024",
 "trial": false,
 "site": "Zenodo",
-"mesh": "Genetic Predisposition to Disease;Polymorphism, Single Nucleotide;Coronary Artery Disease;Genetic Variation;Genome-Wide Association Study;Exome;Machine Learning;Exome Sequencing"
+"mesh": "Genetic Predisposition to Disease;Polymorphism, Single Nucleotide;Coronary Artery Disease;Genetic Variation;Genome-Wide Association Study;Exome;Machine Learning;Exome Sequencing",
+"source": "UK Biobank"
 },
 {
 "title": "Integrated multi-omics reveals metabolic determinants of CRAB ST2 airway infection progression",
@@ -7116,7 +7126,8 @@
 "year": "2024",
 "trial": false,
 "site": "Figshare",
-"mesh": "Respiratory Insufficiency;Databases, Factual;Intensive Care Units;Hypoxia;Respiratory Distress Syndrome"
+"mesh": "Respiratory Insufficiency;Databases, Factual;Intensive Care Units;Hypoxia;Respiratory Distress Syndrome",
+"source": "MIMIC"
 },
 {
 "title": "Adverse Cardiovascular Events Are Infrequent but Significantly Associated With Systolic and Pre-Systolic Hypertension: An Occupational Cohort Study",
@@ -7296,7 +7307,8 @@
 "year": "2025",
 "trial": false,
 "site": "Zenodo",
-"mesh": "Prostatic Neoplasms;Prostate-Specific Antigen;Age Factors;Comorbidity;Early Detection of Cancer;Neoplasm Grading;Overdiagnosis"
+"mesh": "Prostatic Neoplasms;Prostate-Specific Antigen;Age Factors;Comorbidity;Early Detection of Cancer;Neoplasm Grading;Overdiagnosis",
+"source": "Charls"
 },
 {
 "title": "Estimates of vaccine effectiveness against measles and mumps: 14 years follow-up of a large cohort in Wales, UK",
@@ -7386,7 +7398,8 @@
 "year": "2024",
 "trial": false,
 "site": "Figshare",
-"mesh": "Appendicitis;Abdominal Pain;Emergency Service, Hospital;Triage;Netherlands;Machine Learning"
+"mesh": "Appendicitis;Abdominal Pain;Emergency Service, Hospital;Triage;Netherlands;Machine Learning",
+"source": "mimic"
 },
 {
 "title": "Integrated multi-omics profiling reveals the role of the DNA methylation landscape in shaping biological heterogeneity and clinical behaviour of metastatic melanoma",
@@ -7413,7 +7426,8 @@
 "year": "2025",
 "trial": false,
 "site": "Zenodo",
-"mesh": "Osteoporosis;Nomograms;ROC Curve"
+"mesh": "Osteoporosis;Nomograms;ROC Curve",
+"source": "NHANES"
 },
 {
 "title": "Factors Associated with Clinical Pregnancy following Assisted Reproductive Technology: A Comparative Cross-Sectional Study",
@@ -7521,7 +7535,8 @@
 "year": "2024",
 "trial": false,
 "site": "Figshare",
-"mesh": "Pseudomonas aeruginosa;Enterobacteriaceae;Iron;Siderophores;Anti-Bacterial Agents;Cefiderocol"
+"mesh": "Pseudomonas aeruginosa;Enterobacteriaceae;Iron;Siderophores;Anti-Bacterial Agents;Cefiderocol",
+"source": "mimic"
 },
 {
 "title": "A brief but comprehensive three-item social connectedness screener for use in social risk assessment tools",
@@ -7539,7 +7554,8 @@
 "year": "2024",
 "trial": false,
 "site": "Dryad",
-"mesh": ""
+"mesh": "",
+"source": "MIMIC"
 },
 {
 "title": "Determinants of time to full enteral feeding achievement among infants with birth weight 1000-2000g admitted to the neonatal intensive care unit of public hospitals in Hawassa city, Sidama region Ethiopian, 2019: A retrospective cohort study",
@@ -7899,7 +7915,8 @@
 "year": "2021",
 "trial": false,
 "site": "Zenodo",
-"mesh": "Hospitalization;Viral Load;China;Influenza, Human;Influenza A Virus, H1N1 Subtype;Coinfection;COVID-19;SARS-CoV-2"
+"mesh": "Hospitalization;Viral Load;China;Influenza, Human;Influenza A Virus, H1N1 Subtype;Coinfection;COVID-19;SARS-CoV-2",
+"source": "mimic"
 },
 {
 "title": "The antibiotic resistance reservoir of the lung microbiome expands with age in a population of critically ill patients",
@@ -9348,7 +9365,8 @@
 "year": "2021",
 "trial": false,
 "site": "Mendeley Data",
-"mesh": "RNA, Viral;Prognosis;Respiration, Artificial;Hospital Mortality;Survival Rate;Logistic Models;Odds Ratio;Age Factors;Comorbidity;COVID-19;SARS-CoV-2"
+"mesh": "RNA, Viral;Prognosis;Respiration, Artificial;Hospital Mortality;Survival Rate;Logistic Models;Odds Ratio;Age Factors;Comorbidity;COVID-19;SARS-CoV-2",
+"source": "Charls"
 },
 {
 "title": "Associations of antithrombotic agent use with clinical outcomes in critically ill patients with troponin I elevation in the absence of acute coronary syndrome",
@@ -9519,7 +9537,8 @@
 "year": "2016",
 "trial": false,
 "site": "Dryad",
-"mesh": "Hepatitis C;Mass Screening;Socioeconomic Factors;Delivery of Health Care;Michigan;Electronic Health Records"
+"mesh": "Hepatitis C;Mass Screening;Socioeconomic Factors;Delivery of Health Care;Michigan;Electronic Health Records",
+"source": "Charls"
 },
 {
 "title": "Recreational Drug Use in People Living with HIV in Spain: Factors Associated with Drug Use and the Impact on Clinical Outcomes",
@@ -9771,7 +9790,8 @@
 "year": "2020",
 "trial": false,
 "site": "OSF",
-"mesh": "Fatigue;Prognosis;Patient Admission;Morbidity;Cause of Death;Hospital Mortality;ROC Curve;Sex Factors;Decision Support Techniques;Physicians;Emergency Service, Hospital;Intensive Care Units;Triage"
+"mesh": "Fatigue;Prognosis;Patient Admission;Morbidity;Cause of Death;Hospital Mortality;ROC Curve;Sex Factors;Decision Support Techniques;Physicians;Emergency Service, Hospital;Intensive Care Units;Triage",
+"source": "Charls"
 },
 {
 "title": "Prognostic value of cerebral tissue oxygen saturation during neonatal extracorporeal membrane oxygenation",
@@ -10311,7 +10331,8 @@
 "year": "2019",
 "trial": false,
 "site": "Dryad",
-"mesh": "Liver Cirrhosis;Hospitalization;Patient Readmission;Comorbidity;Hospitals;Safety-net Providers;Ethnicity"
+"mesh": "Liver Cirrhosis;Hospitalization;Patient Readmission;Comorbidity;Hospitals;Safety-net Providers;Ethnicity",
+"source": "Charls"
 },
 {
 "title": "A Prospective Monitoring Study of Cytomegalovirus Infection in Non-Immunosuppressed Critical Heart Surgery Patients",
@@ -10887,7 +10908,8 @@
 "year": "2016",
 "trial": false,
 "site": "Figshare",
-"mesh": ""
+"mesh": "",
+"source": "Charls"
 },
 {
 "title": "Stentless vs. stented bioprosthesis for aortic valve replacement: A case matched comparison of long-term follow-up and subgroup analysis of patients with native valve endocarditis",
