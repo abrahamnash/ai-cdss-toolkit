@@ -2,6 +2,7 @@
  "name": "The Referral Pile",
  "level": "recommends",
  "about": "A referral pile for one clinic: same week, this month, or written advice? A demonstration on made-up patients.",
+ "not_for": "Children, pregnancy, known bowel or liver disease already under a specialist, and screening with no symptoms. The stool blood test threshold is the British one. Each Canadian province sets its own.",
  "question": "Eight letters. Who is seen first?",
  "where": "Stomach and bowel clinic",
  "when": "Monday, 8:30 am",
@@ -43,7 +44,7 @@
   "today",
   "week"
  ],
- "never_if": [
+ "never_if": [{"if": "bloody stools a day >= 6 and fever = yes", "never": ["week", "month", "test", "advice"], "because": "Six or more bloody stools a day with fever can be severe colitis, which is treated in hospital."}, 
   {
    "if": "bleeding now = yes",
    "never": [
@@ -90,6 +91,9 @@
   }
  ],
  "facts": {
+  "close relative with bowel cancer": {"label": "Parent, brother, sister or child had bowel cancer", "type": "yes", "move": true, "says": ["a close relative had had bowel cancer", "no close relative had had bowel cancer"]},
+  "bloody stools a day": {"label": "Bloody stools a day", "type": "number", "min": 0, "max": 15, "step": 1, "move": true, "ask": "How many bloody stools a day?", "who": "the family doctor’s office, or the patient by phone", "says": ["there were {} bloody stools a day"]},
+  "heart rate": {"label": "Heart rate in the letter", "type": "number", "min": 40, "max": 160, "step": 1, "unit": "/min"},
   "age": {
    "label": "Age",
    "type": "number",
@@ -218,7 +222,7 @@
    "min": 1,
    "max": 500,
    "step": 1,
-   "unit": "ng/mL",
+   "unit": "µg/L",
    "low": 30,
    "high": 300
   }
@@ -251,7 +255,7 @@
    ],
    "asks": "Trouble swallowing",
    "waiting": 9,
-   "facts": {
+   "facts": {"close relative with bowel cancer": 0, 
     "trouble swallowing": 1,
     "losing weight": 1,
     "yellow skin": 0,
@@ -298,7 +302,7 @@
     },
     {
      "test": "Ferritin",
-     "unit": "ng/mL",
+     "unit": "µg/L",
      "low": 30,
      "high": 300,
      "fact": "ferritin",
@@ -358,7 +362,7 @@
    ],
    "asks": "Tired, low iron",
    "waiting": 16,
-   "facts": {
+   "facts": {"close relative with bowel cancer": 0, 
     "trouble swallowing": 0,
     "losing weight": 0,
     "yellow skin": 0,
@@ -409,7 +413,7 @@
     },
     {
      "test": "Ferritin",
-     "unit": "ng/mL",
+     "unit": "µg/L",
      "low": 30,
      "high": 300,
      "fact": "ferritin",
@@ -468,7 +472,7 @@
    ],
    "asks": "Loose stools with blood",
    "waiting": 5,
-   "facts": {
+   "facts": {"bloody stools a day": 4, "heart rate": 84, "close relative with bowel cancer": 0, 
     "trouble swallowing": 0,
     "losing weight": 0,
     "yellow skin": 0,
@@ -514,7 +518,7 @@
     },
     {
      "test": "Ferritin",
-     "unit": "ng/mL",
+     "unit": "µg/L",
      "low": 30,
      "high": 300,
      "fact": "ferritin",
@@ -573,7 +577,7 @@
    ],
    "asks": "Positive stool test",
    "waiting": 12,
-   "facts": {
+   "facts": {"close relative with bowel cancer": 0, 
     "trouble swallowing": 0,
     "losing weight": 0,
     "yellow skin": 0,
@@ -619,7 +623,7 @@
     },
     {
      "test": "Ferritin",
-     "unit": "ng/mL",
+     "unit": "µg/L",
      "low": 30,
      "high": 300,
      "fact": "ferritin",
@@ -678,7 +682,7 @@
    ],
    "asks": "Change in bowel habit",
    "waiting": 21,
-   "facts": {
+   "facts": {"close relative with bowel cancer": 0, 
     "trouble swallowing": 0,
     "losing weight": 0,
     "yellow skin": 0,
@@ -725,7 +729,7 @@
     },
     {
      "test": "Ferritin",
-     "unit": "ng/mL",
+     "unit": "µg/L",
      "low": 30,
      "high": 300,
      "fact": "ferritin",
@@ -788,7 +792,7 @@
    ],
    "asks": "Bloating and cramps",
    "waiting": 34,
-   "facts": {
+   "facts": {"close relative with bowel cancer": 0, 
     "trouble swallowing": 0,
     "losing weight": 0,
     "yellow skin": 0,
@@ -834,7 +838,7 @@
     },
     {
      "test": "Ferritin",
-     "unit": "ng/mL",
+     "unit": "µg/L",
      "low": 30,
      "high": 300,
      "fact": "ferritin",
@@ -893,7 +897,7 @@
    ],
    "asks": "Heartburn",
    "waiting": 27,
-   "facts": {
+   "facts": {"close relative with bowel cancer": 0, 
     "trouble swallowing": 0,
     "losing weight": 0,
     "yellow skin": 0,
@@ -940,7 +944,7 @@
     },
     {
      "test": "Ferritin",
-     "unit": "ng/mL",
+     "unit": "µg/L",
      "low": 30,
      "high": 300,
      "fact": "ferritin",
@@ -999,7 +1003,7 @@
    ],
    "asks": "Yellow skin",
    "waiting": 1,
-   "facts": {
+   "facts": {"close relative with bowel cancer": 0, 
     "trouble swallowing": 0,
     "losing weight": 1,
     "yellow skin": 1,
@@ -1046,7 +1050,7 @@
     },
     {
      "test": "Ferritin",
-     "unit": "ng/mL",
+     "unit": "µg/L",
      "low": 30,
      "high": 300,
      "fact": "ferritin",

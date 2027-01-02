@@ -7,6 +7,7 @@ const fresh = p => Object.fromEntries(T.defs.map(d => [d.name, p.facts[d.name] ?
 const look = p => T.run(S.f[p.id], p), fmt = v => typeof v === 'number' ? (Math.abs(v) >= 1000 ? v.toLocaleString('en-US') : String(+v.toFixed(2))) : v
 const val = (n, v) => v == null ? 'Not known' : def(n).type === 'yes' ? (v ? 'Yes' : 'No') : fmt(v)
 const flag = (v, lo, hi) => v == null || v === '' || typeof v !== 'number' ? '' : hi != null && v > hi ? '<span class="hl">H</span>' : lo != null && v < lo ? '<span class="hl">L</span>' : ''
+const alt = (v, unit, name) => { const x = Engines.si(v, unit, name); return x ? ` (${fmt(x[0])} ${x[1]})` : '' }                       // the same value in SI units, in brackets
 const MARK = { acts: '<svg viewBox="0 0 12 12" aria-hidden="true"><path class="mA" d="M0 0h12v12H0z"/></svg>AI acts, you check', recommends: '<svg viewBox="0 0 12 12" aria-hidden="true"><circle class="mB" cx="6" cy="6" r="6"/></svg>AI recommends, you decide', informs: '<svg viewBox="0 0 12 12" aria-hidden="true"><path class="mC" d="M6 0l6 12H0z"/></svg>AI informs, you decide' }
 
 /* ---------- small pictures, in ink and grey ---------- */
@@ -40,18 +41,18 @@ const rows = () => P.map(p => ({ p, f: S.f[p.id], r: look(p) })).sort((a, b) => 
 function list() {
   const Q = rows(), a = T.all(Q)
   return `<section class="lead1" aria-live="polite" id="ans"><div><h2>${esc(a.head)}</h2><p>${esc(a.say)}</p></div><button type="button" class="btn two" style="width:auto;color:inherit;border-color:currentColor" data-id="${a.open}">Open ${esc(who(a.open).last)}’s ${D.page || 'chart'}</button></section>
-  <section class="pan lst"><table class="lt"><thead><tr>${D.columns.map(c => `<th>${esc(c)}</th>`).join('')}<th>${esc(D.name)}</th></tr></thead><tbody>${Q.map(({ p, f, r }) => `<tr data-id="${p.id}">${T.row(f, p, r).map((c, i) => `<td${i ? ` data-h="${esc(D.columns[i])}"` : ''}>${i ? '' : `<button type="button" class="nm" data-id="${p.id}">`}${Array.isArray(c) ? (Array.isArray(c[0]) ? Pic.spark(c[0]) : esc(c[0])) : esc(c)}${i ? '' : '</button>'}${Array.isArray(c) && c[1] ? `<small> ${esc(c[1])}</small>` : ''}</td>`).join('')}<td>${chip(p, r)}</td></tr>`).join('')}</tbody></table></section>`
+  <section class="pan lst"><table class="lt"><thead><tr>${D.columns.map(c => `<th>${esc(c)}</th>`).join('')}<th>${esc(D.name)}</th></tr></thead><tbody>${Q.map(({ p, f, r }) => `<tr data-id="${p.id}">${T.row(f, p, r).map((c, i) => `<td${i ? ` data-h="${esc(D.columns[i])}"` : ''}>${i ? '' : `<button type="button" class="nm" data-id="${p.id}">`}${Array.isArray(c) ? (Array.isArray(c[0]) ? Pic.spark(c[0]) : esc(c[0])) : esc(c)}${i ? '' : '</button>'}${Array.isArray(c) && c[1] ? `<small> ${esc(c[1])}</small>` : ''}</td>`).join('')}<td>${chip(p, r)}</td></tr>`).join('')}</tbody></table></section><section class="pan" style="padding:4px 18px 16px">${basis(true)}</section>`
 }
 
 /* ---------- the chart ---------- */
 function banner(p) {
   const f = S.f[p.id], none = /^None/.test(p.allergies), v = Object.keys(D.facts).filter(n => def(n).vital && f[n] !== undefined)
   return `<section class="pan ban" aria-label="Patient banner"><div class="n"><h2>${call(p)}</h2><span>${p.age} y, ${p.sex === 'F' ? 'female' : 'male'}</span><span><small>Born</small> ${p.born}</span><span><small>Record no.</small> ${p.mrn}</span><span>${p.bed}</span></div>
-  <dl><div class="${none ? '' : 'al'}"><dt>Allergies</dt><dd>${esc(p.allergies)}</dd></div><div><dt>Code status</dt><dd>${esc(p.code)}</dd></div>${(p.top || []).map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}${v.map(n => `<div><dt>${def(n).vital}</dt><dd>${f[n] == null ? 'Not taken' : fmt(f[n]) + (def(n).pair ? '/' + fmt(f[def(n).pair]) : '')} <u>${def(n).unit || ''}</u>${flag(f[n], def(n).low, def(n).high)}</dd></div>`).join('')}${p.taken ? `<div><dt>Taken</dt><dd>${p.taken}</dd></div>` : ''}</dl></section>`
+  <dl><div class="${none ? '' : 'al'}"><dt>Allergies</dt><dd>${esc(p.allergies)}</dd></div><div><dt>Code status</dt><dd>${esc(p.code)}</dd></div>${(p.top || []).map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}${v.map(n => `<div><dt>${def(n).vital}</dt><dd>${f[n] == null ? 'Not taken' : fmt(f[n]) + (def(n).pair ? '/' + fmt(f[def(n).pair]) : '')} <u>${def(n).unit || ''}${def(n).pair ? '' : esc(alt(f[n], def(n).unit, def(n).label))}</u>${flag(f[n], def(n).low, def(n).high)}</dd></div>`).join('')}${p.taken ? `<div><dt>Taken</dt><dd>${p.taken}</dd></div>` : ''}</dl></section>`
 }
 function control(p, d) {
   const v = S.f[p.id][d.name], id = 'c-' + d.name.replace(/\W/g, '')
-  if (d.type === 'number') return `<div><label for="${id}">${esc(d.label)} <b>${v == null ? 'Not known' : fmt(v) + (d.unit ? ' ' + d.unit : '')}</b></label><input type="range" id="${id}" data-f="${esc(d.name)}" min="${d.min}" max="${d.max}" step="${d.step}" value="${v ?? d.min}"></div>`
+  if (d.type === 'number') return `<div><label for="${id}">${esc(d.label)} <b>${v == null ? 'Not known' : fmt(v) + (d.unit ? ' ' + d.unit : '') + alt(v, d.unit, d.label)}</b></label><input type="range" id="${id}" data-f="${esc(d.name)}" min="${d.min}" max="${d.max}" step="${d.step}" value="${v ?? d.min}"></div>`
   const o = [...(d.type === 'yes' ? [[1, 'Yes'], [0, 'No']] : d.values.map(x => [x, x])), ...(d.ask ? [[null, 'Not known']] : [])]
   if (o.length > 3) return `<div><label for="${id}">${esc(d.label)}</label><select id="${id}" data-pick="${esc(d.name)}">${o.map(([x, t]) => `<option value="${esc(JSON.stringify(x))}" ${v === x ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></div>`
   return `<div><div class="l" id="${id}">${esc(d.label)}</div><div class="seg" role="group" aria-labelledby="${id}">${o.map(([x, t]) => `<button type="button" data-f="${esc(d.name)}" data-v="${esc(JSON.stringify(x))}" aria-pressed="${v === x}">${esc(t)}</button>`).join('')}</div></div>`
@@ -60,7 +61,7 @@ const whatif = p => `<section class="pan if" aria-label="Change a fact"><div cla
 function table(p) {
   if (!p.results) return ''
   const t = p.times, n = t.length - 1, f = S.f[p.id], now = r => r.fact ? f[r.fact] : r.v[n]
-  return `<h3>${p.results_title || 'Results'}</h3><div class="sc"><table class="rt"><thead><tr><th class="t">Test</th><th class="nw">${esc(t[n])}</th><th style="text-align:left">Unit</th><th style="text-align:left">Range</th>${t.slice(0, n).reverse().map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${p.results.map(r => `<tr><td class="t">${esc(r.test)}</td><td class="nw">${now(r) == null ? 'Not sent' : fmt(now(r))}${flag(now(r), r.low, r.high)}</td><td class="l">${esc(r.unit)}</td><td class="l">${r.low != null && r.high != null ? `${r.low} to ${r.high}` : r.high != null ? `${r.high} or less` : r.low != null ? `${r.low} or more` : ''}</td>${r.v.slice(0, n).reverse().map(x => `<td class="dim">${x == null ? '' : fmt(x)}${flag(x, r.low, r.high)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
+  return `<h3>${p.results_title || 'Results'}</h3><div class="sc"><table class="rt"><thead><tr><th class="t">Test</th><th class="nw">${esc(t[n])}</th><th style="text-align:left">Unit</th><th style="text-align:left">Range</th>${t.slice(0, n).reverse().map(x => `<th>${esc(x)}</th>`).join('')}</tr></thead><tbody>${p.results.map(r => `<tr><td class="t">${esc(r.test)}</td><td class="nw">${now(r) == null ? 'Not sent' : fmt(now(r))}${flag(now(r), r.low, r.high)}</td><td class="l">${esc(r.unit)}<span class="dim">${esc(alt(now(r), r.unit, r.test))}</span></td><td class="l">${r.low != null && r.high != null ? `${r.low} to ${r.high}` : r.high != null ? `${r.high} or less` : r.low != null ? `${r.low} or more` : ''}</td>${r.v.slice(0, n).reverse().map(x => `<td class="dim">${x == null ? '' : fmt(x)}${flag(x, r.low, r.high)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
 }
 const report = (x, quotes = []) => { let t = esc(x.text); for (const q of quotes) t = t.replace(esc(q), m => `<mark>${m}</mark>`); return `<div class="rep"><b>${esc(x.title)}</b> <span class="dim">${esc(x.when)}${x.by ? ', ' + esc(x.by) : ''}</span><br>${t}</div>` }
 const TABS = {
@@ -86,8 +87,11 @@ function tool(p, r) {
   return `<aside class="pan tool" aria-label="${esc(D.name)}"><div class="by"><b>${esc(D.name)}</b><span>${MARK[D.level]}</span></div>
   ${layer(1, 'Works it out', S.done[p.id] ? done(p, r) : `<div class="ans ${r.tone === 'ask' ? 'ask' : ''}" id="ans" aria-live="polite"><h2>${esc(r.head)}</h2><p>${esc(r.say)}</p></div>${ask}${options(r)}`)}
   ${layer(2, 'Shows why', `<ul class="ck">${r.checks.map(([n, s, t]) => `<li><i class="${s === 'hot' ? 'hot' : s === 'ask' ? 'un' : ''}" role="img" aria-label="${{ hot: 'Counts', ask: 'Not known', ok: 'Fine' }[s]}">${{ hot: '!', ask: '?', ok: '✓' }[s]}</i><span><b>${esc(n)}</b> ${esc(t)}</span></li>`).join('')}</ul>${F.length ? `<h4>What would change it</h4><div class="fl">${F.map(x => { const d = def(x.fact); return `<button type="button" data-f="${esc(x.fact)}" data-v="${esc(JSON.stringify(x.to))}">If ${esc(d.says ? d.says[d.type === 'yes' ? (x.to ? 0 : 1) : 0].replace('{}', (d.type === 'pick' ? val(x.fact, x.to).toLowerCase() : val(x.fact, x.to)) + (d.unit ? ' ' + d.unit : '')) : `${d.label.toLowerCase()} were ${val(x.fact, x.to)}`)}: <b>${esc(D.options[x.then].name.toLowerCase())}</b></button>` }).join('')}</div>` : '<h4>What would change it</h4><p class="dim">No single fact above would. It would take two.</p>'}<div class="src"><h4>What it leans on</h4>${D.sources.map(s => `<a href="${s.url}">${esc(s.name)}</a>`).join('')}</div>`)}
-  ${layer(3, 'Puts it in words', `<div class="vo" role="group" aria-label="Who is it for?">${V.map(k => `<button type="button" data-w="${k}" aria-pressed="${k === v}">${k}</button>`).join('')}</div><p class="say">${esc(r.words[v])}</p><p class="dim" style="font-size:15px">Fixed sentences, filled in from the facts. No language model runs in this demo.</p>`)}</aside>`
+  ${layer(3, 'Puts it in words', `<div class="vo" role="group" aria-label="Who is it for?">${V.map(k => `<button type="button" data-w="${k}" aria-pressed="${k === v}">${k}</button>`).join('')}</div><p class="say">${esc(r.words[v])}</p><p class="dim" style="font-size:15px">Fixed sentences, filled in from the facts. No language model runs in this demo.</p>`)}${basis(false)}</aside>`
 }
+
+/* Where the rules come from, who the tool is not for, and a word on units. On every screen, so that nobody has to take a threshold on trust. */
+const basis = links => `<section class="ly src" aria-label="Limits">${links ? `<h3>What it leans on</h3>${D.sources.map(s => `<a href="${esc(s.url)}" rel="noopener">${esc(s.name)}</a>`).join('')}` : ''}<h4>Not for</h4><p>${esc(D.not_for)}</p><p class="dim" style="font-size:15px">Results are in the units of this made-up record, with SI units in brackets. A hospital sets its own units, ranges and thresholds before any use.</p></section>`
 
 /* ---------- putting it together ---------- */
 function show() {
@@ -116,7 +120,7 @@ document.addEventListener('toggle', e => { if (e.target.matches?.('.op') && e.ta
 document.addEventListener('input', e => {
   const n = e.target.dataset.f; if (!n) return
   S.f[S.id][n] = +e.target.value; S.open = null; const p = who(S.id), r = look(p), b = e.target.parentElement.querySelector('b')
-  b.textContent = fmt(S.f[p.id][n]) + (def(n).unit ? ' ' + def(n).unit : ''); $('.if .lk').disabled = false
+  b.textContent = fmt(S.f[p.id][n]) + (def(n).unit ? ' ' + def(n).unit : '') + alt(S.f[p.id][n], def(n).unit, def(n).label); $('.if .lk').disabled = false
   $('.ban').outerHTML = banner(p); $('.ch').outerHTML = chart(p, r); $('.tool').outerHTML = tool(p, r); $('#mini').textContent = S.done[p.id] ? 'You chose: ' + D.options[S.done[p.id].key].name : r.head; watch()
 })
 const from = new URLSearchParams(location.search).get('p'); if (from && who(from)) S.id = from

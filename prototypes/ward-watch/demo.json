@@ -2,6 +2,7 @@
  "name": "Ward Watch",
  "level": "recommends",
  "about": "A 4 am ward list: who to see now? A demonstration on made-up patients.",
+ "not_for": "Children, pregnancy and spinal cord injury. The score here is the British NEWS2. A hospital that uses another early warning score would put its own in.",
  "question": "Four in the morning. Who first?",
  "where": "Ward 7",
  "when": "4 am",
@@ -313,7 +314,7 @@
    "results": [
     {
      "test": "White cells",
-     "unit": "K/µL",
+     "unit": "×10⁹/L",
      "low": 4,
      "high": 11,
      "v": [

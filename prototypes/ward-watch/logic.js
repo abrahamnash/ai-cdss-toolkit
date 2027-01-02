@@ -2,7 +2,8 @@
 
    1. Add up the readings the way many hospitals do (NEWS2, Royal College of Physicians 2017). Seven readings, 0 to 20 points.
    2. Then ask what the number can't say: is it climbing, is it this person's usual, is the nurse worried, and is anything missing?
-   So the highest number isn't always first. A missing reading is never read as a good one. */
+   So the highest number isn't always first. A missing reading is never read as a good one, and never scored.
+   A score of 7 or more always means now. Steady all night and already seen changes the order on the list, never the urgency: only a senior doctor's written plan does that. */
 const Logic = (E, D) => {
   const step = (v, cuts) => { for (const [top, pts] of cuts) if (v <= top) return pts }
   const ALL = Infinity
@@ -14,21 +15,21 @@ const Logic = (E, D) => {
   const total = P => P.reduce((a, x) => a + x[1], 0)
 
   function decide(f, p, off) {
-    const low = f['oxygen goal 88 to 92'] === 1, blank = f['breathing rate'] == null || f['heart rate'] == null
+    const low = f['oxygen goal 88 to 92'] === 1, blank = ['breathing rate', 'heart rate', 'oxygen', 'systolic pressure', 'temperature'].some(k => f[k] == null)
     const now = { breaths: f['breathing rate'], oxygen: f.oxygen, on: f['on oxygen'] === 1, pressure: f['systolic pressure'], heart: f['heart rate'], drowsy: f['newly confused or drowsy'] === 1, temp: f.temperature }
     const past = p.past.map(x => total(parts({ breaths: x[0], oxygen: x[1], on: x[2], pressure: x[3], heart: x[4], drowsy: x[5], temp: x[6] }, low)))
     const P = blank ? [] : parts(now, low), n = blank ? null : total(P), rise = blank ? 0 : n - Math.min(...past.slice(-3)), worry = f['nurse is worried'] === 1, comfort = f['comfort care only'] === 1
     const steady = !blank && n >= 5 && Math.max(...past, n) - Math.min(...past, n) <= 1, seen = f['seen by a doctor at this score'] === 1, three = P.some(x => x[1] === 3)
-    let key = blank ? 'measure' : comfort ? 'round' : n >= 7 && !(steady && seen) || n >= 5 && rise >= 3 || worry && n >= 3 ? 'now' : n >= 5 || three || rise >= 3 && n >= 4 || worry ? 'hour' : 'round'
+    let key = blank ? 'measure' : comfort ? 'round' : n >= 7 || n >= 5 && rise >= 3 || worry && n >= 3 ? 'now' : n >= 5 || three || rise >= 3 && n >= 4 || worry ? 'hour' : 'round'
     if (off[key]) key = D.fall_back.find(o => !off[o])
     const top = P.filter(x => x[1]).sort((a, b) => b[1] - a[1]).map(x => x[0].toLowerCase()), times = [...p.times_past, '4 am']
     const head = { now: 'See now', hour: 'See within the hour', measure: 'Take the readings first', round: comfort ? 'Ask if she is comfortable' : 'Next round is fine' }[key].replace('she is', p.sex === 'F' ? 'she is' : 'he is')
-    const say = blank ? `No full set of readings since ${p.times_past.at(-1)}. Nobody knows how this person is.` : comfort ? 'Comfort care only. The number doesn’t lead here.' : key === 'now' ? (rise >= 3 ? `Score ${n}, up from ${n - rise} in the last 12 hours.${worry ? ' The nurse is worried.' : ''}` : worry ? `Score ${n}, and the nurse is worried.` : `Score ${n}. Seven or more needs someone now.`)
+    const say = blank ? `No full set of readings since ${p.times_past.at(-1)}. Nobody knows how this person is.` : comfort ? 'Comfort care only. The number doesn’t lead here.' : key === 'now' ? (rise >= 3 ? `Score ${n}, up from ${n - rise} in the last 12 hours.${worry ? ' The nurse is worried.' : ''}` : worry ? `Score ${n}, and the nurse is worried.` : steady && seen ? `Score ${n}. Steady all night and already seen. Seven or more still needs someone now, unless a senior doctor has written another plan for this patient.` : `Score ${n}. Seven or more needs someone now.`)
       : key === 'hour' ? (steady && seen ? `Score ${n}, but steady all night, and a doctor has seen it.` : `Score ${n}.${three ? ' One reading is far out of range.' : ''}${rise >= 3 ? ` Up ${rise} in 12 hours.` : ''}${worry ? ' The nurse is worried.' : ''}`) : `Score ${n}${rise < 0 || n < past.at(-1) ? `, down from ${past.at(-1)}` : ', and not climbing'}.`
     return {
       key, head, say, n, past, tone: key === 'now' ? 'now' : key === 'measure' ? 'ask' : key === 'round' ? 'wait' : '', settled: key === 'now' || comfort ? ['nurse is worried', 'breathing rate', 'heart rate', 'temperature', 'oxygen', 'systolic pressure'] : ['heart rate', 'temperature', 'oxygen', 'systolic pressure'],
       chip: D.options[key].name, short: blank ? `Nothing since ${p.times_past.at(-1)}` : comfort ? 'Comfort care only' : rise >= 3 ? `Up ${rise} in 12 hours${worry ? ', nurse worried' : ''}` : steady ? 'High, but steady all night' : n < past.at(-1) ? 'Getting better' : worry ? 'Nurse is worried' : 'Steady',
-      rank: { now: 300, measure: 200, hour: 100, round: 0 }[key] + (comfort ? 15 : n || 0), working: [5, 7, 12, 3, 20, ...past, rise, 4, 15, 30],
+      rank: { now: 300, measure: 200, hour: 100, round: 0 }[key] + (comfort ? 15 : n || 0) - (key === 'now' && steady && seen ? 20 : 0), working: [5, 7, 12, 3, 20, ...past, rise, 4, 15, 30],
       pic: { type: 'line', title: 'Early warning score, last 12 hours', x: times, y: [...past, n], lines: [{ at: 7, label: '7: someone now', small: '7: now' }, { at: 5, on: true, label: '5: within the hour', small: '5: hour' }], note: blank ? 'The last point is missing, and a gap is never read as good news.' : top.length ? `Most of it comes from ${top.slice(0, 3).join(', ')}.` : 'Every reading is in range.' },
       checks: [
         ['Score', blank ? 'ask' : n >= 5 ? 'hot' : 'ok', blank ? 'Can’t be worked out.' : `${n} of 20.${top.length ? ` ${top.slice(0, 3).map((t, i) => (i ? t : t[0].toUpperCase() + t.slice(1))).join(', ')}.` : ''}`],

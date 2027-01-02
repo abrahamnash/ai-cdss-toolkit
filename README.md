@@ -8,7 +8,7 @@
 
 **Clinical AI for the decisions physicians make. Open code that turns one decision into one tested tool. The clinician decides.**
 
-> **Research only. No clinician has reviewed it. Never use it for patient care.**
+> **Research only. An open first draft, not yet reviewed by clinicians. Never use it for patient care.**
 
 *AI-CDSS* means AI clinical decision support system: software that helps with a decision. This is the code behind the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas).
 

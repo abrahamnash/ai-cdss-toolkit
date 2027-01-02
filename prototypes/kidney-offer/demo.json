@@ -3,6 +3,7 @@
  "level": "informs",
  "atlas": "nephro-023",
  "about": "A kidney offer at 2 am: take it for this patient, or wait? A demonstration on made-up patients, with a made-up model.",
+ "not_for": "Any real offer: every rate in the model is made up. Children, living donors, two-kidney or kidney-with-pancreas offers, and donors with hepatitis C. The donor score is the US one. Canadian programmes allocate in their own way.",
  "question": "A kidney is offered. Take it, or wait?",
  "where": "Transplant doctor’s phone",
  "when": "2:05 am",

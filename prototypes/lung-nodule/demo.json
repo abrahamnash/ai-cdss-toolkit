@@ -3,6 +3,7 @@
  "level": "recommends",
  "atlas": "primar-028",
  "about": "A lung nodule on a scan from six months ago, with no follow-up booked. A demonstration on made-up patients.",
+ "not_for": "Nodules found by a lung screening programme, which follow that programme’s own rules. More than one nodule. People under 35, with cancer before or with weak immunity are sent to the lung clinic with no timetable.",
  "question": "The scan saw something. Did anyone act?",
  "where": "Follow-up desk",
  "when": "Monday, 9 am",

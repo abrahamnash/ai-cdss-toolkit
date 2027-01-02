@@ -45,6 +45,7 @@ CASES = [
     ("right-bed", "moreau", {"oxygen ratio": 251}, "ward", "251 does not"),
     ("right-bed", "moreau", {"platelets": 250, "needs a drug to hold pressure": 1}, "icu", "one major sign is enough"),
     ("right-bed", "moreau", {"wants intensive care": 0}, "ward", "the person said no to intensive care"),
+    ("right-bed", "okoro", {"on a breathing machine": 1}, "icu", "a breathing machine is the second major sign"),
     ("right-bed", "okoro", {"someone at home": 1, "keeps tablets down": 1}, "home", "low score, and home is safe"),
     ("right-bed", "okoro", {"someone at home": 0}, "ward", "nobody at home"),
     ("right-bed", "okoro", {"oxygen": 91}, "ward", "low score, but needs oxygen"),
@@ -54,7 +55,12 @@ CASES = [
     ("blood", "brandt", {"hemoglobin": 7.0}, "wait", "7.0 is not under 7"),
     ("blood", "brandt", {"hemoglobin": 6.9}, "give", "under 7"),
     ("blood", "brandt", {"heart disease": 1}, "give", "under 8 with heart disease"),
-    ("blood", "brandt", {"heart attack this week": 1, "hemoglobin": 9.5}, "give", "under 10 after a heart attack"),
+    ("blood", "brandt", {"heart attack this week": 1, "hemoglobin": 9.5}, "ask", "8 to under 10 after a heart attack: the one large trial did not settle it, so a senior doctor decides"),
+    ("blood", "brandt", {"heart attack this week": 1, "hemoglobin": 7.9}, "give", "under 8 after a heart attack"),
+    ("blood", "brandt", {"heart attack this week": 1, "hemoglobin": 10}, "wait", "10 or more after a heart attack"),
+    ("blood", "brandt", {"hemoglobin": 9, "heart rate": 118}, "ask", "a fast heart alone, above the line, is not a reason for blood"),
+    ("blood", "brandt", {"hemoglobin": 9, "chest pain or breathless at rest": 1}, "ask", "symptoms alone, above the line: examine first"),
+    ("blood", "brandt", {"hemoglobin": 9, "heart rate": 118, "chest pain or breathless at rest": 1}, "urgent", "two signs of trouble"),
     ("blood", "brandt", {"hemoglobin": 5.7}, "urgent", "a fall of 2 since yesterday is bleeding until shown otherwise"),
     ("blood", "silva", {"hemoglobin": 8.0}, "wait", "8.0 is not under 8"),
     ("blood", "silva", {"accepts blood": 0}, "find", "the person does not accept blood"),
@@ -68,7 +74,8 @@ CASES = [
     ("ward-watch", "bello", {}, "now", "5 and climbing, nurse worried"),
     ("ward-watch", "bello", {"nurse is worried": 0}, "now", "climbing is enough"),
     ("ward-watch", "kowalczyk", {}, "hour", "6, but steady and seen"),
-    ("ward-watch", "kowalczyk", {"oxygen goal 88 to 92": 0}, "hour", "9 on the usual scale, still steady and seen"),
+    ("ward-watch", "kowalczyk", {"oxygen goal 88 to 92": 0}, "now", "9 on the usual scale: seven or more is never lowered by being steady and seen"),
+    ("ward-watch", "osei", {"temperature": None}, "measure", "one missing reading: no score is made up"),
     ("ward-watch", "kowalczyk", {"oxygen goal 88 to 92": 0, "seen by a doctor at this score": 0}, "now", "9, and nobody has seen it"),
     ("ward-watch", "delacroix", {}, "measure", "no readings"),
     ("ward-watch", "osei", {"oxygen": 84}, "now", "dangerous oxygen, by the safety rule"),
@@ -101,6 +108,13 @@ CASES = [
     ("referrals", "hughes", {}, "test", "the test was never done"),
     ("referrals", "hughes", {"stool blood test": 26}, "month", "the test moved him up"),
     ("referrals", "novak2", {}, "advice", "no warning signs, normal test"),
+    ("referrals", "idris", {"trouble swallowing": 1}, "month", "trouble swallowing alone is never answered in writing"),
+    ("referrals", "novak2", {"close relative with bowel cancer": 1}, "month", "bowel symptoms and a close relative with bowel cancer"),
+    ("referrals", "carter", {}, "week", "4 bloody stools a day, heart rate 84"),
+    ("referrals", "carter", {"bloody stools a day": 7, "heart rate": 96}, "today", "six or more bloody stools with a fast heart: severe colitis"),
+    ("referrals", "carter", {"bloody stools a day": 7}, "week", "six or more, but no fever, fast heart or low hemoglobin"),
+    ("referrals", "carter", {"bloody stools a day": 6, "hemoglobin": 10.4}, "today", "six with hemoglobin under 10.5"),
+    ("referrals", "lefevre", {}, "week", "painless yellow skin: within the Canadian two weeks"),
     ("kidney-offer", "fonseca", {}, "accept", "older, diabetes, years on dialysis"),
     ("kidney-offer", "fonseca", {"blood group fits": 0}, "wait", "never across this blood group"),
     ("kidney-offer", "fonseca", {"ill today": 1}, "wait", "infection tonight"),
@@ -177,6 +191,27 @@ def test_words_only_repeat_what_is_known(d):
 def test_lists(d):
     for p, r in zip(DATA[d]["patients"], run([{"demo": d, "patient": p["id"], "change": {}, "list": True} for p in DATA[d]["patients"]])):
         assert len(r["row"]) == len(DATA[d]["columns"]) and r["list"]["open"] in [q["id"] for q in DATA[d]["patients"]] and r["chip"] and r["short"]
+
+
+def test_what_the_critique_fixed():
+    """One line for each fault found when five kinds of reader went through every screen (2 January 2027)."""
+    si = lambda *a: run([{"engine": "si", "with": list(a)}])[0]
+    assert si(7.5, "g/dL") == [75, "g/L"] and si(98.6, "°F") == [37, "°C"] and si(20, "mg/dL", "Blood urea nitrogen") == [7.1, "mmol/L as urea"] and si(1, "mg/dL", "Creatinine")[1] == "µmol/L" and si(5, "mm") is None
+    for d, D in DATA.items():                                                                                         # sources, limits and units are on every screen
+        page = (HERE / d / "index.html").read_text(encoding="utf-8"); assert len(D["not_for"]) > 40 and "What it leans on" in page and "SI units in brackets" in page
+        for f in list(D["facts"].values()) + [r for p in D["patients"] for r in p.get("results", [])]: assert f.get("unit") not in ("K/µL", "ng/mL", "pg/mL"), (d, f)
+    r = say("blood", "brandt", heart_attack_this_week=1, hemoglobin=9.5); assert r["tone"] == "ask" and "did not settle" in r["say"] and "senior" in r["head"]
+    r = say("ward-watch", "kowalczyk", oxygen_goal_88_to_92=0); assert r["n"] == 9 and r["key"] == "now" and "still needs someone now" in r["say"]
+    climbing = say("ward-watch", "bello"); assert climbing["n"] < r["n"] and climbing["rank"] > r["rank"]            # the climbing patient is still listed first
+    r = say("lung-nodule", "singh", has_smoked=1); assert r["key"] == "close" and r["tone"] == "ask" and "12 months" in r["head"] and "12 months" in r["say"]
+    assert say("lung-nodule", "singh")["head"] == "Nothing more to do. Close it"
+    for p in ("fonseca", "lowe", "grant"): assert "made-up model" in say("kidney-offer", p)["head"]                   # no headline may sound like a finding
+    assert "we think" not in json.dumps(say("kidney-offer", "fonseca")["words"]) and "we think" not in json.dumps(say("kidney-offer", "lowe")["words"]).lower()
+    r = say("asthma-injection", "keller", inhaler_refills=90, would_like_fewer_injections=1); assert "decide" in r["head"] and r["tone"] != "now" and any("approved schedule" in x for x in r["options"]["space"]["against"])
+    assert any("Ontario" in x for x in say("leaving", "adeyemi")["options"]["visit"]["against"]) and not any("Ontario" in x for x in say("leaving", "chen")["options"]["visit"]["against"])
+    r = say("referrals", "lefevre"); assert "emergency department the same day" in r["words"]["Family doctor"]
+    r = say("referrals", "carter", bloody_stools_a_day=None); assert [m["fact"] for m in r["missing"]] == ["bloody stools a day"]
+    assert say("referrals", "idris", trouble_swallowing=1)["say"].startswith("Trouble swallowing")
 
 
 def test_kidney_model_points_the_way_studies_do():

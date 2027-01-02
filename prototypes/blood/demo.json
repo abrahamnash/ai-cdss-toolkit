@@ -1,11 +1,12 @@
 {
  "name": "Blood or Wait", "level": "recommends", "atlas": "emerge-102",
  "about": "A stable ward patient with a falling hemoglobin: give blood, or wait? A demonstration on made-up patients.",
+ "not_for": "Fast bleeding or unstable patients, heart surgery, cancer and blood disorders, brain injury, pregnancy, children, sickle cell disease and people on regular transfusion. Their thresholds differ.",
  "question": "Give blood, or wait?",
  "where": "Medical ward", "when": "8:20 am",
  "moment": "The morning count is back, and it has dropped again. The resident is about to order blood.",
  "start": "brandt",
- "options": {"wait": {"name": "Wait and count again", "button": "Wait, and count again tomorrow"}, "give": {"name": "Give blood", "button": "Ask for blood"}, "urgent": {"name": "Treat as bleeding", "button": "Treat as bleeding"}, "find": {"name": "Treat without blood", "button": "Plan care without blood"}},
+ "options": {"ask": {"name": "Senior doctor decides", "button": "Examine, and call the senior doctor"}, "wait": {"name": "Wait and count again", "button": "Wait, and count again tomorrow"}, "give": {"name": "Give blood", "button": "Ask for blood"}, "urgent": {"name": "Treat as bleeding", "button": "Treat as bleeding"}, "find": {"name": "Treat without blood", "button": "Plan care without blood"}},
  "fall_back": ["find", "wait", "urgent", "give"],
  "never_if": [{"if": "accepts blood = no", "never": "give", "because": "This person has said no to blood."}],
  "reasons": ["Symptoms the record doesn’t show", "Surgery is planned", "The patient’s own wish", "A senior doctor advised it"],
@@ -40,8 +41,8 @@
    "results": [
     {"test": "Hemoglobin", "unit": "g/dL", "low": 13, "high": 17.5, "fact": "hemoglobin", "v": [8.4, 7.9, 7.7, 7.5]},
     {"test": "Red cell size (MCV)", "unit": "fL", "low": 80, "high": 100, "v": [84, 83, 83, 82]},
-    {"test": "Platelets", "unit": "K/µL", "low": 150, "high": 400, "v": [398, 412, 405, 391]},
-    {"test": "White cells", "unit": "K/µL", "low": 4, "high": 11, "v": [13.8, 12.1, 10.9, 10.2]},
+    {"test": "Platelets", "unit": "×10⁹/L", "low": 150, "high": 400, "v": [398, 412, 405, 391]},
+    {"test": "White cells", "unit": "×10⁹/L", "low": 4, "high": 11, "v": [13.8, 12.1, 10.9, 10.2]},
     {"test": "C-reactive protein", "unit": "mg/L", "high": 5, "v": [148, 117, 92, 71]},
     {"test": "Creatinine", "unit": "mg/dL", "low": 0.7, "high": 1.3, "v": [1.1, 1, 1, 1]}
    ],
@@ -55,7 +56,7 @@
    "times": ["Jan 9", "Jan 10", "Jan 11", "Today, 6:15 am"],
    "results": [
     {"test": "Hemoglobin", "unit": "g/dL", "low": 12, "high": 16, "fact": "hemoglobin", "v": [11.2, 9, 8.3, 7.6]},
-    {"test": "Platelets", "unit": "K/µL", "low": 150, "high": 400, "v": [244, 201, 219, 238]},
+    {"test": "Platelets", "unit": "×10⁹/L", "low": 150, "high": 400, "v": [244, 201, 219, 238]},
     {"test": "Creatinine", "unit": "mg/dL", "low": 0.5, "high": 1.1, "v": [1, 1.1, 1.2, 1.1]},
     {"test": "Troponin T", "unit": "ng/L", "high": 14, "v": [12, null, null, 13]}
    ],
@@ -71,7 +72,7 @@
     {"test": "Hemoglobin", "unit": "g/dL", "low": 13, "high": 17.5, "fact": "hemoglobin", "v": [11.4, 11.1, 8.6]},
     {"test": "Blood urea nitrogen", "unit": "mg/dL", "low": 7, "high": 20, "v": [16, 19, 42]},
     {"test": "Creatinine", "unit": "mg/dL", "low": 0.7, "high": 1.3, "v": [0.9, 0.9, 1]},
-    {"test": "Platelets", "unit": "K/µL", "low": 150, "high": 400, "v": [255, 249, 262]}
+    {"test": "Platelets", "unit": "×10⁹/L", "low": 150, "high": 400, "v": [255, 249, 262]}
    ],
    "reports": [],
    "notes": [{"title": "Nurse note", "when": "today, 7:55 am", "by": "ward nurse", "text": "Large black sticky stool at 7:30. Says he feels lightheaded. Pulse up."}]}

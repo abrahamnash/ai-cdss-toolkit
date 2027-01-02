@@ -3,6 +3,7 @@
  "level": "recommends",
  "atlas": "allerg-238",
  "about": "Severe asthma, well for over a year on a costly injection: keep it, space it out, or stop? A demonstration on made-up patients.",
+ "not_for": "Other asthma injections (omalizumab, dupilumab, tezepelumab), children, pregnancy, and people who take the injection for another illness. A longer gap is outside the schedule these drugs were approved with.",
  "question": "Well for a year. Keep the injection?",
  "where": "Severe asthma clinic",
  "when": "10:30 am",

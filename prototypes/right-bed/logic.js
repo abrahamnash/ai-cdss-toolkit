@@ -3,6 +3,7 @@
    Two counts, kept apart because they answer different questions.
    1. CURB-65: how likely is death within 30 days? Low counts can often go home.
    2. The signs of severe pneumonia (ATS/IDSA): three or more of nine, or a major sign, means intensive care or close watching.
+      The two major signs are a drug to hold blood pressure up, and a breathing machine.
    CURB-65 leaves out oxygen, so a young person can score low and still need intensive care. That gap is what this tool is for.
    Then the things no score holds: oxygen need, keeping tablets down, someone at home, and what the person wants. */
 const Logic = (E, D) => {
@@ -15,7 +16,7 @@ const Logic = (E, D) => {
   }
 
   function decide(f, p, off) {
-    const k = counts(f), major = f['needs a drug to hold pressure'] === 1, severe = major || k.s >= 3, maybe = !severe && k.blank && k.s === 2
+    const k = counts(f), vent = f['on a breathing machine'] === 1, major = f['needs a drug to hold pressure'] === 1 || vent, severe = major || k.s >= 3, maybe = !severe && k.blank && k.s === 2
     const low = f.oxygen < 92, tablets = f['keeps tablets down'], home = f['someone at home'], stay = low || tablets === 0 || home === 0
     let key = severe ? 'icu' : k.c >= 2 || stay || k.s === 2 ? 'ward' : 'home', tone = severe ? 'now' : key === 'home' ? 'wait' : ''
     if (severe && f['wants intensive care'] === 0) key = 'ward'
@@ -25,7 +26,7 @@ const Logic = (E, D) => {
     const head = key === 'icu' ? 'Intensive care tonight' : severe ? 'Ward, with full ward care' : maybe ? 'Ward for now. Send a blood gas' : key === 'ward' ? 'A ward bed' : home == null || tablets == null ? 'Could go home, if two things are true' : 'Home, with a check in two days'
     if (head.startsWith('Could')) tone = 'ask'
     if (maybe) tone = 'ask'
-    const say = key === 'icu' ? `${major ? 'Blood pressure needs a drug to hold it up.' : `${k.s} signs of severe pneumonia. Three is the line.`}${k.c < 3 ? ` The usual score is only ${k.c} of 5, and it doesn’t count oxygen.` : ''}`
+    const say = key === 'icu' ? `${vent ? 'Already on a breathing machine.' : major ? 'Blood pressure needs a drug to hold it up.' : `${k.s} signs of severe pneumonia. Three is the line.`}${k.c < 3 ? ` The usual score is only ${k.c} of 5, and it doesn’t count oxygen.` : ''}`
       : severe ? 'The pneumonia is severe, but this person does not want intensive care.'
       : maybe ? 'Two signs of severe pneumonia, and the blood gas could be the third.'
       : key === 'ward' ? (k.c >= 2 ? `The usual score is ${k.c} of 5, which is too high for home. ${k.s} ${k.s === 1 ? 'sign' : 'signs'} of severe pneumonia, under the line of three.` : low ? `The usual score is low, but oxygen is ${f.oxygen}% and that needs a bed.` : tablets === 0 ? 'The usual score is low, but tablets won’t stay down.' : home === 0 ? 'The usual score is low, but nobody is at home tonight.' : 'Two signs of severe pneumonia. One more would mean intensive care.')

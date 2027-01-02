@@ -6,7 +6,7 @@
       visit: the illness needs eyes on it within days, and the risk is raised
       pharmacist: the medicines changed a lot, or one of them is easy to get wrong
       call: neither, but the illness is one that often returns
-   Trials in heart failure back home visits most. A phone call or a pharmacist alone has weaker evidence there, and the screen says so. */
+   Pooled trials in heart failure back home visits most. A later trial in Ontario (PACT-HF) found no fewer returns or deaths, and the screen says that too. A phone call or a pharmacist alone has weaker evidence there, and the screen says so. */
 const Logic = (E, D) => {
   const score = f => [['Hemoglobin under 12', f.hemoglobin < 12, 1], ['Leaving a cancer ward', f['cancer ward'] === 1, 2], ['Sodium under 135', f.sodium < 135, 1], ['Had a procedure', f['had a procedure'] === 1, 1], ['Came in as an emergency', f['came as an emergency'] === 1, 1],
     ['Stays in the past year', f['stays in the past year'] > 1, f['stays in the past year'] > 5 ? 5 : 2], ['Five days or more', f['days in hospital'] >= 5, 2]]
@@ -32,7 +32,7 @@ const Logic = (E, D) => {
         ['At home', alone ? 'hot' : 'ok', alone ? 'Lives alone.' : 'Someone is there.']
       ],
       options: {
-        visit: { for: [hf ? 'In heart failure trials, nurse home visits cut returns and deaths more than any other kind of help.' : copd ? 'Someone sees the breathing, the inhalers and the home.' : 'Someone sees how things really are at home.', ...(alone ? ['Nobody else is there to notice a change.'] : [])], against: [f['visits left this week'] < 1 ? 'No visits are left this week.' : `${f['visits left this week']} visits left this week, so each one has to count.`, ...(needs.visit ? [] : ['The risk here is not high enough to put this person first.'])] },
+        visit: { for: [hf ? 'In heart failure trials, nurse home visits cut returns and deaths more than any other kind of help.' : copd ? 'Someone sees the breathing, the inhalers and the home.' : 'Someone sees how things really are at home.', ...(alone ? ['Nobody else is there to notice a change.'] : [])], against: [f['visits left this week'] < 1 ? 'No visits are left this week.' : `${f['visits left this week']} visits left this week, so each one has to count.`, ...(hf ? ['In a trial in ten Ontario hospitals, a package that included nurse home visits for people at high risk did not cut returns or deaths.'] : []), ...(needs.visit ? [] : ['The risk here is not high enough to put this person first.'])] },
         pharmacist: { for: [meds ? `${f['medicines changed']} changes to explain before the bag is packed.` : 'A last check of the list never hurts.', 'In one trial, a pharmacist who reviewed, explained and followed up cut returns.'], against: ['By itself, it did not cut returns in heart failure trials.'] },
         call: { for: ['Quick, and catches trouble early: weight up, no tablets, no ride to clinic.'], against: ['Weaker evidence. A call alone did not clearly cut returns in heart failure.', ...(needs.visit ? ['This person’s risk asks for more than a call.'] : [])] },
         usual: { for: [key === 'usual' ? 'Low risk, and no clear gap to fill.' : 'Leaves visits for others.'], against: [key === 'usual' ? 'The score misses things. If something feels wrong, trust that.' : hot ? `${f['main illness']} often brings people back within weeks.` : 'There is something here to fix first.'] },

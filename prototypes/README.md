@@ -47,3 +47,5 @@ python -m pytest prototypes -q        (needs Node)
 To add one: copy a folder, change `demo.json` and `logic.js`, build, then add a row here and a few cases to the tests. A safety rule is one line in `demo.json`, such as `{"if": "oxygen < 90", "never": "home", "because": "Oxygen is too low to leave hospital."}`, and it outranks everything else.
 
 Found something clinically wrong? Please [open an issue](https://github.com/abrahamnash/ai-cdss-toolkit/issues). That is the most useful thing anyone can do here.
+
+**Are you a clinician?** [These short questions](QUESTIONS.md) are sorted by specialty. Each takes under a minute, and each one would make a tool safer.

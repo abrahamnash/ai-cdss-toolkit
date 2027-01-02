@@ -3,6 +3,7 @@
  "level": "informs",
  "atlas": "geriat-061",
  "about": "A person with advanced illness is admitted again: is it time for a talk about what matters to them? A demonstration on made-up patients.",
+ "not_for": "Decisions about treatment today. Those need consent from the person, or from whoever decides for them by law. Children. A crisis, where the team at the bedside decides.",
  "question": "Is it time to ask what matters?",
  "where": "Medical ward",
  "when": "9:10 am, on the round",
@@ -448,7 +449,7 @@
     },
     {
      "test": "White cells",
-     "unit": "K/µL",
+     "unit": "×10⁹/L",
      "low": 4,
      "high": 11,
      "v": [

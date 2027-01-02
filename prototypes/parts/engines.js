@@ -4,7 +4,8 @@
    changed    cdss.HasItChanged     is this change bigger than chance?
    trend      cdss.GettingWorse     which way is this number heading?
    weigh      cdss.WeighItTogether  which option costs this person least, by what they mind most?
-   flips      after cdss.Explainer.counterfactual: the smallest single change that gives another answer */
+   flips      after cdss.Explainer.counterfactual: the smallest single change that gives another answer
+   si         the same result in SI units, as most Canadian and European laboratories report it. For showing only: the rules run on the record's own units */
 const Engines = {
   /* "age >= 65 and platelets < 50" as [[fact, sign, number]]. Read, never run. */
   parse(text, names) {
@@ -60,6 +61,13 @@ const Engines = {
       if (hit !== undefined) out.push({ fact: d.name, from: was, to: hit, then: answer({ ...f, [d.name]: hit }), far: d.type === 'number' ? Math.abs(hit - was) / (d.max - d.min) : .2 })
     }
     return out.sort((a, b) => a.far - b.far)
+  },
+  /* si(7.5, 'g/dL') -> [75, 'g/L']. Blank when the unit is already SI, or when we don't know the test well enough to convert it. */
+  si(v, unit, name = '') {
+    const n = name.toLowerCase(), r = unit === '°F' ? ['°C', x => (x - 32) / 1.8] : unit === 'g/dL' ? ['g/L', x => x * 10] : unit === 'lb' ? ['kg', x => x * .4536] : unit === '/µL' ? ['×10⁹/L', x => x / 1000]
+      : unit === 'mg/dL' ? (/creatinine/.test(n) ? ['µmol/L', x => x * 88.4] : /urea/.test(n) ? ['mmol/L as urea', x => x * .357] : /bilirubin/.test(n) ? ['µmol/L', x => x * 17.1] : null) : null
+    if (!r || typeof v !== 'number') return null
+    const y = r[1](v), a = Math.abs(y); return [+y.toFixed(a >= 100 ? 0 : a >= 1 ? 1 : 2), r[0]]
   },
   tidy(v, step) { return +(Math.round(v / step) * step).toFixed(3) }
 }
