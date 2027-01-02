@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Our AI-CDSS tools</title>
+<meta name="description" content="Open AI clinical decision support tools, each for one decision, and how far each has got.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#12151a);--ink:light-dark(#1b1a18,#efece5);--soft:light-dark(#5c5850,#aeb0b3);--line:light-dark(#d9d4c8,#343a43);--panel:light-dark(#f1ede4,#1b2027);--yes:light-dark(#2a78d6,#5b9ff0);--ask:light-dark(#b9b2a3,#59616c);--no:light-dark(#c2392b,#e25577)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.06;margin:0;text-wrap:balance;letter-spacing:-.012em}h1{font-size:clamp(36px,5vw,60px)}h2{font-size:clamp(30px,3.6vw,44px)}
+p{margin:0;max-width:64ch}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}button,select,input{font:inherit;color:inherit}button{cursor:pointer}
+.in{max-width:1240px;margin:auto;padding:0 max(16px,4vw)}.soft{color:var(--soft)}:focus-visible{outline:3px solid var(--yes);outline-offset:3px}[hidden]{display:none!important}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--ask);flex:none}.dot.y{background:var(--yes)}.dot.n{background:none;border:3px solid var(--no)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+nav{padding:16px 0;font-size:15px}nav .in{display:flex;flex-wrap:wrap;gap:4px 24px}nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+main{padding:clamp(20px,3vw,44px) 0 72px}main>.in>p{margin-top:16px;font-size:19px}.pj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:34px}.pj section{border-top:2px solid var(--ink);padding:22px 0 40px}.pj h2{font-size:clamp(28px,3vw,38px)}.pj p{margin-top:10px}.pj .q{font-size:20px}.pj a{display:inline-flex;align-items:center;min-height:44px;margin-right:22px;font-weight:600}
+@media(max-width:760px){.pj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<nav aria-label="Project"><div class="in"><a href="../explore/index.html">AI-CDSS toolkit</a><a href="../matches/index.html">What exists</a><a href="../open-data/catalog/index.html">Open data</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/">Decision Atlas</a></div></nav>
+<main><div class="in"><h1>One tool for one decision</h1><p>Each tool helps with a single choice, shows its reasons, and leaves the decision to the doctor. All are for research only, never for patient care.</p><div class="pj"><section><h2>Drip to tablet</h2><p class="q">Who could switch from antibiotics by drip to tablets today?</p><p class="soft">Working prototype. Tested on 50 real, anonymous people.</p><p><a href="https://abrahamnash.github.io/iv-to-oral-cdss/">Try it</a><a href="https://github.com/abrahamnash/iv-to-oral-cdss">See the code</a></p></section><section><h2>Gaucher bone</h2><p class="q">Is this bone getting worse, and what could come next?</p><p class="soft">Working prototype. Runs on four example patients.</p><p><a href="https://abrahamnash.github.io/gaucher-cdss/">Try it</a><a href="https://github.com/abrahamnash/gaucher-cdss">See the code</a></p></section><section><h2>First antibiotic</h2><p class="q">Which antibiotic to start with, before the lab knows?</p><p class="soft">Plan. Three large open datasets are ready.</p><p><a href="https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/projects/first-antibiotic">Read the plan</a></p></section><section><h2>Surgery scheduling</h2><p class="q">Who goes to the operating room next?</p><p class="soft">Plan. Starts with a made-up hospital.</p><p><a href="https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/projects/surgery-scheduling">Read the plan</a></p></section></div></div></main></body></html>

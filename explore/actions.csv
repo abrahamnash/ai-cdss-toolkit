@@ -206,7 +206,7 @@ allerg-049,Is another test worth it?
 allerg-218,Is another test worth it?
 allerg-219,Which treatment?
 allerg-220,Which treatment?
-allerg-069,"How much, when, how long?"
+allerg-069,Which treatment?
 allerg-221,Which treatment?
 allerg-050,"How much, when, how long?"
 allerg-222,"How much, when, how long?"
@@ -247,6 +247,26 @@ allerg-060,Which treatment?
 allerg-246,Which treatment?
 allerg-247,Which treatment?
 allerg-248,Which treatment?
+allerg-249,"Where, and how fast?"
+allerg-250,"Where, and how fast?"
+allerg-251,Which treatment?
+allerg-252,Is another test worth it?
+allerg-253,"How much, when, how long?"
+allerg-254,"Where, and how fast?"
+allerg-255,Which treatment?
+allerg-256,"Where, and how fast?"
+allerg-257,"How much, when, how long?"
+allerg-258,"Where, and how fast?"
+allerg-259,"Where, and how fast?"
+allerg-260,"Where, and how fast?"
+allerg-261,"Where, and how fast?"
+allerg-262,"Where, and how fast?"
+allerg-263,Which treatment?
+allerg-264,Which treatment?
+allerg-265,"How much, when, how long?"
+allerg-266,Is another test worth it?
+allerg-267,Which treatment?
+allerg-268,"Where, and how fast?"
 anesth-067,Is another test worth it?
 anesth-001,Which treatment?
 anesth-068,Which treatment?
@@ -497,6 +517,27 @@ anesth-247,Which treatment?
 anesth-248,Which treatment?
 anesth-249,Which treatment?
 anesth-250,Which treatment?
+anesth-251,Which treatment?
+anesth-252,Which treatment?
+anesth-253,"Where, and how fast?"
+anesth-254,"Where, and how fast?"
+anesth-255,"Where, and how fast?"
+anesth-256,"Where, and how fast?"
+anesth-257,Something else
+anesth-258,Is another test worth it?
+anesth-259,"Where, and how fast?"
+anesth-260,Is another test worth it?
+anesth-261,Which treatment?
+anesth-262,What is wrong?
+anesth-263,Which treatment?
+anesth-264,Which treatment?
+anesth-265,Which treatment?
+anesth-266,"How much, when, how long?"
+anesth-267,Which treatment?
+anesth-268,"Where, and how fast?"
+anesth-269,Which treatment?
+anesth-270,Which treatment?
+anesth-271,Which treatment?
 cardio-001,What is wrong?
 cardio-143,Is another test worth it?
 cardio-017,Is another test worth it?
@@ -669,7 +710,6 @@ cardio-244,Is another test worth it?
 cardio-071,"Where, and how fast?"
 cardio-245,Is another test worth it?
 cardio-246,"How much, when, how long?"
-cardio-247,"Where, and how fast?"
 cardio-248,"Where, and how fast?"
 cardio-249,Is another test worth it?
 cardio-250,Is another test worth it?
@@ -872,6 +912,28 @@ cardio-132,Is another test worth it?
 cardio-375,Is another test worth it?
 cardio-133,Which treatment?
 cardio-376,Which treatment?
+cardio-377,"Where, and how fast?"
+cardio-378,Which treatment?
+cardio-379,"Where, and how fast?"
+cardio-380,Which treatment?
+cardio-381,Which treatment?
+cardio-382,"How much, when, how long?"
+cardio-383,"How much, when, how long?"
+cardio-384,Which treatment?
+cardio-385,Which treatment?
+cardio-386,Which treatment?
+cardio-387,Is another test worth it?
+cardio-388,Is another test worth it?
+cardio-389,Which treatment?
+cardio-390,Which treatment?
+cardio-391,Which treatment?
+cardio-392,Which treatment?
+cardio-393,Which treatment?
+cardio-394,"How much, when, how long?"
+cardio-395,"Where, and how fast?"
+cardio-396,Something else
+cardio-397,"Where, and how fast?"
+cardio-398,Something else
 critic-069,Is another test worth it?
 critic-070,Which treatment?
 critic-071,"How much, when, how long?"
@@ -1112,6 +1174,30 @@ critic-243,Which treatment?
 critic-244,Which treatment?
 critic-051,Which treatment?
 critic-050,Which treatment?
+critic-245,Which treatment?
+critic-246,"Where, and how fast?"
+critic-247,"Where, and how fast?"
+critic-248,Which treatment?
+critic-249,"How much, when, how long?"
+critic-250,Is another test worth it?
+critic-251,Something else
+critic-252,"Where, and how fast?"
+critic-253,"Where, and how fast?"
+critic-254,"Where, and how fast?"
+critic-255,Something else
+critic-256,Which treatment?
+critic-257,Which treatment?
+critic-258,Which treatment?
+critic-259,Is another test worth it?
+critic-260,Something else
+critic-261,"Where, and how fast?"
+critic-262,"Where, and how fast?"
+critic-263,"Where, and how fast?"
+critic-264,"How much, when, how long?"
+critic-265,Which treatment?
+critic-266,"How much, when, how long?"
+critic-267,Which treatment?
+critic-268,"How much, when, how long?"
 dental-002,Which treatment?
 dental-076,Which treatment?
 dental-077,Which treatment?
@@ -1190,7 +1276,6 @@ dental-126,"How much, when, how long?"
 dental-127,Which treatment?
 dental-128,Which treatment?
 dental-129,Which treatment?
-dental-130,Is another test worth it?
 dental-025,"How much, when, how long?"
 dental-131,Which treatment?
 dental-175,Which treatment?
@@ -1363,6 +1448,29 @@ dental-252,"How much, when, how long?"
 dental-253,"How much, when, how long?"
 dental-254,Which treatment?
 dental-255,"Where, and how fast?"
+dental-256,Is another test worth it?
+dental-257,Which treatment?
+dental-258,"Where, and how fast?"
+dental-259,"Where, and how fast?"
+dental-260,"Where, and how fast?"
+dental-261,Which treatment?
+dental-262,"Where, and how fast?"
+dental-263,Which treatment?
+dental-264,"Where, and how fast?"
+dental-265,"Where, and how fast?"
+dental-266,Which treatment?
+dental-267,Which treatment?
+dental-268,Which treatment?
+dental-269,"How much, when, how long?"
+dental-270,Which treatment?
+dental-271,Which treatment?
+dental-272,Is another test worth it?
+dental-273,"Where, and how fast?"
+dental-274,Which treatment?
+dental-275,Which treatment?
+dental-276,Which treatment?
+dental-277,"How much, when, how long?"
+dental-278,"How much, when, how long?"
 dermat-069,Is another test worth it?
 dermat-070,Which treatment?
 dermat-071,Which treatment?
@@ -1580,7 +1688,6 @@ dermat-228,Which treatment?
 dermat-229,Which treatment?
 dermat-230,Which treatment?
 dermat-231,"How much, when, how long?"
-dermat-232,Which treatment?
 dermat-233,Which treatment?
 dermat-052,Is another test worth it?
 dermat-234,Is another test worth it?
@@ -1611,6 +1718,29 @@ dermat-251,Which treatment?
 dermat-252,Which treatment?
 dermat-253,"How much, when, how long?"
 dermat-254,"How much, when, how long?"
+dermat-255,Something else
+dermat-256,"Where, and how fast?"
+dermat-257,Is another test worth it?
+dermat-258,Which treatment?
+dermat-259,Which treatment?
+dermat-260,Is another test worth it?
+dermat-261,Which treatment?
+dermat-262,"Where, and how fast?"
+dermat-263,Which treatment?
+dermat-264,Which treatment?
+dermat-265,"Where, and how fast?"
+dermat-266,Which treatment?
+dermat-267,"Where, and how fast?"
+dermat-268,Is another test worth it?
+dermat-269,Is another test worth it?
+dermat-270,Is another test worth it?
+dermat-271,Which treatment?
+dermat-272,Which treatment?
+dermat-273,Which treatment?
+dermat-274,"How much, when, how long?"
+dermat-275,Which treatment?
+dermat-276,"How much, when, how long?"
+dermat-277,Is another test worth it?
 ear-072,"Where, and how fast?"
 ear-001,What is wrong?
 ear-073,Which treatment?
@@ -1862,6 +1992,28 @@ ear-249,Which treatment?
 ear-059,Which treatment?
 ear-250,"How much, when, how long?"
 ear-251,Is another test worth it?
+ear-252,Something else
+ear-253,"Where, and how fast?"
+ear-254,Which treatment?
+ear-255,Which treatment?
+ear-256,Which treatment?
+ear-257,Which treatment?
+ear-258,Which treatment?
+ear-259,"How much, when, how long?"
+ear-260,Which treatment?
+ear-261,Which treatment?
+ear-262,Is another test worth it?
+ear-263,Which treatment?
+ear-264,Which treatment?
+ear-265,Which treatment?
+ear-266,Which treatment?
+ear-267,Which treatment?
+ear-268,Is another test worth it?
+ear-269,What is wrong?
+ear-270,What is wrong?
+ear-271,What is wrong?
+ear-272,"Where, and how fast?"
+ear-273,"Where, and how fast?"
 emerge-138,Is another test worth it?
 emerge-001,Is another test worth it?
 emerge-139,Is another test worth it?
@@ -1991,7 +2143,7 @@ emerge-218,What is wrong?
 emerge-219,Which treatment?
 emerge-220,Which treatment?
 emerge-221,"Where, and how fast?"
-emerge-222,"How much, when, how long?"
+emerge-222,Something else
 emerge-223,Which treatment?
 emerge-224,Which treatment?
 emerge-225,Which treatment?
@@ -2239,6 +2391,25 @@ emerge-377,Is another test worth it?
 emerge-122,"How much, when, how long?"
 emerge-378,Which treatment?
 emerge-379,Which treatment?
+emerge-380,"Where, and how fast?"
+emerge-381,"Where, and how fast?"
+emerge-382,"Where, and how fast?"
+emerge-383,"Where, and how fast?"
+emerge-384,"Where, and how fast?"
+emerge-385,"Where, and how fast?"
+emerge-386,"Where, and how fast?"
+emerge-387,"Where, and how fast?"
+emerge-388,"Where, and how fast?"
+emerge-389,Is another test worth it?
+emerge-390,Is another test worth it?
+emerge-391,Is another test worth it?
+emerge-392,Is another test worth it?
+emerge-393,Something else
+emerge-394,Which treatment?
+emerge-395,"How much, when, how long?"
+emerge-396,"How much, when, how long?"
+emerge-397,Which treatment?
+emerge-398,Something else
 endocr-064,Is another test worth it?
 endocr-065,Which treatment?
 endocr-049,Which treatment?
@@ -2354,7 +2525,6 @@ endocr-153,"How much, when, how long?"
 endocr-055,Which treatment?
 endocr-154,Which treatment?
 endocr-155,Which treatment?
-endocr-156,Which treatment?
 endocr-018,"How much, when, how long?"
 endocr-157,"How much, when, how long?"
 endocr-158,Which treatment?
@@ -2435,7 +2605,6 @@ endocr-211,"How much, when, how long?"
 endocr-212,Which treatment?
 endocr-213,Which treatment?
 endocr-214,"How much, when, how long?"
-endocr-215,"How much, when, how long?"
 endocr-216,"How much, when, how long?"
 endocr-217,"Where, and how fast?"
 endocr-062,Which treatment?
@@ -2482,6 +2651,27 @@ endocr-241,Is another test worth it?
 endocr-242,"How much, when, how long?"
 endocr-243,"How much, when, how long?"
 endocr-244,Which treatment?
+endocr-245,Which treatment?
+endocr-246,"Where, and how fast?"
+endocr-247,Which treatment?
+endocr-248,"Where, and how fast?"
+endocr-249,Which treatment?
+endocr-250,"Where, and how fast?"
+endocr-251,Something else
+endocr-252,"Where, and how fast?"
+endocr-253,Which treatment?
+endocr-254,Something else
+endocr-255,Is another test worth it?
+endocr-256,Is another test worth it?
+endocr-257,"Where, and how fast?"
+endocr-258,Is another test worth it?
+endocr-259,Is another test worth it?
+endocr-260,"How much, when, how long?"
+endocr-261,Which treatment?
+endocr-262,Which treatment?
+endocr-263,Which treatment?
+endocr-264,"How much, when, how long?"
+endocr-265,"Where, and how fast?"
 gastro-070,Is another test worth it?
 gastro-071,Is another test worth it?
 gastro-001,What is wrong?
@@ -2553,7 +2743,6 @@ gastro-125,Is another test worth it?
 gastro-126,Is another test worth it?
 gastro-127,Is another test worth it?
 gastro-128,Which treatment?
-gastro-129,Which treatment?
 gastro-130,"Where, and how fast?"
 gastro-131,Which treatment?
 gastro-132,Which treatment?
@@ -2580,7 +2769,7 @@ gastro-055,"Where, and how fast?"
 gastro-146,Is another test worth it?
 gastro-015,"How much, when, how long?"
 gastro-147,Is another test worth it?
-gastro-148,"Where, and how fast?"
+gastro-148,Which treatment?
 gastro-149,What is wrong?
 gastro-150,Which treatment?
 gastro-151,Which treatment?
@@ -2606,7 +2795,7 @@ gastro-166,Which treatment?
 gastro-020,Something else
 gastro-019,"How much, when, how long?"
 gastro-167,"How much, when, how long?"
-gastro-168,"Where, and how fast?"
+gastro-168,"How much, when, how long?"
 gastro-169,Is another test worth it?
 gastro-170,Which treatment?
 gastro-021,Which treatment?
@@ -2724,7 +2913,6 @@ gastro-257,Which treatment?
 gastro-258,Which treatment?
 gastro-259,Which treatment?
 gastro-260,Which treatment?
-gastro-261,Which treatment?
 gastro-262,Is another test worth it?
 gastro-263,Is another test worth it?
 gastro-264,"Where, and how fast?"
@@ -2771,7 +2959,6 @@ gastro-297,"How much, when, how long?"
 gastro-046,Which treatment?
 gastro-298,"How much, when, how long?"
 gastro-299,Which treatment?
-gastro-300,"Where, and how fast?"
 gastro-048,Which treatment?
 gastro-067,"How much, when, how long?"
 gastro-047,"How much, when, how long?"
@@ -2789,6 +2976,27 @@ gastro-306,Which treatment?
 gastro-307,Which treatment?
 gastro-308,Which treatment?
 gastro-309,Is another test worth it?
+gastro-310,"Where, and how fast?"
+gastro-311,Which treatment?
+gastro-312,"Where, and how fast?"
+gastro-313,Is another test worth it?
+gastro-314,Is another test worth it?
+gastro-315,"Where, and how fast?"
+gastro-316,"Where, and how fast?"
+gastro-317,"Where, and how fast?"
+gastro-318,"How much, when, how long?"
+gastro-319,Is another test worth it?
+gastro-320,"Where, and how fast?"
+gastro-321,Is another test worth it?
+gastro-322,Is another test worth it?
+gastro-323,Is another test worth it?
+gastro-324,Which treatment?
+gastro-325,"How much, when, how long?"
+gastro-326,Which treatment?
+gastro-327,Which treatment?
+gastro-328,Which treatment?
+gastro-329,"Where, and how fast?"
+gastro-330,"Where, and how fast?"
 genera-069,Which treatment?
 genera-002,Which treatment?
 genera-001,Something else
@@ -2891,7 +3099,6 @@ genera-134,"How much, when, how long?"
 genera-135,Which treatment?
 genera-136,Which treatment?
 genera-061,Which treatment?
-genera-137,"Where, and how fast?"
 genera-138,Which treatment?
 genera-139,Which treatment?
 genera-060,Which treatment?
@@ -2960,7 +3167,6 @@ genera-187,"Where, and how fast?"
 genera-042,"Where, and how fast?"
 genera-043,"Where, and how fast?"
 genera-044,Is another test worth it?
-genera-188,"Where, and how fast?"
 genera-046,Is another test worth it?
 genera-045,Is another test worth it?
 genera-189,Is another test worth it?
@@ -3042,6 +3248,36 @@ genera-252,Which treatment?
 genera-253,"How much, when, how long?"
 genera-056,Which treatment?
 genera-254,Which treatment?
+genera-255,Which treatment?
+genera-256,Which treatment?
+genera-257,"Where, and how fast?"
+genera-258,"Where, and how fast?"
+genera-259,"Where, and how fast?"
+genera-260,Which treatment?
+genera-261,Which treatment?
+genera-262,"Where, and how fast?"
+genera-263,"Where, and how fast?"
+genera-264,Which treatment?
+genera-265,"How much, when, how long?"
+genera-266,"Where, and how fast?"
+genera-267,Which treatment?
+genera-268,Which treatment?
+genera-269,Which treatment?
+genera-270,Which treatment?
+genera-271,Which treatment?
+genera-272,Which treatment?
+genera-273,Is another test worth it?
+genera-274,Is another test worth it?
+genera-275,"Where, and how fast?"
+genera-276,Is another test worth it?
+genera-277,Which treatment?
+genera-278,"How much, when, how long?"
+genera-279,"How much, when, how long?"
+genera-280,Which treatment?
+genera-281,Which treatment?
+genera-282,"How much, when, how long?"
+genera-283,"How much, when, how long?"
+genera-284,Which treatment?
 geneti-155,Is another test worth it?
 geneti-156,Is another test worth it?
 geneti-157,Is another test worth it?
@@ -3369,6 +3605,27 @@ geneti-133,"How much, when, how long?"
 geneti-134,"How much, when, how long?"
 geneti-135,Which treatment?
 geneti-335,Which treatment?
+geneti-336,Which treatment?
+geneti-337,Something else
+geneti-338,Is another test worth it?
+geneti-339,Which treatment?
+geneti-340,Is another test worth it?
+geneti-341,"Where, and how fast?"
+geneti-342,"Where, and how fast?"
+geneti-343,Something else
+geneti-344,Is another test worth it?
+geneti-345,"Where, and how fast?"
+geneti-346,Is another test worth it?
+geneti-347,Is another test worth it?
+geneti-348,Which treatment?
+geneti-349,Is another test worth it?
+geneti-350,Which treatment?
+geneti-351,Which treatment?
+geneti-352,Which treatment?
+geneti-353,Which treatment?
+geneti-354,Which treatment?
+geneti-355,"Where, and how fast?"
+geneti-356,"Where, and how fast?"
 geriat-072,Which treatment?
 geriat-073,"How much, when, how long?"
 geriat-001,Which treatment?
@@ -3409,14 +3666,13 @@ geriat-097,Which treatment?
 geriat-098,"How much, when, how long?"
 geriat-099,"Where, and how fast?"
 geriat-100,Is another test worth it?
-geriat-012,What is wrong?
+geriat-012,"Where, and how fast?"
 geriat-013,"Where, and how fast?"
 geriat-101,Which treatment?
 geriat-015,"Where, and how fast?"
 geriat-102,Something else
 geriat-014,Which treatment?
 geriat-103,Which treatment?
-geriat-104,"How much, when, how long?"
 geriat-016,"How much, when, how long?"
 geriat-105,"How much, when, how long?"
 geriat-017,"Where, and how fast?"
@@ -3514,7 +3770,7 @@ geriat-164,"How much, when, how long?"
 geriat-165,Which treatment?
 geriat-166,Which treatment?
 geriat-167,Which treatment?
-geriat-168,Which treatment?
+geriat-168,"Where, and how fast?"
 geriat-169,Is another test worth it?
 geriat-170,Is another test worth it?
 geriat-171,Which treatment?
@@ -3624,6 +3880,25 @@ geriat-254,Something else
 geriat-178,"How much, when, how long?"
 geriat-255,Which treatment?
 geriat-256,"How much, when, how long?"
+geriat-257,"Where, and how fast?"
+geriat-258,"How much, when, how long?"
+geriat-259,"Where, and how fast?"
+geriat-260,"Where, and how fast?"
+geriat-261,Which treatment?
+geriat-262,Which treatment?
+geriat-263,Which treatment?
+geriat-264,"Where, and how fast?"
+geriat-265,Is another test worth it?
+geriat-266,"Where, and how fast?"
+geriat-267,Something else
+geriat-268,"Where, and how fast?"
+geriat-269,What is wrong?
+geriat-270,Which treatment?
+geriat-271,Which treatment?
+geriat-272,Which treatment?
+geriat-273,Is another test worth it?
+geriat-274,"How much, when, how long?"
+geriat-275,"Where, and how fast?"
 heart-001,Is another test worth it?
 heart-002,"Where, and how fast?"
 heart-003,What is wrong?
@@ -3875,6 +4150,28 @@ heart-250,Which treatment?
 heart-251,Which treatment?
 heart-252,Which treatment?
 heart-253,Which treatment?
+heart-254,Which treatment?
+heart-255,Something else
+heart-256,Something else
+heart-257,"Where, and how fast?"
+heart-258,Something else
+heart-259,Which treatment?
+heart-260,Which treatment?
+heart-261,"Where, and how fast?"
+heart-262,"Where, and how fast?"
+heart-263,Is another test worth it?
+heart-264,What is wrong?
+heart-265,What is wrong?
+heart-266,What is wrong?
+heart-267,What is wrong?
+heart-268,Which treatment?
+heart-269,Which treatment?
+heart-270,Which treatment?
+heart-271,Which treatment?
+heart-272,"Where, and how fast?"
+heart-273,"How much, when, how long?"
+heart-274,"How much, when, how long?"
+heart-275,Is another test worth it?
 hemato-001,Which treatment?
 hemato-052,Which treatment?
 hemato-053,What is wrong?
@@ -3965,7 +4262,6 @@ hemato-131,"How much, when, how long?"
 hemato-132,Which treatment?
 hemato-133,Which treatment?
 hemato-019,Which treatment?
-hemato-020,Which treatment?
 hemato-134,"How much, when, how long?"
 hemato-021,What is wrong?
 hemato-022,Which treatment?
@@ -4024,7 +4320,6 @@ hemato-175,Which treatment?
 hemato-176,Which treatment?
 hemato-177,Which treatment?
 hemato-178,"Where, and how fast?"
-hemato-179,Which treatment?
 hemato-180,What is wrong?
 hemato-181,"Where, and how fast?"
 hemato-182,Something else
@@ -4034,7 +4329,6 @@ hemato-185,Which treatment?
 hemato-186,"How much, when, how long?"
 hemato-064,Which treatment?
 hemato-187,What is wrong?
-hemato-188,Which treatment?
 hemato-189,Which treatment?
 hemato-028,Which treatment?
 hemato-190,Is another test worth it?
@@ -4102,7 +4396,6 @@ hemato-045,"Where, and how fast?"
 hemato-046,Is another test worth it?
 hemato-233,Is another test worth it?
 hemato-234,Is another test worth it?
-hemato-067,What is wrong?
 hemato-235,"Where, and how fast?"
 hemato-048,Is another test worth it?
 hemato-049,"Where, and how fast?"
@@ -4128,6 +4421,29 @@ hemato-252,"How much, when, how long?"
 hemato-253,"How much, when, how long?"
 hemato-254,Which treatment?
 hemato-255,Which treatment?
+hemato-256,"Where, and how fast?"
+hemato-257,Which treatment?
+hemato-258,Which treatment?
+hemato-259,"How much, when, how long?"
+hemato-260,"How much, when, how long?"
+hemato-261,"Where, and how fast?"
+hemato-262,Which treatment?
+hemato-263,"Where, and how fast?"
+hemato-264,"Where, and how fast?"
+hemato-265,Which treatment?
+hemato-266,"Where, and how fast?"
+hemato-267,"Where, and how fast?"
+hemato-268,Which treatment?
+hemato-269,Which treatment?
+hemato-270,"How much, when, how long?"
+hemato-271,Which treatment?
+hemato-272,Which treatment?
+hemato-273,"How much, when, how long?"
+hemato-274,Is another test worth it?
+hemato-275,Which treatment?
+hemato-276,"How much, when, how long?"
+hemato-277,Which treatment?
+hemato-278,Which treatment?
 infect-062,Which treatment?
 infect-063,Which treatment?
 infect-001,Which treatment?
@@ -4270,7 +4586,6 @@ infect-168,Is another test worth it?
 infect-169,Which treatment?
 infect-170,Which treatment?
 infect-025,Which treatment?
-infect-171,"How much, when, how long?"
 infect-172,"Where, and how fast?"
 infect-173,Is another test worth it?
 infect-174,Which treatment?
@@ -4431,6 +4746,28 @@ infect-301,"How much, when, how long?"
 infect-302,Which treatment?
 infect-303,Which treatment?
 infect-304,Which treatment?
+infect-305,"Where, and how fast?"
+infect-306,"Where, and how fast?"
+infect-307,Which treatment?
+infect-308,Which treatment?
+infect-309,Which treatment?
+infect-310,"Where, and how fast?"
+infect-311,"How much, when, how long?"
+infect-312,"Where, and how fast?"
+infect-313,Which treatment?
+infect-314,Which treatment?
+infect-315,Which treatment?
+infect-316,Which treatment?
+infect-317,"Where, and how fast?"
+infect-318,Which treatment?
+infect-319,"How much, when, how long?"
+infect-320,"How much, when, how long?"
+infect-321,Which treatment?
+infect-322,Is another test worth it?
+infect-323,"Where, and how fast?"
+infect-324,"How much, when, how long?"
+infect-325,"How much, when, how long?"
+infect-326,"How much, when, how long?"
 medica-001,Is another test worth it?
 medica-067,"How much, when, how long?"
 medica-068,Which treatment?
@@ -4477,7 +4814,6 @@ medica-097,Something else
 medica-098,"How much, when, how long?"
 medica-059,"How much, when, how long?"
 medica-099,Which treatment?
-medica-058,Which treatment?
 medica-014,"How much, when, how long?"
 medica-100,Something else
 medica-101,"How much, when, how long?"
@@ -4581,7 +4917,6 @@ medica-168,"How much, when, how long?"
 medica-042,Which treatment?
 medica-169,"How much, when, how long?"
 medica-170,"How much, when, how long?"
-medica-063,"How much, when, how long?"
 medica-171,"How much, when, how long?"
 medica-172,Which treatment?
 medica-173,"Where, and how fast?"
@@ -4599,7 +4934,6 @@ medica-184,"How much, when, how long?"
 medica-185,"How much, when, how long?"
 medica-186,"How much, when, how long?"
 medica-187,Which treatment?
-medica-044,Which treatment?
 medica-188,"How much, when, how long?"
 medica-045,Is another test worth it?
 medica-189,Which treatment?
@@ -4619,13 +4953,11 @@ medica-198,"Where, and how fast?"
 medica-199,Something else
 medica-200,Which treatment?
 medica-050,Which treatment?
-medica-201,"How much, when, how long?"
 medica-051,Which treatment?
 medica-202,Which treatment?
 medica-203,Which treatment?
 medica-204,Which treatment?
 medica-205,Which treatment?
-medica-066,"How much, when, how long?"
 medica-065,"How much, when, how long?"
 medica-206,"How much, when, how long?"
 medica-207,Is another test worth it?
@@ -4670,6 +5002,26 @@ medica-239,Which treatment?
 medica-240,Which treatment?
 medica-241,"How much, when, how long?"
 medica-242,Something else
+medica-243,"Where, and how fast?"
+medica-244,"Where, and how fast?"
+medica-245,"Where, and how fast?"
+medica-246,Which treatment?
+medica-247,Which treatment?
+medica-248,Which treatment?
+medica-249,"Where, and how fast?"
+medica-250,Which treatment?
+medica-251,Something else
+medica-252,Which treatment?
+medica-253,Is another test worth it?
+medica-254,What is wrong?
+medica-255,Which treatment?
+medica-256,Which treatment?
+medica-257,Which treatment?
+medica-258,Which treatment?
+medica-259,"How much, when, how long?"
+medica-260,Which treatment?
+medica-261,"Where, and how fast?"
+medica-262,Something else
 nephro-068,Is another test worth it?
 nephro-069,What is wrong?
 nephro-070,What is wrong?
@@ -4920,6 +5272,30 @@ nephro-251,"How much, when, how long?"
 nephro-252,Which treatment?
 nephro-253,"How much, when, how long?"
 nephro-254,"How much, when, how long?"
+nephro-255,"How much, when, how long?"
+nephro-256,"How much, when, how long?"
+nephro-257,Something else
+nephro-258,Something else
+nephro-259,Something else
+nephro-260,Which treatment?
+nephro-261,"Where, and how fast?"
+nephro-262,"Where, and how fast?"
+nephro-263,Which treatment?
+nephro-264,Something else
+nephro-265,"Where, and how fast?"
+nephro-266,"Where, and how fast?"
+nephro-267,Which treatment?
+nephro-268,"Where, and how fast?"
+nephro-269,Which treatment?
+nephro-270,Which treatment?
+nephro-271,Which treatment?
+nephro-272,"How much, when, how long?"
+nephro-273,"How much, when, how long?"
+nephro-274,"How much, when, how long?"
+nephro-275,Which treatment?
+nephro-276,"How much, when, how long?"
+nephro-277,"How much, when, how long?"
+nephro-278,"Where, and how fast?"
 neurol-001,"Where, and how fast?"
 neurol-069,"Where, and how fast?"
 neurol-002,Is another test worth it?
@@ -5008,7 +5384,6 @@ neurol-133,"How much, when, how long?"
 neurol-134,Something else
 neurol-135,Which treatment?
 neurol-059,Which treatment?
-neurol-136,Which treatment?
 neurol-137,"How much, when, how long?"
 neurol-138,Which treatment?
 neurol-139,Which treatment?
@@ -5097,7 +5472,6 @@ neurol-201,Is another test worth it?
 neurol-202,Which treatment?
 neurol-203,What is wrong?
 neurol-204,Which treatment?
-neurol-205,Something else
 neurol-206,Which treatment?
 neurol-035,"Where, and how fast?"
 neurol-207,Which treatment?
@@ -5225,8 +5599,26 @@ neurol-053,Which treatment?
 neurol-306,"How much, when, how long?"
 neurol-307,Which treatment?
 neurol-308,Is another test worth it?
-neurol-309,Which treatment?
 neurol-310,"How much, when, how long?"
+neurol-311,"Where, and how fast?"
+neurol-312,Which treatment?
+neurol-313,Something else
+neurol-314,Which treatment?
+neurol-315,Which treatment?
+neurol-316,Which treatment?
+neurol-317,"Where, and how fast?"
+neurol-318,Something else
+neurol-319,Is another test worth it?
+neurol-320,"Where, and how fast?"
+neurol-321,"Where, and how fast?"
+neurol-322,"Where, and how fast?"
+neurol-323,What is wrong?
+neurol-324,"How much, when, how long?"
+neurol-325,Which treatment?
+neurol-326,"Where, and how fast?"
+neurol-327,Which treatment?
+neurol-328,Is another test worth it?
+neurol-329,Which treatment?
 neuros-072,Which treatment?
 neuros-073,Which treatment?
 neuros-074,"How much, when, how long?"
@@ -5483,6 +5875,29 @@ neuros-060,Which treatment?
 neuros-256,"Where, and how fast?"
 neuros-061,"How much, when, how long?"
 neuros-257,Which treatment?
+neuros-258,"Where, and how fast?"
+neuros-259,"Where, and how fast?"
+neuros-260,Which treatment?
+neuros-261,Which treatment?
+neuros-262,Which treatment?
+neuros-263,Which treatment?
+neuros-264,Which treatment?
+neuros-265,"Where, and how fast?"
+neuros-266,Which treatment?
+neuros-267,Which treatment?
+neuros-268,"How much, when, how long?"
+neuros-269,"Where, and how fast?"
+neuros-270,Is another test worth it?
+neuros-271,Which treatment?
+neuros-272,Which treatment?
+neuros-273,Which treatment?
+neuros-274,"How much, when, how long?"
+neuros-275,"Where, and how fast?"
+neuros-276,Which treatment?
+neuros-277,Which treatment?
+neuros-278,Which treatment?
+neuros-279,Something else
+neuros-280,"How much, when, how long?"
 nutrit-001,"Where, and how fast?"
 nutrit-073,"Where, and how fast?"
 nutrit-074,What is wrong?
@@ -5588,7 +6003,6 @@ nutrit-027,Which treatment?
 nutrit-145,Which treatment?
 nutrit-146,Which treatment?
 nutrit-147,Which treatment?
-nutrit-028,Which treatment?
 nutrit-148,Which treatment?
 nutrit-149,Which treatment?
 nutrit-150,Which treatment?
@@ -5733,6 +6147,26 @@ nutrit-070,"How much, when, how long?"
 nutrit-252,Which treatment?
 nutrit-072,Which treatment?
 nutrit-253,"How much, when, how long?"
+nutrit-254,"How much, when, how long?"
+nutrit-255,"Where, and how fast?"
+nutrit-256,Which treatment?
+nutrit-257,"Where, and how fast?"
+nutrit-258,Which treatment?
+nutrit-259,"Where, and how fast?"
+nutrit-260,"Where, and how fast?"
+nutrit-261,Something else
+nutrit-262,Which treatment?
+nutrit-263,"Where, and how fast?"
+nutrit-264,Is another test worth it?
+nutrit-265,"Where, and how fast?"
+nutrit-266,"How much, when, how long?"
+nutrit-267,"Where, and how fast?"
+nutrit-268,Which treatment?
+nutrit-269,Which treatment?
+nutrit-270,Is another test worth it?
+nutrit-271,"Where, and how fast?"
+nutrit-272,"Where, and how fast?"
+nutrit-273,"Where, and how fast?"
 obstet-072,Is another test worth it?
 obstet-001,Is another test worth it?
 obstet-073,Which treatment?
@@ -6046,6 +6480,27 @@ obstet-311,Which treatment?
 obstet-312,"How much, when, how long?"
 obstet-313,"Where, and how fast?"
 obstet-314,Which treatment?
+obstet-315,Is another test worth it?
+obstet-316,"Where, and how fast?"
+obstet-317,Which treatment?
+obstet-318,Is another test worth it?
+obstet-319,"Where, and how fast?"
+obstet-320,Something else
+obstet-321,"How much, when, how long?"
+obstet-322,"Where, and how fast?"
+obstet-323,Which treatment?
+obstet-324,Which treatment?
+obstet-325,Which treatment?
+obstet-326,"How much, when, how long?"
+obstet-327,Which treatment?
+obstet-328,What is wrong?
+obstet-329,Which treatment?
+obstet-330,Which treatment?
+obstet-331,Which treatment?
+obstet-332,"How much, when, how long?"
+obstet-333,"How much, when, how long?"
+obstet-334,"How much, when, how long?"
+obstet-335,"Where, and how fast?"
 oncolo-068,"Where, and how fast?"
 oncolo-069,Which treatment?
 oncolo-070,Which treatment?
@@ -6066,7 +6521,6 @@ oncolo-080,Which treatment?
 oncolo-081,Which treatment?
 oncolo-082,Which treatment?
 oncolo-083,Which treatment?
-oncolo-084,Which treatment?
 oncolo-085,Which treatment?
 oncolo-086,Which treatment?
 oncolo-087,Which treatment?
@@ -6339,7 +6793,28 @@ oncolo-293,Which treatment?
 oncolo-294,Which treatment?
 oncolo-295,Which treatment?
 oncolo-296,Which treatment?
-ophtha-074,Is another test worth it?
+oncolo-297,"Where, and how fast?"
+oncolo-298,What is wrong?
+oncolo-299,What is wrong?
+oncolo-300,What is wrong?
+oncolo-301,Which treatment?
+oncolo-302,Which treatment?
+oncolo-303,Which treatment?
+oncolo-304,Which treatment?
+oncolo-305,Which treatment?
+oncolo-306,Which treatment?
+oncolo-307,"Where, and how fast?"
+oncolo-308,"Where, and how fast?"
+oncolo-309,Is another test worth it?
+oncolo-310,What is wrong?
+oncolo-311,Which treatment?
+oncolo-312,Which treatment?
+oncolo-313,Which treatment?
+oncolo-314,"Where, and how fast?"
+oncolo-315,"How much, when, how long?"
+oncolo-316,"Where, and how fast?"
+oncolo-317,"How much, when, how long?"
+oncolo-318,"Where, and how fast?"
 ophtha-075,"Where, and how fast?"
 ophtha-001,"How much, when, how long?"
 ophtha-076,Which treatment?
@@ -6577,7 +7052,6 @@ ophtha-243,Is another test worth it?
 ophtha-244,Is another test worth it?
 ophtha-054,Is another test worth it?
 ophtha-055,Which treatment?
-ophtha-249,Which treatment?
 ophtha-245,Which treatment?
 ophtha-056,Which treatment?
 ophtha-246,Which treatment?
@@ -6599,6 +7073,29 @@ ophtha-260,Which treatment?
 ophtha-059,What is wrong?
 ophtha-060,"How much, when, how long?"
 ophtha-261,Which treatment?
+ophtha-262,What is wrong?
+ophtha-263,What is wrong?
+ophtha-264,What is wrong?
+ophtha-265,"Where, and how fast?"
+ophtha-266,What is wrong?
+ophtha-267,What is wrong?
+ophtha-268,What is wrong?
+ophtha-269,What is wrong?
+ophtha-270,Something else
+ophtha-271,Is another test worth it?
+ophtha-272,"Where, and how fast?"
+ophtha-273,"Where, and how fast?"
+ophtha-274,Is another test worth it?
+ophtha-275,What is wrong?
+ophtha-276,Which treatment?
+ophtha-277,Which treatment?
+ophtha-278,Which treatment?
+ophtha-279,Which treatment?
+ophtha-280,Which treatment?
+ophtha-281,Which treatment?
+ophtha-282,"How much, when, how long?"
+ophtha-283,"Where, and how fast?"
+ophtha-284,"Where, and how fast?"
 orthop-055,Which treatment?
 orthop-001,Which treatment?
 orthop-067,Which treatment?
@@ -6645,7 +7142,6 @@ orthop-097,Which treatment?
 orthop-098,Which treatment?
 orthop-011,Something else
 orthop-099,Which treatment?
-orthop-012,Which treatment?
 orthop-100,"How much, when, how long?"
 orthop-101,Is another test worth it?
 orthop-102,"How much, when, how long?"
@@ -6847,6 +7343,29 @@ orthop-066,Which treatment?
 orthop-247,Is another test worth it?
 orthop-054,Which treatment?
 orthop-248,Which treatment?
+orthop-249,"Where, and how fast?"
+orthop-250,Which treatment?
+orthop-251,Which treatment?
+orthop-252,Which treatment?
+orthop-253,Which treatment?
+orthop-254,"Where, and how fast?"
+orthop-255,"Where, and how fast?"
+orthop-256,"Where, and how fast?"
+orthop-257,"Where, and how fast?"
+orthop-258,Something else
+orthop-259,Is another test worth it?
+orthop-260,Is another test worth it?
+orthop-261,Which treatment?
+orthop-262,Which treatment?
+orthop-263,Which treatment?
+orthop-264,Which treatment?
+orthop-265,Something else
+orthop-266,Is another test worth it?
+orthop-267,Which treatment?
+orthop-268,"How much, when, how long?"
+orthop-269,"Where, and how fast?"
+orthop-270,"Where, and how fast?"
+orthop-271,Something else
 pathol-071,Is another test worth it?
 pathol-072,What is wrong?
 pathol-001,What is wrong?
@@ -7037,7 +7556,7 @@ pathol-044,Is another test worth it?
 pathol-066,What is wrong?
 pathol-067,"Where, and how fast?"
 pathol-207,Which treatment?
-pathol-208,"How much, when, how long?"
+pathol-208,Which treatment?
 pathol-209,"How much, when, how long?"
 pathol-210,"Where, and how fast?"
 pathol-211,Is another test worth it?
@@ -7097,6 +7616,29 @@ pathol-250,Is another test worth it?
 pathol-251,Is another test worth it?
 pathol-252,What is wrong?
 pathol-056,Is another test worth it?
+pathol-253,Is another test worth it?
+pathol-254,What is wrong?
+pathol-255,Which treatment?
+pathol-256,Something else
+pathol-257,Is another test worth it?
+pathol-258,Which treatment?
+pathol-259,"Where, and how fast?"
+pathol-260,Is another test worth it?
+pathol-261,Is another test worth it?
+pathol-262,Is another test worth it?
+pathol-263,Is another test worth it?
+pathol-264,Which treatment?
+pathol-265,Which treatment?
+pathol-266,"How much, when, how long?"
+pathol-267,Which treatment?
+pathol-268,"Where, and how fast?"
+pathol-269,"Where, and how fast?"
+pathol-270,What is wrong?
+pathol-271,What is wrong?
+pathol-272,Is another test worth it?
+pathol-273,Is another test worth it?
+pathol-274,Is another test worth it?
+pathol-275,Is another test worth it?
 pediat-069,Is another test worth it?
 pediat-001,Which treatment?
 pediat-070,Which treatment?
@@ -7145,7 +7687,7 @@ pediat-105,Is another test worth it?
 pediat-106,Is another test worth it?
 pediat-107,Which treatment?
 pediat-108,What is wrong?
-pediat-109,What is wrong?
+pediat-109,"Where, and how fast?"
 pediat-110,What is wrong?
 pediat-184,What is wrong?
 pediat-111,"Where, and how fast?"
@@ -7398,6 +7940,29 @@ pediat-067,"Where, and how fast?"
 pediat-068,Which treatment?
 pediat-310,Which treatment?
 pediat-311,Is another test worth it?
+pediat-312,"How much, when, how long?"
+pediat-313,Which treatment?
+pediat-314,"Where, and how fast?"
+pediat-315,Something else
+pediat-316,"Where, and how fast?"
+pediat-317,Which treatment?
+pediat-318,"Where, and how fast?"
+pediat-319,"Where, and how fast?"
+pediat-320,Which treatment?
+pediat-321,"Where, and how fast?"
+pediat-322,"Where, and how fast?"
+pediat-323,Which treatment?
+pediat-324,Which treatment?
+pediat-325,Which treatment?
+pediat-326,Which treatment?
+pediat-327,Something else
+pediat-328,"How much, when, how long?"
+pediat-329,Which treatment?
+pediat-330,"How much, when, how long?"
+pediat-331,"How much, when, how long?"
+pediat-332,"Where, and how fast?"
+pediat-333,"Where, and how fast?"
+pediat-334,"Where, and how fast?"
 plasti-001,Is another test worth it?
 plasti-067,Which treatment?
 plasti-068,Which treatment?
@@ -7602,7 +8167,6 @@ plasti-214,"How much, when, how long?"
 plasti-215,Which treatment?
 plasti-216,Is another test worth it?
 plasti-043,Which treatment?
-plasti-217,"How much, when, how long?"
 plasti-218,Which treatment?
 plasti-220,Which treatment?
 plasti-221,Which treatment?
@@ -7624,7 +8188,6 @@ plasti-230,Which treatment?
 plasti-231,"How much, when, how long?"
 plasti-232,Which treatment?
 plasti-048,Which treatment?
-plasti-233,"How much, when, how long?"
 plasti-234,Which treatment?
 plasti-050,"How much, when, how long?"
 plasti-235,Which treatment?
@@ -7647,6 +8210,28 @@ plasti-249,"Where, and how fast?"
 plasti-250,Which treatment?
 plasti-053,"Where, and how fast?"
 plasti-251,Which treatment?
+plasti-252,"Where, and how fast?"
+plasti-253,Which treatment?
+plasti-254,Which treatment?
+plasti-255,"How much, when, how long?"
+plasti-256,Which treatment?
+plasti-257,"How much, when, how long?"
+plasti-258,Which treatment?
+plasti-259,"How much, when, how long?"
+plasti-260,Is another test worth it?
+plasti-261,Which treatment?
+plasti-262,Is another test worth it?
+plasti-263,"How much, when, how long?"
+plasti-264,"Where, and how fast?"
+plasti-265,Is another test worth it?
+plasti-266,Something else
+plasti-267,Which treatment?
+plasti-268,Which treatment?
+plasti-269,"Where, and how fast?"
+plasti-270,"Where, and how fast?"
+plasti-271,"How much, when, how long?"
+plasti-272,"How much, when, how long?"
+plasti-273,Which treatment?
 primar-068,Is another test worth it?
 primar-069,Is another test worth it?
 primar-070,Is another test worth it?
@@ -7955,6 +8540,27 @@ primar-307,Which treatment?
 primar-308,Is another test worth it?
 primar-309,Which treatment?
 primar-310,Which treatment?
+primar-311,"Where, and how fast?"
+primar-312,Which treatment?
+primar-313,Is another test worth it?
+primar-314,"Where, and how fast?"
+primar-315,Which treatment?
+primar-316,"Where, and how fast?"
+primar-317,Something else
+primar-318,Is another test worth it?
+primar-319,Is another test worth it?
+primar-320,"Where, and how fast?"
+primar-321,"Where, and how fast?"
+primar-322,"Where, and how fast?"
+primar-323,Is another test worth it?
+primar-324,Is another test worth it?
+primar-325,Which treatment?
+primar-326,"Where, and how fast?"
+primar-327,"How much, when, how long?"
+primar-328,"How much, when, how long?"
+primar-329,"Where, and how fast?"
+primar-330,"Where, and how fast?"
+primar-331,Something else
 psychi-072,Is another test worth it?
 psychi-001,Is another test worth it?
 psychi-002,What is wrong?
@@ -8054,7 +8660,6 @@ psychi-138,Something else
 psychi-139,Is another test worth it?
 psychi-140,"Where, and how fast?"
 psychi-141,Which treatment?
-psychi-142,Is another test worth it?
 psychi-143,Is another test worth it?
 psychi-144,Is another test worth it?
 psychi-145,Is another test worth it?
@@ -8204,6 +8809,28 @@ psychi-070,"How much, when, how long?"
 psychi-251,Which treatment?
 psychi-071,"How much, when, how long?"
 psychi-252,"Where, and how fast?"
+psychi-253,"Where, and how fast?"
+psychi-254,Which treatment?
+psychi-255,"Where, and how fast?"
+psychi-256,Which treatment?
+psychi-257,Which treatment?
+psychi-258,Something else
+psychi-259,Something else
+psychi-260,Which treatment?
+psychi-261,Something else
+psychi-262,Is another test worth it?
+psychi-263,"Where, and how fast?"
+psychi-264,What is wrong?
+psychi-265,Which treatment?
+psychi-266,"Where, and how fast?"
+psychi-267,Which treatment?
+psychi-268,"Where, and how fast?"
+psychi-269,Which treatment?
+psychi-270,"How much, when, how long?"
+psychi-271,Which treatment?
+psychi-272,"Where, and how fast?"
+psychi-273,"Where, and how fast?"
+psychi-274,"How much, when, how long?"
 public-002,Which treatment?
 public-001,Which treatment?
 public-070,Which treatment?
@@ -8238,7 +8865,6 @@ public-087,Something else
 public-088,Something else
 public-089,Which treatment?
 public-090,Which treatment?
-public-091,"Where, and how fast?"
 public-092,"Where, and how fast?"
 public-093,Which treatment?
 public-061,Something else
@@ -8455,6 +9081,29 @@ public-056,What is wrong?
 public-057,Which treatment?
 public-254,Which treatment?
 public-255,"How much, when, how long?"
+public-256,"Where, and how fast?"
+public-257,"Where, and how fast?"
+public-258,Is another test worth it?
+public-259,Something else
+public-260,Something else
+public-261,Which treatment?
+public-262,Which treatment?
+public-263,"Where, and how fast?"
+public-264,Which treatment?
+public-265,Which treatment?
+public-266,"Where, and how fast?"
+public-267,Which treatment?
+public-268,Which treatment?
+public-269,Which treatment?
+public-270,"How much, when, how long?"
+public-271,Which treatment?
+public-272,Which treatment?
+public-273,"How much, when, how long?"
+public-274,Is another test worth it?
+public-275,Something else
+public-276,Something else
+public-277,Something else
+public-278,Something else
 pulmon-055,What is wrong?
 pulmon-001,"Where, and how fast?"
 pulmon-064,Which treatment?
@@ -8664,7 +9313,6 @@ pulmon-214,Which treatment?
 pulmon-215,Which treatment?
 pulmon-050,Which treatment?
 pulmon-216,Which treatment?
-pulmon-217,Which treatment?
 pulmon-218,Which treatment?
 pulmon-219,Which treatment?
 pulmon-051,"How much, when, how long?"
@@ -8704,6 +9352,30 @@ pulmon-247,Is another test worth it?
 pulmon-248,Which treatment?
 pulmon-249,Which treatment?
 pulmon-250,Which treatment?
+pulmon-251,"Where, and how fast?"
+pulmon-252,"Where, and how fast?"
+pulmon-253,Which treatment?
+pulmon-254,Something else
+pulmon-255,"Where, and how fast?"
+pulmon-256,"Where, and how fast?"
+pulmon-257,Which treatment?
+pulmon-258,Which treatment?
+pulmon-259,"How much, when, how long?"
+pulmon-260,Which treatment?
+pulmon-261,"Where, and how fast?"
+pulmon-262,Is another test worth it?
+pulmon-263,Which treatment?
+pulmon-264,"Where, and how fast?"
+pulmon-265,"Where, and how fast?"
+pulmon-266,What is wrong?
+pulmon-267,Which treatment?
+pulmon-268,"How much, when, how long?"
+pulmon-269,Which treatment?
+pulmon-270,"Where, and how fast?"
+pulmon-271,Which treatment?
+pulmon-272,"How much, when, how long?"
+pulmon-273,"How much, when, how long?"
+pulmon-274,"Where, and how fast?"
 radiol-065,Which treatment?
 radiol-066,Which treatment?
 radiol-067,Which treatment?
@@ -8941,6 +9613,28 @@ radiol-238,Which treatment?
 radiol-051,"How much, when, how long?"
 radiol-239,What is wrong?
 radiol-052,"How much, when, how long?"
+radiol-240,Is another test worth it?
+radiol-241,"How much, when, how long?"
+radiol-242,Which treatment?
+radiol-243,Which treatment?
+radiol-244,Which treatment?
+radiol-245,"How much, when, how long?"
+radiol-246,Something else
+radiol-247,"Where, and how fast?"
+radiol-248,Which treatment?
+radiol-249,"Where, and how fast?"
+radiol-250,Is another test worth it?
+radiol-251,Is another test worth it?
+radiol-252,"How much, when, how long?"
+radiol-253,Is another test worth it?
+radiol-254,Which treatment?
+radiol-255,"Where, and how fast?"
+radiol-256,"How much, when, how long?"
+radiol-257,"How much, when, how long?"
+radiol-258,Which treatment?
+radiol-259,Is another test worth it?
+radiol-260,"How much, when, how long?"
+radiol-261,"Where, and how fast?"
 rehabi-068,Is another test worth it?
 rehabi-001,What is wrong?
 rehabi-069,Something else
@@ -8962,7 +9656,7 @@ rehabi-004,Which treatment?
 rehabi-082,What is wrong?
 rehabi-083,Which treatment?
 rehabi-005,"Where, and how fast?"
-rehabi-084,"Where, and how fast?"
+rehabi-084,"How much, when, how long?"
 rehabi-085,Is another test worth it?
 rehabi-086,Which treatment?
 rehabi-087,Which treatment?
@@ -8972,7 +9666,6 @@ rehabi-007,Which treatment?
 rehabi-089,Is another test worth it?
 rehabi-233,Which treatment?
 rehabi-090,"How much, when, how long?"
-rehabi-055,Is another test worth it?
 rehabi-091,Is another test worth it?
 rehabi-092,Which treatment?
 rehabi-056,Which treatment?
@@ -9056,7 +9749,6 @@ rehabi-148,Which treatment?
 rehabi-149,Which treatment?
 rehabi-150,"How much, when, how long?"
 rehabi-064,What is wrong?
-rehabi-151,Which treatment?
 rehabi-152,What is wrong?
 rehabi-153,Which treatment?
 rehabi-154,Which treatment?
@@ -9176,7 +9868,6 @@ rehabi-236,Is another test worth it?
 rehabi-067,What is wrong?
 rehabi-053,Which treatment?
 rehabi-237,"Where, and how fast?"
-rehabi-238,"How much, when, how long?"
 rehabi-239,Which treatment?
 rehabi-240,Which treatment?
 rehabi-241,"Where, and how fast?"
@@ -9187,6 +9878,25 @@ rehabi-244,Which treatment?
 rehabi-245,Which treatment?
 rehabi-246,Which treatment?
 rehabi-247,Which treatment?
+rehabi-248,Something else
+rehabi-249,"Where, and how fast?"
+rehabi-250,"Where, and how fast?"
+rehabi-251,Something else
+rehabi-252,Which treatment?
+rehabi-253,"How much, when, how long?"
+rehabi-254,"Where, and how fast?"
+rehabi-255,What is wrong?
+rehabi-256,Which treatment?
+rehabi-257,"Where, and how fast?"
+rehabi-258,Which treatment?
+rehabi-259,Which treatment?
+rehabi-260,Which treatment?
+rehabi-261,"How much, when, how long?"
+rehabi-262,Something else
+rehabi-263,"How much, when, how long?"
+rehabi-264,"Where, and how fast?"
+rehabi-265,"Where, and how fast?"
+rehabi-266,"How much, when, how long?"
 rheuma-075,Which treatment?
 rheuma-076,Which treatment?
 rheuma-077,What is wrong?
@@ -9229,7 +9939,6 @@ rheuma-103,Which treatment?
 rheuma-104,Which treatment?
 rheuma-010,Is another test worth it?
 rheuma-105,Which treatment?
-rheuma-106,"Where, and how fast?"
 rheuma-011,Is another test worth it?
 rheuma-012,What is wrong?
 rheuma-107,"Where, and how fast?"
@@ -9420,7 +10129,6 @@ rheuma-237,Which treatment?
 rheuma-057,Is another test worth it?
 rheuma-238,What is wrong?
 rheuma-058,What is wrong?
-rheuma-239,Which treatment?
 rheuma-240,Which treatment?
 rheuma-241,Which treatment?
 rheuma-059,"Where, and how fast?"
@@ -9439,6 +10147,28 @@ rheuma-250,Something else
 rheuma-251,Which treatment?
 rheuma-063,Which treatment?
 rheuma-252,What is wrong?
+rheuma-253,Which treatment?
+rheuma-254,Which treatment?
+rheuma-255,Which treatment?
+rheuma-256,Which treatment?
+rheuma-257,Is another test worth it?
+rheuma-258,"Where, and how fast?"
+rheuma-259,Which treatment?
+rheuma-260,"Where, and how fast?"
+rheuma-261,What is wrong?
+rheuma-262,Which treatment?
+rheuma-263,Which treatment?
+rheuma-264,Which treatment?
+rheuma-265,"How much, when, how long?"
+rheuma-266,"Where, and how fast?"
+rheuma-267,"Where, and how fast?"
+rheuma-268,"Where, and how fast?"
+rheuma-269,Is another test worth it?
+rheuma-270,Which treatment?
+rheuma-271,"Where, and how fast?"
+rheuma-272,Is another test worth it?
+rheuma-273,Which treatment?
+rheuma-274,Which treatment?
 toxico-001,"Where, and how fast?"
 toxico-069,Is another test worth it?
 toxico-002,Is another test worth it?
@@ -9563,7 +10293,7 @@ toxico-028,Which treatment?
 toxico-063,"Where, and how fast?"
 toxico-064,Which treatment?
 toxico-159,Which treatment?
-toxico-029,Which treatment?
+toxico-029,Something else
 toxico-160,Which treatment?
 toxico-161,Is another test worth it?
 toxico-162,"Where, and how fast?"
@@ -9688,6 +10418,28 @@ toxico-248,Which treatment?
 toxico-249,Which treatment?
 toxico-250,Which treatment?
 toxico-251,What is wrong?
+toxico-252,"Where, and how fast?"
+toxico-253,"How much, when, how long?"
+toxico-254,"Where, and how fast?"
+toxico-255,"Where, and how fast?"
+toxico-256,"Where, and how fast?"
+toxico-257,"Where, and how fast?"
+toxico-258,"Where, and how fast?"
+toxico-259,Which treatment?
+toxico-260,"Where, and how fast?"
+toxico-261,Which treatment?
+toxico-262,Is another test worth it?
+toxico-263,Which treatment?
+toxico-264,"How much, when, how long?"
+toxico-265,Which treatment?
+toxico-266,Which treatment?
+toxico-267,Which treatment?
+toxico-268,Which treatment?
+toxico-269,"How much, when, how long?"
+toxico-270,"How much, when, how long?"
+toxico-271,"How much, when, how long?"
+toxico-272,"Where, and how fast?"
+toxico-273,"How much, when, how long?"
 urolog-074,"How much, when, how long?"
 urolog-075,Which treatment?
 urolog-060,"Where, and how fast?"
@@ -9777,7 +10529,6 @@ urolog-137,Which treatment?
 urolog-019,Which treatment?
 urolog-136,"How much, when, how long?"
 urolog-138,Which treatment?
-urolog-139,Which treatment?
 urolog-020,Which treatment?
 urolog-021,Which treatment?
 urolog-140,Which treatment?
@@ -9944,3 +10695,27 @@ urolog-258,"How much, when, how long?"
 urolog-071,What is wrong?
 urolog-259,Which treatment?
 urolog-072,Is another test worth it?
+urolog-260,Which treatment?
+urolog-261,Is another test worth it?
+urolog-262,"How much, when, how long?"
+urolog-263,Which treatment?
+urolog-264,"Where, and how fast?"
+urolog-265,"Where, and how fast?"
+urolog-266,"Where, and how fast?"
+urolog-267,Is another test worth it?
+urolog-268,Which treatment?
+urolog-269,Which treatment?
+urolog-270,Is another test worth it?
+urolog-271,Which treatment?
+urolog-272,"Where, and how fast?"
+urolog-273,Which treatment?
+urolog-274,"Where, and how fast?"
+urolog-275,Is another test worth it?
+urolog-276,Is another test worth it?
+urolog-277,Which treatment?
+urolog-278,Which treatment?
+urolog-279,Which treatment?
+urolog-280,"How much, when, how long?"
+urolog-281,Is another test worth it?
+urolog-282,"Where, and how fast?"
+urolog-283,"Where, and how fast?"

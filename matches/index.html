@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>What exists for each decision</title>
+<meta name="description" content="For every clinical problem in the Atlas: the AI tools, studies, open data, code and hospitals already working on it.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#12151a);--ink:light-dark(#1b1a18,#efece5);--soft:light-dark(#5c5850,#aeb0b3);--line:light-dark(#d9d4c8,#343a43);--panel:light-dark(#f1ede4,#1b2027);--yes:light-dark(#2a78d6,#5b9ff0);--ask:light-dark(#b9b2a3,#59616c);--no:light-dark(#c2392b,#e25577)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.06;margin:0;text-wrap:balance;letter-spacing:-.012em}h1{font-size:clamp(36px,5vw,60px)}h2{font-size:clamp(30px,3.6vw,44px)}
+p{margin:0;max-width:64ch}a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}button,select,input{font:inherit;color:inherit}button{cursor:pointer}
+.in{max-width:1240px;margin:auto;padding:0 max(16px,4vw)}.soft{color:var(--soft)}:focus-visible{outline:3px solid var(--yes);outline-offset:3px}[hidden]{display:none!important}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--ask);flex:none}.dot.y{background:var(--yes)}.dot.n{background:none;border:3px solid var(--no)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+nav{padding:16px 0;font-size:15px}nav .in{display:flex;flex-wrap:wrap;gap:4px 24px}nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
+header{padding:clamp(20px,3vw,44px) 0 clamp(36px,4vw,56px)}header p{margin-top:16px;font-size:19px}
+.sum{margin-top:30px}.sum button{display:grid;grid-template-columns:230px minmax(0,1fr) 64px;gap:4px 20px;width:100%;align-items:center;text-align:left;background:none;border:0;border-top:1px solid var(--line);min-height:50px;padding:6px 0}.sum button:hover{background:var(--panel)}.sum button[aria-pressed=true]{background:var(--panel);box-shadow:inset 0 0 0 2px var(--ink)}.sum b{font-weight:600;font-size:16px;padding-left:10px}.sum i{height:16px;background:var(--line);display:block}.sum u{display:block;height:100%;background:var(--yes)}.sum .none u{background:var(--no)}.sum span{font-variant-numeric:tabular-nums;text-align:right;padding-right:10px}
+@media(max-width:700px){.sum button{grid-template-columns:minmax(0,1fr) 64px}.sum i{grid-column:1/-1;grid-row:2;margin-left:10px}}
+</style>
+<nav aria-label="Project"><div class="in"><a href="../explore/index.html">AI-CDSS toolkit</a><a href="../projects/index.html">Our tools</a><a href="../open-data/catalog/index.html">Open data</a><a href="https://abrahamnash.github.io/clinical-decision-atlas/">Decision Atlas</a></div></nav>
+<header><div class="in"><h1>What exists for each decision</h1><p>The Atlas has <span id="nd"></span> decisions in <span id="np"></span> clinical problems. For each problem, this shows the AI tools, studies, open data, code and hospitals already working on it. Press a bar to filter the list.</p><div class="sum" id="sum" role="group" aria-label="Filter by what exists"></div></div></header>
+<style>
+.find{background:var(--panel);padding:clamp(40px,5vw,72px) 0}.bar{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin:24px 0 14px}.bar label{font-size:14px;color:var(--soft)}.bar input,.bar select{display:block;width:100%;height:48px;margin-top:4px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px;color:var(--ink)}
+.cnt{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;font-weight:600;min-height:44px}.cnt button,#more{background:none;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 18px;font-weight:400}#more{width:100%;margin-top:20px}
+.it{border-top:1px solid var(--line)}.it summary{cursor:pointer;padding:16px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;list-style:none}.it summary::-webkit-details-marker{display:none}.it b{font-weight:600}.it small{display:block;color:var(--soft);font-size:15px}.it .k{font-size:15px;color:var(--soft);text-align:right;align-self:center}.it dl{margin:0 0 26px;display:grid;grid-template-columns:190px minmax(0,1fr);gap:16px 28px}.it dt{font-weight:600;font-size:15px}.it dd{margin:0;font-size:16px;overflow-wrap:anywhere}.it ul{margin:0;padding-left:18px}.it li+li{margin-top:5px}.tag{color:var(--soft);font-size:15px}
+.end{padding:clamp(40px,5vw,72px) 0}.end p{margin-top:14px}
+@media(max-width:700px){.bar,.it summary,.it dl{grid-template-columns:minmax(0,1fr)}.it .k{text-align:left}.it dl{gap:4px}.it dd{margin-bottom:14px}}
+</style>
+<section class="find" id="find"><div class="in"><h2>Every problem</h2><div class="bar"><label for="q">Search<input id="q" type="search" placeholder="sepsis, stroke, Oxford" autocomplete="off"></label><label for="sp">Specialty<select id="sp"><option value="">All</option></select></label></div><div class="cnt"><span id="cnt" aria-live="polite"></span><button id="clr" hidden>Clear filters</button></div><div id="list"></div><button id="more" hidden>Show 50 more</button></div></section>
+<section class="end"><div class="in"><h2>Before you rely on it</h2><p>Matches were made by searching names for the same condition. Some will be wrong, and some are missed. A match doesn’t mean the tool, study or dataset fits this exact decision. “Nothing found” means nothing in our lists. No clinician has checked it.</p><p><a href="https://github.com/abrahamnash/ai-cdss-toolkit/tree/main/matches">The table and the code, on GitHub</a></p></div></section>
+<script src="matches.js"></script><script>
+{
+const $=i=>document.getElementById(i),F=n=>n.toLocaleString('en-US'),h=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),url=u=>/^https?:/.test(u)?h(u):'#',a=(u,t)=>`<a href="${url(u)}">${h(t)}</a>`;
+const R=M.map(m=>({s:m[0],n:m[1],d:m[2],t:m[3],nt:m[4],r:m[5],nr:m[6],z:m[7],nz:m[8],au:m[9],tr:m[10],x:m[11],nx:m[12],o:m[13],no:m[14]}));R.forEach(r=>r.q=[r.s,r.n,...r.d.flat(),...r.t.flat(),...r.r.flat(),...r.z.map(z=>z[0]),...r.o].join(' ').toLowerCase());
+const B=[['r','AI studies',r=>r.nr],['o','Hospitals studying it',r=>r.no],['z','Open data',r=>r.nz],['au','Data free for any use',r=>r.au],['tr','Treatment trial data',r=>r.tr],['x','Open code',r=>r.nx],['t','AI tools',r=>r.nt],['none','Nothing found yet',r=>!(r.nt||r.nr||r.nz||r.nx)]];
+let b='',lim=50,cur=[];$('nd').textContent=F(R.reduce((n,r)=>n+r.d.length,0));$('np').textContent=F(R.length);
+$('sum').innerHTML=B.map(([k,t,f])=>{const n=R.filter(f).length;return`<button data-k="${k}" aria-pressed="false" class="${k}"><b>${t}</b><i><u style="width:${n/R.length*100}%"></u></i><span>${F(n)}</span></button>`}).join('');
+[...new Set(R.map(r=>r.s))].sort().forEach(s=>{const o=document.createElement('option');o.textContent=s;$('sp').append(o)});
+const more=(n,k,w)=>n>k?`<span class="tag">${F(n)} ${w} in all</span>`:'',row=(t,l,e)=>`<dt>${t}</dt><dd>${l.length?'<ul>'+l.map(x=>`<li>${x}</li>`).join('')+'</ul>':''}${e}</dd>`;
+const body=r=>'<dl>'+row('Decisions',r.d.map(d=>`${h(d[1])} <span class="tag">${d[0]}</span>`),'')+(r.nt?row('AI tools',r.t.map(t=>typeof t==='string'?`${h(t)} <span class="tag">US authorized product</span>`:`${a(t[1],t[0])} <span class="tag">${h(t[2])}</span>`),''):'')+(r.nr?row('AI studies',r.r.map(t=>`${a('https://clinicaltrials.gov/study/'+t[0],t[1])} <span class="tag">${h(t[3])}, ${h(t[2])}</span>`),more(r.nr,8,'studies')):'')+(r.nz?row('Open data',r.z.map(z=>`${a(z[1],z[0])} <span class="tag">${z[3]?'treatment trial, ':''}${h(z[2])}</span>`),more(r.nz,8,'datasets')):'')+(r.nx?row('Open code',r.x.map(x=>a('https://github.com/'+x[0],x[1]||x[0])),more(r.nx,5,'projects')):'')+(r.no?row('Hospitals',r.o.map(h),more(r.no,8,'places')):'')+(!(r.nt||r.nr||r.nz||r.nx)?row('What exists',[],'Nothing found in our lists. That may make it a good place to start.'):'')+'</dl>';
+function draw(){$('list').innerHTML=cur.slice(0,lim).map(r=>{const k=[[r.nt,'tools'],[r.nr,'studies'],[r.nz,'datasets'],[r.nx,'code']].filter(x=>x[0]).map(x=>`${F(x[0])} ${x[1]}`).join(', ')||'Nothing found yet';return`<details class="it" data-i="${R.indexOf(r)}"><summary><span><b>${h(r.n)}</b><small>${h(r.s)}, ${r.d.length} ${r.d.length===1?'decision':'decisions'}</small></span><span class="k">${k}</span></summary></details>`}).join('');$('more').hidden=cur.length<=lim}
+function run(){lim=50;const w=$('q').value.toLowerCase().split(/\s+/).filter(Boolean),s=$('sp').value,f=b&&B.find(x=>x[0]===b)[2];cur=R.filter(r=>(!s||r.s===s)&&(!f||f(r))&&w.every(x=>r.q.includes(x)));$('cnt').textContent=cur.length?`${F(cur.length)} of ${F(R.length)} problems`:'Nothing matches. Try fewer words.';$('clr').hidden=!(w.length||s||b);document.querySelectorAll('[data-k]').forEach(e=>e.setAttribute('aria-pressed',e.dataset.k===b));draw()}
+$('list').addEventListener('toggle',e=>{const d=e.target;if(d.open&&d.children.length<2)d.insertAdjacentHTML('beforeend',body(R[d.dataset.i]))},true);
+let T;$('q').oninput=()=>{clearTimeout(T);T=setTimeout(run,120)};$('sp').onchange=run;$('more').onclick=()=>{lim+=50;draw()};$('clr').onclick=()=>{$('q').value='';$('sp').value='';b='';run()};$('sum').onclick=e=>{const k=e.target.closest('[data-k]');if(!k)return;b=b===k.dataset.k?'':k.dataset.k;run();$('find').scrollIntoView()};run();
+}
+</script></body></html>

@@ -1,6 +1,6 @@
 # Clinical open data
 
-[![Every dataset as a dot, by how hard it is to get](../assets/data.webp)](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y)
+[![Every dataset as a dot, by how hard it is to get](../assets/data.webp)](https://abrahamnash.github.io/ai-cdss-toolkit/)
 
 **For this decision, what data could I use, how do I get it, and what is wrong with it?**
 

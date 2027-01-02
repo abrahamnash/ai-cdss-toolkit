@@ -1,0 +1,2107 @@
+specialty,problem,decisions,tools,ai_studies,datasets,datasets_any_use,treatment_trial_datasets,open_code,hospitals
+Allergy and immunology,Acute angioedema,6,0,0,0,0,0,0,0
+Allergy and immunology,Acute urticaria,1,0,0,0,0,0,0,0
+Allergy and immunology,Allergen immunotherapy,13,0,0,0,0,0,0,0
+Allergy and immunology,Allergic bronchopulmonary aspergillosis,5,0,1,0,0,0,0,1
+Allergy and immunology,Allergic rhinitis,11,0,3,0,0,0,0,2
+Allergy and immunology,Anaphylaxis,16,0,0,1,1,0,0,0
+Allergy and immunology,Antibody deficiency,19,0,0,0,0,0,0,0
+Allergy and immunology,Aspirin-exacerbated respiratory disease,4,0,0,0,0,0,0,0
+Allergy and immunology,Autoinflammatory disease,7,0,0,0,0,0,0,0
+Allergy and immunology,Chronic urticaria,12,0,0,0,0,0,0,0
+Allergy and immunology,Common variable immunodeficiency,10,0,0,0,0,0,0,0
+Allergy and immunology,Contact dermatitis,7,0,3,1,0,1,0,2
+Allergy and immunology,DiGeorge syndrome,3,0,0,0,0,0,0,0
+Allergy and immunology,Drug allergy,20,0,0,0,0,0,0,0
+Allergy and immunology,Food allergy,21,0,0,0,0,0,0,0
+Allergy and immunology,Food protein enterocolitis,4,0,0,0,0,0,0,0
+Allergy and immunology,Hereditary angioedema,18,0,0,0,0,0,0,0
+Allergy and immunology,Hypereosinophilia,6,0,1,0,0,0,0,1
+Allergy and immunology,Hypersensitivity pneumonitis exposure,1,0,0,0,0,0,0,0
+Allergy and immunology,Immune dysregulation,6,0,0,0,0,0,0,0
+Allergy and immunology,Immune system tests,4,0,0,0,0,0,0,0
+Allergy and immunology,Inborn errors of immunity,18,0,0,0,0,0,0,0
+Allergy and immunology,Infant allergy prevention,5,0,0,0,0,0,0,0
+Allergy and immunology,Insect sting allergy,9,0,0,0,0,0,0,0
+Allergy and immunology,Mast cell disease,9,0,0,0,0,0,0,0
+Allergy and immunology,Perioperative allergy,5,0,0,0,0,0,0,0
+Allergy and immunology,Severe asthma,11,0,1,0,0,0,0,1
+Allergy and immunology,Severe combined immunodeficiency,12,0,0,0,0,0,0,0
+Allergy and immunology,Vaccines in immune disorders,5,0,0,0,0,0,0,0
+Anesthesia and pain,Allergy during anesthesia,4,0,0,0,0,0,0,0
+Anesthesia and pain,Brain and spine surgery anesthesia,6,0,0,0,0,0,0,0
+Anesthesia and pain,Cancer pain,4,0,3,2,0,1,0,3
+Anesthesia and pain,Cesarean anesthesia,9,0,0,0,0,0,0,0
+Anesthesia and pain,Children's anesthesia,12,0,0,0,0,0,0,0
+Anesthesia and pain,Complex regional pain,4,0,0,0,0,0,0,0
+Anesthesia and pain,Delirium after surgery,5,0,7,2,1,0,0,11
+Anesthesia and pain,Difficult airway,14,0,12,0,0,0,0,12
+Anesthesia and pain,Do-not-resuscitate orders,2,0,0,0,0,0,0,0
+Anesthesia and pain,General anesthesia,13,0,6,2,0,1,0,4
+Anesthesia and pain,Headache and pelvic pain blocks,3,0,1,0,0,0,0,5
+Anesthesia and pain,Heart problems during surgery,1,0,0,0,0,0,0,0
+Anesthesia and pain,Heart surgery anesthesia,11,0,1,1,1,0,0,1
+Anesthesia and pain,Labor pain relief,10,0,2,1,0,0,0,1
+Anesthesia and pain,Long-term opioid treatment,8,0,1,0,0,0,0,0
+Anesthesia and pain,Low blood pressure in surgery,10,2,6,0,0,0,0,10
+Anesthesia and pain,Lung surgery anesthesia,6,0,0,1,0,1,0,0
+Anesthesia and pain,Malignant hyperthermia,6,0,0,0,0,0,0,0
+Anesthesia and pain,Muscle relaxants,7,0,1,1,0,1,0,2
+Anesthesia and pain,Nausea after surgery,4,0,4,2,0,1,0,2
+Anesthesia and pain,Nerve blocks,10,1,19,2,0,2,0,14
+Anesthesia and pain,Nerve pain drugs,7,0,4,6,1,6,0,4
+Anesthesia and pain,Opioid use disorder and surgery,4,0,0,0,0,0,0,0
+Anesthesia and pain,Pacemaker or defibrillator,5,0,0,0,0,0,0,0
+Anesthesia and pain,Pain after surgery,10,0,7,1,0,1,0,6
+Anesthesia and pain,Preoperative medicines,11,0,0,0,0,0,0,0
+Anesthesia and pain,Preoperative risk,23,0,15,2,0,1,1,13
+Anesthesia and pain,Procedural sedation,5,0,1,1,0,1,0,1
+Anesthesia and pain,Recovery room problems,8,0,1,1,1,0,0,1
+Anesthesia and pain,Sleep apnea and surgery,3,0,0,0,0,0,0,0
+Anesthesia and pain,Spinal and epidural,10,0,7,1,0,0,0,6
+Anesthesia and pain,Spine pain,15,0,8,8,2,5,0,11
+Anesthesia and pain,Stomach contents and aspiration,6,0,0,0,0,0,0,0
+Anesthesia and pain,Surgical bleeding,10,0,1,1,0,0,0,0
+Anesthesia and pain,Vascular and organ transplant anesthesia,5,0,0,0,0,0,0,0
+Cardiology,Acute coronary syndrome,24,4,55,33,3,17,6,124
+Cardiology,Angina with open arteries,5,0,0,0,0,0,0,0
+Cardiology,Aortic regurgitation,4,0,1,0,0,0,0,1
+Cardiology,Aortic stenosis,9,0,13,2,0,0,3,48
+Cardiology,Arrhythmogenic cardiomyopathy,5,0,0,1,1,0,0,0
+Cardiology,Atrial fibrillation,25,2,55,21,7,5,2,97
+Cardiology,Atrial flutter,3,0,1,0,0,0,0,1
+Cardiology,Bradycardia,10,0,5,0,0,0,0,4
+Cardiology,Cancer therapy heart effects,5,0,1,1,0,0,1,0
+Cardiology,Cardiac amyloidosis,7,1,14,1,0,0,0,31
+Cardiology,Cardiac arrest,2,2,13,14,1,7,0,22
+Cardiology,Cardiac disease in pregnancy,5,0,0,0,0,0,0,0
+Cardiology,Cardiac sarcoidosis,5,0,0,0,0,0,0,0
+Cardiology,Cardiogenic shock,10,0,1,0,0,0,0,0
+Cardiology,Cardiovascular prevention,6,0,16,2,0,0,0,15
+Cardiology,Chest pain,5,1,15,10,0,2,0,25
+Cardiology,Chronic coronary disease,17,1,5,1,1,0,0,26
+Cardiology,Congenital heart disease,13,0,14,10,3,0,1,30
+Cardiology,Coronary procedure complications,6,0,0,0,0,0,0,0
+Cardiology,Dilated cardiomyopathy,8,0,2,1,0,0,0,1
+Cardiology,Durable heart pump,5,0,0,1,0,1,0,0
+Cardiology,ECG reading,1,0,3,0,0,0,0,3
+Cardiology,Echocardiogram reading,1,1,0,0,0,0,0,0
+Cardiology,Endocarditis,6,0,0,1,0,0,0,0
+Cardiology,Fainting,8,0,0,0,0,0,0,0
+Cardiology,Heart failure,31,6,101,35,6,24,2,148
+Cardiology,Heart transplant,4,0,2,0,0,0,0,2
+Cardiology,Heart tumors and clots,4,0,0,1,0,0,0,0
+Cardiology,High blood pressure,7,1,3,6,1,5,0,3
+Cardiology,High cholesterol,13,1,5,1,0,1,1,5
+Cardiology,Hypertrophic cardiomyopathy,13,0,7,1,0,0,1,3
+Cardiology,Implanted cardiac devices,13,1,3,1,0,0,0,3
+Cardiology,Inappropriate sinus tachycardia,1,0,0,0,0,0,0,0
+Cardiology,Inherited arrhythmia,12,0,3,1,0,0,0,4
+Cardiology,Mitral regurgitation,7,0,7,1,0,0,0,10
+Cardiology,Mitral stenosis and rheumatic disease,7,0,3,0,0,0,0,1
+Cardiology,Myocarditis,6,0,1,2,1,0,0,0
+Cardiology,Pericardial disease,10,0,0,3,0,0,0,0
+Cardiology,Peripartum cardiomyopathy,5,0,0,0,0,0,0,0
+Cardiology,Peripheral artery disease,5,0,7,2,0,1,0,9
+Cardiology,Preoperative heart assessment,6,0,2,0,0,0,0,0
+Cardiology,Prosthetic heart valve,11,0,0,0,0,0,0,0
+Cardiology,Pulmonary embolism,1,0,15,11,3,0,1,31
+Cardiology,Pulmonary hypertension,3,0,17,3,0,0,0,98
+Cardiology,QT prolongation,3,0,0,0,0,0,0,0
+Cardiology,Right heart failure,4,0,0,0,0,0,0,0
+Cardiology,Spontaneous coronary dissection,6,0,0,0,0,0,0,0
+Cardiology,Supraventricular tachycardia,6,0,1,1,0,0,0,1
+Cardiology,Takotsubo cardiomyopathy,3,0,0,2,0,1,0,0
+Cardiology,Thoracic aortic aneurysm,3,1,0,0,0,0,0,0
+Cardiology,Tricuspid regurgitation,3,0,2,1,1,0,0,25
+Cardiology,Ventricular arrhythmia,10,0,4,4,1,0,0,2
+Cardiology,Ventricular ectopy,4,0,2,0,0,0,0,2
+Critical care,Abdominal compartment syndrome,3,0,0,0,0,0,0,0
+Critical care,Acute kidney injury,6,0,30,12,4,2,1,37
+Critical care,Acute liver failure in ICU,6,0,0,1,0,0,0,0
+Critical care,Acute respiratory distress syndrome,18,0,10,6,1,0,0,28
+Critical care,Acute respiratory failure,16,1,10,4,2,1,0,15
+Critical care,Anticoagulant bleeding,4,0,0,0,0,0,0,0
+Critical care,Cardiac arrest aftercare,9,0,5,3,0,0,0,3
+Critical care,Cardiogenic shock,4,0,1,1,0,0,0,0
+Critical care,Central lines,7,1,3,6,3,2,0,19
+Critical care,Clot prevention,4,0,2,1,0,0,0,2
+Critical care,Critically ill cancer patient,4,0,1,1,0,0,0,0
+Critical care,Delirium,6,3,14,9,3,2,0,17
+Critical care,Diabetic ketoacidosis,4,0,0,0,0,0,0,0
+Critical care,Glucose control,5,0,0,0,0,0,0,0
+Critical care,"Heat stroke, cold and drowning",3,0,1,1,0,0,0,1
+Critical care,Hemorrhagic shock,5,0,1,0,0,0,0,8
+Critical care,Hyperosmolar crisis,1,0,0,0,0,0,0,0
+Critical care,ICU arrhythmia,4,0,0,3,3,0,0,0
+Critical care,ICU bed shortage,3,0,0,0,0,0,0,0
+Critical care,ICU entry and exit,13,1,7,7,1,0,1,4
+Critical care,ICU infection,10,0,1,4,3,0,0,0
+Critical care,ICU nutrition,6,0,0,0,0,0,0,0
+Critical care,ICU research consent,1,0,0,0,0,0,0,0
+Critical care,In-hospital cardiac arrest,4,0,0,1,0,0,0,0
+Critical care,Limits of treatment,12,0,0,0,0,0,0,0
+Critical care,Neuromuscular respiratory failure,3,0,1,1,0,0,1,0
+Critical care,Obstetric critical illness,6,0,0,0,0,0,0,0
+Critical care,Pediatric sepsis,9,0,2,4,3,0,1,2
+Critical care,Poisoning,1,0,0,0,0,0,0,0
+Critical care,Pulmonary embolism,3,0,17,11,3,0,1,32
+Critical care,Sedation and pain,8,0,0,0,0,0,0,0
+Critical care,Septic shock,19,20,36,31,7,3,3,68
+Critical care,Severe COPD flare in ICU,4,0,0,0,0,0,0,0
+Critical care,Severe acid-base and electrolyte crisis,4,0,1,0,0,0,0,0
+Critical care,Severe alcohol withdrawal,3,0,0,2,0,1,0,0
+Critical care,Severe asthma,4,0,0,0,0,0,0,0
+Critical care,Severe brain injury,8,0,11,8,1,1,1,17
+Critical care,Severe pancreatitis in ICU,2,0,0,0,0,0,0,0
+Critical care,Severe pneumonia,4,0,5,3,1,0,0,20
+Critical care,Status epilepticus,7,1,0,1,0,0,0,0
+Critical care,Stress ulcer prevention,1,0,0,0,0,0,0,0
+Critical care,Undifferentiated shock,8,2,3,0,0,0,0,3
+Critical care,Ventilator weaning,12,0,6,1,0,0,0,13
+Dental and oral health,Antibiotics before dental work,4,0,0,3,3,0,0,0
+Dental and oral health,Bite and jaw growth,19,1,13,6,0,2,0,9
+Dental and oral health,Bleeding risk in dental surgery,6,0,0,0,0,0,0,0
+Dental and oral health,Broken and failing dental work,5,0,3,2,1,0,0,2
+Dental and oral health,Child dental neglect,1,0,0,0,0,0,0,0
+Dental and oral health,Childhood tooth decay,13,0,1,0,0,0,0,1
+Dental and oral health,Cleft and tongue-tie,6,0,3,0,0,0,0,4
+Dental and oral health,Deep neck infection,9,0,0,0,0,0,0,0
+Dental and oral health,Dental abscess,6,0,0,3,3,0,0,0
+Dental and oral health,Dental care around cancer treatment,8,0,0,1,0,0,0,0
+Dental and oral health,Dental care in frail elders,5,0,0,0,0,0,0,0
+Dental and oral health,Dental care with medical illness,9,0,0,0,0,0,0,0
+Dental and oral health,Dental emergency,7,0,0,1,0,0,0,0
+Dental and oral health,Dental pain control,8,0,1,0,0,0,0,1
+Dental and oral health,Dental sedation,8,0,0,0,0,0,0,0
+Dental and oral health,Dry mouth,1,0,1,0,0,0,0,0
+Dental and oral health,Enamel and tooth form defects,5,0,0,0,0,0,0,0
+Dental and oral health,Extraction problems,6,0,0,0,0,0,0,0
+Dental and oral health,Facial fractures,7,0,0,0,0,0,0,0
+Dental and oral health,Facial pain,10,0,1,3,0,0,0,0
+Dental and oral health,Gum disease,14,1,25,5,1,2,1,16
+Dental and oral health,Jaw bone death from drugs,9,0,0,0,0,0,0,0
+Dental and oral health,Jaw cyst or tumor,9,0,0,1,1,0,0,0
+Dental and oral health,Jaw joint disorder,11,0,2,0,0,0,0,2
+Dental and oral health,Missing teeth,13,0,15,5,0,0,0,8
+Dental and oral health,Mouth care in hospital,1,0,0,0,0,0,0,0
+Dental and oral health,Mouth injury,1,0,0,0,0,0,0,0
+Dental and oral health,Mouth lump,1,0,0,0,0,0,0,0
+Dental and oral health,Mouth sores,10,0,2,1,0,1,0,0
+Dental and oral health,Sensitive teeth,1,0,0,0,0,0,0,0
+Dental and oral health,Sleep apnea oral device,1,0,0,0,0,0,0,0
+Dental and oral health,Suspicious mouth lesion,13,0,5,2,0,0,1,3
+Dental and oral health,Tooth decay,13,1,12,7,2,1,1,5
+Dental and oral health,Tooth injury,9,0,0,0,0,0,0,0
+Dental and oral health,Tooth nerve disease,15,1,20,5,2,2,0,8
+Dental and oral health,Wisdom teeth,9,0,4,3,0,2,0,3
+Dermatology,Acne,11,0,1,0,0,0,0,1
+Dermatology,Actinic keratosis,4,0,1,0,0,0,0,1
+Dermatology,Atopic dermatitis,14,0,2,0,0,0,1,1
+Dermatology,Autoimmune blistering disease,11,0,0,0,0,0,0,0
+Dermatology,Birthmarks and genetic skin disease,6,0,0,0,0,0,0,0
+Dermatology,Cancer drug rash,2,0,0,0,0,0,0,0
+Dermatology,Cellulitis and mimics,2,0,0,1,0,0,0,0
+Dermatology,Checkpoint inhibitor rash,4,0,0,0,0,0,0,0
+Dermatology,Chronic itch and prurigo,5,0,0,0,0,0,0,0
+Dermatology,Common body rashes,3,0,0,0,0,0,0,0
+Dermatology,Contact dermatitis,1,0,3,1,0,1,0,2
+Dermatology,Cutaneous lupus,4,0,0,0,0,0,0,0
+Dermatology,Dermatomyositis skin disease,1,0,0,0,0,0,0,0
+Dermatology,Epidermolysis bullosa,3,0,1,0,0,0,0,1
+Dermatology,Erythema multiforme,1,0,0,0,0,0,0,0
+Dermatology,Excess sweating and hair,2,0,0,0,0,0,0,0
+Dermatology,Fever with purple rash,1,0,0,3,3,0,0,0
+Dermatology,Filler injection injury,1,0,0,0,0,0,0,0
+Dermatology,Hair loss,10,0,4,0,0,0,0,3
+Dermatology,Hidradenitis suppurativa,8,0,0,0,0,0,0,0
+Dermatology,Infantile hemangioma,1,0,0,0,0,0,0,0
+Dermatology,Itch or rash in pregnancy,1,0,0,0,0,0,0,0
+Dermatology,Leg skin changes,2,0,0,0,0,0,0,0
+Dermatology,Leg ulcer,3,0,1,0,0,0,0,1
+Dermatology,Lichen planus and lichen sclerosus,4,0,2,0,0,0,0,0
+Dermatology,Light therapy,2,0,0,0,0,0,0,0
+Dermatology,Melanoma,19,0,0,1,1,0,0,0
+Dermatology,Melasma,2,0,0,0,0,0,0,0
+Dermatology,Merkel cell carcinoma,5,0,1,0,0,0,0,2
+Dermatology,Morphea,1,0,0,0,0,0,0,0
+Dermatology,Necrotizing soft tissue infection,1,0,0,0,0,0,0,0
+Dermatology,Newborn with blisters,1,0,0,0,0,0,0,0
+Dermatology,Psoriasis,18,0,5,0,0,0,0,4
+Dermatology,Pyoderma gangrenosum,2,0,0,0,0,0,0,0
+Dermatology,Rare skin tumors,5,0,0,0,0,0,0,0
+Dermatology,Red skin over whole body,4,0,1,0,0,0,0,0
+Dermatology,Ringworm and nail fungus,6,0,0,0,0,0,0,0
+Dermatology,Rosacea,3,0,0,0,0,0,0,0
+Dermatology,Scabies,5,0,1,0,0,0,0,0
+Dermatology,Seborrheic and other benign growths,4,0,1,2,1,0,0,1
+Dermatology,Seborrheic dermatitis,1,0,2,0,0,0,0,2
+Dermatology,Severe drug rash,8,0,1,0,0,0,0,0
+Dermatology,Shingles,4,0,0,2,0,2,0,0
+Dermatology,Shingles near the eye,1,0,0,0,0,0,0,0
+Dermatology,Skin T-cell lymphoma,8,0,2,0,0,0,0,2
+Dermatology,Skin basal and squamous cancer,24,0,9,0,0,0,1,8
+Dermatology,Skin surgery,7,0,0,3,3,0,0,0
+Dermatology,Skin vasculitis,3,0,0,0,0,0,0,0
+Dermatology,Stevens-Johnson syndrome,7,0,0,0,0,0,0,0
+Dermatology,Sun-related rash,1,0,0,0,0,0,0,0
+Dermatology,Suspicious skin lesion,11,1,8,24,0,0,4,3
+Dermatology,Sweet syndrome,1,0,0,0,0,0,0,0
+Dermatology,Syphilis rash,1,0,0,0,0,0,0,0
+Dermatology,Undiagnosed inpatient rash,1,0,0,0,0,0,0,0
+Dermatology,Vitiligo,3,0,0,1,0,0,0,0
+Dermatology,Warts and molluscum,6,0,0,0,0,0,0,0
+"Ear, nose and throat",Acute middle ear infection,4,1,8,0,0,0,0,4
+"Ear, nose and throat",Acute sinusitis,5,0,0,0,0,0,0,0
+"Ear, nose and throat",Adult hearing loss,13,0,10,6,0,1,0,8
+"Ear, nose and throat",Airway obstruction,11,0,2,1,0,0,1,1
+"Ear, nose and throat",Balance rehabilitation,6,0,0,1,0,1,0,0
+"Ear, nose and throat",Benign nose tumor,2,0,0,0,0,0,0,0
+"Ear, nose and throat",Bleeding neck and airway crisis,4,0,0,0,0,0,0,0
+"Ear, nose and throat",Blocked nose,5,0,1,0,0,0,0,0
+"Ear, nose and throat",Childhood hearing loss,12,0,0,0,0,0,0,0
+"Ear, nose and throat",Cholesteatoma,5,0,0,0,0,0,0,0
+"Ear, nose and throat",Chronic draining ear,1,0,0,0,0,0,0,0
+"Ear, nose and throat",Chronic sinusitis,14,0,2,0,0,0,1,1
+"Ear, nose and throat",Chronic throat symptoms,1,0,0,0,0,0,0,0
+"Ear, nose and throat",Deep neck infection,5,0,1,0,0,0,0,1
+"Ear, nose and throat",Facial weakness,8,0,2,1,0,1,1,1
+"Ear, nose and throat",Fluid behind the eardrum,7,0,0,0,0,0,0,0
+"Ear, nose and throat",HPV throat cancer prevention,3,0,4,1,0,1,0,0
+"Ear, nose and throat",Head and neck cancer,25,0,11,34,3,1,4,14
+"Ear, nose and throat",Head and scalp skin cancer,2,0,0,0,0,0,0,0
+"Ear, nose and throat",Hoarse voice,9,0,1,1,1,0,0,0
+"Ear, nose and throat",Jaw radiation injury,2,0,0,1,0,0,0,0
+"Ear, nose and throat",Laryngeal and neck trauma,1,0,0,0,0,0,0,0
+"Ear, nose and throat",Life after throat cancer,11,0,0,0,0,0,0,0
+"Ear, nose and throat",Nasal injury,2,0,0,0,0,0,0,0
+"Ear, nose and throat",Nasopharyngeal cancer,2,0,12,8,1,0,4,17
+"Ear, nose and throat",Neck mass,11,0,1,0,0,0,1,1
+"Ear, nose and throat",Nosebleed,8,0,0,0,0,0,0,0
+"Ear, nose and throat",Outer ear infection,7,0,0,0,0,0,0,0
+"Ear, nose and throat",Salivary gland disease,12,0,1,1,0,0,0,0
+"Ear, nose and throat",Sleep apnea surgery,7,0,2,0,0,0,0,2
+"Ear, nose and throat",Spinal fluid leak from nose,3,0,0,0,0,0,0,0
+"Ear, nose and throat",Sudden hearing loss,7,0,1,0,0,0,0,1
+"Ear, nose and throat",Swallowing problems,9,0,9,2,1,0,1,6
+"Ear, nose and throat",Thyroid surgery,12,0,2,1,0,1,0,2
+"Ear, nose and throat",Tinnitus,5,0,6,5,0,2,0,6
+"Ear, nose and throat",Tonsil disease,10,0,0,0,0,0,0,0
+"Ear, nose and throat",Tracheostomy,7,0,0,2,0,1,0,0
+"Ear, nose and throat",Vertigo,9,0,0,0,0,0,0,0
+"Ear, nose and throat",Vestibular schwannoma,6,0,0,10,5,0,0,0
+Emergency medicine,Abdominal pain,6,1,5,2,0,0,0,5
+Emergency medicine,Acetaminophen overdose,1,0,0,0,0,0,0,0
+Emergency medicine,Acute back pain,1,0,13,8,3,6,0,12
+Emergency medicine,Acute breathlessness,1,0,1,0,0,0,0,0
+Emergency medicine,Acute dizziness,1,0,4,4,0,1,0,4
+Emergency medicine,Acute heart failure,3,0,3,0,0,0,0,2
+Emergency medicine,Acute red eye,1,0,3,3,0,0,0,3
+Emergency medicine,Acute weakness,6,0,4,0,0,0,0,1
+Emergency medicine,Adrenal crisis,1,0,0,0,0,0,0,0
+Emergency medicine,Alcohol withdrawal,4,0,3,3,0,1,0,3
+Emergency medicine,Altered mental state,3,3,16,13,3,2,0,19
+Emergency medicine,Ambulance care,9,2,8,4,0,1,0,7
+Emergency medicine,Anaphylaxis,2,0,0,1,1,0,0,0
+Emergency medicine,Animal bite,4,0,0,0,0,0,0,0
+Emergency medicine,Ankle injury,1,0,1,0,0,0,0,0
+Emergency medicine,Aortic dissection,2,0,5,6,2,0,0,9
+Emergency medicine,Appendicitis,2,1,7,3,0,0,0,12
+Emergency medicine,Asthma attack,6,0,1,0,0,0,0,1
+Emergency medicine,Atrial fibrillation,5,2,55,22,7,5,2,97
+Emergency medicine,Bacterial meningitis,1,0,0,4,4,1,0,0
+Emergency medicine,Bleeding limb injury,2,0,0,0,0,0,0,0
+Emergency medicine,Bleeding on blood thinners,1,0,0,0,0,0,0,0
+Emergency medicine,Blunt abdominal trauma,2,0,1,1,0,0,0,1
+Emergency medicine,Boarding patients,1,0,0,0,0,0,0,0
+Emergency medicine,Brain hemorrhage,1,0,17,9,2,0,2,37
+Emergency medicine,Bronchiolitis,1,0,5,6,2,1,0,8
+Emergency medicine,COPD attack,2,0,3,1,1,1,0,3
+Emergency medicine,Cardiac arrest,9,2,14,18,1,8,0,22
+Emergency medicine,Cardiac tamponade,4,0,0,3,0,0,0,0
+Emergency medicine,Cellulitis,1,0,0,1,0,0,0,0
+Emergency medicine,Chest pain,9,2,36,7,0,2,0,105
+Emergency medicine,Cold injury to skin,3,0,0,0,0,0,0,0
+Emergency medicine,Collapsed newborn at home,6,0,0,0,0,0,0,0
+Emergency medicine,Collapsed patient with heart pump,2,0,0,1,0,1,0,0
+Emergency medicine,Community-acquired pneumonia,1,0,8,7,3,1,2,17
+Emergency medicine,Corneal scratch or splash,4,0,0,0,0,0,0,0
+Emergency medicine,Croup,3,0,0,3,3,0,0,0
+Emergency medicine,Defibrillator shock,1,0,2,1,0,0,0,2
+Emergency medicine,Dehydration in children,1,0,0,0,0,0,0,0
+Emergency medicine,Diabetic ketoacidosis,7,0,0,0,0,0,0,0
+Emergency medicine,Dialysis patient emergencies,6,0,0,0,0,0,0,0
+Emergency medicine,Diving injury,5,0,0,0,0,0,0,0
+Emergency medicine,Drowning,5,0,1,0,0,0,0,1
+Emergency medicine,Early pregnancy bleeding,2,0,1,0,0,0,0,1
+Emergency medicine,Electrical and lightning injury,4,0,0,0,0,0,0,0
+Emergency medicine,Emergency airway,8,0,10,0,0,0,0,10
+Emergency medicine,Emergency vascular access,5,0,1,3,0,3,0,0
+Emergency medicine,Eye injury,2,0,0,0,0,0,1,0
+Emergency medicine,Eyelid and orbital infection,1,0,0,0,0,0,0,0
+Emergency medicine,Falls in older adults,1,0,1,0,0,0,0,1
+Emergency medicine,Febrile seizure,3,0,0,0,0,0,0,0
+Emergency medicine,Fever in young infants,3,0,0,3,3,0,0,0
+Emergency medicine,Fever on immune-suppressing drugs,4,0,0,0,0,0,0,0
+Emergency medicine,Fever with low white cells,1,0,1,5,4,0,0,0
+Emergency medicine,Firearm and assault injury,1,1,0,0,0,0,0,0
+Emergency medicine,First hospital bed,1,0,0,1,0,0,0,0
+Emergency medicine,First seizure,1,0,0,0,0,0,0,0
+Emergency medicine,Frailty in emergency care,1,0,2,0,0,0,0,1
+Emergency medicine,HIV screening,1,0,2,3,1,0,0,2
+Emergency medicine,Hand infection,1,0,0,0,0,0,0,0
+Emergency medicine,Hand laceration,3,0,0,0,0,0,0,0
+Emergency medicine,Heart attack with ST elevation,1,0,11,2,1,2,0,17
+Emergency medicine,Heat stroke,2,0,0,1,0,0,0,0
+Emergency medicine,High blood sugar without crisis,1,0,0,0,0,0,0,0
+Emergency medicine,High potassium,2,0,4,0,0,0,0,5
+Emergency medicine,Hip fracture pain,1,0,1,0,0,0,0,1
+Emergency medicine,Hot swollen joint,1,0,0,3,3,0,0,0
+Emergency medicine,Human trafficking and partner violence,4,0,0,3,0,3,0,0
+Emergency medicine,Hyperosmolar diabetic crisis,3,0,0,0,0,0,0,0
+Emergency medicine,Hypothermia,3,0,4,0,0,0,0,6
+Emergency medicine,Imminent delivery,4,0,0,0,0,0,0,0
+Emergency medicine,Inconsolable crying infant,3,0,0,0,0,0,0,0
+Emergency medicine,Inhaled object in a child,2,0,0,0,0,0,1,0
+Emergency medicine,Interhospital transfer,1,0,0,0,0,0,0,0
+Emergency medicine,Intussusception,1,0,1,0,0,0,0,0
+Emergency medicine,Joint dislocation,7,0,0,0,0,0,0,0
+Emergency medicine,Kidney infection,5,0,0,3,3,0,0,0
+Emergency medicine,Kidney stone,2,0,5,3,1,0,0,7
+Emergency medicine,Knee dislocation,1,0,0,0,0,0,0,0
+Emergency medicine,Knocked-out tooth,1,0,0,0,0,0,0,0
+Emergency medicine,Late pregnancy bleeding,1,0,0,0,0,0,0,0
+Emergency medicine,Leaving against advice,1,0,0,0,0,0,0,0
+Emergency medicine,Limb fracture,4,0,0,1,1,0,0,0
+Emergency medicine,Limping child,1,0,0,3,3,0,0,0
+Emergency medicine,Low blood sugar,1,0,0,1,0,0,0,0
+Emergency medicine,Low potassium or magnesium,3,0,1,0,0,0,0,1
+Emergency medicine,Low sodium,2,0,0,2,0,1,0,0
+Emergency medicine,Lower GI bleeding,1,0,0,0,0,0,0,0
+Emergency medicine,Major trauma,6,0,3,4,0,0,1,6
+Emergency medicine,Medical clearance before psychiatric care,3,0,0,1,0,0,0,0
+Emergency medicine,Middle ear infection,1,0,8,0,0,0,0,4
+Emergency medicine,Minor head injury,7,0,1,2,0,0,1,1
+Emergency medicine,Narrow complex tachycardia,4,0,2,2,1,0,0,2
+Emergency medicine,Neck injury,2,0,0,0,0,0,0,0
+Emergency medicine,Necrotizing infection,1,0,0,0,0,0,0,0
+Emergency medicine,Nosebleed,1,0,0,0,0,0,0,0
+Emergency medicine,Object in nose or ear,2,0,0,0,0,0,0,0
+Emergency medicine,Observation unit,2,0,0,0,0,0,0,0
+Emergency medicine,Opioid overdose,1,0,3,1,0,1,0,3
+Emergency medicine,Opioid use disorder,1,0,17,2,1,1,0,30
+Emergency medicine,Pain relief at discharge,1,0,4,0,0,0,1,3
+Emergency medicine,Pneumothorax,2,2,9,13,0,0,0,14
+Emergency medicine,Possible abuse,1,0,2,1,0,0,0,3
+Emergency medicine,Postpartum hemorrhage,1,0,2,3,0,1,0,2
+Emergency medicine,Preeclampsia,1,0,4,1,0,1,0,3
+Emergency medicine,Procedural sedation,6,0,0,0,0,0,0,0
+Emergency medicine,Pulmonary embolism,6,0,15,13,3,0,1,31
+Emergency medicine,Research without consent,1,0,0,0,0,0,0,0
+Emergency medicine,Respiratory failure,2,0,5,1,1,1,0,4
+Emergency medicine,Resuscitating a sick child,5,0,1,4,3,0,1,1
+Emergency medicine,Rhabdomyolysis,5,0,0,0,0,0,0,0
+Emergency medicine,Rib and chest wall injury,3,0,0,6,1,0,0,0
+Emergency medicine,Routine infection screening,1,0,0,1,0,0,0,0
+Emergency medicine,Seizure in pregnancy,1,0,1,0,0,0,0,1
+Emergency medicine,Sepsis,5,19,36,31,7,3,3,68
+Emergency medicine,Serious illness,2,0,0,0,0,0,0,0
+Emergency medicine,Severe agitation,5,0,0,0,0,0,0,0
+Emergency medicine,Severe anemia,1,0,3,1,0,1,0,1
+Emergency medicine,Severe headache,6,0,0,1,0,0,0,0
+Emergency medicine,Severe high blood pressure,3,0,0,1,0,0,0,0
+Emergency medicine,Sexual assault,1,0,0,0,0,0,0,0
+Emergency medicine,Shift handover,1,0,0,0,0,0,0,0
+Emergency medicine,Shock,2,0,0,0,0,0,0,0
+Emergency medicine,Sickle cell pain,1,0,2,16,0,10,0,5
+Emergency medicine,Skin abscess,1,0,0,0,0,0,0,0
+Emergency medicine,Slow heart rate,4,0,5,0,0,0,0,4
+Emergency medicine,Smoke inhalation,1,0,0,0,0,0,0,0
+Emergency medicine,Status epilepticus,2,1,0,0,0,0,0,0
+Emergency medicine,Strangulation injury,4,0,0,0,0,0,0,0
+Emergency medicine,Stroke symptoms,2,0,16,5,1,2,1,32
+Emergency medicine,Sudden death in the department,1,0,0,1,0,1,0,0
+Emergency medicine,Sudden vision loss,1,0,0,0,0,0,0,0
+Emergency medicine,Suicide risk,2,1,2,6,0,0,0,2
+Emergency medicine,Suspected leg clot,1,0,5,0,0,0,0,6
+Emergency medicine,Swallowed object,1,0,0,0,0,0,0,0
+Emergency medicine,Syncope,1,0,0,0,0,0,0,0
+Emergency medicine,Tetanus-prone wound,1,0,1,0,0,0,0,1
+Emergency medicine,Thunderclap headache,1,0,5,5,3,0,1,10
+Emergency medicine,Transient ischemic attack,1,0,3,0,0,0,0,9
+Emergency medicine,Trauma in pregnancy,1,0,0,0,0,0,0,0
+Emergency medicine,Traumatic cardiac arrest,5,0,1,0,0,0,0,1
+Emergency medicine,Triage acuity,5,0,6,2,1,0,1,4
+Emergency medicine,Unsafe discharge,5,0,0,1,0,0,0,0
+Emergency medicine,Upper GI bleeding,3,0,0,0,0,0,0,0
+Emergency medicine,Upper airway obstruction,5,0,0,0,0,0,0,0
+Emergency medicine,Variceal bleeding,1,0,0,0,0,0,0,0
+Emergency medicine,Violence toward staff,1,0,0,0,0,0,0,0
+Emergency medicine,Vomiting in adults,5,0,2,0,0,0,0,2
+Emergency medicine,Waiting for a psychiatric bed,3,0,0,0,0,0,0,0
+Emergency medicine,Wide complex tachycardia,1,0,3,2,0,0,0,2
+Emergency medicine,Wound care,4,0,1,1,0,0,0,5
+Endocrinology and diabetes,Acromegaly,4,0,0,0,0,0,0,0
+Endocrinology and diabetes,Adrenal cancer,2,0,0,1,1,0,0,0
+Endocrinology and diabetes,Adrenal insufficiency,6,0,0,0,0,0,0,0
+Endocrinology and diabetes,Adrenal mass found by chance,4,0,1,1,0,0,0,1
+Endocrinology and diabetes,Aggressive pituitary tumor,1,0,0,0,0,0,0,0
+Endocrinology and diabetes,Androgen excess in women,1,0,1,0,0,0,0,0
+Endocrinology and diabetes,Arginine vasopressin deficiency,3,0,0,2,1,1,0,0
+Endocrinology and diabetes,Checkpoint inhibitor hormone toxicity,3,0,0,0,0,0,0,0
+Endocrinology and diabetes,Chronic hypoparathyroidism,4,0,0,0,0,0,0,0
+Endocrinology and diabetes,Congenital adrenal hyperplasia,3,0,1,0,0,0,0,4
+Endocrinology and diabetes,Congenital high insulin,1,0,0,0,0,0,0,0
+Endocrinology and diabetes,Congenital hypothyroidism,3,0,0,0,0,0,0,0
+Endocrinology and diabetes,Cushing syndrome,8,0,1,0,0,0,0,1
+Endocrinology and diabetes,Delayed puberty,3,0,0,0,0,0,0,0
+Endocrinology and diabetes,Diabetes before pregnancy,4,0,0,0,0,0,0,0
+Endocrinology and diabetes,Diabetes from other causes,6,0,1,0,0,0,0,1
+Endocrinology and diabetes,Diabetes in children and teens,7,0,0,0,0,0,0,0
+Endocrinology and diabetes,Diabetes in older adults,4,0,0,0,0,0,0,0
+Endocrinology and diabetes,Diabetic foot ulcer,7,0,6,2,0,0,1,2
+Endocrinology and diabetes,Diabetic ketoacidosis,8,0,0,0,0,0,0,0
+Endocrinology and diabetes,Diabetic nerve damage,3,0,0,2,0,2,0,0
+Endocrinology and diabetes,Early ovarian failure,1,0,0,0,0,0,0,0
+Endocrinology and diabetes,Early puberty,3,0,0,0,0,0,0,0
+Endocrinology and diabetes,Endocrine referral triage,1,0,1,0,0,0,0,1
+Endocrinology and diabetes,Endocrine tumor syndrome type 1,2,0,0,0,0,0,0,0
+Endocrinology and diabetes,Fatty liver disease,1,0,12,12,6,1,0,13
+Endocrinology and diabetes,Gender incongruence,4,0,1,0,0,0,0,1
+Endocrinology and diabetes,Graves disease,10,0,2,0,0,0,0,1
+Endocrinology and diabetes,High calcium,5,0,0,0,0,0,0,0
+Endocrinology and diabetes,Hypothyroidism,7,0,2,0,0,0,0,4
+Endocrinology and diabetes,Inpatient diabetes,7,0,0,2,0,0,0,0
+Endocrinology and diabetes,Long-term steroid use,3,0,0,0,0,0,0,0
+Endocrinology and diabetes,Low calcium after neck surgery,2,0,0,0,0,0,0,0
+Endocrinology and diabetes,Low glucose without diabetes,4,0,0,0,0,0,0,0
+Endocrinology and diabetes,Low pituitary function,3,0,0,0,0,0,0,0
+Endocrinology and diabetes,Low testosterone,3,0,0,0,0,0,0,0
+Endocrinology and diabetes,Menopause symptoms,1,0,0,1,0,0,0,0
+Endocrinology and diabetes,Myxedema coma,1,0,0,0,0,0,0,0
+Endocrinology and diabetes,Osteoporosis,13,1,15,9,2,0,0,16
+Endocrinology and diabetes,Other causes of overactive thyroid,8,0,3,0,0,0,0,2
+Endocrinology and diabetes,Pheochromocytoma,6,0,0,0,0,0,0,0
+Endocrinology and diabetes,Pituitary apoplexy,1,0,0,0,0,0,0,0
+Endocrinology and diabetes,Pituitary mass found by chance,3,0,0,0,0,0,0,0
+Endocrinology and diabetes,Polycystic ovary syndrome,1,0,0,3,2,1,0,0
+Endocrinology and diabetes,Primary aldosteronism,5,0,0,1,0,0,0,0
+Endocrinology and diabetes,Primary hyperparathyroidism,4,0,0,0,0,0,0,0
+Endocrinology and diabetes,Prolactinoma,6,0,0,3,0,0,0,0
+Endocrinology and diabetes,Rare bone disease,4,0,0,0,0,0,0,0
+Endocrinology and diabetes,Severe fat loss disorder,1,0,0,0,0,0,0,0
+Endocrinology and diabetes,Severe hypoglycemia,5,0,0,1,0,0,0,0
+Endocrinology and diabetes,Short stature in children,3,0,0,0,0,0,0,0
+Endocrinology and diabetes,Thyroid cancer,11,0,8,2,1,0,0,9
+Endocrinology and diabetes,Thyroid eye disease,1,0,3,2,0,0,0,1
+Endocrinology and diabetes,Thyroid nodule,8,1,8,6,1,0,0,5
+Endocrinology and diabetes,Thyroid storm,3,0,0,0,0,0,0,0
+Endocrinology and diabetes,Type 1 diabetes,16,1,27,5,0,1,0,25
+Endocrinology and diabetes,Type 2 diabetes,17,0,63,37,10,19,0,81
+Endocrinology and diabetes,Very high glucose without ketones,3,0,0,0,0,0,0,0
+Gastroenterology and liver,Abnormal liver tests,4,0,2,0,0,0,1,1
+Gastroenterology and liver,Achalasia,5,0,1,0,0,0,0,1
+Gastroenterology and liver,Acute cholangitis,3,0,0,0,0,0,0,0
+Gastroenterology and liver,Acute infectious diarrhea,2,0,0,0,0,0,0,0
+Gastroenterology and liver,Acute liver failure,4,0,0,0,0,0,0,0
+Gastroenterology and liver,Acute pancreatitis,12,0,2,2,2,0,0,2
+Gastroenterology and liver,Acute-on-chronic liver failure,1,0,0,1,0,0,0,0
+Gastroenterology and liver,Alcohol-related hepatitis,4,0,0,0,0,0,0,0
+Gastroenterology and liver,Ampullary growth,1,0,0,0,0,0,0,0
+Gastroenterology and liver,Autoimmune hepatitis,7,0,2,0,0,0,0,3
+Gastroenterology and liver,Autoimmune pancreatitis,2,0,4,0,0,0,0,3
+Gastroenterology and liver,Barrett's esophagus,6,0,1,1,0,0,0,1
+Gastroenterology and liver,Benign liver lesion,1,0,0,1,1,0,0,0
+Gastroenterology and liver,Bile duct narrowing,4,0,3,0,0,0,0,3
+Gastroenterology and liver,Bile duct stones,6,0,2,0,0,0,1,1
+Gastroenterology and liver,Cannabis and cyclic vomiting,3,0,0,0,0,0,0,0
+Gastroenterology and liver,Celiac disease,7,0,1,1,0,0,0,0
+Gastroenterology and liver,Chronic constipation,5,0,1,1,0,1,0,1
+Gastroenterology and liver,Chronic pancreatitis,5,0,2,1,0,1,0,1
+Gastroenterology and liver,Cirrhosis ascites,9,0,1,4,3,0,0,1
+Gastroenterology and liver,Colon polyps,6,1,69,2,1,0,0,104
+Gastroenterology and liver,Colorectal cancer screening,4,0,20,0,0,0,0,23
+Gastroenterology and liver,Crohn's disease,15,0,9,2,1,0,1,24
+Gastroenterology and liver,Decompensated cirrhosis,2,0,1,0,0,0,0,1
+Gastroenterology and liver,Diverticulitis,1,0,1,0,0,0,0,1
+Gastroenterology and liver,Dyspepsia,2,0,1,0,0,0,0,1
+Gastroenterology and liver,Endoscopy complications,4,0,0,0,0,0,0,0
+Gastroenterology and liver,Endoscopy planning,5,0,13,1,0,0,0,10
+Gastroenterology and liver,Eosinophilic esophagitis,5,0,1,0,0,0,0,1
+Gastroenterology and liver,Fatty liver disease,6,0,9,2,0,0,0,11
+Gastroenterology and liver,H. pylori infection,5,0,2,4,3,0,0,1
+Gastroenterology and liver,Hepatic encephalopathy,5,0,0,0,0,0,0,0
+Gastroenterology and liver,Hepatitis B,5,0,2,1,0,1,0,2
+Gastroenterology and liver,Hepatitis C,4,0,2,2,0,0,0,2
+Gastroenterology and liver,Hepatorenal syndrome,4,0,0,0,0,0,0,0
+Gastroenterology and liver,Immunotherapy colitis,5,0,0,0,0,0,0,0
+Gastroenterology and liver,Inflammatory bowel disease,13,0,7,1,1,0,1,5
+Gastroenterology and liver,Iron deficiency anemia,1,0,3,1,0,1,0,1
+Gastroenterology and liver,Iron overload,1,0,0,0,0,0,0,0
+Gastroenterology and liver,Irritable bowel syndrome,5,0,4,2,1,1,1,3
+Gastroenterology and liver,Liver cancer surveillance,5,0,0,0,0,0,0,0
+Gastroenterology and liver,Liver disease in pregnancy,2,0,0,0,0,0,0,0
+Gastroenterology and liver,Liver transplant,11,0,7,2,1,1,1,5
+Gastroenterology and liver,Long-lasting diarrhea,4,0,0,0,0,0,0,0
+Gastroenterology and liver,Lower GI bleeding,5,0,1,0,0,0,0,3
+Gastroenterology and liver,Lump under the gut lining,1,0,2,2,0,0,0,10
+Gastroenterology and liver,Lung complications of cirrhosis,2,0,0,0,0,0,0,0
+Gastroenterology and liver,Mesenteric ischemia,3,0,0,0,0,0,0,0
+Gastroenterology and liver,Microscopic colitis,3,0,0,0,0,0,0,0
+Gastroenterology and liver,Neonatal cholestasis,4,0,0,0,0,0,0,0
+Gastroenterology and liver,New gut referral,1,0,0,0,0,0,0,0
+Gastroenterology and liver,Obscure GI bleeding,4,1,4,2,0,0,1,3
+Gastroenterology and liver,Pancreatic cyst,3,0,8,1,1,0,1,10
+Gastroenterology and liver,Pancreatic mass workup,3,0,3,0,0,0,0,3
+Gastroenterology and liver,Peptic ulcer disease,4,0,0,0,0,0,0,0
+Gastroenterology and liver,Portal and liver vein clots,2,0,0,0,0,0,0,0
+Gastroenterology and liver,Post-ERCP pancreatitis,2,0,0,0,0,0,0,0
+Gastroenterology and liver,Pouch inflammation,3,0,0,0,0,0,0,0
+Gastroenterology and liver,Primary biliary cholangitis,3,0,0,0,0,0,0,0
+Gastroenterology and liver,Primary liver cancer,4,0,41,17,12,0,3,51
+Gastroenterology and liver,Primary sclerosing cholangitis,5,0,0,0,0,0,0,0
+Gastroenterology and liver,Reflux disease,9,0,2,0,0,0,0,1
+Gastroenterology and liver,Slow stomach emptying,3,0,0,0,0,0,0,0
+Gastroenterology and liver,Small bowel overgrowth and malabsorption,2,0,0,3,3,0,0,0
+Gastroenterology and liver,Stomach precancer,6,0,6,0,0,0,0,7
+Gastroenterology and liver,Stool leakage,2,0,0,0,0,0,0,0
+Gastroenterology and liver,Swallowed foreign body,1,0,0,0,0,0,0,0
+Gastroenterology and liver,Trouble swallowing,4,0,0,0,0,0,0,0
+Gastroenterology and liver,Ulcerative colitis,16,0,12,4,0,3,0,18
+Gastroenterology and liver,Upper GI bleeding,10,0,1,0,0,0,0,1
+Gastroenterology and liver,Variceal bleeding,8,0,1,1,0,0,0,1
+Gastroenterology and liver,Wilson disease,1,0,0,0,0,0,0,0
+General surgery and trauma,Acute abdominal pain,9,1,3,2,0,0,0,2
+General surgery and trauma,Adrenal surgery,3,0,1,2,1,0,0,1
+General surgery and trauma,Anal abscess,5,0,1,1,0,0,0,0
+General surgery and trauma,Anal cancer,3,0,1,2,1,0,0,1
+General surgery and trauma,Appendicitis,12,1,7,3,0,0,0,12
+General surgery and trauma,Benign breast disease,5,0,1,2,2,0,0,4
+General surgery and trauma,Birth defects needing surgery,3,0,1,0,0,0,0,0
+General surgery and trauma,Bleeding after trauma,13,0,0,0,0,0,0,0
+General surgery and trauma,Blunt abdominal injury,11,0,1,1,0,0,0,1
+General surgery and trauma,Bowel emergencies in children,9,0,1,0,0,0,0,0
+General surgery and trauma,Bowel obstruction,9,0,4,0,0,0,0,5
+General surgery and trauma,Breast cancer surgery,10,1,4,2,1,1,0,4
+General surgery and trauma,Chest injury,10,0,0,6,1,0,0,0
+General surgery and trauma,Colitis and Crohn's surgery,4,0,0,0,0,0,0,0
+General surgery and trauma,Colon and rectal cancer,10,1,23,5,0,1,1,28
+General surgery and trauma,Crush injury and mass casualty,3,0,0,0,0,0,0,0
+General surgery and trauma,Diverticulitis,6,0,1,0,0,0,0,1
+General surgery and trauma,Emergency surgery queue,3,0,0,0,0,0,0,0
+General surgery and trauma,Gallbladder disease,13,0,9,3,0,1,0,14
+General surgery and trauma,Going home after surgery,4,0,0,0,0,0,0,0
+General surgery and trauma,"Hemorrhoids, fissure and prolapse",5,0,2,0,0,0,0,1
+General surgery and trauma,Hernia,16,0,1,0,0,0,0,0
+General surgery and trauma,Hiatal hernia and reflux surgery,5,0,2,1,0,0,0,2
+General surgery and trauma,Injured child,3,0,0,0,0,0,0,0
+General surgery and trauma,Injured older adult,3,0,0,0,0,0,0,0
+General surgery and trauma,Liver abscess,1,0,0,0,0,0,0,0
+General surgery and trauma,Liver and bile duct tumors,3,0,7,3,2,0,0,5
+General surgery and trauma,Lower gut bleeding,1,0,0,0,0,0,0,0
+General surgery and trauma,Major trauma triage,5,0,0,1,0,0,0,0
+General surgery and trauma,Neck injury,7,0,0,0,0,0,0,0
+General surgery and trauma,Neck swelling after surgery,1,0,0,0,0,0,0,0
+General surgery and trauma,Necrotizing soft tissue infection,4,0,0,0,0,0,0,0
+General surgery and trauma,Object in the rectum,1,0,0,0,0,0,0,0
+General surgery and trauma,Open abdomen,6,0,0,0,0,0,0,0
+General surgery and trauma,Operating room day plan,3,0,0,0,0,0,0,0
+General surgery and trauma,Pancreas surgery,7,0,3,2,1,0,0,3
+General surgery and trauma,Parathyroid surgery,5,0,0,0,0,0,0,0
+General surgery and trauma,Pelvic fracture bleeding,3,0,0,0,0,0,0,0
+General surgery and trauma,Penetrating injury,9,1,0,0,0,0,0,0
+General surgery and trauma,Perforated ulcer,3,0,0,0,0,0,0,0
+General surgery and trauma,Pilonidal disease,1,0,0,0,0,0,0,0
+General surgery and trauma,Problems after bowel surgery,6,0,2,0,0,0,0,1
+General surgery and trauma,Recovery after injury,2,0,0,0,0,0,0,0
+General surgery and trauma,Risk before surgery,2,0,8,2,0,1,0,8
+General surgery and trauma,Severe colon infection,1,0,0,0,0,0,0,0
+General surgery and trauma,Severe limb injury,3,0,0,0,0,0,0,0
+General surgery and trauma,Soft tissue tumors,3,0,0,4,3,0,0,0
+General surgery and trauma,Spleen removal,5,0,0,0,0,0,0,0
+General surgery and trauma,Stoma problems,4,0,0,0,0,0,0,0
+General surgery and trauma,Stomach tumors,5,0,5,5,0,0,0,12
+General surgery and trauma,Surgical safety,1,0,0,0,0,0,0,0
+General surgery and trauma,Surgical waiting list,2,0,0,0,0,0,0,0
+General surgery and trauma,Trauma in pregnancy,4,0,0,0,0,0,0,0
+General surgery and trauma,Wound infection,6,0,4,3,3,0,0,7
+Genetics and rare disease,Abnormal prenatal screen,7,0,0,2,1,0,4,0
+Genetics and rare disease,Achondroplasia,2,0,0,0,0,0,0,0
+Genetics and rare disease,Acid sphingomyelinase deficiency,3,0,0,0,0,0,0,0
+Genetics and rare disease,Acute porphyria,7,0,0,0,0,0,0,0
+Genetics and rare disease,Adrenoleukodystrophy,4,0,0,0,0,0,0,0
+Genetics and rare disease,Alpha-mannosidosis,1,0,0,0,0,0,0,0
+Genetics and rare disease,Batten disease and gangliosidoses,3,0,0,0,0,0,0,0
+Genetics and rare disease,Carrier screening,5,0,0,0,0,0,0,0
+Genetics and rare disease,Congenital adrenal hyperplasia,1,0,0,0,0,0,0,0
+Genetics and rare disease,Consumer genetic test result,2,0,0,0,0,0,0,0
+Genetics and rare disease,Critically ill newborn,2,0,0,1,0,0,0,0
+Genetics and rare disease,Cystic fibrosis,1,0,4,1,1,1,0,4
+Genetics and rare disease,Cystinosis,3,0,0,1,1,1,0,0
+Genetics and rare disease,Developmental delay,2,0,3,4,0,2,5,4
+Genetics and rare disease,Down syndrome,4,0,0,1,0,0,0,0
+Genetics and rare disease,Drug-gene interaction,6,0,7,0,0,0,1,16
+Genetics and rare disease,Duchenne muscular dystrophy,5,0,1,0,0,0,1,0
+Genetics and rare disease,Enzyme infusion reaction,2,0,1,0,0,0,0,1
+Genetics and rare disease,Fabry disease,9,0,0,0,0,0,0,0
+Genetics and rare disease,Familial hypercholesterolemia,1,0,3,0,0,0,0,3
+Genetics and rare disease,Familial polyposis,8,0,0,2,0,0,0,0
+Genetics and rare disease,Family genetic testing,7,0,3,0,0,0,0,2
+Genetics and rare disease,Fatty acid oxidation disorder,4,0,0,0,0,0,0,0
+Genetics and rare disease,Fetal anomaly,4,0,3,0,0,0,0,2
+Genetics and rare disease,"Fragile X, Rett and related disorders",3,0,0,1,0,0,0,0
+Genetics and rare disease,Galactosemia,2,0,0,1,0,1,0,0
+Genetics and rare disease,Gaucher disease,35,0,1,2,0,1,0,1
+Genetics and rare disease,Gene therapy,5,0,0,0,0,0,0,0
+Genetics and rare disease,Genetic heart muscle disease,1,0,0,0,0,0,0,0
+Genetics and rare disease,Genetics referral,1,0,0,0,0,0,0,0
+Genetics and rare disease,Glycogen storage disease,4,0,0,0,0,0,0,0
+Genetics and rare disease,Hereditary angioedema,1,0,0,0,0,0,0,0
+Genetics and rare disease,Hereditary breast and ovarian cancer,5,0,3,0,0,0,1,3
+Genetics and rare disease,Hereditary hemochromatosis,3,0,0,0,0,0,0,0
+Genetics and rare disease,Hereditary hemorrhagic telangiectasia,6,0,0,0,0,0,0,0
+Genetics and rare disease,Homocystinuria and other amino acid disorders,3,0,0,0,0,0,0,0
+Genetics and rare disease,Huntington disease,2,0,0,1,0,0,1,0
+Genetics and rare disease,Inherited aortic disease,6,0,1,0,0,0,0,1
+Genetics and rare disease,Inherited muscle breakdown,1,0,0,0,0,0,0,0
+Genetics and rare disease,Joint hypermobility and Ehlers-Danlos types,1,0,0,0,0,0,0,0
+Genetics and rare disease,Krabbe and other leukodystrophies,3,0,0,0,0,0,0,0
+Genetics and rare disease,Li-Fraumeni syndrome,4,0,0,0,0,0,0,0
+Genetics and rare disease,Low phosphatase and rare bone mineral disease,5,0,0,0,0,0,0,0
+Genetics and rare disease,Lynch syndrome,7,0,3,0,0,0,0,2
+Genetics and rare disease,Lysosomal acid lipase deficiency,2,0,0,0,0,0,0,0
+Genetics and rare disease,MEN1 and paraganglioma syndromes,2,0,0,0,0,0,0,0
+Genetics and rare disease,Malignant hyperthermia risk,1,0,0,0,0,0,0,0
+Genetics and rare disease,Metabolic crisis,5,0,2,0,0,0,0,2
+Genetics and rare disease,Metachromatic leukodystrophy,3,0,0,0,0,0,0,0
+Genetics and rare disease,Microdeletion and imprinting syndromes,5,0,1,0,0,0,0,0
+Genetics and rare disease,Mitochondrial disease,7,0,0,0,0,0,0,0
+Genetics and rare disease,Mucopolysaccharidosis,8,0,0,0,0,0,0,0
+Genetics and rare disease,Multiple endocrine neoplasia 2,3,0,1,0,0,0,0,1
+Genetics and rare disease,Myotonic dystrophy,3,0,0,0,0,0,0,0
+Genetics and rare disease,NF2-related schwannomatosis,1,0,0,0,0,0,0,0
+Genetics and rare disease,Negative genetic test,4,0,0,0,0,0,0,0
+Genetics and rare disease,Neurofibromatosis type 1,4,0,1,0,0,0,0,1
+Genetics and rare disease,Newborn genome screening,1,0,0,0,0,0,0,0
+Genetics and rare disease,Newborn screening follow-up,1,0,0,0,0,0,0,0
+Genetics and rare disease,Niemann-Pick disease type C,3,0,0,0,0,0,0,0
+Genetics and rare disease,Noonan syndrome,2,0,0,0,0,0,0,0
+Genetics and rare disease,Organic acid disorder,6,0,0,0,0,0,0,0
+Genetics and rare disease,Orphan drug access,3,0,1,0,0,0,0,1
+Genetics and rare disease,Osteogenesis imperfecta,2,0,1,1,1,0,0,0
+Genetics and rare disease,Other inherited cancer syndromes,5,0,0,0,0,0,0,0
+Genetics and rare disease,Other inherited nerve and muscle disease,3,0,0,0,0,0,0,0
+Genetics and rare disease,Phenylketonuria,6,0,0,0,0,0,0,0
+Genetics and rare disease,Pompe disease,7,0,0,0,0,0,0,0
+Genetics and rare disease,Preimplantation genetic testing,5,0,1,0,0,0,0,5
+Genetics and rare disease,Progressive genetic disease,1,0,0,0,0,0,0,0
+Genetics and rare disease,RNA therapy,1,0,0,0,0,0,0,0
+Genetics and rare disease,Recurrent pregnancy loss genetics,1,0,1,1,0,0,0,1
+Genetics and rare disease,Secondary genetic findings,3,0,0,0,0,0,2,0
+Genetics and rare disease,Severe combined immunodeficiency,1,0,0,0,0,0,0,0
+Genetics and rare disease,Sex chromosome conditions,4,0,0,0,0,0,0,0
+Genetics and rare disease,Skin porphyria,2,0,0,0,0,0,0,0
+Genetics and rare disease,Spinal muscular atrophy,3,0,1,0,0,0,0,1
+Genetics and rare disease,Sudden death in the young,1,0,0,0,0,0,0,0
+Genetics and rare disease,Suspected rare disease,1,0,2,0,0,0,1,13
+Genetics and rare disease,Transition to adult care,2,0,0,0,0,0,0,0
+Genetics and rare disease,Transthyretin amyloidosis,3,0,7,0,0,0,0,20
+Genetics and rare disease,Treatable brain metabolic disease,4,0,0,0,0,0,0,0
+Genetics and rare disease,Treatable infant seizures,2,0,0,0,0,0,0,0
+Genetics and rare disease,Trisomy 13 or 18,2,0,0,0,0,0,0,0
+Genetics and rare disease,Tuberous sclerosis,3,0,0,0,0,0,0,0
+Genetics and rare disease,Tumor sequencing result,2,0,0,0,0,0,0,0
+Genetics and rare disease,Uncertain gene variant,4,0,0,0,0,0,1,0
+Genetics and rare disease,Undiagnosed disease,1,0,1,1,0,0,0,0
+Genetics and rare disease,Urea cycle disorder,8,0,0,0,0,0,0,0
+Genetics and rare disease,Vascular Ehlers-Danlos syndrome,5,0,0,0,0,0,0,0
+Genetics and rare disease,Von Hippel-Lindau disease,4,0,0,0,0,0,0,0
+Genetics and rare disease,Wilson disease,7,0,0,0,0,0,0,0
+Geriatrics and palliative care,Bowel leakage and impaction,2,0,0,0,0,0,0,0
+Geriatrics and palliative care,Bowel obstruction in cancer,1,0,1,0,0,0,0,2
+Geriatrics and palliative care,Breathlessness in serious illness,4,0,0,0,0,0,0,0
+Geriatrics and palliative care,Cancer wounds and bleeding,4,0,0,0,0,0,0,0
+Geriatrics and palliative care,Caregiver strain,2,0,5,0,0,0,0,6
+Geriatrics and palliative care,Children with serious illness,7,0,0,0,0,0,0,0
+Geriatrics and palliative care,Conflict over treatment,4,0,0,0,0,0,0,0
+Geriatrics and palliative care,Decision capacity,7,0,0,0,0,0,0,0
+Geriatrics and palliative care,Delirium,10,4,14,9,3,2,0,17
+Geriatrics and palliative care,Dementia,12,2,36,47,3,10,20,32
+Geriatrics and palliative care,Dementia behavior symptoms,11,0,1,0,0,0,0,1
+Geriatrics and palliative care,Depression in later life,7,0,0,1,0,1,0,0
+Geriatrics and palliative care,Distress in serious illness,3,0,1,0,0,0,0,2
+Geriatrics and palliative care,Driving safety,3,0,0,0,0,0,0,0
+Geriatrics and palliative care,Eating and swallowing problems,3,0,0,0,0,0,0,0
+Geriatrics and palliative care,Elder mistreatment,6,0,0,0,0,0,0,0
+Geriatrics and palliative care,Falls,12,0,4,0,0,0,0,4
+Geriatrics and palliative care,Fatigue in serious illness,2,0,0,0,0,0,0,0
+Geriatrics and palliative care,Fluid build-up in advanced illness,2,0,0,0,0,0,0,0
+Geriatrics and palliative care,Frailty,6,0,15,5,2,2,0,6
+Geriatrics and palliative care,Frontotemporal and vascular dementia,3,0,2,3,0,0,0,2
+Geriatrics and palliative care,Grief,5,0,1,1,0,1,0,1
+Geriatrics and palliative care,Hearing and vision loss,2,0,0,1,0,0,0,0
+Geriatrics and palliative care,Hip fracture,7,0,7,6,2,1,0,7
+Geriatrics and palliative care,Home death and after,2,0,0,0,0,0,0,0
+Geriatrics and palliative care,Home-based care for homebound adults,4,0,0,0,0,0,0,0
+Geriatrics and palliative care,Hospice crisis calls,1,0,0,0,0,0,0,0
+Geriatrics and palliative care,Hospice eligibility,8,0,3,1,0,0,0,3
+Geriatrics and palliative care,"Itch, hiccups and dry mouth",3,0,0,0,0,0,0,0
+Geriatrics and palliative care,Last days of life,13,0,3,0,0,0,0,0
+Geriatrics and palliative care,Lewy body dementia care,3,0,4,0,0,0,0,3
+Geriatrics and palliative care,Life expectancy and care goals,3,0,0,0,0,0,0,0
+Geriatrics and palliative care,Loss of independence in hospital,1,0,0,0,0,0,0,0
+Geriatrics and palliative care,Low muscle strength,3,0,6,4,0,0,0,4
+Geriatrics and palliative care,Low standing blood pressure,3,0,1,0,0,0,0,3
+Geriatrics and palliative care,Medical aid in dying,3,0,0,0,0,0,0,0
+Geriatrics and palliative care,Mild cognitive impairment,6,0,23,6,0,1,2,26
+Geriatrics and palliative care,Multiple medicines,12,0,3,3,0,1,2,1
+Geriatrics and palliative care,Nausea in serious illness,2,0,0,0,0,0,0,0
+Geriatrics and palliative care,Nursing home care,11,0,7,4,2,3,0,7
+Geriatrics and palliative care,Opioid constipation,1,0,0,0,0,0,0,0
+Geriatrics and palliative care,Pain in serious illness,17,0,3,2,0,1,0,3
+Geriatrics and palliative care,Paying for long-term care,1,0,0,0,0,0,0,0
+Geriatrics and palliative care,Persistent pain in older adults,1,0,0,0,0,0,0,0
+Geriatrics and palliative care,Pressure injury,9,0,12,0,0,0,0,17
+Geriatrics and palliative care,Psychosis in later life,3,0,0,0,0,0,0,0
+Geriatrics and palliative care,Seizures near life's end,3,0,0,0,0,0,0,0
+Geriatrics and palliative care,Self-neglect and hoarding,2,0,0,0,0,0,0,0
+Geriatrics and palliative care,Serious illness planning,6,0,4,0,0,0,0,5
+Geriatrics and palliative care,"Skin tears, dryness and itch",4,0,1,0,0,0,0,0
+Geriatrics and palliative care,Sleep trouble in older adults,3,0,0,0,0,0,0,0
+Geriatrics and palliative care,Stopping devices and life support,3,0,0,0,0,0,0,0
+Geriatrics and palliative care,Substance use in later life,3,0,0,0,0,0,0,0
+Geriatrics and palliative care,Suicide risk in later life,3,0,0,0,0,0,0,0
+Geriatrics and palliative care,Unsteady gait,2,0,3,0,0,0,0,2
+Geriatrics and palliative care,Urinary incontinence,6,0,6,0,0,0,0,7
+Geriatrics and palliative care,Voluntarily stopping eating and drinking,1,0,0,0,0,0,0,0
+Geriatrics and palliative care,Weight loss in older adults,2,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Abdominal aortic aneurysm,17,1,6,5,4,0,0,8
+"Heart, chest and vascular surgery",Achalasia and reflux surgery,4,0,1,0,0,0,0,1
+"Heart, chest and vascular surgery",Acute aortic dissection,14,1,5,6,2,0,0,9
+"Heart, chest and vascular surgery",Acute limb ischemia,8,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Airway narrowing and bleeding,4,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Aortic valve disease,8,0,11,3,0,0,3,35
+"Heart, chest and vascular surgery",Blunt aortic injury,1,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Carotid artery disease,8,0,2,0,0,0,1,2
+"Heart, chest and vascular surgery",Chest wall and diaphragm,5,0,2,0,0,0,0,0
+"Heart, chest and vascular surgery",Child lung malformation,1,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Complications after heart surgery,14,0,0,1,0,0,0,0
+"Heart, chest and vascular surgery",Congenital heart disease,15,0,14,10,3,0,1,30
+"Heart, chest and vascular surgery",Coronary artery surgery,16,0,4,2,0,1,0,4
+"Heart, chest and vascular surgery",Discharge after chest surgery,1,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Discharge after heart surgery,3,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Esophageal cancer,11,0,12,6,1,0,2,29
+"Heart, chest and vascular surgery",Esophageal perforation,5,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Heart and lung transplant,12,0,3,0,0,0,0,2
+"Heart, chest and vascular surgery",Infective endocarditis,8,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Leg artery disease,12,0,8,2,0,1,0,10
+"Heart, chest and vascular surgery",Leg vein disease,7,0,1,0,0,0,0,0
+"Heart, chest and vascular surgery",Limb artery injury,3,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Lung cancer surgery,14,0,2,0,0,0,0,2
+"Heart, chest and vascular surgery",Lung fungus ball,1,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Lung metastases,3,0,1,0,0,0,0,1
+"Heart, chest and vascular surgery",Mechanical heart support,9,0,0,1,0,1,0,0
+"Heart, chest and vascular surgery",Mediastinal mass,5,0,1,1,0,0,0,0
+"Heart, chest and vascular surgery",Mesothelioma and pleural tumors,3,0,0,1,1,0,0,0
+"Heart, chest and vascular surgery",Mitral valve disease,8,0,7,2,1,0,0,33
+"Heart, chest and vascular surgery",Myasthenia gravis,6,0,2,0,0,0,0,1
+"Heart, chest and vascular surgery",Pediatric heart transplant,5,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Pleural infection,5,0,0,0,0,0,1,0
+"Heart, chest and vascular surgery",Pneumothorax and air leak,10,0,9,13,0,0,0,14
+"Heart, chest and vascular surgery",Pulmonary embolism surgery,1,0,3,0,0,0,0,3
+"Heart, chest and vascular surgery",Thoracic aortic aneurysm,9,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Thoracic outlet syndrome,4,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Vascular graft infection,6,0,0,0,0,0,0,0
+"Heart, chest and vascular surgery",Vessel malformation and dialysis steal,4,0,0,1,0,0,0,0
+"Heart, chest and vascular surgery",Visceral and kidney artery disease,3,0,0,0,0,0,0,0
+Hematology and transfusion,Acute leukemia,21,0,4,5,1,2,3,2
+Hematology and transfusion,Anticoagulant bleeding,4,0,0,0,0,0,0,0
+Hematology and transfusion,Anticoagulant management,7,5,1,6,0,4,0,1
+Hematology and transfusion,Aplastic anemia,6,0,0,2,0,2,0,0
+Hematology and transfusion,CAR-T cell therapy,6,0,0,0,0,0,1,0
+Hematology and transfusion,Castleman disease,1,0,0,0,0,0,0,0
+Hematology and transfusion,Chronic lymphocytic leukemia,6,0,0,0,0,0,0,0
+Hematology and transfusion,Chronic myeloid leukemia,6,0,0,0,0,0,0,0
+Hematology and transfusion,Chronic myelomonocytic leukemia,2,0,0,0,0,0,0,0
+Hematology and transfusion,Disseminated intravascular coagulation,2,0,0,3,3,0,0,0
+Hematology and transfusion,Hairy cell leukemia,1,0,0,0,0,0,0,0
+Hematology and transfusion,Hemolytic anemia,10,0,0,0,0,0,0,0
+Hematology and transfusion,Hemophagocytic syndrome,2,0,0,0,0,0,0,0
+Hematology and transfusion,Hemophilia,12,0,0,0,0,0,0,0
+Hematology and transfusion,Heparin-induced thrombocytopenia,4,0,0,0,0,0,0,0
+Hematology and transfusion,Immune thrombocytopenia,10,0,2,0,0,0,0,1
+Hematology and transfusion,Iron deficiency anemia,4,0,6,1,0,1,0,5
+Hematology and transfusion,Less common lymphomas,6,0,0,2,0,0,0,0
+Hematology and transfusion,Light chain amyloidosis,2,0,0,0,0,0,0,0
+Hematology and transfusion,Lymphoma,13,0,2,10,0,1,0,0
+Hematology and transfusion,Massive bleeding,3,0,0,0,0,0,0,0
+Hematology and transfusion,Mastocytosis and histiocytic disease,2,0,0,0,0,0,0,0
+Hematology and transfusion,Megaloblastic anemia,1,0,0,0,0,0,0,0
+Hematology and transfusion,Myelodysplastic syndromes,6,0,3,1,0,0,0,3
+Hematology and transfusion,Myeloma,13,0,8,10,3,4,1,16
+Hematology and transfusion,Myeloproliferative neoplasms,10,0,0,1,0,0,0,0
+Hematology and transfusion,Neutropenia,3,0,0,3,3,0,0,0
+Hematology and transfusion,Paroxysmal nocturnal hemoglobinuria,5,0,0,0,0,0,0,0
+Hematology and transfusion,Plasma transfusion,1,0,0,0,0,0,0,0
+Hematology and transfusion,Platelet transfusion,3,0,0,2,0,2,0,0
+Hematology and transfusion,Rare clotting and platelet disorders,3,0,0,0,0,0,0,0
+Hematology and transfusion,Red cell transfusion,8,0,0,1,0,0,0,0
+Hematology and transfusion,Sickle cell disease,23,0,2,16,0,10,0,5
+Hematology and transfusion,Stem cell transplant,12,0,0,8,0,8,0,0
+Hematology and transfusion,Thalassemia,8,0,0,1,0,0,0,0
+Hematology and transfusion,Thrombotic microangiopathy,7,0,0,0,0,0,0,0
+Hematology and transfusion,Transfusion reaction,5,0,0,0,0,0,0,0
+Hematology and transfusion,Tumor lysis syndrome,3,0,0,0,0,0,0,0
+Hematology and transfusion,Unexplained low blood counts,5,0,0,0,0,0,0,0
+Hematology and transfusion,Venous thromboembolism,16,0,21,12,3,0,2,35
+Hematology and transfusion,Von Willebrand disease,8,0,0,0,0,0,0,0
+Hematology and transfusion,Waldenstrom macroglobulinemia,2,0,1,0,0,0,0,1
+Infectious disease,Active tuberculosis,11,0,4,9,2,1,0,8
+Infectious disease,Acute febrile illness,2,1,0,3,3,0,0,0
+Infectious disease,Advanced HIV infections,6,0,1,5,3,1,0,1
+Infectious disease,Antibiotic narrowing,4,0,3,5,3,1,0,3
+Infectious disease,Bacterial STI prevention,1,0,0,3,3,0,0,0
+Infectious disease,Bacterial meningitis,5,0,0,3,3,0,0,0
+Infectious disease,Bone infection,2,0,1,4,3,0,0,1
+Infectious disease,Brain abscess,4,0,0,0,0,0,0,0
+Infectious disease,Central line infection,4,0,2,3,3,0,0,19
+Infectious disease,Chlamydia and urethritis,5,0,0,0,0,0,0,0
+Infectious disease,Clostridioides difficile infection,9,0,1,2,0,2,0,0
+Infectious disease,Community-acquired pneumonia,5,0,8,7,3,1,0,17
+Infectious disease,Cryptococcal meningitis,3,0,0,1,0,0,0,0
+Infectious disease,Cytomegalovirus after transplant,5,0,0,0,0,0,0,0
+Infectious disease,Diabetic foot bone infection,4,0,3,2,0,0,0,2
+Infectious disease,Encephalitis,6,0,1,0,0,0,0,0
+Infectious disease,Fever in a returned traveler,6,0,2,6,1,2,0,2
+Infectious disease,Fever of unknown origin,2,0,0,0,0,0,0,0
+Infectious disease,Genital ulcers and herpes,4,0,0,1,0,0,0,0
+Infectious disease,Gonorrhea,4,0,0,0,0,0,0,0
+Infectious disease,Gram-negative bloodstream infection,3,0,0,3,3,0,1,0
+Infectious disease,HIV diagnosis,4,0,0,1,0,1,0,0
+Infectious disease,HIV exposure,3,0,1,0,0,0,0,0
+Infectious disease,HIV in pregnancy,4,0,0,1,0,0,0,0
+Infectious disease,HIV prevention,5,0,3,1,0,1,0,2
+Infectious disease,HIV treatment change,7,0,0,0,0,0,0,0
+Infectious disease,HIV treatment failure,5,0,0,0,0,0,0,0
+Infectious disease,Heart device infection,3,0,0,0,0,0,0,0
+Infectious disease,Home intravenous antibiotics,4,0,0,4,3,0,0,0
+Infectious disease,Hospital outbreak,3,0,0,0,0,0,0,0
+Infectious disease,Hospital-acquired pneumonia,5,0,2,1,0,0,0,1
+Infectious disease,Infection risk before immune drugs,3,0,0,0,0,0,0,0
+Infectious disease,Infectious diarrhea,4,0,0,0,0,0,0,0
+Infectious disease,Infective endocarditis,7,0,0,3,3,0,0,0
+Infectious disease,Intra-abdominal infection,5,0,0,0,0,0,0,0
+Infectious disease,Intravenous to oral switch,2,0,0,3,3,0,0,0
+Infectious disease,Invasive candidiasis,6,0,0,1,0,0,0,0
+Infectious disease,Invasive mold infection,9,0,0,2,0,1,0,0
+Infectious disease,Isolation precautions,3,0,0,0,0,0,0,0
+Infectious disease,Latent tuberculosis,5,0,0,3,1,0,0,0
+Infectious disease,Malaria,8,0,3,32,5,23,2,2
+Infectious disease,Native joint infection,2,0,0,3,3,0,0,0
+Infectious disease,Neutropenic fever,6,0,1,5,4,0,0,0
+Infectious disease,Nocardia and rare mycobacteria,4,0,1,3,3,0,0,4
+Infectious disease,Other infection after transplant,7,0,1,0,0,0,0,1
+Infectious disease,Pelvic inflammatory disease,1,0,0,0,0,0,0,0
+Infectious disease,Phage therapy,1,0,0,3,3,0,0,0
+Infectious disease,Pneumocystis pneumonia,2,0,0,2,0,0,0,0
+Infectious disease,Pneumocystis prevention,4,0,0,0,0,0,0,0
+Infectious disease,Positive blood culture,6,0,0,4,3,0,0,0
+Infectious disease,Prosthetic joint infection,4,0,1,3,3,0,0,1
+Infectious disease,Q fever and brucellosis,2,0,0,0,0,0,0,0
+Infectious disease,Resistant gram-negative infection,8,0,1,7,3,0,0,1
+Infectious disease,Resistant organism screening,3,0,0,0,0,0,0,0
+Infectious disease,Resistant staph and enterococcus,4,0,1,1,0,0,0,1
+Infectious disease,Respiratory viral infection,11,0,0,7,1,0,0,0
+Infectious disease,Sepsis,1,3,4,3,3,0,1,2
+Infectious disease,Shingles and chickenpox,2,0,0,1,0,1,0,0
+Infectious disease,Skin and soft tissue infection,7,0,0,1,0,0,0,0
+Infectious disease,Spinal epidural abscess,1,0,0,0,0,0,0,0
+Infectious disease,Staph aureus bloodstream infection,10,0,0,4,3,0,0,0
+Infectious disease,Starting HIV treatment,7,0,0,1,0,0,0,0
+Infectious disease,Syphilis,8,0,0,0,0,0,0,0
+Infectious disease,Tick-borne infection,9,0,0,1,0,1,0,0
+Infectious disease,Urinary tract infection,6,0,7,6,3,0,1,9
+Infectious disease,Valley fever and histoplasmosis,8,0,0,0,0,0,0,0
+Infectious disease,Vertebral osteomyelitis,4,0,0,3,3,0,0,0
+Infectious disease,Worms and parasites,6,0,0,2,0,1,0,0
+Medication safety and care transitions,Admission medication list,10,0,0,0,0,0,0,0
+Medication safety and care transitions,Admission status,1,0,1,0,0,0,0,1
+Medication safety and care transitions,Alcohol withdrawal,2,0,0,2,0,1,0,0
+Medication safety and care transitions,Anticoagulant safety,11,3,0,3,3,0,0,0
+Medication safety and care transitions,Biologic and biosimilar switches,4,0,0,0,0,0,0,0
+Medication safety and care transitions,Bleeding on anticoagulants,5,0,0,0,0,0,0,0
+Medication safety and care transitions,Blood sugar in hospital,7,1,0,0,0,0,0,0
+Medication safety and care transitions,Care goals in hospital,1,0,3,0,0,0,0,4
+Medication safety and care transitions,Chemotherapy errors,5,0,0,0,0,0,0,0
+Medication safety and care transitions,Children's medicines,7,0,0,0,0,0,0,0
+Medication safety and care transitions,Clot prevention in hospital,6,0,3,1,0,0,0,3
+Medication safety and care transitions,Costly and restricted drugs,1,0,0,0,0,0,0,0
+Medication safety and care transitions,Dangerous electrolytes,5,0,0,0,0,0,0,0
+Medication safety and care transitions,Delirium in hospital,7,0,2,2,1,1,0,2
+Medication safety and care transitions,Discharge planning,14,0,3,2,0,0,0,3
+Medication safety and care transitions,Drug allergy,6,0,0,3,3,0,0,0
+Medication safety and care transitions,Drug fever,1,0,0,3,3,0,0,0
+Medication safety and care transitions,Drug interactions,9,0,5,2,0,0,7,4
+Medication safety and care transitions,Drug levels,5,0,2,0,0,0,0,2
+Medication safety and care transitions,Drug shortages,3,0,0,0,0,0,0,0
+Medication safety and care transitions,Drug-caused confusion,1,0,0,3,3,0,0,0
+Medication safety and care transitions,Drug-caused low sodium,2,0,0,0,0,0,0,0
+Medication safety and care transitions,Falls in hospital,3,0,1,0,0,0,0,1
+Medication safety and care transitions,"Food, fluids and activity orders",4,0,0,0,0,0,0,0
+Medication safety and care transitions,High blood pressure in hospital,4,0,0,0,0,0,0,0
+Medication safety and care transitions,Hospital care at home,3,0,0,0,0,0,0,0
+Medication safety and care transitions,Infusion pump problems,5,0,0,1,0,0,0,0
+Medication safety and care transitions,Insulin errors,4,0,0,0,0,0,0,0
+Medication safety and care transitions,Kidney dosing,8,0,0,1,1,0,0,0
+Medication safety and care transitions,"Lines, tubes and monitors",7,0,1,4,3,0,0,6
+Medication safety and care transitions,Liver dosing,6,0,1,0,0,0,1,1
+Medication safety and care transitions,Loss of function in hospital,1,0,0,0,0,0,0,0
+Medication safety and care transitions,Medication harm,4,0,3,1,0,0,1,3
+Medication safety and care transitions,Medicines around surgery,6,0,0,0,0,0,0,0
+Medication safety and care transitions,Moves between units,3,0,1,1,0,0,0,1
+Medication safety and care transitions,Nursing facility handover,5,0,0,0,0,0,0,0
+Medication safety and care transitions,Off-label or AI-suggested order,4,0,0,0,0,0,0,0
+Medication safety and care transitions,Older adult medicines,4,0,3,3,0,1,2,1
+Medication safety and care transitions,Opioid safety,12,0,0,0,0,0,0,0
+Medication safety and care transitions,Patient or family worry,4,0,0,0,0,0,0,0
+Medication safety and care transitions,Pregnancy and breastfeeding,8,0,1,0,0,0,0,3
+Medication safety and care transitions,QT-prolonging drug combinations,3,0,0,0,0,0,0,0
+Medication safety and care transitions,Readmission risk,7,0,4,4,0,0,0,6
+Medication safety and care transitions,Severe drug reaction,5,0,0,0,0,0,0,0
+Medication safety and care transitions,Sleep and sedation in hospital,3,0,0,0,0,0,0,0
+Medication safety and care transitions,Steroid course safety,4,0,0,0,0,0,0,0
+Medication safety and care transitions,Stored gene result at prescribing,4,0,7,0,0,0,1,16
+Medication safety and care transitions,Study drug in hospital,1,0,0,0,0,0,0,0
+Medication safety and care transitions,Swallowing tablets and tubes,2,0,0,0,0,0,0,0
+Medication safety and care transitions,Transplant drug interactions,3,0,0,0,0,0,0,0
+Medication safety and care transitions,Vaccines before discharge,1,0,0,0,0,0,0,0
+Medication safety and care transitions,Ward deterioration,9,2,4,3,0,0,0,3
+Medication safety and care transitions,Wrong drug or dose given,4,0,4,2,0,0,1,2
+Nephrology,Acid-base disorders,8,0,0,1,1,0,0,0
+Nephrology,Acute kidney injury,25,0,28,11,4,2,1,23
+Nephrology,Anemia of kidney disease,5,0,1,0,0,0,0,1
+Nephrology,"Calcium, magnesium and phosphate disorders",6,0,1,0,0,0,0,0
+Nephrology,Childhood nephrotic syndrome,7,0,0,0,0,0,0,0
+Nephrology,Chronic kidney disease,18,1,29,8,2,2,0,23
+Nephrology,Dialysis,12,0,7,4,0,2,0,5
+Nephrology,Dialysis access,6,0,1,0,0,0,0,1
+Nephrology,Glomerular disease,14,0,2,0,0,0,0,3
+Nephrology,HIV and the kidney,2,0,0,0,0,0,0,0
+Nephrology,Hyperkalemia,7,0,4,0,0,0,0,5
+Nephrology,Hypernatremia,4,0,0,0,0,0,0,0
+Nephrology,Hypokalemia,5,0,1,0,0,0,0,1
+Nephrology,Hyponatremia,11,0,0,1,0,0,0,0
+Nephrology,IgA nephropathy,10,0,0,0,0,0,0,0
+Nephrology,Inherited kidney disease,7,0,0,0,0,0,0,0
+Nephrology,Kidney artery narrowing,1,0,0,0,0,0,0,0
+Nephrology,Kidney biopsy safety,1,0,0,0,0,0,0,0
+Nephrology,Kidney disease in children,6,0,0,0,0,0,0,0
+Nephrology,Kidney disease in pregnancy,7,0,0,0,0,0,0,0
+Nephrology,Kidney failure,10,0,8,1,0,0,0,7
+Nephrology,Kidney infarction,1,0,0,0,0,0,0,0
+Nephrology,"Kidney stones, prevention",3,0,0,0,0,0,0,0
+Nephrology,Kidney transplant candidacy,10,0,0,0,0,0,0,0
+Nephrology,Kidney transplant dysfunction,13,0,2,0,0,0,0,2
+Nephrology,Kidney transplant immunosuppression,2,0,0,0,0,0,0,0
+Nephrology,Kidney transplant infection,4,0,0,0,0,0,0,0
+Nephrology,Living kidney donation,4,0,0,1,0,0,0,0
+Nephrology,Lupus nephritis,8,0,0,0,0,0,0,0
+Nephrology,Membranous nephropathy,6,0,1,0,0,0,0,0
+Nephrology,Mineral and bone disorder,9,0,1,1,0,1,0,1
+Nephrology,Peritoneal dialysis peritonitis,7,0,0,0,0,0,0,0
+Nephrology,Peritoneal dialysis problems,5,0,0,0,0,0,0,0
+Nephrology,Poisoning needing dialysis,5,0,0,0,0,0,0,0
+Nephrology,Polycystic kidney disease,9,0,1,1,0,1,0,1
+Nephrology,Rapidly progressive nephritis,9,0,0,0,0,0,0,0
+Nephrology,Sickle cell kidney disease,1,0,0,0,0,0,0,0
+Nephrology,Thrombotic microangiopathy,6,0,0,0,0,0,0,0
+Neurology and stroke,Acute ischemic stroke,23,3,16,2,0,0,1,29
+Neurology and stroke,Acute myelopathy,5,0,0,0,0,0,0,0
+Neurology and stroke,Acute vestibular syndrome,3,0,0,0,0,0,0,0
+Neurology and stroke,Amyotrophic lateral sclerosis,9,0,0,3,0,0,1,0
+Neurology and stroke,Ataxia and gait disorder,3,0,1,0,0,0,0,1
+Neurology and stroke,Atypical parkinsonism,3,0,3,0,0,0,1,2
+Neurology and stroke,Autonomic failure and standing intolerance,3,0,1,0,0,0,0,3
+Neurology and stroke,Brain death,4,0,2,0,0,0,0,0
+Neurology and stroke,Brain vessel spasm and vasculitis,3,0,0,0,0,0,0,0
+Neurology and stroke,Carotid stenosis,1,0,1,0,0,0,1,1
+Neurology and stroke,Cerebral amyloid angiopathy,4,0,0,0,0,0,0,0
+Neurology and stroke,Cerebral venous thrombosis,5,0,0,0,0,0,0,0
+Neurology and stroke,Chronic inflammatory nerve disease,5,0,0,0,0,0,0,0
+Neurology and stroke,Coma after cardiac arrest,4,0,0,1,0,0,0,0
+Neurology and stroke,Dementia,14,2,47,50,3,11,22,45
+Neurology and stroke,Duchenne muscular dystrophy,3,0,0,0,0,0,1,0
+Neurology and stroke,Dystonia,5,0,1,2,0,0,0,1
+Neurology and stroke,Encephalitis,5,0,1,0,0,0,0,0
+Neurology and stroke,Epilepsy,23,4,14,26,1,1,3,45
+Neurology and stroke,Essential tremor,3,0,2,1,0,0,0,2
+Neurology and stroke,First seizure,6,0,0,0,0,0,0,0
+Neurology and stroke,Functional neurological disorder,4,0,0,0,0,0,1,0
+Neurology and stroke,Guillain-Barre syndrome,7,0,1,1,0,0,0,0
+Neurology and stroke,Headache,9,1,7,4,1,3,0,3
+Neurology and stroke,Huntington disease chorea,4,0,0,1,0,0,1,0
+Neurology and stroke,Idiopathic intracranial hypertension,4,0,0,1,0,0,0,0
+Neurology and stroke,In-hospital stroke,1,0,0,0,0,0,0,0
+Neurology and stroke,Infantile spasms,4,0,1,0,0,0,0,1
+Neurology and stroke,Intracerebral hemorrhage,11,1,16,3,1,0,2,45
+Neurology and stroke,Intracranial artery narrowing,3,0,0,0,0,0,0,0
+Neurology and stroke,Lambert-Eaton and botulism,2,0,0,0,0,0,0,0
+Neurology and stroke,Leg jerks and sleep behavior,2,0,0,0,0,0,0,0
+Neurology and stroke,Low-potassium paralysis,1,0,1,0,0,0,0,0
+Neurology and stroke,MOG antibody disease,2,0,1,0,0,0,0,3
+Neurology and stroke,Malignant stroke edema,1,0,0,0,0,0,0,0
+Neurology and stroke,Migraine,10,0,7,1,0,1,0,3
+Neurology and stroke,Multiple sclerosis,16,1,10,19,3,1,1,40
+Neurology and stroke,Myasthenia gravis,10,0,2,1,0,0,0,1
+Neurology and stroke,Neck artery dissection,4,0,0,1,0,0,0,0
+Neurology and stroke,Neurology referral,1,0,0,0,0,0,0,0
+Neurology and stroke,Neuromyelitis optica,5,0,0,1,0,0,0,0
+Neurology and stroke,Parkinson disease,15,0,24,39,5,8,7,39
+Neurology and stroke,Patent foramen ovale stroke,1,0,0,1,1,0,0,0
+Neurology and stroke,Pediatric concussion,4,0,1,2,0,0,1,1
+Neurology and stroke,Pediatric stroke,6,0,0,1,0,0,0,0
+Neurology and stroke,Peripheral neuropathy,5,0,5,2,0,1,1,10
+Neurology and stroke,Rapidly progressive dementia,4,0,0,0,0,0,0,0
+Neurology and stroke,Secondary stroke prevention,12,0,7,6,0,2,1,9
+Neurology and stroke,Severe childhood epilepsy syndromes,7,0,0,0,0,0,0,0
+Neurology and stroke,Silent brain infarct,1,0,1,0,0,0,0,0
+Neurology and stroke,Spinal muscular atrophy,5,0,1,0,0,0,0,1
+Neurology and stroke,Status epilepticus,6,1,0,1,0,0,0,0
+Neurology and stroke,Stroke unit complications,6,0,1,1,0,0,1,1
+Neurology and stroke,Subarachnoid hemorrhage,4,0,6,5,3,0,1,10
+Neurology and stroke,Tourette syndrome and tics,3,0,0,1,0,0,0,0
+Neurology and stroke,Transient global amnesia,1,0,0,0,0,0,0,0
+Neurology and stroke,Transient ischemic attack,5,0,3,0,0,0,0,9
+Neurology and stroke,Trigeminal neuralgia,1,0,1,3,0,0,0,0
+Neurology and stroke,White matter and neurocutaneous disease,2,0,0,6,0,0,1,0
+Neurosurgery and spine,Adult spinal deformity,4,0,0,0,0,0,1,0
+Neurosurgery and spine,Arachnoid cyst,1,0,0,0,0,0,0,0
+Neurosurgery and spine,Benign brain tumors,8,0,2,10,3,0,2,0
+Neurosurgery and spine,Brain abscess and empyema,5,0,0,0,0,0,0,0
+Neurosurgery and spine,Brain aneurysm,10,1,7,16,2,0,0,25
+Neurosurgery and spine,Brain metastases,7,0,4,21,7,0,0,5
+Neurosurgery and spine,Brain vessel malformation,10,0,0,0,0,0,0,0
+Neurosurgery and spine,Care after planned brain surgery,1,0,0,1,0,0,0,0
+Neurosurgery and spine,Cauda equina syndrome,5,0,0,0,0,0,0,0
+Neurosurgery and spine,Cervical myelopathy,8,0,2,2,1,0,1,1
+Neurosurgery and spine,Cervical spine injury,10,1,0,2,0,0,0,0
+Neurosurgery and spine,Chiari malformation,5,0,0,0,0,0,0,0
+Neurosurgery and spine,Childhood brain tumor,6,0,1,2,1,0,0,0
+Neurosurgery and spine,Craniosynostosis,1,0,0,0,0,0,0,0
+Neurosurgery and spine,Decline after brain surgery,4,0,0,0,0,0,0,0
+Neurosurgery and spine,Epidural hematoma,4,0,1,1,1,0,0,1
+Neurosurgery and spine,Epilepsy surgery,4,1,1,1,0,0,2,2
+Neurosurgery and spine,Glioma,14,0,23,75,21,0,8,18
+Neurosurgery and spine,Hydrocephalus,8,1,2,0,0,0,1,4
+Neurosurgery and spine,Idiopathic intracranial hypertension,1,0,0,0,0,0,0,0
+Neurosurgery and spine,Intracerebral hemorrhage,4,0,12,2,0,0,2,28
+Neurosurgery and spine,Large stroke swelling,3,0,0,0,0,0,1,0
+Neurosurgery and spine,Lumbar disc and stenosis,10,0,6,0,0,0,0,11
+Neurosurgery and spine,Minor head injury,4,0,1,2,0,0,0,1
+Neurosurgery and spine,Movement disorder surgery,7,0,3,9,2,3,1,2
+Neurosurgery and spine,Moyamoya,5,0,2,1,0,0,0,14
+Neurosurgery and spine,Neck disc and nerve root,6,0,1,0,0,0,0,0
+Neurosurgery and spine,New brain mass,1,0,0,0,0,0,0,0
+Neurosurgery and spine,Normal pressure hydrocephalus,4,0,1,0,0,0,0,1
+Neurosurgery and spine,Open spina bifida,3,0,0,1,0,0,0,0
+Neurosurgery and spine,Penetrating brain injury,4,0,0,0,0,0,0,0
+Neurosurgery and spine,Perioperative spine care,10,0,0,0,0,0,0,0
+Neurosurgery and spine,Peripheral nerve injury,2,0,0,1,0,0,0,0
+Neurosurgery and spine,Pituitary tumor surgery,6,0,4,4,0,0,0,4
+Neurosurgery and spine,Seizure prevention,1,0,0,0,0,0,0,0
+Neurosurgery and spine,Severe traumatic brain injury,11,0,0,1,0,0,0,0
+Neurosurgery and spine,Shunt and drain infection,5,0,0,1,1,0,0,0
+Neurosurgery and spine,Shunt malfunction,6,0,0,0,0,0,0,0
+Neurosurgery and spine,Skull fracture and fluid leak,5,0,1,0,0,0,0,3
+Neurosurgery and spine,Spinal cord injury,9,0,0,0,0,0,0,0
+Neurosurgery and spine,Spinal cord tumors,3,0,1,0,0,0,0,0
+Neurosurgery and spine,Spinal infection,4,0,0,0,0,0,0,0
+Neurosurgery and spine,Spinal metastases,9,0,2,2,1,0,0,2
+Neurosurgery and spine,Spinal vascular lesions and bleeding,3,0,1,0,0,0,0,1
+Neurosurgery and spine,Subarachnoid hemorrhage,12,0,6,5,3,0,1,10
+Neurosurgery and spine,Subdural hematoma,13,1,0,1,1,0,0,0
+Neurosurgery and spine,Tethered spinal cord,5,0,0,0,0,0,0,0
+Neurosurgery and spine,Thoracic disc herniation,1,0,0,0,0,0,0,0
+Neurosurgery and spine,Thoracolumbar fracture,4,0,0,0,0,0,0,0
+Neurosurgery and spine,Trigeminal neuralgia,3,0,1,3,0,0,0,0
+Nutrition and obesity medicine,Adult malnutrition,12,0,1,0,0,0,0,1
+Nutrition and obesity medicine,Adult obesity,10,0,0,0,0,0,0,0
+Nutrition and obesity medicine,Avoidant restrictive eating,6,0,1,0,0,0,0,0
+Nutrition and obesity medicine,Child undernutrition,6,0,0,4,0,3,0,0
+Nutrition and obesity medicine,Childhood obesity,10,0,1,2,0,2,0,1
+Nutrition and obesity medicine,Choosing weight-loss surgery,11,0,5,5,1,2,1,4
+Nutrition and obesity medicine,Diabetes and triglyceride diet,2,0,0,0,0,0,0,0
+Nutrition and obesity medicine,Early problems after weight-loss surgery,11,0,1,0,0,0,0,1
+Nutrition and obesity medicine,Eating disorder medical care,16,0,7,0,0,0,0,6
+Nutrition and obesity medicine,Eating disorder treatment,7,0,2,0,0,0,0,2
+Nutrition and obesity medicine,Feeding in gut disease,4,0,0,0,0,0,0,0
+Nutrition and obesity medicine,Feeding tube placement,11,1,0,0,0,0,0,0
+Nutrition and obesity medicine,Feeding tube problems,12,0,0,0,0,0,0,0
+Nutrition and obesity medicine,ICU nutrition,8,0,0,0,0,0,0,0
+Nutrition and obesity medicine,Infant feeding problems,6,0,0,3,3,0,0,0
+Nutrition and obesity medicine,Intestinal failure,14,0,1,0,0,0,0,1
+Nutrition and obesity medicine,Intravenous nutrition,14,0,1,2,1,0,0,1
+Nutrition and obesity medicine,Ketogenic diet for epilepsy,2,0,0,0,0,0,0,0
+Nutrition and obesity medicine,Kidney and liver disease diet,5,0,0,0,0,0,0,0
+Nutrition and obesity medicine,Late problems after weight-loss surgery,19,0,2,0,0,0,0,1
+Nutrition and obesity medicine,Nutrition around surgery,4,0,0,1,0,1,0,0
+Nutrition and obesity medicine,Nutrition in pregnancy,4,0,1,0,0,0,0,1
+Nutrition and obesity medicine,Nutrition near the end of life,5,0,0,0,0,0,0,0
+Nutrition and obesity medicine,Obesity medicine safety,14,0,0,0,0,0,0,0
+Nutrition and obesity medicine,Obesity medicines,15,0,0,0,0,0,0,0
+Nutrition and obesity medicine,Preterm nutrition,9,0,0,0,0,0,0,0
+Nutrition and obesity medicine,Rare causes of obesity,7,0,1,0,0,0,0,0
+Nutrition and obesity medicine,Refeeding syndrome,7,0,0,0,0,0,0,0
+Nutrition and obesity medicine,Supplement safety,5,0,0,0,0,0,0,0
+Nutrition and obesity medicine,Vitamin and mineral deficiency,13,0,0,1,0,0,0,0
+Obstetrics and gynecology,Abnormal cervical screening,5,0,6,3,0,0,0,11
+Obstetrics and gynecology,Abnormal uterine bleeding,5,0,1,0,0,0,0,1
+Obstetrics and gynecology,Abortion care,6,0,0,0,0,0,0,0
+Obstetrics and gynecology,Absent periods,5,0,0,0,0,0,0,0
+Obstetrics and gynecology,Adenomyosis and pelvic pain,2,0,4,0,0,0,0,7
+Obstetrics and gynecology,Adnexal mass,4,0,6,1,0,0,0,5
+Obstetrics and gynecology,Amniotic fluid problems,2,0,1,0,0,0,0,6
+Obstetrics and gynecology,Anemia in pregnancy,1,0,1,0,0,0,0,1
+Obstetrics and gynecology,Bleeding in late pregnancy,6,0,1,0,0,0,0,1
+Obstetrics and gynecology,Blood clots in pregnancy,2,0,0,0,0,0,0,0
+Obstetrics and gynecology,Cardiac arrest in pregnancy,2,0,0,0,0,0,0,0
+Obstetrics and gynecology,Cervical cancer,5,0,16,10,3,2,3,23
+Obstetrics and gynecology,Cervical cancer screening,3,0,5,3,0,1,2,11
+Obstetrics and gynecology,Cesarean problems,4,0,5,2,0,1,0,4
+Obstetrics and gynecology,Cholestasis of pregnancy,2,0,0,0,0,0,0,0
+Obstetrics and gynecology,Chronic hypertension,2,0,0,0,0,0,0,0
+Obstetrics and gynecology,Contraception,11,0,8,5,2,4,0,26
+Obstetrics and gynecology,Cord prolapse and uterine rupture,2,0,0,0,0,0,0,0
+Obstetrics and gynecology,Early loss of ovarian function,3,0,0,0,0,0,0,0
+Obstetrics and gynecology,Ectopic pregnancy,8,0,1,0,0,0,0,1
+Obstetrics and gynecology,Endometrial cancer,6,0,5,2,2,0,0,7
+Obstetrics and gynecology,Endometrial hyperplasia,2,0,0,0,0,0,0,0
+Obstetrics and gynecology,Endometriosis,7,0,6,5,2,0,0,8
+Obstetrics and gynecology,Existing diabetes in pregnancy,5,0,0,0,0,0,0,0
+Obstetrics and gynecology,Extremely preterm birth,3,0,1,1,0,0,0,12
+Obstetrics and gynecology,Fetal genetic conditions,3,0,0,0,0,0,0,0
+Obstetrics and gynecology,Fetal growth restriction,5,0,4,1,0,0,0,9
+Obstetrics and gynecology,Fetal heart defects,5,1,1,0,0,0,0,1
+Obstetrics and gynecology,Fetal structural defects,6,1,3,0,0,0,0,1
+Obstetrics and gynecology,Gestational diabetes,6,0,3,2,1,1,1,1
+Obstetrics and gynecology,Heart disease in pregnancy,3,0,0,0,0,0,0,0
+Obstetrics and gynecology,Heavy periods in teenagers,3,0,0,0,0,0,0,0
+Obstetrics and gynecology,Hysterectomy decisions and complications,4,0,1,0,0,0,0,0
+Obstetrics and gynecology,Infection around birth,5,0,0,2,0,0,0,0
+Obstetrics and gynecology,Infections in pregnancy,10,0,0,4,3,0,0,0
+Obstetrics and gynecology,Infertility,15,0,35,8,1,3,1,18
+Obstetrics and gynecology,Inherited gynecologic cancer risk,4,0,5,0,0,0,1,4
+Obstetrics and gynecology,Labor and birth,17,0,3,4,1,1,1,1
+Obstetrics and gynecology,Menopause symptoms,6,0,0,2,0,1,0,0
+Obstetrics and gynecology,Miscarriage,5,0,3,0,0,0,0,2
+Obstetrics and gynecology,Molar pregnancy and placental tumor,3,0,0,0,0,0,0,0
+Obstetrics and gynecology,Ovarian cancer,5,1,20,8,5,0,0,22
+Obstetrics and gynecology,Ovarian torsion,2,0,0,0,0,0,0,0
+Obstetrics and gynecology,Pelvic inflammatory disease,2,0,0,0,0,0,0,0
+Obstetrics and gynecology,Pelvic organ prolapse,5,0,1,1,0,0,0,1
+Obstetrics and gynecology,Perinatal depression,1,0,3,1,0,1,0,4
+Obstetrics and gynecology,Perineal tears,4,0,1,1,0,1,0,0
+Obstetrics and gynecology,Placenta accreta,4,0,1,1,1,0,0,1
+Obstetrics and gynecology,Polycystic ovary syndrome,5,0,0,4,2,1,0,0
+Obstetrics and gynecology,Postmenopausal bleeding,3,0,0,0,0,0,0,0
+Obstetrics and gynecology,Postpartum hemorrhage,10,0,2,3,0,1,0,2
+Obstetrics and gynecology,Preconception care,3,0,1,0,0,0,0,1
+Obstetrics and gynecology,Preeclampsia,15,0,4,1,0,1,0,3
+Obstetrics and gynecology,Pregnancy dating,2,1,0,1,1,0,0,0
+Obstetrics and gynecology,Premenstrual disorders,1,0,1,1,0,1,0,0
+Obstetrics and gynecology,Preterm birth,8,0,4,7,2,0,0,22
+Obstetrics and gynecology,Previous cesarean,4,0,0,1,0,1,0,0
+Obstetrics and gynecology,Problems after gynecologic surgery,1,0,0,0,0,0,0,0
+Obstetrics and gynecology,Problems during uterine procedures,2,0,0,0,0,0,0,0
+Obstetrics and gynecology,Reduced fetal movement,2,0,0,0,0,0,0,0
+Obstetrics and gynecology,Repeated pregnancy loss,3,0,1,2,0,0,0,1
+Obstetrics and gynecology,Rh sensitization,4,0,0,0,0,0,0,0
+Obstetrics and gynecology,Sepsis in pregnancy,3,0,0,3,3,0,0,0
+Obstetrics and gynecology,Severe pregnancy vomiting,3,0,0,0,0,0,0,0
+Obstetrics and gynecology,Shoulder dystocia,2,0,0,0,0,0,0,0
+Obstetrics and gynecology,Stillbirth,5,0,0,0,0,0,0,0
+Obstetrics and gynecology,Substance use in pregnancy,1,0,0,0,0,0,0,0
+Obstetrics and gynecology,Trauma in pregnancy,1,0,0,0,0,0,0,0
+Obstetrics and gynecology,Twins and more,8,0,0,0,0,0,0,0
+Obstetrics and gynecology,Urinary incontinence,1,0,0,0,0,0,0,0
+Obstetrics and gynecology,Uterine fibroids,5,0,2,1,0,0,0,2
+Obstetrics and gynecology,Vaccines in pregnancy,1,0,0,0,0,0,0,0
+Obstetrics and gynecology,Vaginal and vulvar conditions,6,0,0,3,3,0,0,0
+Obstetrics and gynecology,Vaginal bleeding in children,1,0,0,0,0,0,0,0
+Obstetrics and gynecology,Vulvar and vaginal cancer,2,0,2,0,0,0,0,3
+Obstetrics and gynecology,Waters breaking before labor,6,0,0,1,0,0,0,0
+Oncology,Adolescent and young adult cancer,1,0,2,0,0,0,0,3
+Oncology,Advanced bladder cancer,3,0,21,6,3,0,2,27
+Oncology,Advanced cancer,10,0,5,1,0,1,1,8
+Oncology,Advanced cervical cancer,4,0,17,10,3,2,3,23
+Oncology,Advanced thyroid and adrenal cancer,4,0,0,1,1,0,0,0
+Oncology,Anal cancer,2,0,1,2,1,0,0,1
+Oncology,Biliary cancer,3,0,9,4,2,0,0,8
+Oncology,Bone metastases,4,0,1,3,3,0,0,1
+Oncology,Brain metastases,6,0,5,21,7,0,0,7
+Oncology,Brain tumors,9,0,34,97,23,0,26,24
+Oncology,Breast cancer,19,3,143,99,31,4,23,188
+Oncology,Cancer blood clots,6,0,0,0,0,0,0,0
+Oncology,Cancer in older adults,4,0,1,0,0,0,0,1
+Oncology,Cancer in pregnancy,3,0,1,0,0,0,0,0
+Oncology,Cancer survivorship,3,0,8,1,0,0,0,9
+Oncology,Cell-engaging and antibody-drug side effects,4,0,0,0,0,0,0,0
+Oncology,Chemotherapy side effects,19,0,3,1,0,1,0,2
+Oncology,Childhood solid tumors,13,0,3,5,0,0,0,1
+Oncology,Colorectal cancer,14,1,105,28,7,1,8,119
+Oncology,Early cervical cancer,1,0,0,0,0,0,0,0
+Oncology,Endometrial cancer,4,0,5,2,2,0,0,7
+Oncology,Esophageal and stomach cancer,7,1,65,14,2,0,4,91
+Oncology,Febrile neutropenia,6,0,1,5,4,0,0,0
+Oncology,Fertility and cancer treatment,3,0,0,0,0,0,0,0
+Oncology,Gastrointestinal stromal tumor,3,0,2,1,0,0,0,10
+Oncology,Gestational trophoblastic disease,5,0,0,0,0,0,0,0
+Oncology,Head and neck cancer drug treatment,5,0,24,40,4,1,8,33
+Oncology,Heart effects of cancer drugs,3,0,1,1,0,0,1,0
+Oncology,Hypercalcemia of malignancy,3,0,0,0,0,0,0,0
+Oncology,Immunotherapy side effects,12,0,0,0,0,0,0,0
+Oncology,Kidney cancer,4,0,9,15,7,0,0,12
+Oncology,Liver cancer drug treatment,4,0,41,17,12,0,3,51
+Oncology,Lung cancer,19,1,115,79,29,1,12,158
+Oncology,Malignant fluid collections,2,0,0,0,0,0,0,0
+Oncology,Metastatic breast cancer,12,0,6,2,1,0,0,20
+Oncology,Neuroendocrine tumor,4,0,4,3,1,0,0,3
+Oncology,Oligometastatic cancer,3,0,0,0,0,0,1,0
+Oncology,Ovarian cancer,8,1,19,8,5,0,0,22
+Oncology,Pancreatic cancer,6,0,27,14,3,0,5,30
+Oncology,Pleural mesothelioma,1,0,0,1,1,0,0,0
+Oncology,Prostate cancer,11,3,68,50,16,0,10,98
+Oncology,Radiation planning,10,2,9,0,0,0,3,14
+Oncology,Skin melanoma,9,0,1,2,0,0,0,14
+Oncology,Small cell lung cancer,7,0,0,0,0,0,0,0
+Oncology,Soft tissue and bone sarcoma,10,0,1,8,3,0,0,0
+Oncology,Spinal cord compression,3,0,1,0,0,0,0,1
+Oncology,Superior vena cava obstruction,2,0,0,0,0,0,0,0
+Oncology,Survivorship after breast or pelvic cancer,4,0,1,0,0,0,0,1
+Oncology,Testicular cancer,5,0,0,4,0,0,0,0
+Oncology,Thymic tumors,2,0,1,1,0,0,0,0
+Oncology,Unknown primary cancer,2,0,0,0,0,0,0,0
+Oncology,Uterine sarcoma,2,0,0,0,0,0,0,0
+Oncology,Vulvar and vaginal cancer,1,0,2,0,0,0,0,3
+Ophthalmology,Amblyopia,4,0,0,1,0,0,0,0
+Ophthalmology,Angle closure,7,0,2,0,0,0,0,2
+Ophthalmology,Blocked tear duct,3,0,0,0,0,0,0,0
+Ophthalmology,Brief vision loss,1,0,0,0,0,0,0,0
+Ophthalmology,Cataract,18,1,19,8,0,0,2,13
+Ophthalmology,Central serous fluid,3,0,1,0,0,0,0,0
+Ophthalmology,Childhood eye turn,4,0,2,0,0,0,0,1
+Ophthalmology,Childhood glasses,1,0,0,0,0,0,0,0
+Ophthalmology,Childhood glaucoma,5,0,0,0,0,0,0,0
+Ophthalmology,Childhood myopia,3,0,2,1,0,1,0,4
+Ophthalmology,Choroidal melanoma,6,0,1,0,0,0,0,0
+Ophthalmology,Choroidal metastasis,1,0,0,0,0,0,0,0
+Ophthalmology,Conjunctivitis,7,0,0,0,0,0,0,0
+Ophthalmology,Corneal infection,12,0,0,5,3,0,0,0
+Ophthalmology,Corneal transplant,10,0,0,0,0,0,0,0
+Ophthalmology,Diabetic retinopathy,14,1,55,21,0,2,4,45
+Ophthalmology,Double vision,5,0,0,0,0,0,0,0
+Ophthalmology,Drooping eyelid,3,0,1,0,0,0,0,1
+Ophthalmology,Dry eye,8,0,1,2,0,1,0,1
+Ophthalmology,Dry macular degeneration,6,0,2,0,0,0,0,5
+Ophthalmology,Endophthalmitis,5,0,0,0,0,0,0,0
+Ophthalmology,Eye injury,11,0,0,0,0,0,0,0
+Ophthalmology,Eye surface stem cell failure,1,0,0,0,0,0,0,0
+Ophthalmology,Eyelid lump,3,0,0,0,0,0,0,0
+Ophthalmology,Eyelid margin disease,3,0,0,2,0,2,0,0
+Ophthalmology,Facial palsy and the eye,1,0,0,0,0,0,0,0
+Ophthalmology,Growths on the eye surface,3,0,1,0,0,0,0,1
+Ophthalmology,Hydroxychloroquine eye toxicity,2,0,0,0,0,0,0,0
+Ophthalmology,In-turned eyelid,1,0,0,0,0,0,0,0
+Ophthalmology,Infant eye wobble,1,0,0,0,0,0,0,0
+Ophthalmology,Inherited retinal disease,2,0,1,0,0,0,0,1
+Ophthalmology,Ischemic optic neuropathy,3,0,0,0,0,0,0,0
+Ophthalmology,Keratoconus,4,0,5,0,0,0,1,3
+Ophthalmology,Macular hole and membrane,4,0,0,1,0,0,0,0
+Ophthalmology,Macular telangiectasia,1,0,0,0,0,0,0,0
+Ophthalmology,New vessels without macular degeneration,1,0,2,0,0,0,0,0
+Ophthalmology,Newborn conjunctivitis,2,0,0,0,0,0,0,0
+Ophthalmology,Open-angle glaucoma,20,0,4,0,0,0,3,3
+Ophthalmology,Optic neuritis,3,0,1,0,0,0,0,0
+Ophthalmology,Optic pathway tumor,1,0,0,0,0,0,0,0
+Ophthalmology,Orbital mass and infection,6,0,1,0,0,0,0,0
+Ophthalmology,Painful blind or new-vessel glaucoma,3,0,0,0,0,0,0,0
+Ophthalmology,Papilledema,4,0,0,1,0,0,0,0
+Ophthalmology,Recurrent corneal erosion,1,0,1,0,0,0,0,1
+Ophthalmology,Refractive surgery,4,0,3,0,0,0,0,3
+Ophthalmology,Retinal artery occlusion,3,0,0,0,0,0,0,0
+Ophthalmology,Retinal detachment,10,0,2,3,0,0,0,2
+Ophthalmology,Retinal vein occlusion,4,0,6,2,1,0,0,7
+Ophthalmology,Retinoblastoma,3,0,1,0,0,0,0,0
+Ophthalmology,Retinopathy of prematurity,6,0,0,3,0,0,0,0
+Ophthalmology,Scleritis,3,0,0,0,0,0,0,0
+Ophthalmology,Shingles of the eye,1,0,0,0,0,0,0,0
+Ophthalmology,Sickle cell retinopathy,1,0,0,0,0,0,0,0
+Ophthalmology,Slow optic nerve loss,3,0,0,0,0,0,0,0
+Ophthalmology,Stevens-Johnson syndrome,1,0,0,0,0,0,0,0
+Ophthalmology,Thyroid eye disease,5,0,3,2,0,0,0,1
+Ophthalmology,Unequal pupils,1,0,0,0,0,0,0,0
+Ophthalmology,Unexplained vision loss,1,0,0,0,0,0,0,0
+Ophthalmology,Uveitis,13,0,1,1,0,0,0,0
+Ophthalmology,Vigabatrin eye toxicity,1,0,0,0,0,0,0,0
+Ophthalmology,Vision loss and driving,1,0,0,0,0,0,0,0
+Ophthalmology,Vitreous floaters,1,0,0,0,0,0,0,0
+Ophthalmology,Wet macular degeneration,12,1,4,1,0,0,0,3
+Orthopedics and sports medicine,Achilles tendon rupture,1,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Achondroplasia,1,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Adult joint infection,1,0,0,3,3,0,0,0
+Orthopedics and sports medicine,After joint replacement,11,0,3,0,0,0,0,3
+Orthopedics and sports medicine,Ankle fracture,4,0,1,0,0,0,0,0
+Orthopedics and sports medicine,Ankle osteoarthritis,3,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Ankle sprain and tendon injury,3,0,1,0,0,0,0,0
+Orthopedics and sports medicine,Anterior cruciate ligament tear,7,0,2,4,0,2,0,1
+Orthopedics and sports medicine,Bone cyst in a child,1,0,0,1,0,0,0,0
+Orthopedics and sports medicine,Bone or soft tissue mass,6,0,2,10,3,0,0,1
+Orthopedics and sports medicine,Bone stress injury,6,0,1,0,0,0,0,0
+Orthopedics and sports medicine,Bursitis,1,0,0,3,3,0,0,0
+Orthopedics and sports medicine,Carpal tunnel syndrome,4,0,3,0,0,0,0,3
+Orthopedics and sports medicine,Child abuse and fractures,1,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Child bone and joint infection,5,0,0,3,3,0,0,0
+Orthopedics and sports medicine,Child elbow fracture,4,0,0,1,0,0,0,0
+Orthopedics and sports medicine,Child femur fracture,1,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Child forearm and leg fracture,4,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Clots after fracture,4,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Clubfoot and foot shape,2,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Compartment syndrome,5,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Diabetic Charcot foot,4,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Distal radius fracture,4,0,0,2,1,1,0,0
+Orthopedics and sports medicine,"Elbow, forearm and scaphoid fracture",6,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Exertional heat stroke,1,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Exertional leg pain,1,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Femur and tibia shaft fracture,7,0,1,2,1,0,0,0
+Orthopedics and sports medicine,Finger amputation,1,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Finger tendon sheath infection,1,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Foot fracture,6,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Forefoot and heel pain,6,0,0,1,0,0,0,0
+Orthopedics and sports medicine,Fracture healed with metal in place,1,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Fracture not healing,5,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Fragility fracture prevention,4,1,4,3,0,0,0,3
+Orthopedics and sports medicine,Front knee pain,1,0,3,0,0,0,0,2
+Orthopedics and sports medicine,Frozen shoulder,1,0,3,3,1,1,0,3
+Orthopedics and sports medicine,Hand bite wound,1,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Hand fracture,1,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Hip fracture,12,0,7,7,2,2,0,7
+Orthopedics and sports medicine,Hip osteoarthritis,4,0,3,1,0,0,1,5
+Orthopedics and sports medicine,Hip osteonecrosis,7,0,1,0,0,0,0,0
+Orthopedics and sports medicine,Infant hip dysplasia,5,1,5,2,1,0,0,3
+Orthopedics and sports medicine,Knee cartilage injury,2,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Knee osteoarthritis,9,0,13,13,4,2,2,15
+Orthopedics and sports medicine,Leg length difference in a child,1,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Meniscus tear,2,0,0,3,0,0,0,0
+Orthopedics and sports medicine,Metastatic bone disease,2,0,1,0,0,0,0,1
+Orthopedics and sports medicine,Muscle strain,1,0,1,0,0,0,0,0
+Orthopedics and sports medicine,Open fracture,5,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Other knee ligament and kneecap,5,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Overuse and tendon injury,8,0,2,0,0,0,0,2
+Orthopedics and sports medicine,Pain after fracture or surgery,2,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Pelvic and socket fracture,6,0,1,2,2,0,0,0
+Orthopedics and sports medicine,Perthes disease and hip pain,2,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Planning joint replacement,10,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Prosthetic joint infection,8,0,1,0,0,0,0,1
+Orthopedics and sports medicine,Rotator cuff tear,5,0,3,2,0,1,0,2
+Orthopedics and sports medicine,Scoliosis in children,7,0,5,0,0,0,0,5
+Orthopedics and sports medicine,Shoulder and collarbone fracture,7,0,1,0,0,0,1,0
+Orthopedics and sports medicine,Shoulder arthritis and replacement,4,0,0,3,3,0,0,0
+Orthopedics and sports medicine,Shoulder instability,4,0,0,1,0,0,0,0
+Orthopedics and sports medicine,Sideline emergencies and sport medicine,5,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Slipped hip growth plate,6,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Sports injury prevention,2,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Suspected limb fracture,4,1,1,1,0,0,1,3
+Orthopedics and sports medicine,Tenosynovial giant cell tumor,1,0,1,0,0,0,0,1
+Orthopedics and sports medicine,Thumb and hand arthritis,4,0,2,0,0,0,0,2
+Orthopedics and sports medicine,Trigger finger,1,0,0,0,0,0,0,0
+Orthopedics and sports medicine,Vertebral compression fracture,3,0,3,1,0,0,0,3
+Pathology and laboratory,Ambiguous pigmented skin lesion,3,0,0,0,0,0,0,0
+Pathology and laboratory,Amyloid detection and typing,1,0,0,0,0,0,0,0
+Pathology and laboratory,Autopsy,6,0,0,0,0,0,0,0
+Pathology and laboratory,Blood culture ordering,1,0,0,3,3,0,0,0
+Pathology and laboratory,Blood donor safety,9,0,0,0,0,0,0,0
+Pathology and laboratory,Blood smear review,7,1,0,0,0,0,0,0
+Pathology and laboratory,Blood supply and inventory,5,0,0,0,0,0,0,0
+Pathology and laboratory,Body fluid and needle cytology,4,0,0,0,0,0,0,0
+Pathology and laboratory,Brain tumor biopsy,2,0,0,0,0,0,0,0
+Pathology and laboratory,Breast biopsy and biomarkers,8,0,3,0,0,0,0,5
+Pathology and laboratory,Cancer of unknown primary,3,0,0,0,0,0,0,0
+Pathology and laboratory,Cancer resection specimens,2,0,0,0,0,0,0,0
+Pathology and laboratory,Cervical cytology and HPV,4,1,4,3,0,0,0,7
+Pathology and laboratory,Coagulation testing,11,0,0,0,0,0,0,0
+Pathology and laboratory,Colon and gullet biopsies,9,0,4,0,0,0,0,8
+Pathology and laboratory,Compatibility testing,16,0,0,0,0,0,0,0
+Pathology and laboratory,Crescents on kidney biopsy,3,0,0,0,0,0,0,0
+Pathology and laboratory,Dangerous organisms in the lab,5,0,0,0,0,0,0,0
+Pathology and laboratory,Drug levels and toxicology testing,3,0,0,0,0,0,0,0
+Pathology and laboratory,False or misleading results,11,0,0,0,0,0,0,0
+Pathology and laboratory,Frozen section,7,0,1,0,0,0,0,1
+Pathology and laboratory,Gene test operation in the lab,4,0,0,0,0,0,1,0
+Pathology and laboratory,Granulocyte transfusion,1,0,0,3,3,0,0,0
+Pathology and laboratory,Gynecologic surgical specimens,8,0,0,0,0,0,0,0
+Pathology and laboratory,HIV and syphilis serology,8,0,0,0,0,0,0,0
+Pathology and laboratory,"Heart, kidney and liver tests",5,0,0,0,0,0,0,0
+Pathology and laboratory,Hemoglobin and red cell enzyme testing,4,0,0,0,0,0,0,0
+Pathology and laboratory,Hormone and tumor marker testing,2,0,0,0,0,0,0,0
+Pathology and laboratory,Inflammatory skin biopsy,3,0,0,0,0,0,0,0
+Pathology and laboratory,"Kidney, bladder and testis specimens",3,0,0,0,0,0,0,0
+Pathology and laboratory,Leukemia and lymphoma workup,8,1,1,0,0,0,0,1
+Pathology and laboratory,Liver biopsy,3,0,0,0,0,0,0,0
+Pathology and laboratory,Lung cancer biopsy,3,0,0,0,0,0,0,0
+Pathology and laboratory,Massive bleeding,1,0,0,0,0,0,0,0
+Pathology and laboratory,Meningitis panel,3,0,0,0,0,0,0,0
+Pathology and laboratory,Modified blood components,3,0,0,0,0,0,0,0
+Pathology and laboratory,Neuroendocrine tumor,1,0,0,0,0,0,0,0
+Pathology and laboratory,Newborn metabolic emergency,2,0,0,0,0,0,0,0
+Pathology and laboratory,No villi in uterine tissue,1,0,0,0,0,0,0,0
+Pathology and laboratory,Outside pathology review,1,0,0,0,0,0,0,0
+Pathology and laboratory,"Plasma, cryoprecipitate and factor products",1,0,0,0,0,0,0,0
+Pathology and laboratory,Platelet transfusion,4,0,0,2,0,2,0,0
+Pathology and laboratory,Positive blood culture,7,0,0,4,3,0,0,0
+Pathology and laboratory,Prostate biopsy,4,2,0,0,0,0,1,0
+Pathology and laboratory,Protein and myeloma testing,3,0,0,0,0,0,0,0
+Pathology and laboratory,Quality control and test stewardship,6,0,0,3,3,0,0,0
+Pathology and laboratory,"Respiratory, wound and tuberculosis testing",6,0,0,0,0,0,0,0
+Pathology and laboratory,Result communication,5,0,0,0,0,0,0,0
+Pathology and laboratory,Rh disease prevention,4,0,0,0,0,0,0,0
+Pathology and laboratory,Small round cell tumor in children,2,0,0,0,0,0,0,0
+Pathology and laboratory,Soft tissue and bone tumor diagnosis,4,0,0,0,0,0,0,0
+Pathology and laboratory,Specimen identity and quality,6,1,0,0,0,0,0,0
+Pathology and laboratory,Stem cell collection,1,0,0,0,0,0,0,0
+Pathology and laboratory,Susceptibility testing,3,0,0,4,3,0,0,0
+Pathology and laboratory,Therapeutic apheresis,10,0,0,0,0,0,0,0
+Pathology and laboratory,Thyroid needle samples,3,0,0,0,0,0,0,0
+Pathology and laboratory,Transfusion reaction,6,0,0,0,0,0,0,0
+Pathology and laboratory,Transplant biopsy,5,0,0,0,0,0,0,0
+Pathology and laboratory,Transplant compatibility testing,2,0,0,0,0,0,0,0
+Pathology and laboratory,Urine and stool testing,3,1,0,3,3,0,0,0
+Pathology and laboratory,Urine drug testing,4,0,0,0,0,0,0,0
+Pediatrics and newborn care,ADHD,6,0,8,13,0,5,0,16
+Pediatrics and newborn care,Anemia of prematurity,4,0,0,0,0,0,0,0
+Pediatrics and newborn care,Autism,3,2,17,7,0,1,4,21
+Pediatrics and newborn care,Baby exposed to infection,8,0,0,0,0,0,0,0
+Pediatrics and newborn care,Brief unexplained infant event,4,0,0,0,0,0,0,0
+Pediatrics and newborn care,Cerebral palsy,3,0,7,3,0,2,1,10
+Pediatrics and newborn care,Child abuse,8,0,3,1,0,0,0,4
+Pediatrics and newborn care,Child belly pain and headaches,3,0,0,0,0,0,0,0
+Pediatrics and newborn care,Child fits and spells,4,0,1,0,0,0,0,1
+Pediatrics and newborn care,Child high blood pressure,4,0,0,0,0,0,0,0
+Pediatrics and newborn care,Child leg pain and gait,4,0,0,0,0,0,0,0
+Pediatrics and newborn care,Child sexual abuse,3,0,0,0,0,0,0,0
+Pediatrics and newborn care,Child with medical complexity,4,0,1,0,0,0,0,2
+Pediatrics and newborn care,Childhood asthma attack,6,1,3,2,0,2,0,2
+Pediatrics and newborn care,Childhood bronchiolitis,6,0,5,4,2,1,0,8
+Pediatrics and newborn care,Childhood cancer warning signs,2,0,0,0,0,0,0,0
+Pediatrics and newborn care,Childhood constipation,3,0,1,1,0,1,0,1
+Pediatrics and newborn care,Childhood ear infection,3,0,9,0,0,0,0,5
+Pediatrics and newborn care,Childhood fever without source,2,0,0,0,0,0,0,0
+Pediatrics and newborn care,Childhood head injury,3,0,0,1,0,0,0,0
+Pediatrics and newborn care,Childhood meningitis,3,0,0,3,3,0,0,0
+Pediatrics and newborn care,Childhood obesity,1,0,0,0,0,0,0,0
+Pediatrics and newborn care,Childhood pneumonia,7,0,1,0,0,0,2,1
+Pediatrics and newborn care,Childhood sepsis,5,0,2,4,3,0,1,2
+Pediatrics and newborn care,Childhood sore throat,4,0,2,0,0,0,0,2
+Pediatrics and newborn care,Childhood urinary tract infection,5,0,0,3,3,0,0,0
+Pediatrics and newborn care,Childhood vaccination,5,0,4,0,0,0,0,3
+Pediatrics and newborn care,Chronic lung disease of prematurity,6,0,1,2,1,0,0,1
+Pediatrics and newborn care,Clot prevention in hospital,1,0,0,0,0,0,0,0
+Pediatrics and newborn care,Concussion,2,0,1,2,0,0,1,1
+Pediatrics and newborn care,Congenital heart disease,3,0,14,8,2,0,1,30
+Pediatrics and newborn care,Congenital hypothyroidism,1,0,0,0,0,0,0,0
+Pediatrics and newborn care,Congenital syphilis,4,0,0,0,0,0,0,0
+Pediatrics and newborn care,Croup and noisy breathing,2,0,0,0,0,0,0,0
+Pediatrics and newborn care,Dehydration,6,0,0,0,0,0,0,0
+Pediatrics and newborn care,Delivery room preterm care,3,0,1,0,0,0,0,0
+Pediatrics and newborn care,Developmental delay,4,0,1,1,0,0,0,1
+Pediatrics and newborn care,Eating disorder,1,0,0,0,0,0,0,0
+Pediatrics and newborn care,Extreme prematurity,10,0,1,4,0,0,0,12
+Pediatrics and newborn care,Faltering weight,1,0,0,0,0,0,0,0
+Pediatrics and newborn care,Febrile young infant,6,0,0,3,3,0,0,0
+Pediatrics and newborn care,Foster care health,2,0,0,0,0,0,0,0
+Pediatrics and newborn care,Gender incongruence,2,0,0,0,0,0,0,0
+Pediatrics and newborn care,Inborn error of metabolism,2,0,1,0,0,0,0,1
+Pediatrics and newborn care,Infant RSV prevention,3,0,0,0,0,0,0,0
+Pediatrics and newborn care,Infant crying and spitting up,4,0,0,0,0,0,0,0
+Pediatrics and newborn care,Infant whooping cough,1,0,0,0,0,0,0,0
+Pediatrics and newborn care,Infantile hemangioma,6,0,0,0,0,0,0,0
+Pediatrics and newborn care,Iron deficiency in children,2,0,0,0,0,0,0,0
+Pediatrics and newborn care,Kawasaki disease,4,0,2,0,0,0,0,2
+Pediatrics and newborn care,Late preterm baby,3,0,0,0,0,0,0,0
+Pediatrics and newborn care,Lead exposure,3,0,0,0,0,0,0,0
+Pediatrics and newborn care,Learning and school problems,2,0,2,5,0,0,0,7
+Pediatrics and newborn care,Long tiredness in teens,1,0,0,0,0,0,0,0
+Pediatrics and newborn care,Measles exposure,1,0,0,0,0,0,0,0
+Pediatrics and newborn care,Necrotizing enterocolitis,7,0,2,0,0,0,0,1
+Pediatrics and newborn care,Newborn blood clot,1,0,0,0,0,0,0,0
+Pediatrics and newborn care,Newborn brain injury,5,0,2,3,0,0,0,2
+Pediatrics and newborn care,Newborn diaphragm hernia,2,0,1,1,0,0,0,0
+Pediatrics and newborn care,Newborn exam findings,4,0,5,2,1,0,0,3
+Pediatrics and newborn care,Newborn feeding and weight loss,4,0,0,0,0,0,0,0
+Pediatrics and newborn care,Newborn hearing loss,3,0,0,0,0,0,0,0
+Pediatrics and newborn care,Newborn herpes,4,0,0,0,0,0,0,0
+Pediatrics and newborn care,Newborn jaundice,7,0,0,0,0,0,0,0
+Pediatrics and newborn care,Newborn kidney and salts,2,0,0,0,0,0,0,0
+Pediatrics and newborn care,Newborn low blood pressure,2,0,0,3,3,0,0,0
+Pediatrics and newborn care,Newborn low blood sugar,4,0,0,0,0,0,0,0
+Pediatrics and newborn care,Newborn opioid withdrawal,6,0,0,0,0,0,0,0
+Pediatrics and newborn care,Newborn polycythemia,1,0,0,0,0,0,0,0
+Pediatrics and newborn care,Newborn preventive care,2,0,0,0,0,0,0,0
+Pediatrics and newborn care,Newborn pulmonary hypertension,3,0,0,0,0,0,0,0
+Pediatrics and newborn care,Newborn research consent,1,0,0,0,0,0,0,0
+Pediatrics and newborn care,Newborn resuscitation,5,0,1,0,0,0,0,0
+Pediatrics and newborn care,Newborn seizures,4,1,3,3,0,0,0,11
+Pediatrics and newborn care,Newborn sepsis,11,0,2,4,3,0,0,3
+Pediatrics and newborn care,Newborn surgical emergencies,4,0,0,0,0,0,0,0
+Pediatrics and newborn care,Parents refusing treatment,2,0,0,0,0,0,0,0
+Pediatrics and newborn care,Patent ductus arteriosus,3,0,0,0,0,0,0,0
+Pediatrics and newborn care,Respiratory distress syndrome,9,0,0,0,0,0,0,0
+Pediatrics and newborn care,Safe sleep and infant death,2,0,0,0,0,0,0,0
+Pediatrics and newborn care,Severely ill child,3,0,1,2,0,0,0,1
+Pediatrics and newborn care,Skin infection in children,3,0,0,0,0,0,0,0
+Pediatrics and newborn care,Sleep problems in children,3,0,0,1,0,0,0,0
+Pediatrics and newborn care,Sports clearance,3,0,0,0,0,0,0,0
+Pediatrics and newborn care,Swallowed or inhaled object,2,0,0,1,0,0,0,0
+Pediatrics and newborn care,Teen confidentiality,3,0,0,0,0,0,0,0
+Pediatrics and newborn care,Teen depression,4,0,0,2,0,0,0,0
+Pediatrics and newborn care,Teen sexual health visit,2,0,0,0,0,0,0,0
+Pediatrics and newborn care,Teen substance use,2,0,0,0,0,0,0,0
+Pediatrics and newborn care,Well-child screening and safety,2,0,1,0,0,0,0,0
+Plastic surgery and burns,Birthmarks and genetic skin disease,1,0,0,0,0,0,0,0
+Plastic surgery and burns,Breast implant problem,11,0,0,0,0,0,0,0
+Plastic surgery and burns,Breast reconstruction,20,0,2,0,0,0,0,2
+Plastic surgery and burns,Breast reduction,7,0,0,0,0,0,0,0
+Plastic surgery and burns,Burn infection,10,0,0,3,3,0,0,0
+Plastic surgery and burns,Burn recovery,7,0,0,0,0,0,0,0
+Plastic surgery and burns,Burn scar and keloid,8,0,0,0,0,0,0,0
+Plastic surgery and burns,Burn wound,16,1,0,0,0,0,1,0
+Plastic surgery and burns,Burned child,7,0,0,0,0,0,0,0
+Plastic surgery and burns,Carpal tunnel syndrome,5,0,3,0,0,0,0,3
+Plastic surgery and burns,Child hand differences,5,0,0,0,0,0,0,0
+Plastic surgery and burns,Chronic leg wound,5,0,3,2,0,0,0,2
+Plastic surgery and burns,Cleft and craniofacial,13,0,4,0,0,0,0,5
+Plastic surgery and burns,Cosmetic and body contouring,17,0,1,0,0,0,0,0
+Plastic surgery and burns,Dupuytren contracture,4,0,0,0,0,0,0,0
+Plastic surgery and burns,Electrical and chemical burn,9,0,0,0,0,0,0,0
+Plastic surgery and burns,Eyelid surgery,1,0,0,0,0,0,0,0
+Plastic surgery and burns,Facial injury,9,0,0,0,0,0,0,0
+Plastic surgery and burns,Gender-related surgery,5,0,0,0,0,0,0,0
+Plastic surgery and burns,Hand infection,5,0,0,0,0,0,0,0
+Plastic surgery and burns,Hand trauma,16,1,0,0,0,0,0,0
+Plastic surgery and burns,Hand tumors and poor circulation,6,0,0,0,0,0,0,0
+Plastic surgery and burns,Infant head shape,5,0,0,0,0,0,0,0
+Plastic surgery and burns,Leg injury reconstruction,1,0,0,0,0,0,0,0
+Plastic surgery and burns,Lymphedema,5,0,4,0,0,0,0,4
+Plastic surgery and burns,Major burn,23,1,0,0,0,0,0,0
+Plastic surgery and burns,Microsurgical flap,12,0,1,0,0,0,0,1
+Plastic surgery and burns,Nerve injury,11,0,0,1,0,0,0,0
+Plastic surgery and burns,Pressure injury,3,0,11,0,0,0,0,16
+Plastic surgery and burns,Severe frostbite,6,0,0,0,0,0,0,0
+Plastic surgery and burns,Skin cancer reconstruction,7,0,0,0,0,0,0,0
+Plastic surgery and burns,Smoke inhalation,7,0,0,0,0,0,0,0
+Plastic surgery and burns,Toxic epidermal necrolysis,2,0,0,0,0,0,0,0
+Primary care and prevention,Abnormal blood count or enzymes,6,0,1,0,0,0,0,0
+Primary care and prevention,Acute cough,5,0,3,5,3,0,0,6
+Primary care and prevention,Acute pain in the clinic,1,0,0,0,0,0,0,0
+Primary care and prevention,Adult vaccination,11,0,5,2,0,0,0,2
+Primary care and prevention,Aneurysm and artery screening,2,0,0,0,0,0,0,0
+Primary care and prevention,Anxiety in primary care,3,0,3,2,0,2,0,2
+Primary care and prevention,Asthma,4,0,1,0,0,0,0,1
+Primary care and prevention,Atrial fibrillation,2,2,55,21,7,5,2,97
+Primary care and prevention,Before-surgery visit,2,0,5,0,0,0,1,4
+Primary care and prevention,Belly pain in the clinic,2,0,2,1,0,0,0,2
+Primary care and prevention,Breast cancer screening,3,1,20,3,1,0,1,33
+Primary care and prevention,Breast symptom,5,2,0,0,0,0,0,0
+Primary care and prevention,COPD in primary care,3,0,23,15,0,6,1,28
+Primary care and prevention,Cardiovascular prevention,1,0,0,0,0,0,0,0
+Primary care and prevention,Cervical cancer screening,1,0,5,3,0,2,2,11
+Primary care and prevention,Change in bowel habit,2,0,0,0,0,0,0,0
+Primary care and prevention,Chest pain,1,0,2,0,0,0,0,1
+Primary care and prevention,Child ADHD,1,0,3,3,0,2,0,8
+Primary care and prevention,Child development,1,0,0,0,0,0,0,0
+Primary care and prevention,Child ear infection,1,0,3,0,0,0,0,2
+Primary care and prevention,Child maltreatment,1,0,2,0,0,0,0,3
+Primary care and prevention,Child vaccination,1,0,0,0,0,0,0,0
+Primary care and prevention,Child well visit concerns,4,0,1,0,0,0,0,0
+Primary care and prevention,Chronic kidney disease,5,0,26,6,2,2,0,23
+Primary care and prevention,Chronic pain,5,0,6,5,0,2,0,3
+Primary care and prevention,Clinical trial offer,1,0,0,0,0,0,0,0
+Primary care and prevention,Colorectal cancer screening,5,0,17,0,0,0,0,21
+Primary care and prevention,Contraception in the clinic,6,0,8,2,0,1,0,26
+Primary care and prevention,Depression,6,0,23,6,0,3,0,34
+Primary care and prevention,Dizziness in the clinic,3,0,3,4,0,0,0,6
+Primary care and prevention,Exercise and diet advice,1,0,0,0,0,0,0,0
+Primary care and prevention,Fainting,1,0,0,0,0,0,0,0
+Primary care and prevention,"Falls, hearing and vision screening",3,0,2,0,0,0,0,2
+Primary care and prevention,Fitness forms and leave,4,0,0,0,0,0,0,0
+Primary care and prevention,HIV prevention,1,0,3,1,0,1,0,2
+Primary care and prevention,Headache,4,0,0,1,0,1,0,0
+Primary care and prevention,Heart failure in primary care,5,4,101,36,6,25,2,148
+Primary care and prevention,Heart murmur,1,1,6,1,0,0,0,11
+Primary care and prevention,Hepatitis B and C screening,2,0,0,1,0,0,0,0
+Primary care and prevention,High cholesterol,10,0,6,2,0,0,2,5
+Primary care and prevention,High-need patient,1,0,0,0,0,0,0,0
+Primary care and prevention,Home nursing and equipment,1,0,0,0,0,0,0,0
+Primary care and prevention,Hypertension,17,1,74,24,4,11,1,138
+Primary care and prevention,Incidental finding,5,0,2,0,0,0,0,2
+Primary care and prevention,Infant fever,1,0,0,0,0,0,0,0
+Primary care and prevention,Infection in the clinic,1,0,0,3,3,0,0,0
+Primary care and prevention,Infection screening by risk,5,0,0,0,0,0,0,0
+Primary care and prevention,Insurance refusal,1,0,0,0,0,0,0,0
+Primary care and prevention,Intimate partner violence,4,0,0,3,0,3,0,0
+Primary care and prevention,Knee pain,4,0,11,11,1,2,2,12
+Primary care and prevention,Lasting cough,2,0,0,0,0,0,0,0
+Primary care and prevention,Leg cramps and poor circulation,2,0,5,1,0,1,0,4
+Primary care and prevention,Leg swelling,3,0,0,0,0,0,0,0
+Primary care and prevention,Low back pain,5,0,15,8,3,6,0,14
+Primary care and prevention,Lung cancer screening,2,0,14,1,0,0,0,12
+Primary care and prevention,Many painful joints,3,0,0,0,0,0,0,0
+Primary care and prevention,Medicine request,3,0,0,0,0,0,0,0
+Primary care and prevention,Memory concerns,4,0,0,1,0,0,0,0
+Primary care and prevention,Midlife symptoms,2,0,0,0,0,0,0,0
+Primary care and prevention,Minor injury in the clinic,2,0,1,0,0,0,0,0
+Primary care and prevention,Newborn jaundice,1,0,0,0,0,0,0,0
+Primary care and prevention,Obesity,3,0,7,1,0,1,0,14
+Primary care and prevention,Opioid use disorder,3,0,16,2,1,1,0,29
+Primary care and prevention,Osteoporosis,4,0,16,8,2,0,0,17
+Primary care and prevention,Overdue preventive care,1,0,0,0,0,0,0,0
+Primary care and prevention,Palpitations,4,0,2,0,0,0,0,2
+Primary care and prevention,Patient message or result triage,8,0,2,0,0,0,0,1
+Primary care and prevention,Persistent fatigue,3,0,0,0,0,0,0,0
+Primary care and prevention,Pneumonia,3,0,3,4,3,0,2,15
+Primary care and prevention,Polypharmacy,4,0,3,3,0,1,2,1
+Primary care and prevention,Prediabetes,4,0,8,9,5,3,0,6
+Primary care and prevention,Pregnancy,6,0,0,0,0,0,0,0
+Primary care and prevention,Prostate cancer screening,3,0,2,0,0,0,0,2
+Primary care and prevention,Requested test without benefit,5,0,0,0,0,0,0,0
+Primary care and prevention,Serious illness,3,0,4,0,0,0,0,5
+Primary care and prevention,Sexually transmitted infection,1,0,0,0,0,0,0,0
+Primary care and prevention,Shoulder pain,3,0,4,2,0,1,0,3
+Primary care and prevention,Sick child by phone,5,0,0,0,0,0,0,0
+Primary care and prevention,Sinus infection,2,0,0,3,3,0,0,0
+Primary care and prevention,Skin lesion,3,2,2,0,0,0,1,1
+Primary care and prevention,Social needs,3,0,2,2,0,0,2,2
+Primary care and prevention,Sore throat,2,0,0,0,0,0,0,0
+Primary care and prevention,Specialist referral,2,0,2,0,0,0,0,2
+Primary care and prevention,Stopping cancer screening,2,0,0,0,0,0,0,0
+Primary care and prevention,Subclinical hyperthyroidism,1,0,0,0,0,0,0,0
+Primary care and prevention,Subclinical hypothyroidism,4,0,0,0,0,0,0,0
+Primary care and prevention,Swollen lymph node,3,0,0,3,3,0,1,0
+Primary care and prevention,Teenager health visit,4,0,0,0,0,0,0,0
+Primary care and prevention,Tobacco use,7,0,20,2,0,2,0,16
+Primary care and prevention,Transient neurological symptoms,1,0,3,0,0,0,0,9
+Primary care and prevention,Trouble sleeping,2,0,8,3,0,1,0,8
+Primary care and prevention,Type 2 diabetes,12,1,64,32,9,14,0,82
+Primary care and prevention,Unclear rash,3,0,0,1,0,0,0,0
+Primary care and prevention,Unexplained weight loss,3,0,0,0,0,0,0,0
+Primary care and prevention,Unhealthy alcohol use,5,0,1,1,0,0,0,1
+Primary care and prevention,Unhealthy drug use,1,0,0,0,0,0,0,0
+Primary care and prevention,Urinary tract infection,7,0,7,5,3,0,1,9
+Primary care and prevention,Vaginal discharge,2,0,0,3,3,0,0,0
+Primary care and prevention,Vague symptoms and cancer risk,1,0,0,0,0,0,0,0
+Primary care and prevention,Vitamin supplements for prevention,1,0,0,0,0,0,0,0
+Psychiatry and addiction,ADHD,9,0,7,13,0,5,0,15
+Psychiatry and addiction,Agitation,7,0,0,0,0,0,0,0
+Psychiatry and addiction,Alcohol use disorder,8,0,1,5,0,2,0,1
+Psychiatry and addiction,Antipsychotic side effects,7,0,0,0,0,0,0,0
+Psychiatry and addiction,Anxiety disorders,7,0,5,2,0,2,0,3
+Psychiatry and addiction,Autism,4,0,14,4,0,1,1,19
+Psychiatry and addiction,Bipolar disorder,18,0,9,2,0,1,0,13
+Psychiatry and addiction,Body-focused and hoarding disorders,2,0,0,0,0,0,0,0
+Psychiatry and addiction,Borderline personality disorder,4,0,0,1,0,1,0,0
+Psychiatry and addiction,Cannabis use disorder,4,0,1,0,0,0,0,1
+Psychiatry and addiction,Capacity and involuntary care,9,0,0,0,0,0,0,0
+Psychiatry and addiction,Catatonia,6,0,0,0,0,0,0,0
+Psychiatry and addiction,Childhood anxiety and school refusal,4,0,0,1,0,0,0,0
+Psychiatry and addiction,Clozapine,12,0,0,3,3,0,0,0
+Psychiatry and addiction,Controlled drug prescribing,1,0,0,0,0,0,0,0
+Psychiatry and addiction,Delusional disorder,3,0,0,0,0,0,0,0
+Psychiatry and addiction,Depression,23,0,22,10,0,4,1,32
+Psychiatry and addiction,Depression in young people,6,0,0,2,0,0,0,0
+Psychiatry and addiction,Dissociative disorders,1,0,0,0,0,0,0,0
+Psychiatry and addiction,Driving with mental illness,1,0,0,0,0,0,0,0
+Psychiatry and addiction,Eating disorders,8,0,8,0,0,0,0,6
+Psychiatry and addiction,Electroconvulsive therapy,7,0,1,0,0,0,0,1
+Psychiatry and addiction,Emergency psychiatric assessment,5,0,0,0,0,0,0,0
+Psychiatry and addiction,Forensic psychiatry,1,0,0,0,0,0,0,0
+Psychiatry and addiction,Gambling disorder,2,0,0,1,0,0,0,0
+Psychiatry and addiction,Intellectual disability,1,0,0,0,0,0,0,0
+Psychiatry and addiction,"Kratom, ketamine and club drugs",4,0,0,0,0,0,0,0
+Psychiatry and addiction,Mental illness around birth,9,0,3,1,0,1,0,4
+Psychiatry and addiction,Obsessive-compulsive disorder,5,0,2,0,0,0,0,3
+Psychiatry and addiction,Opioid use disorder,17,0,17,2,1,1,0,30
+Psychiatry and addiction,Post-traumatic stress,5,0,3,2,0,1,0,6
+Psychiatry and addiction,Premenstrual dysphoric disorder,3,0,1,1,0,1,0,0
+Psychiatry and addiction,Psychiatric hospital discharge,1,0,0,0,0,0,0,0
+Psychiatry and addiction,Psychiatry in medical illness,3,0,0,0,0,0,0,0
+Psychiatry and addiction,Psychosis,18,0,11,12,0,0,4,9
+Psychiatry and addiction,Sedative dependence,4,0,0,0,0,0,0,0
+Psychiatry and addiction,Severe drug reaction,4,0,0,0,0,0,0,0
+Psychiatry and addiction,Severe irritability in children,5,0,1,0,0,0,0,1
+Psychiatry and addiction,Somatic symptoms,5,0,0,0,0,0,0,0
+Psychiatry and addiction,Stimulant use disorder,4,0,0,6,0,1,0,0
+Psychiatry and addiction,Suicide risk,10,1,3,6,0,0,0,3
+Psychiatry and addiction,Tardive dyskinesia,4,0,0,0,0,0,0,0
+Psychiatry and addiction,Teenage substance use,4,0,0,0,0,0,0,0
+Psychiatry and addiction,Tobacco use,3,0,19,2,0,2,0,12
+Psychiatry and addiction,Waiting for a psychiatric bed,1,0,0,0,0,0,0,0
+Psychiatry and addiction,Xylazine and adulterants,1,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Adult vaccination,4,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Altitude illness,6,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Animal-borne infection at work,1,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Asbestos exposure and disease,4,0,1,0,0,0,0,1
+"Public health, travel and occupational medicine",Beryllium disease,2,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Biologic and nuclear threats,4,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Bird flu exposure,3,0,0,1,0,0,0,0
+"Public health, travel and occupational medicine",Blood exposure at work,5,0,1,0,0,0,0,0
+"Public health, travel and occupational medicine",Cancer clusters,1,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Childhood vaccination,6,0,7,1,0,1,0,3
+"Public health, travel and occupational medicine",Clots on long flights,2,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Confined space and gas emergencies,1,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Dengue prevention,1,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Drinking water safety,3,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Drug overdose cluster,5,0,4,0,0,0,0,4
+"Public health, travel and occupational medicine",Dust lung disease,8,0,1,0,0,0,0,0
+"Public health, travel and occupational medicine",Ebola and similar fevers,5,0,0,3,1,3,0,0
+"Public health, travel and occupational medicine",Emergency planning,8,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Fitness for duty,13,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Fitness to fly,4,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Food poisoning outbreak,3,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Health worker immunity,1,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Heat illness at work,6,0,1,0,0,0,0,1
+"Public health, travel and occupational medicine",Hepatitis A exposure,3,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Illness after travel,4,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Isolation and quarantine orders,4,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Jet lag and motion sickness,3,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Lead exposure,2,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Malaria prevention,8,0,0,1,0,0,0,0
+"Public health, travel and occupational medicine",Measles,5,0,0,1,0,0,0,0
+"Public health, travel and occupational medicine",Meningococcal contacts,3,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Mental health at work,5,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine","Mold, radon and indoor air",4,0,0,0,0,0,1,0
+"Public health, travel and occupational medicine",Mosquito-borne disease in area,3,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Mpox exposure,1,0,0,2,0,0,0,0
+"Public health, travel and occupational medicine",Newcomer health,7,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Outbreak control,10,0,0,1,0,0,0,0
+"Public health, travel and occupational medicine",Overuse injury at work,4,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",PFAS exposure,2,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Partner notification,4,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Pertussis contacts,3,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine","Plague, tularemia or hantavirus",5,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Polio or diphtheria case,5,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Pre-travel visit,3,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Rabies exposure,6,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Respiratory season and pandemic response,6,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine","Shelter, jail and dorm infections",5,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Shift work and fatigue,3,1,1,2,0,0,0,0
+"Public health, travel and occupational medicine","Soil, fish and well contamination",5,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Solvent and chemical exposure,5,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Syphilis in a community,4,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Travel vaccines,3,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Travel with chronic illness,5,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Traveler with weak immunity,3,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Travelers' diarrhea,3,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Tuberculosis contacts,6,0,0,3,1,0,0,0
+"Public health, travel and occupational medicine","Typhoid, cholera and encephalitis vaccines",5,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Vaccine safety,10,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Wildfire smoke,2,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Work injury recovery,7,0,2,1,0,0,0,2
+"Public health, travel and occupational medicine",Work-related asthma,3,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Work-related hearing loss,1,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Work-related skin disease,3,0,0,1,0,1,0,0
+"Public health, travel and occupational medicine",Workplace drug testing,1,0,0,0,0,0,0,0
+"Public health, travel and occupational medicine",Yellow fever vaccine,3,0,0,0,0,0,0,0
+Pulmonology and sleep,Advanced emphysema,6,1,0,1,0,1,0,0
+Pulmonology and sleep,Asthma,17,2,25,33,0,30,0,22
+Pulmonology and sleep,Bronchiectasis,8,0,3,0,0,0,0,3
+Pulmonology and sleep,Bronchiolitis obliterans,1,0,0,0,0,0,0,0
+Pulmonology and sleep,COPD,21,0,23,15,0,6,1,28
+Pulmonology and sleep,Central airway obstruction,1,0,0,0,0,0,0,0
+Pulmonology and sleep,Central sleep apnea,6,0,0,0,0,0,0,0
+Pulmonology and sleep,Childhood interstitial lung disease,1,0,0,0,0,0,0,0
+Pulmonology and sleep,Chronic cough,4,0,0,3,3,0,0,0
+Pulmonology and sleep,Chronic lung aspergillosis,3,0,0,0,0,0,0,0
+Pulmonology and sleep,Chronic respiratory failure,12,0,2,0,0,0,0,2
+Pulmonology and sleep,Circadian rhythm disorders,4,0,0,0,0,0,0,0
+Pulmonology and sleep,Cystic fibrosis,10,0,4,1,1,1,0,4
+Pulmonology and sleep,Diffuse alveolar bleeding,3,0,0,0,0,0,0,0
+Pulmonology and sleep,Floppy central airway,1,0,0,0,0,0,0,0
+Pulmonology and sleep,Hemoptysis,6,0,0,0,0,0,0,0
+Pulmonology and sleep,Hepatopulmonary syndrome,1,0,0,0,0,0,0,0
+Pulmonology and sleep,Insomnia,7,0,8,3,0,1,0,8
+Pulmonology and sleep,Interstitial lung disease,25,1,8,3,0,1,1,52
+Pulmonology and sleep,Lung cancer staging,1,0,7,0,0,0,1,4
+Pulmonology and sleep,Lung nodule,9,3,46,33,5,0,7,57
+Pulmonology and sleep,Lung transplant aftercare,8,0,0,0,0,0,0,0
+Pulmonology and sleep,Narcolepsy,8,0,0,0,0,0,0,0
+Pulmonology and sleep,Nontuberculous mycobacterial lung disease,7,0,0,4,4,0,0,0
+Pulmonology and sleep,Obesity hypoventilation,5,0,0,0,0,0,0,0
+Pulmonology and sleep,Obstructive sleep apnea,19,1,10,15,3,2,1,9
+Pulmonology and sleep,Pleural effusion,13,0,5,20,3,1,1,15
+Pulmonology and sleep,Pneumonia,12,0,4,5,3,0,1,16
+Pulmonology and sleep,Pneumothorax,3,2,9,13,0,0,0,14
+Pulmonology and sleep,Pulmonary embolism,13,4,18,14,3,0,2,33
+Pulmonology and sleep,Pulmonary hypertension,15,0,17,3,0,0,0,98
+Pulmonology and sleep,REM sleep behavior disorder,2,0,2,1,0,0,0,4
+Pulmonology and sleep,Restless legs syndrome,6,0,0,0,0,0,0,0
+Pulmonology and sleep,Sarcoidosis,10,0,0,1,0,0,0,0
+Pulmonology and sleep,Sleepwalking and night terrors,3,0,0,0,0,0,0,0
+Pulmonology and sleep,Vaping lung injury,1,0,0,0,0,0,0,0
+Radiology,Abscess drain,5,0,1,0,0,0,0,0
+Radiology,Acute abdomen,7,0,4,0,0,0,0,5
+Radiology,Biliary drainage,8,0,0,0,0,0,0,0
+Radiology,Bone and joint injury,4,1,2,4,2,0,1,3
+Radiology,"Bone, joint and muscle imaging",5,0,1,0,0,0,0,0
+Radiology,"Bone, thyroid and other nuclear scans",3,0,0,0,0,0,0,0
+Radiology,Bowel imaging,3,0,1,1,1,0,0,1
+Radiology,Brain imaging,8,2,9,43,7,1,8,48
+Radiology,Breast imaging,19,4,38,37,7,2,8,57
+Radiology,Cardiac amyloidosis,1,0,14,1,0,0,0,31
+Radiology,Catheter clot treatment,3,0,0,0,0,0,0,0
+Radiology,Chest scan patterns,5,0,2,1,0,0,0,2
+Radiology,Childhood imaging,10,1,4,1,0,0,1,8
+Radiology,Choosing contrast,4,0,1,0,0,0,0,1
+Radiology,Choosing the scan,3,0,0,0,0,0,0,0
+Radiology,Contrast and kidneys,5,0,0,0,0,0,0,0
+Radiology,Contrast leak,2,0,0,0,0,0,0,0
+Radiology,Contrast reaction,7,0,0,0,0,0,0,0
+Radiology,Dialysis access,6,0,2,0,0,0,0,1
+Radiology,Emergency bleeding embolization,4,0,0,0,0,0,0,0
+Radiology,Feeding tube position,2,0,1,0,0,0,0,1
+Radiology,Fluoroscopy skin injury,3,0,0,0,0,0,0,0
+Radiology,"Head, neck and spine imaging",7,0,3,0,0,0,0,3
+Radiology,Heart and vessel scans,7,0,3,12,1,0,2,2
+Radiology,Image-guided biopsy,4,1,2,0,0,0,0,6
+Radiology,Imaging in pregnancy,5,0,0,0,0,0,0,0
+Radiology,Incidental findings,8,2,8,2,0,0,1,8
+Radiology,Interventional on-call cover,2,0,0,0,0,0,0,0
+Radiology,"Kidney, uterus and scrotum imaging",3,0,7,4,1,0,0,6
+Radiology,Liver cancer treatment,12,1,42,19,13,0,3,51
+Radiology,Liver mass,6,0,3,6,3,0,1,4
+Radiology,Lung biopsy,3,0,1,0,0,0,0,5
+Radiology,Lung nodule,12,5,46,34,5,0,8,57
+Radiology,MRI safety,9,0,0,0,0,0,0,0
+Radiology,Other targeted embolization,2,0,0,0,0,0,0,0
+Radiology,PET scanning,5,0,8,11,3,0,2,13
+Radiology,Pancreas and bile duct imaging,2,0,0,1,1,0,0,0
+Radiology,Procedure bleeding risk,4,0,0,0,0,0,0,0
+Radiology,Prostate MRI,3,1,8,9,1,0,1,12
+Radiology,Pulmonary embolism,3,0,15,12,3,0,1,31
+Radiology,Radioiodine safety,3,0,0,0,0,0,0,0
+Radiology,Radioligand therapy,7,0,1,2,0,0,0,0
+Radiology,Reading worklist,7,4,0,1,0,0,0,0
+Radiology,Reports and communication,3,0,0,0,0,0,1,0
+Radiology,Scan protocol,3,0,1,12,3,0,1,1
+Radiology,Sedation and procedure complications,3,0,0,3,3,0,0,0
+Radiology,Shunt for portal hypertension,5,0,0,0,0,0,0,0
+Radiology,Spinal nerve compression,3,0,1,0,0,0,0,1
+Radiology,Spine and bone procedures,2,0,0,0,0,0,0,0
+Radiology,"Tubes, ports and vein access",2,0,0,1,0,0,0,0
+Radiology,Uterine fibroids,3,0,4,3,1,0,0,12
+Radiology,Vena cava filter,4,0,0,0,0,0,0,0
+Rehabilitation medicine,Amputation,12,0,1,1,0,0,0,1
+Rehabilitation medicine,Aphasia and communication loss,4,0,3,4,0,1,0,4
+Rehabilitation medicine,Autonomic dysreflexia,4,0,0,0,0,0,0,0
+Rehabilitation medicine,Baclofen pump problem,5,0,0,0,0,0,0,0
+Rehabilitation medicine,Birth brachial plexus injury,1,0,0,0,0,0,0,0
+Rehabilitation medicine,Bone loss after paralysis,5,0,0,0,0,0,0,0
+Rehabilitation medicine,Burn rehabilitation,5,0,0,0,0,0,0,0
+Rehabilitation medicine,Cancer rehabilitation,8,0,1,0,0,0,0,1
+Rehabilitation medicine,Central pain,2,0,1,0,0,0,0,1
+Rehabilitation medicine,Cerebral palsy,12,0,7,3,0,2,1,10
+Rehabilitation medicine,Cervical myelopathy,1,0,2,2,1,0,1,1
+Rehabilitation medicine,Concussion,9,1,1,2,0,0,1,1
+Rehabilitation medicine,Disorders of consciousness,7,0,1,1,0,1,1,1
+Rehabilitation medicine,Electrodiagnostic testing,7,0,0,0,0,0,0,0
+Rehabilitation medicine,Hemiplegic shoulder pain,4,0,0,0,0,0,0,0
+Rehabilitation medicine,Hereditary nerve and muscle rehab,5,0,1,0,0,0,0,0
+Rehabilitation medicine,Heterotopic ossification,4,0,0,0,0,0,0,0
+Rehabilitation medicine,Infant torticollis,1,0,0,0,0,0,0,0
+Rehabilitation medicine,Knee osteoarthritis,1,0,9,9,1,2,2,11
+Rehabilitation medicine,Limb difference in children,1,0,0,0,0,0,0,0
+Rehabilitation medicine,Long COVID and chronic fatigue,3,0,5,6,0,5,0,7
+Rehabilitation medicine,Low back pain,10,0,14,10,3,8,0,11
+Rehabilitation medicine,Mood and thinking after stroke,6,0,0,0,0,0,0,0
+Rehabilitation medicine,Motor neuron disease,1,0,0,3,0,0,1,0
+Rehabilitation medicine,Multiple sclerosis and Parkinson rehab,4,0,0,0,0,0,0,0
+Rehabilitation medicine,"Neck, shoulder and tendon pain",6,0,5,6,1,4,0,3
+Rehabilitation medicine,Nerve entrapment and radiculopathy,4,0,3,0,0,0,0,3
+Rehabilitation medicine,Neurogenic bladder,8,0,1,0,0,0,0,6
+Rehabilitation medicine,Neurogenic bowel,4,0,0,0,0,0,0,0
+Rehabilitation medicine,Neuromuscular breathing weakness,6,0,0,0,0,0,0,0
+Rehabilitation medicine,Peripheral nerve injury,1,0,0,1,0,0,0,0
+Rehabilitation medicine,Post-intensive-care weakness,2,0,3,2,0,0,1,2
+Rehabilitation medicine,Poststroke dysphagia,7,0,1,0,0,0,1,1
+Rehabilitation medicine,Pregnancy with spinal cord injury,5,0,0,0,0,0,0,0
+Rehabilitation medicine,Pressure injury,5,0,11,0,0,0,0,16
+Rehabilitation medicine,Rehab after fracture or illness,6,0,0,0,0,0,0,0
+Rehabilitation medicine,Rehab inpatient complications,9,0,0,0,0,0,0,0
+Rehabilitation medicine,Return to driving,4,0,0,0,0,0,0,0
+Rehabilitation medicine,Spasticity,11,0,2,0,0,0,0,2
+Rehabilitation medicine,Spina bifida,5,0,0,1,0,0,0,0
+Rehabilitation medicine,Spinal cord injury,20,0,9,7,1,4,0,16
+Rehabilitation medicine,Stroke rehabilitation,17,0,3,1,0,0,0,1
+Rehabilitation medicine,Swollen leg in paralysis,3,0,0,0,0,0,0,0
+Rehabilitation medicine,Traumatic brain injury,10,0,8,8,1,1,1,14
+Rehabilitation medicine,Wheelchair and mobility equipment,7,0,0,0,0,0,0,0
+Rheumatology,ANCA vasculitis,12,0,1,0,0,0,0,1
+Rheumatology,Acute hot joint,9,0,0,3,3,0,0,0
+Rheumatology,Adult Still and recurrent fever,4,0,0,0,0,0,0,0
+Rheumatology,Antiphospholipid syndrome,9,0,0,0,0,0,0,0
+Rheumatology,Autoimmune lung disease,8,0,0,0,0,0,0,0
+Rheumatology,Autoinflammatory disease,2,0,0,0,0,0,0,0
+Rheumatology,Axial spondyloarthritis,10,0,4,0,0,0,0,10
+Rheumatology,Behcet disease,4,0,0,0,0,0,0,0
+Rheumatology,Eosinophilic granulomatosis with polyangiitis,4,0,1,0,0,0,0,1
+Rheumatology,Fibromyalgia,4,0,5,5,0,2,0,3
+Rheumatology,Giant cell arteritis,10,0,0,0,0,0,0,0
+Rheumatology,Gout,13,0,3,3,0,1,0,3
+Rheumatology,Hand osteoarthritis,1,0,0,0,0,0,0,0
+Rheumatology,IgA vasculitis,2,0,0,0,0,0,1,0
+Rheumatology,IgG4-related disease,4,0,0,0,0,0,0,0
+Rheumatology,Immunosuppressant safety,14,0,0,0,0,0,0,0
+Rheumatology,Immunotherapy and drug-caused arthritis,4,0,0,0,0,0,0,0
+Rheumatology,Juvenile arthritis,13,0,0,0,0,0,0,0
+Rheumatology,Kawasaki disease,1,0,1,0,0,0,0,1
+Rheumatology,Lupus,16,0,5,6,0,4,0,10
+Rheumatology,Lupus nephritis,5,0,0,0,0,0,0,0
+Rheumatology,Macrophage activation syndrome,2,0,0,0,0,0,0,0
+Rheumatology,Myositis,14,0,0,1,0,1,0,0
+Rheumatology,Polyarteritis nodosa,4,0,0,0,0,0,0,0
+Rheumatology,Polymyalgia rheumatica,4,0,0,0,0,0,0,0
+Rheumatology,Pregnancy with rheumatic disease,14,0,0,0,0,0,0,0
+Rheumatology,Pseudogout,6,0,0,0,0,0,0,0
+Rheumatology,Psoriatic arthritis,8,0,2,1,1,0,0,1
+Rheumatology,Raynaud and overlap disease,3,0,0,0,0,0,0,0
+Rheumatology,Reactive and bowel-related arthritis,4,0,0,0,0,0,0,0
+Rheumatology,Relapsing polychondritis,2,0,0,0,0,0,0,0
+Rheumatology,Rheumatoid arthritis,15,0,9,4,1,0,0,9
+Rheumatology,Rheumatoid disease outside joints,5,0,0,0,0,0,0,0
+Rheumatology,Severe autoimmune crisis,2,0,0,0,0,0,0,0
+Rheumatology,Sjogren disease,6,0,2,0,0,0,0,1
+Rheumatology,Small vessel vasculitis and cryoglobulins,4,0,0,0,0,0,0,0
+Rheumatology,Sterile bone inflammation,2,0,0,3,3,0,0,0
+Rheumatology,Steroid-induced osteoporosis,4,0,0,0,0,0,0,0
+Rheumatology,Suspected inflammatory arthritis,7,0,0,0,0,0,0,0
+Rheumatology,Systemic sclerosis,13,0,3,0,0,0,0,6
+Rheumatology,Takayasu arteritis,4,0,0,0,0,0,0,0
+Toxicology and poisoning,Acetaminophen poisoning,10,0,0,0,0,0,0,0
+Toxicology and poisoning,Alcohol withdrawal,4,0,0,2,0,1,0,0
+Toxicology and poisoning,Anticholinergic poisoning,1,0,0,0,0,0,0,0
+Toxicology and poisoning,Antidepressant overdose,7,0,0,1,0,1,0,0
+Toxicology and poisoning,Antimalarial drug overdose,1,0,0,0,0,0,0,0
+Toxicology and poisoning,Antipsychotic overdose,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Antiseizure drug overdose,6,0,0,0,0,0,0,0
+Toxicology and poisoning,Blood thinner overdose,1,0,0,0,0,0,0,0
+Toxicology and poisoning,Button battery ingestion,1,0,0,0,0,0,0,0
+Toxicology and poisoning,Calcium or beta blocker overdose,7,0,0,0,0,0,0,0
+Toxicology and poisoning,Cannabis poisoning,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Carbon monoxide poisoning,8,0,0,1,1,0,0,0
+Toxicology and poisoning,Caustic ingestion,5,0,0,0,0,0,0,0
+Toxicology and poisoning,Chemical attack or mass exposure,6,0,0,0,0,0,0,0
+Toxicology and poisoning,Childhood poisoning,7,0,0,0,0,0,0,0
+Toxicology and poisoning,Colchicine poisoning,2,0,0,0,0,0,0,0
+Toxicology and poisoning,Diabetes drug poisoning,4,0,0,0,0,0,0,0
+Toxicology and poisoning,Digoxin and plant glycoside poisoning,7,1,0,0,0,0,0,0
+Toxicology and poisoning,Drug packet ingestion,1,0,0,0,0,0,0,0
+Toxicology and poisoning,Epinephrine injector accident,1,0,0,0,0,0,0,0
+Toxicology and poisoning,GHB poisoning and withdrawal,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Hallucinogen and party drug toxicity,4,0,0,0,0,0,0,0
+Toxicology and poisoning,Heart drug poisoning,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Herbal and supplement poisoning,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Household cleaner or detergent exposure,2,0,0,0,0,0,0,0
+Toxicology and poisoning,Hydrocarbon ingestion,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Hydrofluoric acid poisoning,2,0,0,0,0,0,0,0
+Toxicology and poisoning,Hydrogen sulfide and asphyxiant gases,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Inhalant poisoning,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Iron poisoning,2,0,0,0,0,0,0,0
+Toxicology and poisoning,Irritant gas exposure,1,0,0,0,0,0,0,0
+Toxicology and poisoning,Isoniazid or refractory toxic seizures,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Lead poisoning,5,0,0,0,0,0,0,0
+Toxicology and poisoning,Lithium poisoning,4,0,0,0,0,0,0,0
+Toxicology and poisoning,Local anesthetic toxicity,2,0,0,0,0,0,0,0
+Toxicology and poisoning,Marine sting,2,0,0,0,0,0,0,0
+Toxicology and poisoning,Medetomidine withdrawal,2,0,0,0,0,0,0,0
+Toxicology and poisoning,Metal poisoning,8,0,0,0,0,0,0,0
+Toxicology and poisoning,Metformin poisoning,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Methemoglobinemia,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Methylxanthine overdose,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Mushroom poisoning,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Nicotine poisoning,2,0,0,0,0,0,0,0
+Toxicology and poisoning,Nitrous oxide toxicity,2,0,0,0,0,0,0,0
+Toxicology and poisoning,Novel opioids and sedative mixtures,8,0,0,0,0,0,0,0
+Toxicology and poisoning,Opioid overdose,5,0,3,0,0,0,0,3
+Toxicology and poisoning,Opioid withdrawal,5,0,1,0,0,0,0,0
+Toxicology and poisoning,Pesticide poisoning,5,0,0,0,0,0,0,0
+Toxicology and poisoning,Radiation exposure,5,0,0,0,0,0,0,0
+Toxicology and poisoning,Rat poison exposure,5,0,0,0,0,0,0,0
+Toxicology and poisoning,Salicylate poisoning,7,0,0,0,0,0,0,0
+Toxicology and poisoning,Scorpion sting,1,0,0,0,0,0,0,0
+Toxicology and poisoning,Seafood and food toxins,5,0,0,0,0,0,0,0
+Toxicology and poisoning,Sedative overdose,2,0,0,0,0,0,0,0
+Toxicology and poisoning,Sedative withdrawal,4,0,0,0,0,0,0,0
+Toxicology and poisoning,Self-harm overdose,4,0,0,0,0,0,0,0
+Toxicology and poisoning,Serotonin toxicity,4,0,0,0,0,0,0,0
+Toxicology and poisoning,Smoke and cyanide poisoning,3,0,0,0,0,0,0,0
+Toxicology and poisoning,Snakebite,10,0,1,3,0,1,0,1
+Toxicology and poisoning,Spider bite,2,0,0,0,0,0,0,0
+Toxicology and poisoning,Stimulant poisoning,6,0,0,0,0,0,0,0
+Toxicology and poisoning,Thyroid hormone overdose,2,0,0,0,0,0,0,0
+Toxicology and poisoning,Toxic alcohol poisoning,10,0,0,0,0,0,0,0
+Toxicology and poisoning,Toxic plant exposure,5,0,0,0,0,0,0,0
+Toxicology and poisoning,Unknown poisoning,10,0,0,1,0,0,0,0
+Toxicology and poisoning,Weedkiller poisoning,6,0,0,0,0,0,0,0
+Toxicology and poisoning,Workplace drug testing,1,0,0,0,0,0,0,0
+Urology,Acute scrotal pain in adults,2,0,1,0,0,0,0,1
+Urology,Advanced prostate cancer,8,0,4,1,0,0,0,7
+Urology,Bedwetting,3,0,0,0,0,0,0,0
+Urology,Bladder exstrophy,1,0,0,0,0,0,0,0
+Urology,Bladder injury,1,0,0,0,0,0,0,0
+Urology,Bladder stone,1,0,0,1,1,0,0,0
+Urology,Blood in semen,1,0,0,0,0,0,0,0
+Urology,Catheter problems,4,0,4,3,3,0,0,7
+Urology,Child daytime wetting,2,0,0,0,0,0,0,0
+Urology,Child urinary reflux,4,0,0,3,3,0,0,0
+Urology,Complicated urinary infection,1,0,1,3,3,0,0,1
+Urology,Differences of sex development,2,0,1,0,0,0,0,4
+Urology,Early bladder cancer,14,0,4,1,1,0,0,14
+Urology,Enlarged prostate,10,0,4,2,0,0,0,15
+Urology,Erectile dysfunction,4,0,1,0,0,0,0,1
+Urology,Fever after prostate biopsy,1,0,0,3,3,0,0,0
+Urology,Foreskin and child scrotal problems,7,0,1,0,0,0,0,1
+Urology,Fournier gangrene,4,0,0,0,0,0,0,0
+Urology,Genital and urethral injury,6,0,0,0,0,0,0,0
+Urology,Hematuria,5,0,0,0,0,0,0,0
+Urology,Hypospadias,3,0,2,0,0,0,0,4
+Urology,Infected obstructed kidney,5,0,0,0,0,0,0,0
+Urology,Kidney injury from trauma,6,0,0,0,0,0,0,0
+Urology,Kidney mass,13,0,8,14,7,0,0,11
+Urology,Kidney stone,18,0,4,3,1,0,0,6
+Urology,Low testosterone,2,0,0,0,0,0,0,0
+Urology,Male infertility,5,0,3,0,0,0,1,2
+Urology,Malignant ureteral obstruction,3,0,0,0,0,0,0,0
+Urology,Muscle-invasive bladder cancer,12,0,6,1,1,0,1,15
+Urology,Neurogenic bladder,7,0,0,0,0,0,0,0
+Urology,Overactive bladder,6,0,0,0,0,0,0,0
+Urology,Painful bladder syndrome,3,0,0,0,0,0,0,0
+Urology,Penile cancer,6,0,0,0,0,0,0,0
+Urology,Peyronie's disease,1,0,0,0,0,0,0,0
+Urology,Posterior urethral valves,5,0,0,0,0,0,0,0
+Urology,Premature ejaculation and low desire,2,0,0,1,0,1,0,0
+Urology,Priapism,5,0,0,0,0,0,0,0
+Urology,Prostate cancer,18,1,3,1,0,0,0,2
+Urology,Prostate cancer screening,4,0,2,0,0,0,0,2
+Urology,Prostatitis and pelvic pain,4,0,0,1,0,0,0,0
+Urology,Raised PSA,8,2,7,7,1,0,0,6
+Urology,Recurrent urinary infection,5,0,0,3,3,0,0,0
+Urology,Stress incontinence,6,0,0,0,0,0,0,0
+Urology,Swollen kidney before birth,5,0,1,0,0,0,0,0
+Urology,Testicular cancer,11,0,0,0,0,0,0,0
+Urology,Testicular torsion,7,0,1,0,0,0,0,1
+Urology,Undescended testis,4,0,0,0,0,0,0,0
+Urology,Upper tract urothelial cancer,6,0,1,0,0,0,0,1
+Urology,Urethral stricture,4,0,0,0,0,0,0,0
+Urology,Urinary fistula,3,0,0,0,0,0,0,0
+Urology,Urinary retention,6,0,0,0,0,0,0,0
+Urology,Urology referral,1,0,0,0,0,0,0,0
+Urology,Vasectomy,3,0,2,0,0,0,0,3
+Urology,Wilms tumor,1,0,0,0,0,0,0,0

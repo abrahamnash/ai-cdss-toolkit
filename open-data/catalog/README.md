@@ -2,7 +2,7 @@
 
 **7,325 medical datasets in one table, with the repeats removed.** They come from 127 public lists and two searches of our own. It holds links, not patient data.
 
-Open [`catalog.csv`](catalog.csv), or run `python -m http.server` in this folder and open `index.html` to search it by specialty, kind and licence.
+**[Search it on the web](https://abrahamnash.github.io/ai-cdss-toolkit/open-data/catalog/)** by specialty, kind and licence, or open [`catalog.csv`](catalog.csv).
 
 ## What is in it
 

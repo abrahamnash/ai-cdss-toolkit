@@ -4,7 +4,7 @@ from .starter import KINDS, atlas, find, make
 
 def main(argv=None):
     p = argparse.ArgumentParser(prog="python -m cdss", description="Turn a medical decision into a working three-layer starting point. Research only."); s = p.add_subparsers(dest="do")
-    f = s.add_parser("find", help="search the 9,945 decisions in the Atlas"); f.add_argument("words", nargs="+")
+    f = s.add_parser("find", help="search the 10,720 decisions in the Atlas"); f.add_argument("words", nargs="+")
     n = s.add_parser("new", help="make a kit for one decision"); n.add_argument("id", nargs="?", help="an Atlas id, such as infect-027"); n.add_argument("--folder"); n.add_argument("--kind", choices=KINDS); n.add_argument("--question"); n.add_argument("--facts", help='split by ";"'); n.add_argument("--options", help='split by "/"')
     s.add_parser("kinds", help="the five kinds of decision"); a = p.parse_args(argv)
     if a.do == "kinds": print("\n".join(f"{k:<16} {v}" for k, v in KINDS.items())); return 0

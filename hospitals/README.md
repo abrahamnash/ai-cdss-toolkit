@@ -1,6 +1,6 @@
 # The hospital map: stage 1
 
-[![Map of hospitals running AI studies](../assets/hospitals.webp)](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y)
+[![Map of hospitals running AI studies](../assets/hospitals.webp)](https://abrahamnash.github.io/ai-cdss-toolkit/)
 
 **5,319 entries in 125 countries, and 40 hospitals described in full, across every world region.** Built by AI on 31 December 2026. No clinician or hospital has checked it.
 

@@ -1,6 +1,6 @@
 """Turn any decision into a working three-layer starting point.
 
-    python -m cdss find "sepsis fluids"        search the 9,945 decisions in the Clinical Decision Atlas
+    python -m cdss find "sepsis fluids"        search the 10,720 decisions in the Clinical Decision Atlas
     python -m cdss new infect-027              make a folder with running code for that decision
     python -m cdss new --question "..." --kind which-treatment --facts "a; b; c" --options "x / y"
 

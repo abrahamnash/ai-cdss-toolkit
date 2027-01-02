@@ -2,11 +2,11 @@
 
 **AI that helps a doctor decide.** An AI clinical decision support system, or AI-CDSS, takes what is known about one patient and helps with one decision. The doctor makes it.
 
-[![One example patient: what is known, the tool, and the doctor's decision](assets/opening.webp)](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y)
+[![One example patient: what is known, the tool, and the doctor's decision](assets/opening.webp)](https://abrahamnash.github.io/ai-cdss-toolkit/)
 
-### [Open the interactive page](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y)
+### [Open the interactive page](https://abrahamnash.github.io/ai-cdss-toolkit/)
 
-That link may ask you to sign in, or not open yet. The same page is in [`explore/`](explore/): download the repo and open it in a browser.
+The same page is in [`explore/`](explore/): download the repo and open it in a browser, with nothing to install.
 
 | You are | Start here |
 | --- | --- |
@@ -18,7 +18,7 @@ That link may ask you to sign in, or not open yet. The same page is in [`explore
 
 ## Turn any decision into code
 
-There are 9,945 decisions in the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas). Any of them can be your starting point:
+There are 10,720 decisions in the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas). Any of them can be your starting point:
 
 ```
 pip install -e .
@@ -55,7 +55,7 @@ A machine learning base, an explanation, plain language, then the screen.
 
 <img src="assets/actions.webp" alt="Dots, each a medical decision, flow from 37 specialties into five kinds of decision" width="100%">
 
-**What is wrong? Which treatment? How much, when, how long? Is another test worth it? Where, and how fast?** By our rules, 97 in 100 of the 9,945 decisions in the Atlas are one of these.
+**What is wrong? Which treatment? How much, when, how long? Is another test worth it? Where, and how fast?** By our rules, 97 in 100 of the 10,720 decisions in the Atlas are one of these.
 
 ## 3. A configuration is a recipe
 
@@ -95,7 +95,9 @@ The studies behind them are in [`library/`](library/README.md).
 
 | Folder | What you get |
 | --- | --- |
-| [`explore/`](explore/) | The interactive pages, and the rules that sort all 9,945 decisions |
+| [`projects/`](projects/README.md) | Our tools, one space for each: two working, two planned |
+| [`matches/`](matches/README.md) | What exists for each of the 2,106 problems in the Atlas: tools, studies, data, code and hospitals |
+| [`explore/`](explore/) | The interactive pages, and the rules that sort all 10,720 decisions |
 | [`configurations/`](configurations/README.md) | Full starting kits. The first, "Which treatment?", runs with one command |
 | [`library/`](library/README.md) | Papers, open code, existing systems and people for each layer, from medicine and far beyond. Start with [what to build with, and why](library/build-with/README.md) |
 | [`open-data/`](open-data/README.md) | 7,325 medical datasets in [one catalog](open-data/catalog/README.md), and a short list of 244 to start with |
@@ -108,10 +110,14 @@ The studies behind them are in [`library/`](library/README.md).
 
 The [full list](https://github.com/abrahamnash/clinical-decision-atlas/blob/main/community/tools.csv) says who is building what. [Add yours](CONTRIBUTING.md).
 
-Each lives in its own repo, with its own evidence.
+Each helps with one decision and has its own space. [See them all](projects/README.md).
 
-- [gaucher-cdss](https://github.com/abrahamnash/gaucher-cdss): measuring bone disease in Gaucher disease on MRI.
-- [iv-to-oral-cdss](https://github.com/abrahamnash/iv-to-oral-cdss): who could switch from antibiotics by drip to tablets today.
+| Tool | The decision | Stage |
+| --- | --- | --- |
+| [Drip to tablet](https://github.com/abrahamnash/iv-to-oral-cdss) | Who could switch from antibiotics by drip to tablets today? | [Working prototype](https://abrahamnash.github.io/iv-to-oral-cdss/) |
+| [Gaucher bone](https://github.com/abrahamnash/gaucher-cdss) | Is this bone getting worse on MRI, and what could come next? | [Working prototype](https://abrahamnash.github.io/gaucher-cdss/) |
+| [First antibiotic](projects/first-antibiotic/README.md) | Which antibiotic to start with, before the lab knows? | Plan, with open data ready |
+| [Surgery scheduling](projects/surgery-scheduling/README.md) | Who goes to the operating room next? | Plan |
 
 The decisions themselves are in the [Clinical Decision Atlas](https://github.com/abrahamnash/clinical-decision-atlas).
 

@@ -1,6 +1,6 @@
 # The library: everything we found
 
-Papers, open code and people, for each layer of an AI-CDSS. **Search it all on the [Library page](https://claude.ai/artifact/EDqWq5q4WCeR7zmpxL9S3Y#library)** (private for now).
+Papers, open code and people, for each layer of an AI-CDSS. **Search it all on the [Library page](https://abrahamnash.github.io/ai-cdss-toolkit/#library)**.
 
 **It isn't everything that exists.** AI collected and sorted it on 31 December 2026 and 1 January 2027, and no clinician has checked it.
 
