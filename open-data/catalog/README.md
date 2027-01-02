@@ -1,6 +1,6 @@
 # The full catalog
 
-**5,886 medical datasets in one table, merged from 127 public lists, with the repeats removed.** It holds links, not patient data.
+**5,810 medical datasets in one table, merged from 127 public lists, with the repeats removed.** It holds links, not patient data.
 
 Open [`catalog.csv`](catalog.csv), or run `python -m http.server` in this folder and open `index.html` to search it by specialty, kind and licence.
 
@@ -8,15 +8,15 @@ Open [`catalog.csv`](catalog.csv), or run `python -m http.server` in this folder
 
 | Kind | Datasets | Any use with credit |
 | --- | ---: | ---: |
-| Scans and pictures | 2,157 | 361 |
-| Brain research studies, often of healthy volunteers | 1,891 | 1,816 |
+| Scans and pictures | 2,145 | 356 |
+| Brain research studies, often of healthy volunteers | 1,834 | 1,760 |
 | UK records, by request | 603 | 0 |
-| Body signals, such as heart tracings | 539 | 164 |
+| Body signals, such as heart tracings | 535 | 161 |
 | Notes, reports and questions | 157 | 1 |
-| Other health research | 156 | 0 |
+| Other health research | 155 | 0 |
 | Surveys, claims and registries | 141 | 6 |
 | Hospital records | 84 | 6 |
-| Genes, cells and lab | 72 | 9 |
+| Genes, cells and lab | 70 | 9 |
 | Everything else, including 18 sets of treatment trials | 86 | 4 |
 
 **If you want to build a product:** data you may freely build on is mostly scans and body signals. Of the 102 sets of hospital records and treatment trials, 7 are marked for any use, and 3 of those are small samples of one hospital's records.
@@ -33,7 +33,7 @@ This is a reading of the licence name, not legal advice. Open the source before 
 
 ## How far to trust it
 
-- **77 rows were looked up at the source**, and [`datasets.csv`](../datasets.csv) has their details. The other 5,809 say what a list said.
+- **77 rows were looked up at the source**, and [`datasets.csv`](../datasets.csv) has their details. The other 5,733 say what a list said.
 - **A test of what it misses.** We wrote down 106 well-known datasets and searched for each. 90 were there. The 16 missing were mostly US registries, and we added them by hand.
 - Kind and specialty were set by matching words in the name and description, so some are wrong or blank. No clinician has checked them.
 - Links were not all opened. Some will be dead. The UK rows come from a public copy of the gateway's list, which may be out of date, and link to the gateway's front page.
